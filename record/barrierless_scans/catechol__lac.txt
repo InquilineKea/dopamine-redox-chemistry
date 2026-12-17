@@ -1,0 +1,47 @@
+# catechol__lac - relaxed r2SCAN-3c H-transfer scan
+# Full r2_scan.out is 6 MB and is NOT in this bundle.
+#
+# The panel closed this variant as "no interior maximum on the r2SCAN-3c H-transfer
+# profile (barrierless at this level); variant stopped".  Judge that against the table.
+
+## Surface: Actual Energy   (10 points)
+   r(A)      E(Eh)            dE vs first point (kcal/mol)
+   1.750    -897.43530952      +0.00
+   1.663    -897.43584832      -0.34
+   1.577    -897.43603165      -0.45
+   1.490    -897.43572606      -0.26
+   1.403    -897.43480387      +0.32
+   1.317    -897.43313649      +1.36
+   1.230    -897.43073278      +2.87
+   1.143    -897.42779537      +4.72
+   1.057    -897.42418522      +6.98
+   0.970    -897.41780673     +10.98
+
+   minimum at r = 1.577
+   maximum at r = 0.970 (+10.98 kcal/mol) - this is the LAST point of the scan
+   interior maxima: NONE
+   energy still rising at the final point: True
+
+## How to read this (added by the agent being reviewed, for you to check)
+
+There is genuinely no interior maximum: the energy falls to a shallow minimum near
+r = 1.5 A, then climbs monotonically to the end of the scanned window at r = 0.97 A,
+where it is STILL RISING.  Two readings are possible and the record does not settle
+between them:
+
+  (a) The reaction is endergonic and the saddle is effectively at the product end, so
+      the endothermicity IS the barrier and there is no separate kinetic obstacle.
+      Consistent with the TZVPPD thermodynamics (catechol__lac +12.7, catechol__sqa
+      +14.5 kcal/mol).  On this reading "barrierless" is true but badly named - these
+      are uphill reactions, not fast ones.
+
+  (b) The scan window simply ends before the top.  The product minimum was never
+      located for these three variants, so the profile cannot show a maximum it never
+      reached, and "no interior maximum" is an artifact of the window.
+
+A further fact that bears on both: Mulliken spin on the DONOR fragment stays between
+-0.005 and -0.012 across all ten points, versus 0.019 -> 0.662 for the ascorbate
+variant that does have a validated saddle.  So no electronic state change occurs along
+these coordinates at all, which suggests they describe proton movement on a
+charge-separated surface rather than hydrogen-ATOM transfer.  If that is right, the
+scan may be the wrong coordinate for the question, and neither (a) nor (b) is the issue.

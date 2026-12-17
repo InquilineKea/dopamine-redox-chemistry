@@ -1,0 +1,3 @@
+ts_check {'nimag': 1, 'imag_freq': -854.0035477699149, 'H_fraction': 0.9609034535505648, 'cos_H_vs_OO': 0.995228946230593, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True}
+ts_descriptors {'OO': 2.4020574275750923, 'OdH': 1.2912801589963578, 'HOa': 1.1218783534696486, 'OHO': 168.97699294681993, 'ring_angle': 23.784292601153158, 'centroid_dist': 3.618970957130437, 'ring_perp_sep': 3.250326939936534, 'ring_lateral_offset': 1.5913282414625831, 'class': 'stacked'}
+ends {'pr': 'dn_plus', 're': 'dn_minus'}

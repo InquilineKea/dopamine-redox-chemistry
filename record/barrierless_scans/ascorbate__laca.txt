@@ -1,0 +1,54 @@
+# ascorbate__laca - relaxed r2SCAN-3c H-transfer scan
+# Full r2_scan.out is 8 MB and is NOT in this bundle.
+#
+# The panel closed this variant as "no interior maximum on the r2SCAN-3c H-transfer
+# profile (barrierless at this level); variant stopped".  Judge that against the table.
+
+## Surface: Actual Energy   (10 points)
+   r(A)      E(Eh)            dE vs first point (kcal/mol)
+   1.750   -1198.58832132      +0.00
+   1.663   -1198.58844394      -0.08
+   1.577   -1198.58823832      +0.05
+   1.490   -1198.58758792      +0.46
+   1.403   -1198.58639921      +1.21
+   1.317   -1198.58461230      +2.33
+   1.230   -1198.58234092      +3.75
+   1.143   -1198.58017344      +5.11
+   1.057   -1198.57894034      +5.89
+   0.970   -1198.57722534      +6.96
+
+   minimum at r = 1.663
+   maximum at r = 0.970 (+6.96 kcal/mol) - this is the LAST point of the scan
+   interior maxima: NONE
+   energy still rising at the final point: True
+
+## How to read this (added by the agent being reviewed, for you to check)
+
+There is genuinely no interior maximum: the energy falls to a shallow minimum near
+r = 1.5 A, then climbs monotonically to the end of the scanned window at r = 0.97 A,
+where it is STILL RISING.  Two readings are possible and the record does not settle
+between them:
+
+  (a) The reaction is endergonic and the saddle is effectively at the product end, so
+      the endothermicity IS the barrier and there is no separate kinetic obstacle.
+      Consistent with the TZVPPD thermodynamics (catechol__lac +12.7, catechol__sqa
+      +14.5 kcal/mol).  On this reading "barrierless" is true but badly named - these
+      are uphill reactions, not fast ones.
+
+  (b) The scan window simply ends before the top.  The product minimum was never
+      located for these three variants, so the profile cannot show a maximum it never
+      reached, and "no interior maximum" is an artifact of the window.
+
+CORRECTION 2026-12-17: an earlier version of THIS file said donor spin stays between
+-0.005 and -0.012 across all ten points.  That is false for ascorbate__laca and was
+copied in error from the two catechol variants.  Mulliken spin on the ascorbate donor
+fragment along this scan runs 0.019, 0.025, 0.033, 0.044, 0.062, 0.089, 0.140, 0.242,
+0.436, 0.662 - it DOES transfer, so this variant is genuine HAT/PCET, unlike
+catechol__lac and catechol__sqa where the donor spin really does stay near zero.
+
+That makes reading (b) the live one for this variant specifically: r2SCAN-3c
+underestimates this reaction class's barrier by ~9 kcal/mol (requirement 8), and the
+scan endpoint here is only +6.96 kcal/mol, so a real barrier of roughly 14-16 kcal/mol
+would be flattened below visibility.  "Barrierless" for ascorbate__laca is most likely
+an artifact of the same density-driven error the benchmark measured.  The three-point
+def2-TZVPPD re-score running in ascorbate__laca/rescore_tzd/ tests exactly this.

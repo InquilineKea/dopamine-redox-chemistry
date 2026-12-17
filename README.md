@@ -1,0 +1,113 @@
+# Antioxidant hydrogen-atom-transfer DFT panel on leukoaminochrome
+
+A DFT study of hydrogen-atom transfer (HAT) from antioxidant donors to **leukoaminochrome**, the
+reduced form of aminochrome — a dopamine oxidation metabolite implicated in Parkinson's disease.
+Run on a single 24-core / 64 GB workstation with ORCA 6.1.1. Work in progress; this is a
+snapshot of the record, published so it can be read and criticized.
+
+## The result worth your time
+
+A DLPNO-CCSD(T)/def2-TZVP reference (562 basis functions, 632.8 min, T1 = 0.0189) on the catechol
+HAT saddle, against the DFT methods used to screen it — same geometries, same CPCM(Water):
+
+| method | barrier (kcal/mol) | error vs CCSD(T) |
+|---|---|---|
+| **DLPNO-CCSD(T)/def2-TZVP** (reference) | **14.88** | — |
+| ωB97M-V/def2-SVP | 14.49 | −0.39 |
+| r²SCAN-3c **@ROHF density** | 14.15 | −0.73 |
+| r²SCAN/def2-SVP **@ROHF density** | 13.57 | −1.31 |
+| r²SCAN-3c, self-consistent | 5.47 | **−9.41** |
+| r²SCAN/def2-SVP, self-consistent | 4.02 | **−10.86** |
+
+**Self-consistent r²SCAN-3c underestimates this open-shell HAT barrier by 9.4 kcal/mol, and
+recovers to within 0.7 kcal/mol when evaluated on a ROHF density.** This is a density-driven
+error, not a functional error. r²SCAN-3c is a common default for automated reaction screening;
+on this reaction class the self-consistent barrier is unusable, and the density correction fixes
+it almost completely.
+
+Verify it yourself: `record/raw_benchmark/` holds the unedited `ts_dlpno.out` and `re_dlpno.out`.
+
+### Scope, stated plainly
+
+This rests on **one reaction, one geometry pair, one correlated reference**. It is a controlled
+single-point result, not a benchmark study. Whether the ~9 kcal/mol correction is transferable
+across donors and reaction classes is exactly the open question.
+
+## Second result: an implicit-solvation sign flip
+
+Bare CPCM under-solvates a localized oxyanion relative to a neutral catechol. The panel's own
+data measures the error, because one cross-reaction in it has a known experimental value:
+
+| | kcal/mol |
+|---|---|
+| computed AscH⁻ + CatH• → Asc•⁻ + CatH₂ (58.2 − 71.6, this work) | −13.40 |
+| same reaction from experimental potentials (literature) | −8.44 |
+| **raw-CPCM residual** | **−4.96** |
+
+Applied to the reaction of interest, HAT from ascorbate to the leukoaminochrome semiquinone goes
+from **−0.7 kcal/mol (raw, apparently thermoneutral)** to **+4.3 kcal/mol (anchored, uphill)**.
+The conclusion changes sign. See the final section of `record/donor_ranking.md`.
+
+## Provenance — please read before quoting anything
+
+**Traceable to ORCA outputs in this repository:** every number in the benchmark table; T1,
+⟨S²⟩ and the triples contribution; the O–H BDFE ladder (catechol 71.6, ascorbate 58.2, phenol
+80.0, pyrogallol 69.9, hydroquinone 73.7, methyl caffeate 71.2, PMC 67.6, wB97M-V/def2-TZVPPD or
+SVP as labelled); ΔG = +12.7 for catechol + lac_sq; the separated-reactant barriers; the
+per-variant spin and charge decompositions; the relaxed-scan profiles.
+
+**NOT from these calculations, and not to be attributed to this work:** the experimental
+reduction potentials and pKa values, the aqueous BDFE anchors (82.1 / 73.6 kcal/mol), and the
+C_G(H₂O) constant in either its 57.6 or 52.8 kcal/mol form. These are literature inputs used for
+calibration. The −4.96 residual is half ours and half literature: the arithmetic is reproducible
+from the files here, but its interpretation depends on potentials taken from the literature.
+
+Parts of this record were reviewed by several AI agents. Findings that survived verification
+against the raw outputs are marked as corrections in `record/run_panel.log`; claims that could
+not be traced to a file are flagged there as unverified. Numbers attributed in that log to
+`species.csv`, `reactions.csv` or `validated.csv` do not exist — those files were never part of
+this project.
+
+## Status
+
+Seven of nine pre-registered validation requirements are met. Requirement 4 is **partial**:
+`phenol` converges to two distinct ωB97M-V SCF solutions 3.734 kcal/mol apart (the lower one
+agrees with the stacked conformer, so no reported barrier rests on the bad solution).
+Requirement 7, leave-one-donor-out cross-validation, is **not met** and cannot be met with three
+donors.
+
+### Known gaps
+
+- **Aminochrome itself was never built.** The panel models only the leukoaminochrome ↔
+  semiquinone half-couple; the quinone is absent, though the proposed toxic lesion runs through it.
+- The ωB97M-V comparison row is def2-SVP while the reference is def2-TZVP. A matched
+  def2-TZVP single point is running and is not yet in this snapshot.
+- Three variants were closed as "barrierless" on relaxed scans that end while the energy is
+  still rising. See `record/barrierless_scans/` — the verdict is argued both ways there, not
+  settled.
+- The density-corrected jobs run r²SCAN on a ROHF density with `MaxIter 1` and crash in LEANSCF
+  after printing the energy. All 104 were checked to have emitted their energy first. The crash
+  is cosmetic; the protocol is unusual.
+
+## Layout
+
+```
+REVIEW_BRIEF.md    what to attack, written for a critical reader
+record/
+  requirements_status.md   requirement-by-requirement status (primary document)
+  run_panel.log            full run log, including corrections and their evidence
+  donor_ranking.md         O-H BDFEs and the anchored thermochemistry
+  oxidation_report.md      superoxide / peroxide reaction thermodynamics
+  panel_summary.md         per-fragment spin and charge; barrier decomposition
+  analyze_out.txt          the same, as generated
+  validation/              saddle validation, 8 variants
+  raw_benchmark/           unedited DLPNO-CCSD(T) outputs behind the headline table
+  barrierless_scans/       the three contested scan profiles
+  run_panel2.py            the driver
+```
+
+Geometries, Hessians and `.gbw` files are not included — they run to many GB.
+
+## License
+
+Record published for review. No warranty; numbers are a work in progress.

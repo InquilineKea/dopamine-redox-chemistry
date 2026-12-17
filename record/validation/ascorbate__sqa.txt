@@ -1,0 +1,3 @@
+ts_check {'nimag': 1, 'imag_freq': -1042.5324528486728, 'H_fraction': 0.9795641635049288, 'cos_H_vs_OO': -0.9993428912199243, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True}
+ts_descriptors {'OO': 2.3947733332704724, 'OdH': 1.2343127271543193, 'HOa': 1.1701213363186662, 'OHO': 169.72061988335562}
+ends {'re': 'dn_plus', 'pr': 'dn_minus'}
