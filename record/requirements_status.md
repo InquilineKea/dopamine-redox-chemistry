@@ -259,11 +259,25 @@ and decides it:
 | | catechol barrier, kcal/mol | vs benchmark |
 |---|---|---|
 | **DLPNO-CCSD(T)/def2-TZVP (benchmark)** | **14.88** | - |
+| **wB97M-V/def2-TZVP (matched basis)** | **14.33** | **-0.55** |
 | wB97M-V/def2-SVP | 14.49 | -0.39 |
 | r2SCAN-3c@ROHF | 14.15 | -0.73 |
 | r2SCAN/def2-SVP@ROHF | 13.57 | -1.31 |
 | r2SCAN-3c, self-consistent | 5.47 | -9.41 |
 | r2SCAN/def2-SVP, self-consistent | 4.02 | -10.86 |
+
+**Matched-basis control, 2026-12-17 18:56.** The reference is def2-TZVP, so comparing it with
+wB97M-V/def2-SVP mixed basis sets and the -0.39 kcal/mol agreement was partly cancellation. The
+hybrid was therefore repeated at def2-TZVP on geometries verified RMSD 0.000000 from the DLPNO
+ones (tzvp_match/): re -764.829035819094, ts -764.806197400080, barrier **14.33 kcal/mol**,
+error **-0.55** against the reference. Both wavefunctions passed the stability analysis, and the
+SCF was seeded from the converged SVP orbitals so it reached the same broken-symmetry state the
+SVP barrier was measured on - confirmed by fragment spin 0.9938 : 0.0062 at TZVP against
+0.9962 : 0.0072 at SVP, and <S^2> 0.770159 against 0.770647.
+So the matched error is slightly LARGER than the mixed one, 0.55 against 0.39: the audit was
+right that the agreement flattered the hybrid, by 0.16 kcal/mol. Nothing else changes. ωB97M-V
+remains within ~0.5 kcal/mol at matched basis while self-consistent r2SCAN-3c is out by 9.4, and
+that gap was never a basis-set effect - r2SCAN-3c's own def2-mTZVPP is already near triple-zeta.
 
 **Correction, 2026-12-17.** An earlier version of this table gave r2SCAN-3c@ROHF as 13.39. That
 was wrong: it came from the iteration-1 SCF energy of `*_dc3c`, which is the bare r2SCAN energy,

@@ -13,6 +13,7 @@ HAT saddle, against the DFT methods used to screen it — same geometries, same 
 | method | barrier (kcal/mol) | error vs CCSD(T) |
 |---|---|---|
 | **DLPNO-CCSD(T)/def2-TZVP** (reference) | **14.88** | — |
+| **ωB97M-V/def2-TZVP** (matched basis) | **14.33** | **−0.55** |
 | ωB97M-V/def2-SVP | 14.49 | −0.39 |
 | r²SCAN-3c **@ROHF density** | 14.15 | −0.73 |
 | r²SCAN/def2-SVP **@ROHF density** | 13.57 | −1.31 |
@@ -80,8 +81,12 @@ donors.
 
 - **Aminochrome itself was never built.** The panel models only the leukoaminochrome ↔
   semiquinone half-couple; the quinone is absent, though the proposed toxic lesion runs through it.
-- The ωB97M-V comparison row is def2-SVP while the reference is def2-TZVP. A matched
-  def2-TZVP single point is running and is not yet in this snapshot.
+- ~~The ωB97M-V comparison row is def2-SVP while the reference is def2-TZVP.~~ **Closed
+  2026-12-17 18:56.** The matched def2-TZVP control gives 14.33 kcal/mol, error −0.55, on
+  geometries RMSD 0.000000 from the DLPNO ones and seeded to the same broken-symmetry state
+  (fragment spin 0.9938 : 0.0062 vs 0.9962 : 0.0072 at SVP). The matched error is slightly
+  larger than the mixed one, so the −0.39 agreement did flatter the hybrid — by 0.16 kcal/mol.
+  The 9.4 kcal/mol semilocal gap is unaffected and was never a basis effect.
 - Three variants were closed as "barrierless" on relaxed scans that end while the energy is
   still rising. See `record/barrierless_scans/` — the verdict is argued both ways there, not
   settled.

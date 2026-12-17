@@ -3039,3 +3039,194 @@ ALSO VERIFIED, not corrections:
 2026-12-17T13:35:46 end phenol_rad/m_dc FAILED rc=4294967293 0.3 min
 2026-12-17T13:35:46 benchmark phenol: deferred to the night window (23:00-05:00)
 2026-12-17T13:35:46 start catechol__sqa/r2_ts
+2026-12-17T15:12:22 end catechol__sqa/r2_ts ok 96.6 min
+2026-12-17T15:12:22 catechol__sqa: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-17T15:12:23 catechol__sqa: relaxed H-O_a scan (A:kcal/mol) 1.75:1.0, 1.66:0.5, 1.58:0.1, 1.49:0.0, 1.40:0.2, 1.32:0.8, 1.23:1.6, 1.14:2.5, 1.06:3.8, 0.97:6.7
+2026-12-17T15:12:23 catechol__sqa: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-17T15:12:23 start ascorbate/x_relax0
+2026-12-17T15:12:43 end ascorbate/x_relax0 ok 0.3 min
+2026-12-17T15:12:43 start ascorbate/x_ts0
+2026-12-17T15:13:04 end ascorbate/x_ts0 ok 0.3 min
+2026-12-17T15:13:04 ascorbate: xTB TS auto 0 (x_ts0): E=-64.660178 imag=[np.float64(-846.1)] None ring_angle=0 cdist=0.00 accepted
+2026-12-17T15:13:04 start ascorbate/x_relax1
+2026-12-17T15:13:24 end ascorbate/x_relax1 ok 0.3 min
+2026-12-17T15:13:24 start ascorbate/x_ts1
+2026-12-17T15:13:45 end ascorbate/x_ts1 ok 0.3 min
+2026-12-17T15:13:45 ascorbate: xTB TS auto 90 (x_ts1): E=-64.654172 imag=[np.float64(-1106.5)] None ring_angle=0 cdist=0.00 accepted
+2026-12-17T15:13:45 start ascorbate/x_relax3
+2026-12-17T15:14:06 end ascorbate/x_relax3 ok 0.3 min
+2026-12-17T15:14:06 start ascorbate/x_ts3
+2026-12-17T15:14:26 end ascorbate/x_ts3 ok 0.3 min
+2026-12-17T15:14:26 ascorbate: xTB TS auto 270 (x_ts3): E=-64.654126 imag=[np.float64(-1094.7)] None ring_angle=0 cdist=0.00 accepted
+2026-12-17T15:14:26 start ascorbate/r2_ts
+2026-12-17T16:05:40   new peak 1.24 GB (8 processes)
+2026-12-17T16:06:00   new peak 1.32 GB (8 processes)
+2026-12-17T16:06:41   new peak 1.37 GB (8 processes)
+2026-12-17T16:09:48   new peak 1.38 GB (8 processes)
+2026-12-17T16:16:41   new peak 2.02 GB (13 processes)
+2026-12-17T16:17:43   new peak 2.25 GB (13 processes)
+2026-12-17T16:18:04   new peak 2.69 GB (13 processes)
+2026-12-17T16:18:24   new peak 2.72 GB (13 processes)
+2026-12-17T16:18:45   new peak 2.78 GB (13 processes)
+2026-12-17T16:24:15   new peak 2.86 GB (13 processes)
+
+2026-12-17  ANTIGRAVITY AUDIT - what was verified and what was not.
+  VERIFIED AND CORRECTED (3 findings, all genuine):
+  (1) The CCSD(T) reference basis. ts_dlpno.out line 230: "! UHF DLPNO-CCSD(T) def2-TZVP
+      def2-TZVP/C", 562 basis functions. requirements_status.md always said def2-TZVP; the
+      review brief written 2026-12-17 said def2-SVP and that error was repeated to the user.
+      Brief corrected. The real caveat it hid: the reference is def2-TZVP while the wB97M-V
+      comparison row is def2-SVP, so the 0.39 kcal/mol agreement mixes bases. A matched
+      wB97M-V/def2-TZVP single point on catechol/ts.xyz has NOT been run.
+  (2) Requirement 4 is NOT met for phenol. Re-ran the acc/don comparison across all 8 validated
+      variants: phenol wb_acc -688.778371316 vs wb_don -688.772421480, gap 3.734 kcal/mol, and
+      <S^2> 0.788176 vs 0.768939 - two distinct SCF solutions. All 7 other variants agree to
+      <=0.003 kcal/mol. The old table covered only 4 variants and the claim was generalized.
+      Downgraded to partial. Damage is limited: wb_acc is degenerate with phenol_coplanar and
+      phenol_stacked, and phenol_stacked (the reported saddle) agrees to 0.001 kcal/mol.
+  (3) review_bundle barrierless_scans/ascorbate__laca.txt wrongly stated donor spin stays
+      -0.005 to -0.012. That is the catechol variants' number. ascorbate__laca's donor spin runs
+      0.019 -> 0.662 and DOES transfer: it is genuine HAT, and its "barrierless" verdict is most
+      likely the ~9 kcal/mol density-driven error flattening a real 14-16 kcal/mol barrier.
+      Corrected. The running three-point re-score tests precisely this.
+  ALSO VERIFIED: aminochrome and ms_aminochrome do not exist in monomers/. The panel models only
+      the leukoaminochrome <-> semiquinone half-couple; the quinone was never built.
+  CONFIRMED ARITHMETIC: ms_lac r2_opt -952.860534455069, ms_lac_sq -952.253061230788, diff
+      +0.607473 Eh; leukoaminochrome -515.385544910420, lac_sq_puck -514.779564407262, diff
+      +0.605980 Eh. So the methylthio conjugate's O-H is stronger by only +0.94 kcal/mol at
+      r2SCAN-3c electronic energy. Null result, as the audit says - though this is electronic
+      energy only; the TZVPPD ladder finishing tonight will refine it (not reverse it).
+  NOT VERIFIABLE - SOURCED TO FILES THAT DO NOT EXIST:
+      The audit attributes numbers to species.csv, reactions.csv, validated.csv, scan_spin.csv
+      and ascorbate_svp.csv. THERE ARE ZERO .csv FILES IN THIS PANEL. Some of the numbers so
+      attributed are nonetheless exactly right (the phenol energies, the ms_lac energies), so
+      they were evidently recovered from the transcript and misattributed rather than invented.
+      But the pKa table (281.31 / 288.81 / 289.99 / 291.73 kcal/mol deprotonation free
+      energies), the CPCM error decomposition (-6.3 / -9.1 / -4.2 / -4.9 kcal/mol), the
+      experimental BDFE anchors (82.1, 73.6 kcal/mol) and the revised -19 kcal/mol superoxide
+      figure were NOT checked against this panel's data and MUST NOT be reported as its output
+      until they are. They may well be right; they are not yet ours.
+
+2026-12-17  MATCHED-BASIS CONTROL started (tzvp_match/, runner pid 101464).
+  Closes the basis-mixing gap the Antigravity audit exposed: the requirement-8 table compares a
+  DLPNO-CCSD(T)/def2-TZVP reference (562 basis functions) against wB97M-V/def2-SVP, so the
+  0.39 kcal/mol agreement is partly cancellation.  re_wb_tzvp and ts_wb_tzvp repeat the hybrid at
+  def2-TZVP on geometries verified RMSD 0.000000 from the ones the DLPNO run used.  Everything
+  but the basis matches catechol/ts_wb_acc.inp; MORead seeds from the converged def2-SVP orbitals
+  so the SCF reaches the SAME broken-symmetry localized solution (spin 0.996 : 0.007) the SVP
+  barrier was measured on.  nprocs 2 because four job families now share the 6-CPU day mask.
+  re_wb_tzvp confirmed at Basis Dimension 562, matching the reference exactly.
+
+2026-12-17  ENCODING BUG in my own two runner scripts, found and fixed.
+  PowerShell's  *>  redirect re-encodes ORCA's stdout as UTF-16 AND buffers it, so every .out
+  written by run_gsh_compare.ps1 and run_tzvp_match.ps1 was unreadable to grep and showed no
+  progress while running - inconsistent with the ~1000 UTF-8 outputs the Python driver writes.
+  13 affected files converted to UTF-8 with integrity checks (size and an ORCA-banner test before
+  each overwrite); energies verified unchanged afterwards, e.g. ms_lac/r2_opt -952.860534455069
+  and ms_lac/m_wb_tzd -953.006236760644, all with ORCA TERMINATED NORMALLY intact.  No result was
+  lost, because both runners read their own outputs with Select-String, which handles UTF-16.
+  Both scripts now use  2>&1 | Out-File -Encoding ascii.  Takes effect on next launch.
+
+2026-12-17  SECOND-ROUND CRITIQUE - what is checkable.
+  VERIFIED ARITHMETIC (both claims exact):
+    The 57.6 -> 52.8 kcal/mol aqueous BDFE reference constant shifts every quoted value by
+    exactly 4.8 (82.1->77.3, 73.6->68.8, 69.4->64.6): internally consistent.  WHETHER that
+    revision is real is a LITERATURE claim not checked here and must not be cited as ours.
+    The protonation-flux argument is right: pKa 10.3 at pH 7.4 gives 0.1257 % deprotonated, a
+    794.33x population deficit, which RT ln() at 310.15 K puts at 4.12 kcal/mol of activation
+    free energy.  So a minor protonation state CAN dominate flux (Curtin-Hammett).  This is the
+    strongest argument yet for NOT deleting the anionic species from the network, and it
+    contradicts the first audit's own instruction to pause the ascorbate__laca re-score.
+  DECISION: re-score stays running.  It is the one variant of the three whose donor spin
+    genuinely transfers (0.019 -> 0.662), so it is real HAT, and the flux argument says its
+    charge state cannot be dismissed on population grounds alone.
+
+2026-12-17  TESTED the audit's "! NoIter" fix for the DC-DFT protocol.  IT DOES NOT WORK.
+  Claim: replacing "%scf MaxIter 1 ConvForced false end" with "! NoIter" evaluates on the exact
+  read-in ROHF orbitals with the final integration grid, prints FINAL SINGLE POINT ENERGY with
+  D4 + gCP included, and exits ORCA TERMINATED NORMALLY in seconds.
+  Test in noiter_test/, identical to catechol/re_dc3c.inp but with the %scf block replaced by
+  "! NoIter" (ORCA 6.1.1, same gbw, same geometry, nprocs 2):
+    - terminates normally in seconds: TRUE
+    - D4 (-0.010329561) and gCP (+0.011797871) present: TRUE
+    - FINAL SINGLE POINT ENERGY = 0.001468309362 Eh, which is EXACTLY D4 + gCP (0.00146831).
+      There is NO electronic energy.  "Total Energy calculation .... 0.000 sec (0.0%)" and no
+      value of -764 magnitude occurs anywhere in the output.
+  So NoIter skips the energy EVALUATION, not merely the iterations.  Had this been applied to the
+  104 DC jobs on the audit's recommendation, every one would have silently returned ~0.0015 Eh.
+  By contrast the existing "broken" protocol prints what is actually needed before dying:
+  catechol/re_dc3c.out iteration 1 = -764.5735672370573184 Eh.  The LEANSCF crash is COSMETIC -
+  the energy is emitted first, which is why all 104 were recoverable.  There is no bug to fix.
+  Caveat: only the suggestion as literally specified was tested.  A different combination might
+  evaluate the energy on read-in orbitals, but NoIter alone does not.
+
+2026-12-17  VERIFIED the UseFullLMP2Guess claim.  TRUE, and it is ORCA's own warning.
+  ts_dlpno.out (open shell) prints: "WARNING: Unrestricted DLPNO-CCSD(T0/T) with FullLMP2-Guess
+  requested. ===> Be aware to set UseFullLMP2Guess to false for the corresponding closed shell
+  calculations. Note that UseFullLMP2Guess is done by default only for TightPNO closed shell
+  calculations."  grep finds no "mdci" or "LMP2" anywhere in run_panel2.py, so the driver never
+  sets it: catechol_dlpno (closed-shell RHF, TightPNO) used FullLMP2Guess while ts_dlpno and
+  re_dlpno (open shell) did not.  Any quantity mixing the monomer with the complexes is therefore
+  inconsistent.  The headline 14.88 kcal/mol barrier is NOT affected - it is ts_dlpno minus
+  re_dlpno, both open shell, both without the guess.  Separated-monomer quantities ARE affected.
+  Not fixed: the monomer leg has not completed and the flag would change settings mid-benchmark.
+
+2026-12-17  UseFullLMP2Guess APPLIED to run_panel2.py dlpno(), on the user's instruction.
+  "%mdci\n  UseFullLMP2Guess false\nend" is emitted for CLOSED-SHELL jobs only (mult != 2).
+  Open-shell inputs are byte-identical to before: verified by extracting dlpno() in isolation and
+  generating both forms - flag present for mult 1, absent for mult 2.  run_panel2.py compiles.
+  SCOPE IS EXACTLY ONE JOB.  Of the four benchmark legs, only catechol_dlpno is closed shell
+  (! RHF, xyzfile 0 1); sq_dlpno, ts_dlpno and re_dlpno are all ! UHF, xyzfile 0 2.  And
+  catechol_dlpno is precisely the leg still owed a CCSD-only retry after its triples-stage OOM,
+  so the flag lands where it is needed with nothing recomputed - IF the driver holds the new code
+  when that retry runs.
+  ACTIVATION.  Driver 86728 holds the old module in memory, as Python read it at import.  The
+  monomer retry happens in the night window (23:00-05:00), 5.5 h away.  Restarting the driver now
+  would kill ascorbate/r2_ts, a TS optimization 138 min in at geometry cycle 59, which is one of
+  tomorrow's possible deliverables.  So a watcher is armed on "end ascorbate/r2_ts": once that
+  job finishes the driver can be restarted in the gap before 23:00, and the monomer retry then
+  runs with the flag on its FIRST attempt.  If r2_ts has not finished by ~22:30 the choice is
+  between losing it and re-running the monomer afterwards.  NOT RESTARTED YET.
+
+2026-12-17  ISODESMIC ANCHORING APPLIED (donor_ranking.md, new final section).  Zero compute.
+  My earlier reason for holding off - that the 82.1 / 73.6 anchors were disputed by 4.8 kcal/mol -
+  does not survive: C_G appears on both sides of any BDFE difference and cancels exactly.
+  Verified both ways.  Mayer 2010 (C_G 57.6) and Mayer 2022 1 M (C_G 52.8) give an IDENTICAL
+  +4.2 kcal/mol for AscH- + lac_sq -> Asc.- + leukoaminochrome, and a residual route that never
+  uses C_G at all gives +4.3.
+  The calibration comes from the panel's own numbers: wB97M-V/def2-TZVPPD gives catechol 71.6 and
+  ascorbate 58.2, so the computed cross-reaction AscH- + CatH. -> Asc.- + CatH2 is -13.40, against
+  an experimental -8.44 from -23.06 x (1.062 - 0.696) V.  Residual -4.96 kcal/mol, which is bare
+  CPCM under-solvating the localized ascorbate oxyanion relative to the neutral catechol.
+  CONSEQUENCE, and it is a sign change: raw CPCM puts ascorbate HAT to the leukoaminochrome
+  semiquinone at -0.7 kcal/mol (thermoneutral, marginally favourable); anchored it is +4.3 UPHILL.
+  Provenance is marked in the section: 71.6 / 58.2 / 12.7 are ours, the potentials and both C_G
+  values are unverified literature and are labelled as such.
+
+2026-12-17  CURTIN-HAMMETT DIRECTION - verified, and it refines how the re-score is described.
+  requirements_status.md line 189 gives dG+ vs separated reactants at 1 M: ascorbate__daz (-1)
+  +6.3, ascorbate__sqa (-2) +8.9.  So the dianion channel's intrinsic barrier is +2.6 kcal/mol
+  HIGHER, on top of the 4.12 kcal/mol pre-equilibrium cost of forming the minor anion at pH 7.4.
+  Roughly 6.7 kcal/mol against it in total.  The -2 channel therefore cannot be the dominant
+  physiological pathway, and ascorbate__laca/rescore_tzd must be presented as a METHOD TEST of
+  whether r2SCAN-3c's "barrierless" verdict is an SIE artifact - which it is well suited to - and
+  not as the physiological channel.  Keeping it running remains correct; the label changes.
+
+2026-12-17  BUNDLE GAP CLOSED.  panel_summary.md and analyze_out.txt were never in review_bundle,
+  although they hold the per-fragment spin/charge table and the full barrier decomposition.  That
+  omission is why two reviewers independently invented a "validated.csv" to hold numbers that
+  were really sitting in panel_summary.md.  Both added; the four changed records refreshed.
+2026-12-17T18:53:33   new peak 2.92 GB (16 processes)
+
+2026-12-17T18:56  MATCHED-BASIS CONTROL FINISHED.  re_wb_tzvp -764.829035819094 (63.8 min),
+  ts_wb_tzvp -764.806197400080 (55.0 min), both ORCA TERMINATED NORMALLY and both stable.
+  wB97M-V/def2-TZVP barrier = 14.33 kcal/mol, error -0.55 vs the DLPNO-CCSD(T)/def2-TZVP
+  reference, against -0.39 for the mixed-basis def2-SVP row.  The audit's point is confirmed:
+  the 0.39 agreement was partly cancellation, worth 0.16 kcal/mol.
+  The seeding worked - the SCF reached the SAME broken-symmetry localized state the SVP number
+  was measured on, so only the basis differs: fragment spin 0.9938 : 0.0062 (TZVP) vs
+  0.9962 : 0.0072 (SVP), <S^2> 0.770159 vs 0.770647.
+  Conclusion unchanged and now basis-consistent: the hybrid is within ~0.5 kcal/mol of the
+  correlated reference while self-consistent r2SCAN-3c is out by 9.4.  That gap was never a
+  basis effect anyway, since r2SCAN-3c's def2-mTZVPP is already near triple-zeta quality.
+  Three families still running: driver 86728, re-score 55752, conjugate 117312.
