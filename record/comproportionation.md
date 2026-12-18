@@ -162,8 +162,11 @@ biology - but it is falsifiable and it did not come from the literature.
 - **Still no correlated reference.**  The sign here rests on the hybrids being
   right, which the catechol benchmark supports for *one* reaction.  The argument
   that it transfers to this one is mechanistic, not benchmarked.
-- **The thioether channel is not done** - `ms_aminochrome` was still building
-  when this was written.  Its geometry optimisation has converged; 7 jobs remain.
+- **The basis-set spread is as wide as the channel spread.**  Over the three
+  channels the hybrid population runs 3.5-23%, and def2-SVP against
+  def2-TZVPPD moves it by as much as changing channel does.  The sign is robust
+  across all six hybrid entries; the magnitude is not pinned to better than a
+  factor of a few, so the range is the result and no single entry is.
 - **Aminochrome's own structure was verified** (18 atoms, C=O at 1.2262 and
   1.2425 Ang, clear quinoid alternation, 0 imaginary modes) but has no
   experimental or correlated comparison in this panel.
