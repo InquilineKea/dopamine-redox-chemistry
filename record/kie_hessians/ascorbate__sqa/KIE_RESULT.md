@@ -138,3 +138,10 @@ hybrid-barrier estimate on an r2SCAN-3c saddle, not a converged prediction.
 
 The semiclassical value of 4.08 is unchanged by any of this, because it never
 depended on the barrier.
+
+---
+
+For what the Hessian actually contains, why `nu*` needs the whole matrix, and a
+measured breakdown of Wigner vs Bell vs Eckart on this barrier, see
+[HESSIAN_EXPLAINER.md](../../../HESSIAN_EXPLAINER.md).  The numbers there are
+printed by [`hessian_anatomy.py`](hessian_anatomy.py) in this folder.

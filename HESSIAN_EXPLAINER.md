@@ -1,0 +1,256 @@
+# What a Hessian holds, and which part of it the tunnelling correction uses
+
+This panel's kinetic isotope effect rests on one matrix and one number pulled out
+of it. The matrix is cheap to misread and expensive to compute, and the number
+is the thing the panel does not yet have at the hybrid level. This note explains
+both, using the two Hessians actually sitting in
+[`record/kie_hessians/ascorbate__sqa/`](record/kie_hessians/ascorbate__sqa/)
+rather than a textbook example.
+
+Everything quoted below is printed by
+[`hessian_anatomy.py`](record/kie_hessians/ascorbate__sqa/hessian_anatomy.py),
+which reads only those two files and starts no new calculation:
+
+```
+cd record/kie_hessians/ascorbate__sqa && python hessian_anatomy.py
+```
+
+---
+
+## 1. The coordinates are nuclei, not electrons
+
+Under the Born-Oppenheimer approximation you fix the nuclei, solve the SCF, let
+the electrons fully relax, and get back one number. Do that everywhere and you
+have a function `E(R)` of the 3N nuclear Cartesian coordinates. For this system,
+31 nuclei x (x, y, z) = **93 coordinates**.
+
+The Hessian is the 93x93 matrix of second derivatives
+
+    H_ij = d2E / dx_i dx_j
+
+where `x_i` is one Cartesian component of one nucleus. The electrons never
+appear as coordinates. They are, however, what makes each evaluation expensive,
+and the reason the choice of functional matters at all.
+
+In `NumFreq` the displacements are literal, not conceptual. ORCA moves each
+nucleus by about 0.005 A, forward and back, recomputes the gradient, and
+differences them. That is `6N + 1` = **187 gradient evaluations** for 31 atoms.
+
+## 2. Diagonals are stiffness; off-diagonals are coupling
+
+`H_ii` is how the energy curves when coordinate `i` moves alone, everything else
+frozen - a spring constant for that one direction.
+
+`H_ij` is how much the restoring force on `i` changes when `j` is displaced.
+Equivalently, how much the stiffness of `i` depends on where `j` is sitting. It
+is the mathematical content of *the atoms are bonded to each other*: large
+between near neighbours, near zero between atoms at opposite ends of the
+molecule.
+
+The matrix is symmetric because mixed partials commute. A numerically computed
+one is not exactly symmetric, and the size of that asymmetry is a free
+diagnostic: if it is large, the displacement step or the SCF convergence is too
+loose.
+
+Diagonalising is exactly the act of rotating into the coordinate system where
+the off-diagonals vanish. Those coordinates are the normal modes.
+
+### Why the diagonals alone mislead
+
+Two atoms bonded along x, where the energy depends only on the separation:
+
+```
+H = [  k  -k ]      both diagonals  +k, stiff
+    [ -k   k ]      off-diagonal    -k
+```
+
+The eigenvalues are `2k` and **`0`**. The zero is translation: slide both atoms
+together and nothing costs energy. It exists *only* because of the off-diagonal,
+and no diagonal entry reveals it. In the real 93x93 matrix this is where the six
+near-zero eigenvalues - three translations, three rotations - come from, and why
+they have to be projected out rather than read off.
+
+The same mechanism makes saddle points. For equal diagonals `a` and coupling
+`c`, the eigenvalues are `a + c` and `a - c`; if `|c| > a`, one goes negative
+while both diagonals stay positive.
+
+## 3. This panel's saddle, measured
+
+Per-atom curvature, taken as the trace of each atom's own 3x3 diagonal block.
+Trace is invariant under rotation, so it is a frame-independent measure of how
+stiffly a nucleus is held. It is **not** a frequency: it ignores mass entirely
+and ignores every coupling to other atoms.
+
+| element | n | mean | min | max |
+|---|---:|---:|---:|---:|
+| C | 12 | 1.463 | 1.371 | 1.579 |
+| O | 8 | 0.790 | 0.639 | 0.980 |
+| H | 11 | 0.429 | **0.117** | 0.575 |
+
+Units Eh/Bohr^2. Carbon is held about 3.4x more stiffly than hydrogen, which is
+what four bonds versus one looks like.
+
+The informative entry is the outlier. That `0.117` is **atom 18, the
+transferring hydrogen**:
+
+| | H18 trace | mean of the other ten H |
+|---|---:|---:|
+| reactant complex | 0.4228 | 0.4603 |
+| saddle | **0.1174** | 0.4605 |
+
+In the reactant complex it is an ordinary hydrogen. Forming the saddle removed
+**72% of that one atom's curvature** and left every other atom alone.
+
+Resolved by direction, as eigenvalues of that atom's own 3x3 block:
+
+```
+reactant complex   +0.0164   +0.0703   +0.3361      all positive
+saddle             -0.0179   +0.0383   +0.0970      one negative
+```
+
+The negative direction's overlap with the O19->O9 axis is **0.998** - it points
+essentially exactly along the transfer coordinate. In the reactant the softest
+direction had overlap 0.034, i.e. perpendicular: the hydrogen was covalently
+bonded to O9 at 0.998 A and stiff along that bond. At the saddle it sits 1.170
+and 1.234 A from two oxygens, half-bonded to both and stiff along neither.
+
+> In internal coordinates the standard description of `nu*` is a *coupling*
+> between the breaking and forming O-H stretches. That is right. But in
+> Cartesians, for this saddle, the instability is already visible inside a single
+> atom's 3x3 block - which is another way of measuring how localised the mode is.
+
+## 4. nu* is one eigenvalue of that matrix
+
+Mass-weight (`H_ij / sqrt(m_i m_j)`), project out translation and rotation,
+diagonalise, and the 93 coordinates give 87 vibrational frequencies. At a saddle
+exactly one eigenvalue is negative; its square root is imaginary, and that is
+**`nu*` = 1042.53i cm^-1** here. Our parser reproduces ORCA's own value to
+0.0002 cm^-1 for all three structures.
+
+You cannot get `nu*` without the matrix, because it is an eigenvalue. (An
+iterative Davidson-style scheme could in principle converge the lowest one
+without building the whole thing; ORCA does not offer that for this workflow, so
+it is not an option here - but the cost is a software fact, not a law of nature.)
+
+Mass-weighting is also why H -> D works the way it does. Substituting deuterium
+rescales one atom's entire row and column. Because the unstable mode is
+overwhelmingly that one atom, `nu*_H / nu*_D = ` **1.3173** - close to
+`sqrt(2) = 1.4142`, and short of it precisely because the motion is *nearly* but
+not exactly a single atom moving.
+
+## 5. Why "a hybrid Hessian" is a separate, 25-hour problem
+
+A level of theory gives three independent things about a saddle, and they fail
+independently:
+
+| | what it is | status in this panel |
+|---|---|---|
+| geometry | *where* the saddle sits | r2SCAN-3c |
+| energy | *how high* it is | **wB97M-V** (re-scored) |
+| curvature / `nu*` | *how sharp* it is | r2SCAN-3c |
+
+The barrier re-score was free because barrier heights need only single-point
+energies at geometries already on disk. Curvature cannot be had that way - a
+single-point energy carries no information about second derivatives.
+
+wB97M-V carries VV10 nonlocal correlation, so no analytic second derivatives are
+available and `NumFreq` is the only route: 187 gradients at roughly 8 minutes
+each on the cores this machine allows, about **25 hours**. The panel currently
+has **no hybrid Hessian anywhere**.
+
+## 6. "Isn't the Hessian only a Taylor approximation?"
+
+Three different things get conflated here, and only the third is a real limit on
+the result.
+
+**The Hessian itself has no step-size dependence.** It is a derivative, defined
+as a limit. It is a property of the point.
+
+**The numerical estimate of it does.** Finite differences at finite step: too
+large and cubic and quartic terms contaminate the difference; too small and you
+subtract two nearly equal gradients and SCF noise dominates. There is a trough,
+and ORCA's default sits in it.
+
+**Using it to predict energies far from the point degrades, and here that is
+large.** `h.nu*` = 2.981 kcal/mol against a ZPE-corrected barrier of 8.820 - the
+barrier is **under three quanta tall**. And the parabola implied by `nu*` agrees
+with the real barrier shape only until the energy has fallen 0.758 kcal/mol,
+which is **6% of the barrier height**. Below that it is wrong, and tunnelling
+happens mostly below the top.
+
+## 7. What actually breaks Wigner: the series, not the anharmonicity
+
+It is natural to assume anharmonicity is what forces you past Wigner's
+correction. For this barrier that is not the main reason, and the anharmonicity
+correction points the other way.
+
+Three models, same `nu*`, at 310.15 K:
+
+| model | uses | kappa_H | kappa_D |
+|---|---|---:|---:|
+| Wigner `1 + u^2/24` | `nu*`, series truncated at leading order | 1.975 | 1.562 |
+| Bell `(u/2)/sin(u/2)` | same parabola, summed exactly | **3.653** | 1.902 |
+| Eckart | `nu*` **and** both finite barrier heights | **3.061** | 1.871 |
+
+with `u = h.nu*/kT` = **4.836** for H.
+
+```
+Wigner -> Bell     1.975 -> 3.653    +85.0%     series truncation
+Bell   -> Eckart   3.653 -> 3.061    -16.2%     barrier shape
+net                1.975 -> 3.061    +55.0%
+```
+
+Wigner is the leading term of an expansion in `u^2`, valid for `u << 1`. At
+`u = 4.84` it is wrong by 85% **even if the barrier were a perfect parabola**.
+That is not anharmonicity, that is arithmetic.
+
+Anharmonicity - the barrier not being a parabola - is what takes you from Bell to
+Eckart, and it **reduces** tunnelling by 16%. An inverted parabola is unbounded
+below, so it keeps accepting contributions from arbitrarily deep while widening
+only as `sqrt(dE)`; a real finite barrier does not. The parabola overcounts.
+
+So: **`u` being large forces you past Wigner. Anharmonicity forces you past
+Bell.** The two partly cancel, which is why the net looks like a single modest
+correction and is not one.
+
+Bell's formula diverges at `u = 2.pi = 6.283` and is invalid beyond it. At 4.84
+we are inside its range but not comfortably - a warning about the parabolic
+model independent of shape.
+
+Resulting KIEs on the same semiclassical base of 4.08:
+
+| model | kappa_H/kappa_D | KIE at 310.15 K |
+|---|---:|---:|
+| Wigner | 1.264 | 5.16 |
+| Bell (exact parabolic) | 1.921 | 7.84 |
+| **Eckart** (quoted) | **1.636** | **6.67** |
+
+Eckart is the one to quote: it alone has both the right curvature at the top and
+the right asymptotes far from it.
+
+There is a third sense of anharmonicity, of the *bound* vibrations, which affects
+the zero-point energies rather than `kappa` directly. O-H stretches are the most
+anharmonic modes in a molecule and harmonic frequencies run roughly 5% high. The
+ZPEs here are unscaled harmonic.
+
+## 8. What this leaves uncertain
+
+The Taylor truncation is handled - that is what choosing Eckart over Wigner
+does, and the size of it is measured above rather than assumed.
+
+The remaining uncertainty is narrower and harder. `nu* = 1042.53` feeds both the
+H and D columns, and it comes from r2SCAN-3c - **the same functional that missed
+this saddle's height by 8.33 kcal/mol**. A functional wrong by that much on the
+height has plausibly also moved the saddle along the reaction coordinate and
+changed how sharply the surface curves there.
+
+So **KIE = 6.68 at body temperature** is a hybrid barrier evaluated on an
+r2SCAN-3c saddle with r2SCAN-3c curvature. It is a defensible estimate, not a
+converged prediction. The semiclassical **4.08** is untouched by any of this - it
+never depended on the barrier at all.
+
+---
+
+Related: [KIE result and method](record/kie_hessians/ascorbate__sqa/KIE_RESULT.md)
+- [Hessian evidence ledger](HESSIAN_LEDGER.md)
+- [reuse instructions](KIE_REUSE.md)

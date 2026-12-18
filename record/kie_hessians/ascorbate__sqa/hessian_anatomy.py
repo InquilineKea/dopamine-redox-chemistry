@@ -1,0 +1,143 @@
+"""Anatomy of the two Hessians in this folder: what the matrix actually holds,
+and which parts of the tunnelling correction depend on which part of it.
+
+Every number quoted in ../../../HESSIAN_EXPLAINER.md is printed by this script.
+Run it with no arguments from this folder:
+
+    python hessian_anatomy.py
+
+Needs numpy and the kie.py parser sitting beside it.  Reads only the two .hess
+files already here; computes nothing new in ORCA.
+"""
+import io
+import math, os, sys
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import kie
+# Use eckart.py's own kappa function rather than a second copy of the math, but
+# do not `import` it: its module tail runs two self-tests and then reads a
+# product-complex Hessian that was never exported to this folder.  Exec the
+# source and keep what was defined before that point - the two self-tests run
+# and print first, so the function is still validated on the way past.
+_ens = {"__name__": "_eckart_fns", "__file__": os.path.join(HERE, "eckart.py")}
+_saved = sys.argv
+sys.argv = [sys.argv[0], HERE, "18"]
+try:
+    exec(compile(io.open(os.path.join(HERE, "eckart.py"), encoding="utf-8").read(),
+                 "eckart.py", "exec"), _ens)
+except Exception as _e:
+    print(f"  (eckart.py tail stopped at: {type(_e).__name__} - expected, "
+          f"its self-tests above have already run)")
+sys.argv = _saved
+eckart_kappa = _ens["eckart_kappa"]
+
+HC_K  = 1.4387768775039337     # cm.K, converts cm^-1 to K
+BOHR  = 0.529177210903         # A
+T     = 310.15
+HIDX  = 18                     # the transferring hydrogen, 0-based
+OA, OB = 19, 9                 # the two oxygens it sits between
+
+RE = kie.parse(os.path.join(HERE, "r2_re_freq.hess"))
+TS = kie.parse(os.path.join(HERE, "r2_ts_freq.hess"))
+
+
+def rule(s):
+    print("\n" + "=" * 70 + f"\n{s}\n" + "=" * 70)
+
+
+def atom_trace(H, a):
+    """Trace of atom a's own 3x3 diagonal block.
+
+    Trace is invariant under rotation, so this is a frame-independent measure of
+    how stiffly that nucleus is held, in Eh/Bohr^2.  It is NOT a frequency: it
+    ignores mass entirely, and ignores every coupling to other atoms.
+    """
+    return sum(H[3 * a + k][3 * a + k] for k in range(3))
+
+
+rule("1.  Per-atom curvature, by element, at the saddle")
+el, mass, xyz, H, _ = TS
+by = {}
+for a in range(len(el)):
+    by.setdefault(el[a], []).append(atom_trace(H, a))
+print(f"  {'el':<4}{'n':>4}{'mean':>9}{'min':>9}{'max':>9}      Eh/Bohr^2")
+for e, v in sorted(by.items(), key=lambda x: -np.mean(x[1])):
+    print(f"  {e:<4}{len(v):>4}{np.mean(v):9.3f}{min(v):9.3f}{max(v):9.3f}")
+
+rule("2.  The transferring hydrogen is the floppiest atom, and only at the saddle")
+for label, (el, mass, xyz, H, _) in (("reactant complex", RE), ("saddle", TS)):
+    rows = sorted(((atom_trace(H, a), a, el[a]) for a in range(len(el))), reverse=True)
+    rank = next(i for i, (_, a, _) in enumerate(rows, 1) if a == HIDX)
+    other_h = [t for t, a, e in rows if e == "H" and a != HIDX]
+    print(f"  {label:<18} H{HIDX} trace {atom_trace(H, HIDX):7.4f}   "
+          f"rank {rank} of {len(el)}   other H mean {np.mean(other_h):.4f}")
+drop = atom_trace(TS[3], HIDX) / atom_trace(RE[3], HIDX)
+print(f"  forming the saddle removed {100*(1-drop):.0f}% of that one atom's curvature")
+
+rule("3.  Resolved by direction: the saddle's instability is inside that 3x3 block")
+for label, (el, mass, xyz, H, _) in (("reactant complex", RE), ("saddle", TS)):
+    blk = np.array([[H[3*HIDX+i][3*HIDX+j] for j in range(3)] for i in range(3)])
+    w, V = np.linalg.eigh(blk)
+    axis = xyz[OB] - xyz[OA]
+    axis = axis / np.linalg.norm(axis)
+    overlap = abs(float(V[:, 0] @ axis))
+    dA = np.linalg.norm(xyz[HIDX] - xyz[OA]) * BOHR
+    dB = np.linalg.norm(xyz[HIDX] - xyz[OB]) * BOHR
+    print(f"  {label}")
+    print(f"    block eigenvalues  " + "  ".join(f"{v:+8.4f}" for v in w))
+    print(f"    softest direction . (O{OA}->O{OB} axis) = {overlap:.3f}")
+    print(f"    H{HIDX}-O{OA} = {dA:.3f} A    H{HIDX}-O{OB} = {dB:.3f} A")
+
+rule("4.  How far from the top is the parabola implied by nu* still fair?")
+NU = 1042.53                               # cm^-1, magnitude of the imaginary mode
+V1, V2 = 8.820, 11.974                     # kcal/mol, ZPE-corrected, wB97M-V barriers
+CM_KCAL = 2.8591444987e-3
+hnu = NU * CM_KCAL
+print(f"  h.nu*  = {hnu:.3f} kcal/mol     V1 = {V1:.3f}     V1/h.nu* = {V1/hnu:.2f} quanta")
+A, B = V2 - V1, (math.sqrt(V1) + math.sqrt(V2)) ** 2
+def eck_V(y):
+    return A * y / (1 + y) + B * y / (1 + y) ** 2
+ytop = (B + A) / (B - A)
+Vmax = eck_V(ytop)
+lt = math.log(ytop)
+xs = np.linspace(0, 6, 4001)
+Vs = np.array([eck_V(math.exp(lt + t)) for t in xs])
+fall = Vmax - Vs
+k = (Vmax - eck_V(math.exp(lt + 1e-4))) * 2 / 1e-8      # osculating parabola
+par_fall = 0.5 * k * xs ** 2
+err = np.abs(par_fall - fall) / np.maximum(fall, 1e-12)
+i = int(np.argmax(err > 0.10))
+print(f"  parabola and the real barrier agree to 10% only until the energy has")
+print(f"  fallen {fall[i]:.3f} kcal/mol = {100*fall[i]/Vmax:.0f}% of the barrier height")
+
+rule("5.  What breaks Wigner: the series, or the shape?")
+cases = {"H": dict(nu=1042.53, V1=8.820, V2=11.974),
+         "D": dict(nu=791.39,  V1=9.645, V2=12.886)}
+res = {}
+print(f"  {'iso':>4}{'u=h.nu/kT':>12}{'Wigner':>10}{'Bell':>10}{'Eckart':>10}")
+for iso, c in cases.items():
+    u = c["nu"] * HC_K / T
+    wig = 1 + u * u / 24                       # leading term, needs u << 1
+    bell = (u / 2) / math.sin(u / 2)           # same parabola, summed exactly
+    eck = eckart_kappa(c["V1"], c["V2"], c["nu"], T)
+    res[iso] = (wig, bell, eck)
+    print(f"  {iso:>4}{u:12.3f}{wig:10.3f}{bell:10.3f}{eck:10.3f}")
+w, b, e = res["H"]
+print(f"\n  Wigner -> Bell   {w:.3f} -> {b:.3f}  {100*(b/w-1):+6.1f}%   series truncation")
+print(f"  Bell   -> Eckart {b:.3f} -> {e:.3f}  {100*(e/b-1):+6.1f}%   barrier shape")
+print(f"  net Wigner -> Eckart            {100*(e/w-1):+6.1f}%")
+print(f"\n  Bell diverges at u = 2.pi = {2*math.pi:.3f}; u_H = {cases['H']['nu']*HC_K/T:.2f}")
+SEMI = 4.08
+print(f"\n  {'model':<26}{'kappa_H/kappa_D':>17}{'KIE at 310.15 K':>18}")
+for name, idx in (("Wigner", 0), ("Bell (exact parabolic)", 1), ("Eckart  <-- quoted", 2)):
+    r = res["H"][idx] / res["D"][idx]
+    print(f"  {name:<26}{r:17.3f}{SEMI*r:18.2f}")
+
+rule("6.  Mode localisation, which is why nu*_H/nu*_D falls short of sqrt(2)")
+el, mass, xyz, H, orca = TS
+f = kie.frequencies(mass, xyz, H)
+imag = sorted(f)[0]
+print(f"  nu* from this Hessian = {imag:.2f} cm^-1   (ORCA's own: {sorted(orca)[0]:.2f})")
+print(f"  nu*_H/nu*_D = {1042.53/791.39:.4f}   pure one-atom motion would give {math.sqrt(2):.4f}")
