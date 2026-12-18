@@ -1,0 +1,14 @@
+test_canonical_matrix_positivity_and_mass (__main__.Tests.test_canonical_matrix_positivity_and_mass) ... ok
+test_closed_form_balances_and_direction_random (__main__.Tests.test_closed_form_balances_and_direction_random) ... ok
+test_integrals_vs_high_resolution_quadrature (__main__.Tests.test_integrals_vs_high_resolution_quadrature) ... ok
+test_no_nqo1_still_makes_leuco_upstream (__main__.Tests.test_no_nqo1_still_makes_leuco_upstream) ... ok
+test_optional_leuco_radical_route_can_reverse_radical_not_ac (__main__.Tests.test_optional_leuco_radical_route_can_reverse_radical_not_ac) ... ok
+test_stationary_no_pulse_and_invalid_values (__main__.Tests.test_stationary_no_pulse_and_invalid_values) ... ok
+test_storage_only_changes_timing_not_lifetime_ac_exposure (__main__.Tests.test_storage_only_changes_timing_not_lifetime_ac_exposure) ... ok
+test_three_integrators (__main__.Tests.test_three_integrators) ... ok
+test_two_gst_products_are_separate (__main__.Tests.test_two_gst_products_are_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.184s
+
+OK

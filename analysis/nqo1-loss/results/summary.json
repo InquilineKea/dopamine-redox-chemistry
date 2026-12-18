@@ -1,0 +1,317 @@
+{
+  "WT": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.8,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 1.4562458249833004,
+      "AC": 0.4408817635270543,
+      "RAD": 0.3340013360053442
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.154308617234469,
+      "OTHER_AC_SINK": 0.08817635270541087,
+      "LEUCO_EXIT": 0.3640614562458251,
+      "RAD_EXIT": 0.060120240480961956,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.08991410451617009,
+    "rad_peak_sampled": 0.038916752734712505,
+    "ac_auc_t12": 0.42513868598131077,
+    "rad_auc_t12": 0.28878908004233894
+  },
+  "Near-null scenario (5%)": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.04,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 0.987333951189373,
+      "AC": 0.6116774791473589,
+      "RAD": 0.4633920296570902
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.21408711770157562,
+      "OTHER_AC_SINK": 0.12233549582947179,
+      "LEUCO_EXIT": 0.24683348779734324,
+      "RAD_EXIT": 0.08341056533827623,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.12934756091113553,
+    "rad_peak_sampled": 0.05704056393436715,
+    "ac_auc_t12": 0.5949961447726351,
+    "rad_auc_t12": 0.4074327069091298
+  },
+  "Null scenario": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.0,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 0.9523809523809524,
+      "AC": 0.6244087038789026,
+      "RAD": 0.47303689687795664
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.2185430463576159,
+      "OTHER_AC_SINK": 0.12488174077578051,
+      "LEUCO_EXIT": 0.2380952380952381,
+      "RAD_EXIT": 0.08514664143803219,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.13237663298982139,
+    "rad_peak_sampled": 0.05846286715331769,
+    "ac_auc_t12": 0.607750401892585,
+    "rad_auc_t12": 0.41644356142662026
+  },
+  "Near-null + 2\u00d7 GSTM2 scenario": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.04,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.7,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 0.9756901524515863,
+      "AC": 0.40791100123609403,
+      "RAD": 0.3090234857849198
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.2855377008652658,
+      "OTHER_AC_SINK": 0.08158220024721881,
+      "LEUCO_EXIT": 0.24392253811289658,
+      "RAD_EXIT": 0.05562422744128556,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.10186182416443329,
+    "rad_peak_sampled": 0.041877509660167594,
+    "ac_auc_t12": 0.40269298198287545,
+    "rad_auc_t12": 0.28158932883739235
+  },
+  "WT, no leuco exit": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.8,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.0,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 3.2082413539367183,
+      "AC": 0.9713024282560708,
+      "RAD": 0.7358351729212659
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.3399558498896248,
+      "OTHER_AC_SINK": 0.19426048565121418,
+      "LEUCO_EXIT": 0.0,
+      "RAD_EXIT": 0.13245033112582785,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.11484061320570234,
+    "rad_peak_sampled": 0.05845862785239412,
+    "ac_auc_t12": 0.79720079615456,
+    "rad_auc_t12": 0.5013218754404255
+  },
+  "Near-null, no leuco exit": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.04,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.0,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 1.5678194751042431,
+      "AC": 0.9713024282560708,
+      "RAD": 0.7358351729212659
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.3399558498896248,
+      "OTHER_AC_SINK": 0.19426048565121418,
+      "LEUCO_EXIT": 0.0,
+      "RAD_EXIT": 0.13245033112582785,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.1639819186461062,
+    "rad_peak_sampled": 0.07914348463167402,
+    "ac_auc_t12": 0.921815201178531,
+    "rad_auc_t12": 0.6102371188266111
+  },
+  "WT, additional leuco-to-radical route": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.8,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.25
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 1.0309765902104517,
+      "AC": 0.39095136754157805,
+      "RAD": 1.0772181498121438
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.13683297863955232,
+      "OTHER_AC_SINK": 0.07819027350831562,
+      "LEUCO_EXIT": 0.25774414755261293,
+      "RAD_EXIT": 0.19389926696618587,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.08061420193823865,
+    "rad_peak_sampled": 0.13859117945987093,
+    "ac_auc_t12": 0.3708078944705311,
+    "rad_auc_t12": 0.9629435566551718
+  },
+  "Near-null, additional leuco-to-radical route": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.04,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.15,
+      "leuco_rad": 0.25
+    },
+    "upstream_leuco": 0.6666666666666666,
+    "auc": {
+      "DOQ": 0.6666666666666666,
+      "LEUCO": 0.7254568153444558,
+      "AC": 0.5629326977641584,
+      "RAD": 0.9760526614459198
+    },
+    "terminal": {
+      "DOQ_SINK": 0.2333333333333333,
+      "GST_CONJ": 0.19702644421745544,
+      "OTHER_AC_SINK": 0.1125865395528317,
+      "LEUCO_EXIT": 0.18136420383611396,
+      "RAD_EXIT": 0.17568947906026555,
+      "DOQ_GST_CONJ": 0.09999999999999999
+    },
+    "ac_peak_sampled": 0.1161184580079253,
+    "rad_peak_sampled": 0.13504619947140364,
+    "ac_auc_t12": 0.5405210013411696,
+    "rad_auc_t12": 0.8936571574477759
+  },
+  "Near-null + 2\u00d7 upstream GSTM2 scenario": {
+    "rates": {
+      "cycl": 1.0,
+      "doq_other": 0.35,
+      "ox": 0.45,
+      "nqo1": 0.04,
+      "one_e": 0.25,
+      "rad_back": 0.15,
+      "rad_exit": 0.18,
+      "gstm2": 0.35,
+      "ac_other": 0.2,
+      "leuco_exit": 0.25,
+      "gstm2_doq": 0.3,
+      "leuco_rad": 0.0
+    },
+    "upstream_leuco": 0.606060606060606,
+    "auc": {
+      "DOQ": 0.606060606060606,
+      "LEUCO": 0.8975763192630661,
+      "AC": 0.5560704355885079,
+      "RAD": 0.4212654815064455
+    },
+    "terminal": {
+      "DOQ_SINK": 0.21212121212121207,
+      "GST_CONJ": 0.19462465245597774,
+      "OTHER_AC_SINK": 0.11121408711770159,
+      "LEUCO_EXIT": 0.22439407981576653,
+      "RAD_EXIT": 0.07582778667116019,
+      "DOQ_GST_CONJ": 0.1818181818181818
+    },
+    "ac_peak_sampled": 0.1195455619756018,
+    "rad_peak_sampled": 0.05214567615988395,
+    "ac_auc_t12": 0.5412249765272302,
+    "rad_auc_t12": 0.3713174690492673
+  }
+}

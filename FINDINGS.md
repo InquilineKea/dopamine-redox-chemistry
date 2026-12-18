@@ -6,6 +6,8 @@
 
 > **Separate mechanical comparison:** See the [six-Hessian dopamine/DOQ/leukoaminochrome/aminochrome pilot](analysis/dopamine-curvature/README.md). It uses GFN2-xTB on monomers and does not validate the radical-transfer barriers or the proposed cycle.
 
+> **Downstream study design:** The [NQO1-loss model](analysis/nqo1-loss/README.md) and [synthetic held-out benchmark](analysis/nqo1-loss/DESIGN_BENCHMARK.md) distinguish the two-electron return, the ring-closed radical and the two GST products. The benchmark compares measurement panels on generated data; it does not establish live-cell flux.
+
 ## 1. What the benchmark establishes
 
 The comparison below uses fixed catechol reactant-complex and saddle geometries with CPCM water. These are **electronic energies relative to the associated reactant complex**, not activation free energies from separated reactants. The deposited reference totals are −763.508958661555 and −763.485249843514 hartree. Subtracting and multiplying by 627.509474 gives **14.8775 kcal/mol**. Both reference jobs terminated normally; the saddle output reports a T₁ diagnostic of 0.01892.

@@ -4,6 +4,8 @@
 
 **New: [What changes when dopamine oxidizes and cyclizes?](analysis/dopamine-curvature/README.md)** Six matched GFN2-xTB Hessians compare dopamine, dopamine-o-quinone, leukoaminochrome, aminochrome, and two protonation controls. Carbonyl motion shifts upward on oxidation; ring closure changes how easily the N–C distance can move. Aminochrome still has soft modes. This is an exploratory monomer study, separate from the ORCA H-transfer benchmark.
 
+**New: [NQO1-loss project, code, and corrected movie](analysis/nqo1-loss/README.md).** The [synthetic held-out design benchmark](analysis/nqo1-loss/DESIGN_BENCHMARK.md) tests what to measure to distinguish the pathways. Aminochrome alone missed all 16 two-route cases; adding a distinct radical readout resolved them in this restricted simulation. Separately measuring both GST products improved held-out predictions. [Benchmark figure](analysis/nqo1-loss/results/Design_Benchmark.png) · [Watch the movie](analysis/nqo1-loss/media/Dopamine_in_Motion_NQO1_and_Radical.mp4) · [Download the reproducible project](analysis/nqo1-loss/NQO1_Dopamine_Project.zip).
+
 **[Read the corrected findings →](FINDINGS.md)** · **[Findings page (charts) →](docs/index.html)** · [Review brief](REVIEW_BRIEF.md) · [Follow-up plan](FOLLOW_UP_PLAN.md) · [Steric screening pilot](STERICS_SCREEN.md) · [Ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md) · [Hessian evidence](HESSIAN_LEDGER.md) · [What a Hessian holds](HESSIAN_EXPLAINER.md) · [Comproportionation](record/comproportionation.md) · [Validation ledger](record/requirements_status.md) · [Raw ORCA benchmark outputs](record/raw_benchmark/)
 
 | Question | What the calculations show |

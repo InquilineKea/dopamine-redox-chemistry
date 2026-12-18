@@ -1,0 +1,13 @@
+parameter,value,units,status
+cycl,1.0,per arbitrary time unit,"illustrative, not fitted"
+doq_other,0.35,per arbitrary time unit,"illustrative, not fitted"
+ox,0.45,per arbitrary time unit,"illustrative, not fitted"
+nqo1,0.8,per arbitrary time unit,"illustrative, not fitted"
+one_e,0.25,per arbitrary time unit,"illustrative, not fitted"
+rad_back,0.15,per arbitrary time unit,"illustrative, not fitted"
+rad_exit,0.18,per arbitrary time unit,"illustrative, not fitted"
+gstm2,0.35,per arbitrary time unit,"illustrative, not fitted"
+ac_other,0.2,per arbitrary time unit,"illustrative, not fitted"
+leuco_exit,0.25,per arbitrary time unit,"illustrative, not fitted"
+gstm2_doq,0.15,per arbitrary time unit,"illustrative, not fitted"
+leuco_rad,0.0,per arbitrary time unit,"illustrative, not fitted"
