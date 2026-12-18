@@ -33,22 +33,22 @@ radical*. The hypothesis this panel tested is that it does not: leukoaminochrome
 *o*-hydroquinone, hydroquinones autoxidise, and the semiquinone comes back.
 
 ```mermaid
-flowchart LR
-    DA["dopamine"] --> Q["dopamine<br/>o-quinone"]
-    Q --> AM["aminochrome"]
-    AM -->|"NQO1, 2 electrons"| LAC["leukoaminochrome"]
-    LAC -->|"O2: uphill +10.7"| SQ["semiquinone<br/>radical"]
-    LAC -->|"superoxide: downhill -9.5"| SQ
-    SQ --> AM
-    SQ -.->|"antioxidant HAT:<br/>+7 to +22, BLOCKED"| LAC
+flowchart TD
+    DA["dopamine"] --> Q["o-quinone"] --> AM["aminochrome"]
+    AM -->|"NQO1<br/>2 e−"| LAC["leukoaminochrome"]
+    LAC -->|"O2<br/>+10.7"| SQ["semiquinone"]
+    LAC -->|"superoxide<br/>−9.5"| SQ
+    SQ -->|"cycle closes"| AM
+    SQ -.->|"repair<br/>+7 to +22"| LAC
 
-    style LAC fill:#1f6feb,color:#fff
-    style SQ fill:#b62324,color:#fff
-    style AM fill:#6e40c9,color:#fff
+    style AM fill:#6e40c9,color:#fff,stroke:#6e40c9
+    style LAC fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style SQ fill:#b62324,color:#fff,stroke:#b62324
+    linkStyle 5 stroke:#8b949e,stroke-dasharray:5
 ```
 
-*Numbers are kcal/mol at ωB97M-V/def2-TZVPPD, CPCM(water), 310 K. Full tables in
-[FINDINGS.md](FINDINGS.md) §3.*
+*Solid arrows run; the dashed one does not — antioxidant repair of the semiquinone is
+uphill at every level tested. kcal/mol at ωB97M-V/def2-TZVPPD, CPCM(water), 310 K.*
 
 **Partly confirmed, substantially redirected, one branch closed:**
 
