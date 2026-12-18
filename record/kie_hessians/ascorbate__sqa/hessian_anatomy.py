@@ -141,3 +141,66 @@ f = kie.frequencies(mass, xyz, H)
 imag = sorted(f)[0]
 print(f"  nu* from this Hessian = {imag:.2f} cm^-1   (ORCA's own: {sorted(orca)[0]:.2f})")
 print(f"  nu*_H/nu*_D = {1042.53/791.39:.4f}   pure one-atom motion would give {math.sqrt(2):.4f}")
+
+def modes_with_vectors(mass, xyz, H):
+    """Same projection and diagonalisation as kie.frequencies, but keeping the
+    eigenvectors so each mode can be attributed to atoms.
+
+    Asserted below to reproduce kie.frequencies exactly, so this cannot drift
+    away from the function the KIE itself used.
+    """
+    n = len(mass)
+    m3 = np.repeat(mass, 3)
+    Hmw = H / np.sqrt(np.outer(m3, m3))
+    com = (mass[:, None] * xyz).sum(0) / mass.sum()
+    r = xyz - com
+    D = np.zeros((3 * n, 6))
+    for a in range(n):
+        sm = math.sqrt(mass[a])
+        for c in range(3):
+            D[3 * a + c, c] = sm
+        x, y, z = r[a]
+        D[3 * a:3 * a + 3, 3] = [0, -z * sm, y * sm]
+        D[3 * a:3 * a + 3, 4] = [z * sm, 0, -x * sm]
+        D[3 * a:3 * a + 3, 5] = [-y * sm, x * sm, 0]
+    Q, _ = np.linalg.qr(D)
+    keep = [i for i in range(6) if np.linalg.norm(Q[:, i]) > 1e-8]
+    P = np.eye(3 * n) - Q[:, keep] @ Q[:, keep].T
+    w, V = np.linalg.eigh(P @ Hmw @ P)
+    order = np.argsort(np.abs(w))[len(keep):]       # drop the projected-out six
+    w, V = w[order], V[:, order]
+    order = np.argsort(w)
+    w, V = w[order], V[:, order]
+    f = np.array([math.copysign(math.sqrt(abs(v)) * kie.CM, v) for v in w])
+    return f, V
+
+
+rule("7.  Which modes are anharmonic: both ends of the spectrum, not the middle")
+el, mass, xyz, H, _ = TS
+f, V = modes_with_vectors(mass, xyz, H)
+ref = kie.frequencies(mass, xyz, H)
+assert np.allclose(f, ref, atol=1e-6), "diverged from kie.frequencies"
+print(f"  reproduces kie.frequencies for all {len(f)} modes  ok")
+isH = np.array([e == "H" for e in el])
+part = []
+for k in range(len(f)):
+    amp = (V[:, k].reshape(len(el), 3) ** 2).sum(axis=1)
+    part.append(amp[isH].sum() / amp.sum())
+part = np.array(part)
+kT_cm = T / HC_K
+print(f"  kT at {T} K = {kT_cm:.0f} cm^-1\n")
+print(f"  {'band, cm^-1':<30}{'modes':>7}{'mean H-participation':>23}")
+for lo, hi, name in ((-4000, 0, "imaginary"),
+                     (0, 400, "0-400     torsions, puckers"),
+                     (400, 900, "400-900   skeletal"),
+                     (900, 1600, "900-1600  bends"),
+                     (1600, 3000, "1600-3000 C=O, C=C"),
+                     (3000, 5000, "3000+     X-H stretches")):
+    sel = [(fk, p) for fk, p in zip(f, part) if lo <= fk < hi]
+    if not sel:
+        continue
+    print(f"  {name:<30}{len(sel):>7}{100*np.mean([x[1] for x in sel]):>22.0f}%")
+real = sorted(x for x in f if x > 0)
+print(f"\n  six lowest real modes : " + "  ".join(f"{x:.0f}" for x in real[:6]))
+print(f"  four highest modes    : " + "  ".join(f"{x:.0f}" for x in real[-4:]))
+print(f"  quanta of the lowest mode populated at {T} K: kT/h.nu = {kT_cm/real[0]:.0f}")

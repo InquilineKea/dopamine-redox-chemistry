@@ -233,7 +233,77 @@ the zero-point energies rather than `kappa` directly. O-H stretches are the most
 anharmonic modes in a molecule and harmonic frequencies run roughly 5% high. The
 ZPEs here are unscaled harmonic.
 
-## 8. What this leaves uncertain
+## 8. Which modes are anharmonic, and why it is not about distance
+
+A natural guess is that anharmonicity tracks interatomic distance - strong for
+close, bonded atoms and weak for distant ones. It does not. It is **U-shaped in
+frequency**: high at both ends of the spectrum, low in the middle, for two
+unrelated reasons.
+
+Hydrogen participation per band at this saddle, from the properly projected
+normal modes:
+
+| band, cm^-1 | modes | mean H-participation |
+|---|---:|---:|
+| imaginary | 1 | 79% |
+| 0-400   torsions, puckers | 20 | 16% |
+| 400-900   skeletal | 21 | 17% |
+| 900-1600  bends | 33 | 45% |
+| 1600-3000 C=O, C=C | 4 | 67% |
+| **3000+   X-H stretches** | 8 | **92%** |
+
+**The top end** - 3784 and 3796 cm^-1, the O-H stretches, 92% hydrogen - is
+anharmonic because the bond can *break*. The potential is infinitely repulsive
+at short `r` and flattens to a dissociation asymptote at long `r`, so it is
+maximally asymmetric about the minimum. The Morse anharmonicity constant is
+`omega_e^2 / 4.D_e`: high frequency with finite bond strength is the worst
+combination, roughly 82 cm^-1 for O-H against about 10 for C-C. Light mass
+compounds it, because a small reduced mass means a large zero-point amplitude
+and the mode samples more of the curve. This is why unscaled harmonic X-H
+frequencies run about 5% high and scaling factors near 0.96 exist.
+
+**The bottom end** - 31, 35, 54 cm^-1, only 16% hydrogen, so heavy atoms far
+apart moving relative to one another - is anharmonic for an unrelated reason.
+These are torsions, ring puckers and hindered internal rotations, and their
+potentials are *periodic and multi-welled*, not Morse-like. At 310.15 K,
+`kT` = 216 cm^-1, so the lowest real mode here has about **7 quanta thermally
+populated** and is nowhere near its minimum. The harmonic form is not inaccurate
+for these modes; it is the wrong functional form.
+
+**The middle** - the 400-900 cm^-1 skeletal modes, heavy atoms, moderate
+amplitude, deep in a single well - is where the harmonic approximation actually
+works.
+
+So the unifying criterion is not distance. It is **how much of its own well a
+mode explores at the available energy**: shallow relative to `h.nu` gives the
+X-H case, shallow relative to `kT` gives the torsional case. Distance enters only
+indirectly, because distant parts of a molecule move together in *soft* modes
+and soft modes are torsional - which makes "far apart" correlate with *more*
+anharmonicity, the opposite of the guess.
+
+> A caution on measuring this: a naive mass-weighted diagonalisation without
+> projecting out translation and rotation leaves residual rotational modes near
+> 14 cm^-1 that masquerade as real soft vibrations. The table above uses the
+> projected modes, asserted in the script to reproduce `kie.frequencies` for all
+> 87 modes.
+
+### Both ends have already affected this panel
+
+- **The O-H stretches** set the zero-point energies feeding `V1` and `V2` in the
+  KIE. They are unscaled harmonic and therefore run high.
+- **A -56.5 cm^-1 ring pucker** is what made `lac_sq` a saddle rather than a
+  minimum, which is why the comproportionation analysis uses `lac_sq_puck`
+  instead. At 56 cm^-1 you are deep in the regime where whether a mode is
+  "imaginary" at all depends on where you sit on a nearly flat, multi-welled
+  surface.
+- **The same softness reaches the comproportionation free energies.** Their
+  thermal corrections treat 31 cm^-1 modes harmonically. That is the largest
+  quiet soft spot in those `dG` values, and the standard fix - a quasi-RRHO
+  treatment that interpolates low modes toward a free rotor - was not applied
+  here. The *signs* are robust across a 1-3 kcal/mol spread; individual values
+  to 0.1 kcal/mol are not.
+
+## 9. What this leaves uncertain
 
 The Taylor truncation is handled - that is what choosing Eckart over Wigner
 does, and the size of it is measured above rather than assumed.

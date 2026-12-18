@@ -3833,3 +3833,31 @@ ALSO VERIFIED, not corrections:
   figure's curve and peak labels, the 13% -> 23% prose, the limits list).
   Landing page re-checked in the browser: 3-column table, chart aria-label and
   both peak labels correct, 94.8% label no longer collides with the 100% rule.
+
+2026-12-18T20:10 EXPLAINER + a projection catch
+  Wrote HESSIAN_EXPLAINER.md with hessian_anatomy.py beside the Hessians, so
+  every number in it is reproducible from the two exported .hess files alone.
+
+  Two things it corrects:
+  1. The Wigner -> Eckart tunnelling gap is NOT mostly anharmonicity.  Through
+     Bell's exact parabolic formula: Wigner -> Bell +85.0% (series truncation;
+     u = h.nu*/kT = 4.836, nowhere near the u << 1 Wigner assumes) and
+     Bell -> Eckart -16.2% (a real finite barrier tunnels LESS than an unbounded
+     inverted parabola).  They partly cancel to the +55% net.
+  2. A naive mass-weighted diagonalisation WITHOUT projecting out translation
+     and rotation leaves residual rotations near 14 cm-1 that look like real
+     soft vibrations.  Properly projected, the lowest real mode of the saddle is
+     31 cm-1, not 14.  hessian_anatomy.py asserts its own projected spectrum
+     reproduces kie.frequencies for all 87 modes before using it.
+
+  Spectrum at the saddle, H participation by band: imaginary 79%, 0-400 16%,
+  400-900 17%, 900-1600 45%, 1600-3000 67%, 3000+ 92%.  Anharmonicity is
+  U-shaped in frequency, not monotonic in interatomic distance.
+
+  New caveat added to review_bundle/record/comproportionation.md: its thermal
+  corrections treat ~31 cm-1 modes harmonically, which at 310 K is ~7 populated
+  quanta.  Quasi-RRHO was NOT applied.  Same sign in every channel, so the
+  method comparison is largely protected; absolute dG is not good to 0.1.
+
+  Also fixed the published README's comproportionation row, which still carried
+  the superseded 13% and 79-90% figures.

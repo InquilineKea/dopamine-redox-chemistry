@@ -162,6 +162,15 @@ biology - but it is falsifiable and it did not come from the literature.
 - **Still no correlated reference.**  The sign here rests on the hybrids being
   right, which the catechol benchmark supports for *one* reaction.  The argument
   that it transfers to this one is mechanistic, not benchmarked.
+- **Low-frequency modes are treated harmonically.**  The thermal corrections
+  include modes down to ~31 cm-1 as harmonic oscillators, but at 310 K that is
+  about seven thermally populated quanta, where a torsion or ring pucker is
+  nowhere near its minimum and the harmonic form is the wrong shape rather than
+  merely an inexact one.  A quasi-RRHO treatment, interpolating the low modes
+  toward a free rotor, is the standard fix and was **not** applied here.  The
+  same correction enters every channel with the same sign, so the *comparison*
+  between methods is largely protected; the absolute dG values are not good to
+  0.1 kcal/mol.  See `HESSIAN_EXPLAINER.md` section 8.
 - **The basis-set spread is as wide as the channel spread.**  Over the three
   channels the hybrid population runs 3.5-23%, and def2-SVP against
   def2-TZVPPD moves it by as much as changing channel does.  The sign is robust
