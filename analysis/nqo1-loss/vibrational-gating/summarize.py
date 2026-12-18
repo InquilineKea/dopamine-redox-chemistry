@@ -1,7 +1,7 @@
 """Local overlap comparisons and a Gaussian exponential-tilt diagnostic."""
 import csv,json,math
 a=json.load(open('results/results.json'));rows=[]
-pairs={'CGA':(2.55,2.60),'SQA':(3.02,3.12)};kBT=.00198720425864083*310.15
+pairs={'CGA':(2.55,2.60),'SQA':(2.50,2.55)};kBT=.00198720425864083*310.15
 for k,(r0,r1) in pairs.items():
  z=a[k];re=z['reactant_H'];ts=z['saddle_H'];s=re['thermal']['25']['quantum_A'];bas=z['archived_electronic_barrier_semilocal']
  def b(r):return bas+.5*(ts['R_k_kcal_A2']*(r-ts['R_A'])**2-re['R_k_kcal_A2']*(r-re['R_A'])**2)

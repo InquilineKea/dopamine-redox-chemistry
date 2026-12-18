@@ -3,7 +3,7 @@ import numpy as np, json,csv,re,subprocess,os
 import reweight as rw
 T=310.15; K=627.509474; A=.529177210903; AU=5140.48714
 systems={'CGA':('cga/reactant_freq.hess','cga/dft_saddle_final_freq.hess',(21,38,51),6.77,15.7,0),
-         'SQA':('sqa/r2_re_freq.hess','sqa/r2_ts_freq.hess',(8,18,19),3.17,11.50,-2)}
+         'SQA':('sqa/r2_re_freq.hess','sqa/r2_ts_freq.hess',(9,18,19),3.17,11.50,-2)}
 def grad_dist(x,i,j):
  u=x[i]-x[j];u/=np.linalg.norm(u);g=np.zeros_like(x);g[i]=u;g[j]=-u;return g.ravel()
 def modes(m,x,H):
@@ -79,7 +79,7 @@ def xtb(x,j,charge,key):
 def main():
  Path('results').mkdir(exist_ok=True); combined={};xt=[]
  for tag,(re_,ts_,ids,low,hy,q) in systems.items():
-  j=rw.load(re_);k=rw.load(ts_); rr=calc(j,ids); rd=calc(j,ids,True); t=calc(k,ids,False,'ts'); td=calc(k,ids,True,'ts')
+  j=rw.load(re_);k=rw.load(ts_); assert [j["labels"][i] for i in ids]==["O","H","O"]==[k["labels"][i] for i in ids]; rr=calc(j,ids); rd=calc(j,ids,True); t=calc(k,ids,False,"ts"); td=calc(k,ids,True,"ts")
   z={'reactant_H':rr,'reactant_D':rd,'saddle_H':t,'saddle_D':td,'archived_electronic_barrier_semilocal':low,'archived_fixed_geometry_hybrid':hy,'isotope_crossover_T_K':[abs(t['nu_imag_cm-1'])/(2*np.pi*.69503476),abs(td['nu_imag_cm-1'])/(2*np.pi*.69503476)],'hashes':[j['sha256'],k['sha256']]}
   # Local quadratic response at constrained R. A diagonal change is not a new optimized DFT scan.
   r0=rr['R_A']; st=t['R_A']; kr=rr['R_k_kcal_A2'];kt=t['R_k_kcal_A2']
@@ -115,3 +115,4 @@ def main():
  Path('results/results.json').write_text(json.dumps(combined,indent=2)+'\n')
  print(json.dumps(combined,indent=2))
 if __name__=='__main__':main()
+

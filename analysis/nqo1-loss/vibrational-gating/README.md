@@ -4,6 +4,8 @@
 
 ![Harmonic spread, local distance slices and the saved H-transfer path](results/gating.svg)
 
+> **Atom-map correction:** The original SQA distance projection used neighboring carbon index 8 instead of donor oxygen index 9 (zero-based). All SQA distances, thermal projections, local widths, and derived tails were recomputed with verified O–H–O labels. CGA, the original electronic benchmarks and the mass-reweighted frequencies are unchanged.
+
 ## Which systems were actually tested?
 
 | ID | System | Existing evidence |
@@ -19,9 +21,9 @@ The projected harmonic covariance of the **associated reactant complex** yields 
 | System | Reactant R (Å) | Saddle R (Å) | Classical / quantum σ_R (Å), H | Saddle-distance compression | Gaussian fraction at or below saddle R |
 |---|---:|---:|---:|---:|---:|
 | CGA | 2.749 | 2.398 | 0.162 / **0.167** | **2.11 σ** | **1.75%** |
-| SQA reference | 3.168 | 2.946 | 0.153 / **0.159** | **1.39 σ** | **8.16%** |
+| SQA reference | 2.659 | 2.395 | 0.139 / **0.145** | **1.82 σ** | **3.40%** |
 
-These are Gaussian harmonic **population proxies**, not measured populations or reactive fractions. H→D changes quantum σ_R by less than 0.0001 Å in both, even though its effect on the unstable H-transfer mode is large. The biggest individual classical gating contribution is near 98 cm⁻¹ in CGA (23%) and 197 cm⁻¹ in SQA (28%); several additional modes matter. The 25→50 cm⁻¹ cutoff changes the SQA σ from 0.159 to 0.151 Å, a useful warning against treating the harmonic population as exact. No explicit solvent or non-equilibrium sampling was performed.
+These are Gaussian harmonic **population proxies**, not measured populations or reactive fractions. H→D changes quantum σ_R by less than 0.0001 Å in both, even though its effect on the unstable H-transfer mode is large. The biggest individual classical gating contribution is near 98 cm⁻¹ in CGA (23%) and 197 cm⁻¹ in SQA (43%); several additional modes matter. The 25→50 cm⁻¹ cutoff changes the SQA σ from 0.145 to 0.141 Å, a useful warning against treating the harmonic population as exact. No explicit solvent or non-equilibrium sampling was performed.
 
 ## 2. Conditional heights and widths
 
@@ -30,15 +32,15 @@ For a small imposed displacement of (R), solve the linear constraint on the two 
 | O···O comparison | Conditional electronic height, r²SCAN-3c Hessian model | Difference on compression |
 |---|---:|---:|
 | CGA 2.60 → 2.55 Å | 11.70 → 9.24 kcal/mol | **−2.46 kcal/mol** |
-| SQA 3.12 → 3.02 Å | 4.34 → 3.10 kcal/mol | **−1.24 kcal/mol** |
+| SQA 2.55 → 2.50 Å | 6.36 → 4.32 kcal/mol | **−2.04 kcal/mol** |
 
 The stored CSV extends the quadratic calculation for inspection; rows far from either anchor are extrapolations, not supported barriers. A constant hybrid energy offset is included only as a labeled diagnostic and **does not produce hybrid slopes, widths or a hybrid PMF**. Existing associated-complex barriers are 6.77 vs about 15.7 kcal/mol for CGA and 3.17 vs 11.50 for the SQA reference (semilocal vs hybrid fixed-geometry electronic estimates). None of those values is an activation free energy, and the quadratic slice is not directly comparable to a rate from separated reagents.
 
-At fixed saddle (R), the local parabolic full width at 1 kcal/mol below the saddle is **0.307 Å CGA / 0.347 Å SQA** along (q=r(D–H)-r(A–H)). On the **saved relaxed CGA IRC**, the 1 kcal/mol width is **0.423 Å**, growing to **0.581 Å** at 2 kcal/mol below the top. These are widths in the stated reaction coordinate, not O···O distances or measured tunneling lengths. A fixed-(R) width's value away from the saddle cannot be inferred from constant local curvature.
+At fixed saddle (R), the local parabolic full width at 1 kcal/mol below the saddle is **0.307 Å CGA / 0.502 Å SQA** along (q=r(D–H)-r(A–H)). On the **saved relaxed CGA IRC**, the 1 kcal/mol width is **0.423 Å**, growing to **0.581 Å** at 2 kcal/mol below the top. These are widths in the stated reaction coordinate, not O···O distances or measured tunneling lengths. A fixed-(R) width's value away from the saddle cannot be inferred from constant local curvature.
 
 ## 3. Does the tail carry the rate? What changes with D?
 
-The local barrier slopes are roughly **49** (CGA) and **12** (SQA) kcal mol⁻¹ Å⁻¹ over the small comparisons above. As a deliberately simplified sanity check, for a Gaussian reactant population weighted by a *globally linear* barrier, more than half of flux would come from below −2σ when the barrier slope exceeds (2k_BT/σ), about **7.4 and 7.8** here. Both local slopes exceed that diagnostic threshold. **But the slope is not established in the rare tail.** The shared window contains none of the nominal below−2σ tail, so the zero tail contribution returned inside that window is a coverage failure, not evidence of zero rare configurations or flux. A 1.75% population could dominate only if the transmission-weighted rate there is sufficiently enhanced; a saddle distance alone establishes neither the enhancement nor dominance.
+The local barrier slopes are roughly **49** (CGA) and **41** (SQA) kcal mol⁻¹ Å⁻¹ over the small comparisons above. As a deliberately simplified sanity check, for a Gaussian reactant population weighted by a *globally linear* barrier, more than half of flux would come from below −2σ when the barrier slope exceeds (2k_BT/σ), about **7.4 and 8.5** here. Both local slopes exceed that diagnostic threshold. **But the slope is not established in the rare tail.** The shared window contains none of the nominal below−2σ tail, so the zero tail contribution returned inside that window is a coverage failure, not evidence of zero rare configurations or flux. A 1.75% population could dominate only if the transmission-weighted rate there is sufficiently enhanced; a saddle distance alone establishes neither the enhancement nor dominance.
 
 | Saddle | H imaginary frequency | D imaginary frequency | Local crossover H / D |
 |---|---:|---:|---:|
