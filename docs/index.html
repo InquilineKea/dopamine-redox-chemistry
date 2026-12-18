@@ -225,29 +225,32 @@ footer p{max-width:70ch}
   <div class="tbl">
   <table>
     <caption>&Delta;G at 310.15 K, CPCM(water), kcal/mol. Negative would mean it runs on its own.</caption>
-    <thead><tr><th>level</th><th class="n">neutral</th><th class="n">pH 7.4</th></tr></thead>
+    <thead><tr><th>level</th><th class="n">neutral</th><th class="n">pH 7.4</th><th class="n">thioether</th></tr></thead>
     <tbody>
-      <tr class="fail"><td>r2SCAN-3c</td><td class="n">&minus;2.50</td><td class="n">&minus;3.58</td></tr>
-      <tr><td>&omega;B97M-V/def2-SVP</td><td class="n">+1.69</td><td class="n">+1.71</td></tr>
-      <tr class="hl"><td>&omega;B97M-V/def2-TZVPPD</td><td class="n">+3.24</td><td class="n">+1.50</td></tr>
+      <tr class="fail"><td>r2SCAN-3c</td><td class="n">&minus;2.50</td><td class="n">&minus;3.58</td><td class="n">&minus;2.13</td></tr>
+      <tr><td>&omega;B97M-V/def2-SVP</td><td class="n">+1.69</td><td class="n">+1.71</td><td class="n">+1.01</td></tr>
+      <tr class="hl"><td>&omega;B97M-V/def2-TZVPPD</td><td class="n">+3.24</td><td class="n">+1.50</td><td class="n">+3.04</td></tr>
     </tbody>
   </table>
   </div>
-  <p><b>The two methods disagree in sign for the third time</b> &mdash; and for the first time on something that is not a barrier. This reaction makes two open-shell radicals out of two closed-shell molecules, exactly what a self-interaction-prone functional over-stabilises. Same mechanism as Result 1, different observable. The gap between the two pictures is not subtle:</p>
+  <p><b>The two methods disagree in sign for the third time</b> &mdash; and for the first time on something that is not a barrier. This reaction makes two open-shell radicals out of two closed-shell molecules, exactly what a self-interaction-prone functional over-stabilises. Same mechanism as Result 1, different observable.</p>
+  <p>The <b>thioether</b> column is the 5-<i>S</i>-cysteinyl-type adduct couple, finished last and added here on 18&nbsp;December. It is the useful control: a substituted ring, a different electronic environment, and <b>the same sign flip of the same size</b>. Nothing about the disagreement depended on the parent ring. It is one more instance of the Result&nbsp;1 failure rather than a new kind of it.</p>
+  <p>The gap between the two pictures is not subtle:</p>
   <figure>
     <div class="fig"><div id="chart-comp"></div></div>
     <figcaption>Equilibrium semiquinone, as a fraction of the whole aminochrome pool, against how much of it NQO1 has reduced. Same equilibrium expression, same temperature; only the method differs.</figcaption>
   </figure>
-  <p>Taking the hybrid as right, the answer is <b>uphill, but not by much</b>. There is a standing population of the radical &mdash; peaking near <span class="num">13%</span> of the pool &mdash; wherever both oxidation states coexist. It is a reservoir, not a flux: it says what the population is, not how fast anything turns over.</p>
+  <p>Taking the hybrid as right, the answer is <b>uphill, but not by much</b>. There is a standing population of the radical &mdash; peaking near <span class="num">23%</span> of the pool &mdash; wherever both oxidation states coexist. It is a reservoir, not a flux: it says what the population is, not how fast anything turns over.</p>
   <p>Two further things fall out of the same numbers. First, <b>the second O&ndash;H bond is weaker than the first</b> (69.63 against 73.54 at def2-TZVPPD), so the semiquinone is unstable toward disproportionation and does not accumulate beyond its equilibrium share. r2SCAN-3c inverts that ordering too, and would have it pile up.</p>
-  <p>Second, because the radical population goes as &radic;([Q][QH<sub>2</sub>]), it is <b>largest at partial NQO1 reduction and vanishes at both ends</b>. The curve is broad: 10% reduction already gives 7.0%, more than half the maximum. The honest reading is not that half-reduction is uniquely bad, but that <em>any</em> incomplete reduction gives most of the effect, and only near-complete reduction avoids it. That is a falsifiable prediction about a partial-loss-of-function variant, and it came out of the thermodynamics rather than the literature &mdash; but it is thermodynamics about two molecules, not cell biology.</p>
+  <p>Second, because the radical population goes as &radic;([Q][QH<sub>2</sub>]), it is <b>largest at partial NQO1 reduction and vanishes at both ends</b>. The curve is broad: 10% reduction already gives 11.3%, half the maximum. The honest reading is not that half-reduction is uniquely bad, but that <em>any</em> incomplete reduction gives most of the effect, and only near-complete reduction avoids it. That is a falsifiable prediction about a partial-loss-of-function variant, and it came out of the thermodynamics rather than the literature &mdash; but it is thermodynamics about two molecules, not cell biology.</p>
   <div class="limits">
     <h3>What this does not establish</h3>
     <ul>
       <li><b>Thermodynamics only.</b> No barrier was computed for comproportionation. An accessible equilibrium does not say how fast it is reached, or whether something else drains the radical first.</li>
       <li><b>The curve assumes a closed pool at equilibrium</b> with no other sink. In a cell that does not hold. Read it as a bound, not a concentration.</li>
       <li><b>Still no correlated reference.</b> That the hybrid is the right one here is an argument from mechanism, not a benchmark on this reaction.</li>
-      <li><b>The thioether conjugate channel is unfinished</b> &mdash; its aminochrome was still building when this was written.</li>
+      <li><b>Basis-set spread is as wide as the channel spread.</b> Across the three channels the hybrid population runs 3.5&ndash;23%, and def2-SVP and def2-TZVPPD disagree by as much as the channels do. Read the range, not any single number.</li>
+      <li><b>The equilibrium populations were published wrong twice</b> before this version &mdash; once too low by the stoichiometry, then too low again on the pH&nbsp;7.4 channel by over-applying the fix. The &Delta;G values were never affected. The current numbers come from the script, which derives the stoichiometric factor from each reaction and is checked against an independent solve.</li>
     </ul>
   </div>
 </section>
@@ -415,13 +418,16 @@ footer p{max-width:70ch}
   /* ---- Figure 4: equilibrium radical vs extent of NQO1 reduction ---- */
   (function(){
     var host=document.getElementById("chart-comp"); if(!host) return;
-    var hyb=[0,4.66,7.02,8.68,9.94,10.92,11.66,12.22,12.6,12.82,12.9,12.82,12.6,12.22,11.66,10.92,9.94,8.68,7.02,4.66,0],
-        r2s=[0,9.99,19.97,29.92,39.84,49.7,59.47,69.06,78.24,86.24,90.12,86.24,78.24,69.06,59.47,49.7,39.84,29.92,19.97,9.99,0];
+    /* pH 7.4 channel, Q + QH- -> QH. + Q.-, so K carries xi.xi and NOT (2.xi)^2
+       - one of each radical, not two of the same.  Solved by bisection against
+       f; the f=0.50 point reproduces the closed form sqrt(K)/(1+sqrt(K)). */
+    var hyb=[0,6.97,11.33,14.53,16.99,18.91,20.39,21.49,22.25,22.7,22.85,22.7,22.25,21.49,20.39,18.91,16.99,14.53,11.33,6.97,0],
+        r2s=[0,10,19.99,29.98,39.96,49.93,59.87,69.76,79.53,88.88,94.81,88.88,79.53,69.76,59.87,49.93,39.96,29.98,19.99,10,0];
     var W=820,H=360,L=60,R=176,T=26,B=56,iw=W-L-R,ih=H-T-B;
     function X(i){ return L+(i/20)*iw; }
     function Y(v){ return T+ih-(v/100)*ih; }
     var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
-      "aria-label":"Equilibrium semiquinone against extent of NQO1 reduction. r2SCAN-3c peaks near 90 percent, wB97M-V near 13 percent."});
+      "aria-label":"Equilibrium semiquinone against extent of NQO1 reduction. r2SCAN-3c peaks near 95 percent, wB97M-V near 23 percent."});
     [0,25,50,75,100].forEach(function(g){
       svg.appendChild(el("line",{x1:L,x2:L+iw,y1:Y(g),y2:Y(g),stroke:tok("--rule"),"stroke-width":1}));
       svg.appendChild(txt(L-10,Y(g)+4,g+"%",{anchor:"end"}));
@@ -437,7 +443,9 @@ footer p{max-width:70ch}
       svg.appendChild(pa);
       var pk=Math.max.apply(null,a);
       svg.appendChild(el("circle",{cx:X(10),cy:Y(pk),r:4.5,fill:tok("--panel"),stroke:color,"stroke-width":2.5}));
-      svg.appendChild(txt(X(10),Y(pk)-14,pk.toFixed(1)+"%",{anchor:"middle",fill:color,weight:600,size:12}));
+      /* above the point, except for a peak close to the top gridline, where the
+         label would collide with it - then inside the arch instead */
+      svg.appendChild(txt(X(10),Y(pk)+(pk>88?20:-14),pk.toFixed(1)+"%",{anchor:"middle",fill:color,weight:600,size:12}));
       svg.appendChild(txt(L+iw+16,Y(a[20>>1])-3,label,{fill:color,weight:600,size:12}));
       svg.appendChild(txt(L+iw+16,Y(a[20>>1])+13,sub,{size:10}));
     }

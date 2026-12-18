@@ -8,6 +8,7 @@ oxidation states coexist, with no oxidant involved at all - which would mean the
 futile cycle needs no superoxide to ignite it.  Reads only finished ORCA outputs;
 computes nothing itself.  Run from the panel root.
 """
+import math
 import os, re, sys
 
 HA = 627.5094740631
@@ -67,6 +68,46 @@ REACTIONS = [
      {"ms_aminochrome": -1, "ms_lac": -1, "ms_lac_sq": +2}),
 ]
 
+def pool_fraction(stoich, dG_kcal, T=310.15):
+    """Semiquinone as a fraction of the whole pool at equilibrium, equimolar
+    reactants, closed pool, no other sink.
+
+    The stoichiometric factor is DERIVED from `stoich` rather than written in by
+    hand, because it is not the same for every channel and getting it wrong is
+    silent.  With both reactants starting at C and reaction extent xi,
+
+        K = prod_products (n_i . xi)^n_i / (C - xi)^2
+
+    so the neutral and thioether channels, which make TWO of the SAME radical,
+    carry (2.xi)^2, while the pH 7.4 channel, which makes ONE OF EACH
+    (QH. and Q.-), carries xi^1 . xi^1 = xi^2.  Those differ by a factor of 4 in
+    K, which is about a factor of 2 in the reported population.  An earlier
+    version of this analysis applied the (2.xi)^2 form to all three and
+    understated the pH 7.4 channel; the exponents now come from the reaction.
+
+    Total radicals is sum(n_i).xi = 2.xi in every channel here, over a pool of
+    2C, so the returned fraction is xi/C.
+    """
+    R = 1.987204258640832e-3                      # kcal/mol/K
+    K = math.exp(-dG_kcal / (R * T))
+    prods = [(sp, n) for sp, n in stoich.items() if n > 0]
+
+    def f(xi):                                   # >0 past equilibrium
+        num = 1.0
+        for _sp, n in prods:
+            num *= (n * xi) ** n
+        return num - K * (1.0 - xi) ** 2          # C = 1
+
+    lo, hi = 0.0, 1.0 - 1e-15
+    for _ in range(200):
+        mid = 0.5 * (lo + hi)
+        if f(mid) > 0.0:
+            hi = mid
+        else:
+            lo = mid
+    return K, 0.5 * (lo + hi)
+
+
 def main():
     print("Comproportionation of the aminochrome / leukoaminochrome couple")
     print("negative = spontaneous = the semiquinone forms with no oxidant\n")
@@ -105,11 +146,18 @@ def main():
             if all(corr.get(sp) is not None for sp in stoich):
                 tot_g = tot_e + sum(n * corr[sp] for sp, n in stoich.items())
                 line += f"   dG(310 K) = {tot_g*HA:+8.2f}"
+                K, xi = pool_fraction(stoich, tot_g * HA)
+                line += f"   K = {K:9.4g}   pool = {100*xi:5.1f}%"
             print(line)
         if missing:
             for m in sorted(set(missing)):
                 print(f"      missing: {m}")
 
+    print("\nPool = semiquinone as a percent of the whole pool at equilibrium,")
+    print("equimolar reactants, closed pool, no other sink.  The stoichiometric")
+    print("factor is derived from each reaction, not shared between them: the two")
+    print("Q + QH2 channels make two of the SAME radical, the pH 7.4 channel makes")
+    print("one of each, and those carry different powers of xi in K.")
     print("\nNote: thermal corrections are r2SCAN-3c throughout, applied to every")
     print("electronic level, which is the same recipe oxidation_report.md uses.")
 

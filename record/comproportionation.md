@@ -24,8 +24,18 @@ recipe `oxidation_report.md` uses.  Negative = spontaneous.
 | pH 7.4  `Q + QH- -> QH. + Q.-` | r2SCAN-3c          | -2.84 | **-3.58** |
 |                                | wB97M-V/def2-SVP   | +2.45 | **+1.71** |
 |                                | wB97M-V/def2-TZVPPD| +2.24 | **+1.50** |
+| thioether `Q + QH2 -> 2 QH.`   | r2SCAN-3c          | -0.87 | **-2.13** |
+|                                | wB97M-V/def2-SVP   | +2.27 | **+1.01** |
+|                                | wB97M-V/def2-TZVPPD| +4.30 | **+3.04** |
 
-Both channels are atom- and charge-balanced.  The neutral one uses
+The thioether channel is the 5-S-cysteinyl-type adduct couple
+(`ms_aminochrome` / `ms_lac` / `ms_lac_sq`), added 2026-12-18 14:40 once its last
+two hybrid single points finished.  It **repeats the pattern on a third,
+substituted couple**: r2SCAN-3c downhill, both hybrids uphill, and the def2-SVP
+to def2-TZVPPD drift is in the same direction and of the same size as the
+unsubstituted case.  Nothing about the sign flip depended on the parent ring.
+
+All three channels are atom- and charge-balanced.  The neutral one uses
 `lac_sq_puck`, not `lac_sq`: `lac_sq` carries one imaginary mode at -56.5 cm-1
 and is a saddle, not a minimum (see `bde_ladder.txt`).
 
@@ -41,8 +51,15 @@ strengths, because `Q + QH2 -> 2 QH.` is `[QH2 -> QH. + H]` minus
 | wB97M-V/def2-SVP    | 73.86 | 71.50 | +2.36 | +2.36 |
 | wB97M-V/def2-TZVPPD | 73.54 | 69.63 | +3.91 | +3.91 |
 
+The thioether couple was checked the same way and agrees to zero at all three
+levels (-0.8697 / +2.2745 / +4.3008, difference from the direct dE = 0.00e+00).
+
 This checks the stoichiometry and the arithmetic.  It is not an independent
-check of the energies - it uses the same numbers.
+check of the energies - it uses the same numbers, and the H-atom energy cancels
+out of the difference, so the agreement is an algebraic identity holding rather
+than a physical prediction being confirmed.  What it would catch is a wrong
+coefficient, a wrong conformer, or a mis-parsed output, and it did catch the
+`lac_sq` conformer problem.
 
 ## What it means
 
@@ -52,7 +69,7 @@ it uphill.  This reaction makes two open-shell radicals out of two closed-shell
 species, so a self-interaction-prone functional over-stabilises the products -
 the same mechanism that produced the 9.41 kcal/mol barrier error, now showing up
 in thermodynamics rather than in a barrier.  In predicted semiquinone population
-the disagreement is qualitative: r2SCAN-3c 79-90%, the hybrids 3-13%.
+the disagreement is qualitative: r2SCAN-3c 74-95%, the hybrids 3.5-23%.
 
    This is the panel's **third** instance of that failure and the first outside
    hydrogen-atom transfer.  `FINDINGS.md` section 6 says of the barrier result
@@ -64,27 +81,47 @@ disproportionation: `2 QH. -> Q + QH2` runs downhill by 3.2 kcal/mol.  The
 semiquinone is a transient, not a species that accumulates.  r2SCAN-3c inverts
 this ordering too, and would have it accumulate.
 
-**3. Uphill, but not by much, so a real equilibrium population exists.**  The
-reaction makes **two** radicals per event, so with both oxidation states at
-concentration C and nothing else consuming the radical,
-`K = (2.xi)^2/(C-xi)^2`, giving `xi/C = sqrt(K)/(2+sqrt(K))` as the fraction of
-the whole pool that is semiquinone:
+**3. Uphill, but not by much, so a real equilibrium population exists.**  With
+both oxidation states at concentration C and nothing else consuming the radical,
+
+    K = prod_products (n_i . xi)^n_i / (C - xi)^2
+
+and the semiquinone is `2.xi` out of a pool of `2C`, i.e. `xi/C`.  **The
+stoichiometric factor is not the same for every channel.**  The two
+`Q + QH2 -> 2 QH.` channels make two of the *same* radical and so carry
+`(2.xi)^2`; the pH 7.4 channel makes *one of each* (`QH.` and `Q.-`) and carries
+`xi.xi`.  Those differ by a factor of 4 in K, about a factor of 2 in population.
+`comproportionation.py` now derives the exponents from the reaction itself
+rather than taking a shared constant, and prints K and the fraction alongside
+each dG.
 
 | level | K | semiquinone, % of pool |
 |---|---:|---:|
-| neutral, wB97M-V/def2-TZVPPD | 0.0052 | 3.5 |
-| pH 7.4,  wB97M-V/def2-SVP    | 0.0624 | 11.1 |
-| pH 7.4,  wB97M-V/def2-TZVPPD | 0.0877 | 12.9 |
-| *(pH 7.4, r2SCAN-3c, for contrast)* | *333* | *90.1* |
+| neutral,  wB97M-V/def2-SVP    | 0.0646 | 11.3 |
+| neutral,  wB97M-V/def2-TZVPPD | 0.0052 | 3.5 |
+| pH 7.4,   wB97M-V/def2-SVP    | 0.0620 | 19.9 |
+| pH 7.4,   wB97M-V/def2-TZVPPD | 0.0881 | 22.9 |
+| thioether,wB97M-V/def2-SVP    | 0.193  | 18.0 |
+| thioether,wB97M-V/def2-TZVPPD | 0.0072 | 4.1 |
+| *(pH 7.4, r2SCAN-3c, for contrast)* | *331* | *94.8* |
 
-So the radical does **not** need an oxidant to exist.  It is thermally
-accessible at the few-to-thirteen-percent level the moment both oxidation states
-are present together.
+So the radical does **not** need an oxidant to exist.  Across the three channels
+and the two hybrid basis sets it is thermally accessible at the **3.5 to 23%**
+level the moment both oxidation states are present together.  The spread across
+basis sets is as large as the spread across channels, so read the range, not any
+single entry.
 
-   A first pass at this table used `[QH.] = xi` rather than `2.xi` and so
-   reported 6.7 / 20.0 / 22.8 %.  Those were wrong by the factor the
-   stoichiometry demands; the table above is correct.  The dE and dG values were
-   never affected.
+   **Two corrections, in opposite directions.**  A first pass used `xi` rather
+   than `2.xi` everywhere, reporting 6.7 / 20.0 / 22.8 %.  The correction that
+   followed applied the `(2.xi)^2` form to *all* channels, which fixed the
+   neutral row (6.7 -> 3.5) but **broke the two pH 7.4 rows**, understating them
+   as 11.1 / 12.9 against the correct 19.9 / 22.9; the r2SCAN-3c contrast went
+   90.1 against the correct 94.8.  Those wrong values were published on the
+   landing page and on GitHub between 2026-12-18 13:05 and 14:45.  The table
+   above is from the script, whose exponents now come from `REACTIONS`, checked
+   against an independent bisection on K.  **The dE and dG values were never
+   affected by any of this** - only the equilibrium populations derived from
+   them.
 
 ## Consequence for the detox hypothesis
 
@@ -104,10 +141,10 @@ def2-TZVPPD:
 
 | f reduced | 0.00 | 0.10 | 0.30 | 0.50 | 0.70 | 0.90 | 1.00 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| semiquinone, % of pool | 0.0 | 7.0 | 11.7 | **12.9** | 11.7 | 7.0 | 0.0 |
+| semiquinone, % of pool | 0.0 | 11.3 | 20.4 | **22.9** | 20.4 | 11.3 | 0.0 |
 
 Note how **broad** that curve is.  The peak is at f = 0.50 as `sqrt([Q][QH2])`
-requires, but f = 0.10 already gives 7.0%, more than half the maximum.  The
+requires, but f = 0.10 already gives 11.3%, half the maximum.  The
 honest reading is not that half-reduction is uniquely bad - it is that *any*
 incomplete reduction gives most of the effect, and only near-complete reduction
 avoids it.

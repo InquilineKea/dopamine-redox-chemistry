@@ -3682,3 +3682,154 @@ ALSO VERIFIED, not corrections:
   The requirement headers themselves say: met for 1,2,3,5,6,8,9 = SEVEN; partial
   for 4; not met for 7.  FINDINGS.md now says 7 met / 1 partial / 1 not met and
   names what makes 4 partial.  README.md already said "seven of nine" and was right.
+
+2026-12-18T11:35 CONFORMER CHECK before the comproportionation
+  lac_sq carries ONE IMAGINARY MODE at -56.5 cm-1 (soft ring pucker): it is a
+  saddle point, not a minimum.  lac_sq_puck is the relaxed conformer, 0 imaginary
+  modes, 0.000126 Eh = 0.08 kcal/mol lower.  oxidation_report.md already uses
+  lac_sq_puck for this couple; comproportionation.py now does too.
+  Consequence for review_bundle/record/bde_ladder.txt: its headline leukoaminochrome
+  row (73.88 SVP / 73.63 TZVPPD) was computed against lac_sq, the saddle.  The
+  puckered row is listed directly beneath it at 73.86 / 73.54.  The gap is 0.02 to
+  0.09 kcal/mol and changes no conclusion - every polyphenol stays 10-22 uphill -
+  but the minimum is the puckered one and the ladder now says so.
+2026-12-18T12:10:13 end phenol/phenol_rad_dlpno ok 77.4 min
+2026-12-18T12:10:13 start phenol/sq_dlpno
+2026-12-18T12:14:23   new peak 12.93 GB (6 processes)
+
+2026-12-18T12:50 COMPROPORTIONATION COMPUTED - aminochrome build finished 12:31
+  aminochrome + leukoaminochrome -> 2 semiquinone.
+  neutral  dG = -2.50 (r2SCAN-3c) / +1.69 (wB97M-V/SVP) / +3.24 (wB97M-V/TZVPPD)
+  pH 7.4   dG = -3.58 (r2SCAN-3c) / +1.71 (wB97M-V/SVP) / +1.50 (wB97M-V/TZVPPD)
+  Verified: dE = BDE(1st O-H) - BDE(2nd O-H), exact at all three levels.
+  THIRD sign disagreement between r2SCAN-3c and the hybrids, and the first
+  outside HAT: this one is a thermodynamic equilibrium, not a barrier.  Same
+  mechanism - two open-shell radicals made from two closed-shell species, which
+  SIE over-stabilises.  FINDINGS.md section 6's "one case, not a pattern" is now
+  too weak and has been revised.
+  Consequence: semiquinone population 6.7-22.8% at equilibrium, MAXIMISED at
+  half-complete NQO1 reduction because [QH.] goes as sqrt([Q][QH2]).
+  Result 4 revised on the findings page: superoxide drives the net autoxidation
+  (the flux) but the radical itself needs no oxidant to be present.
+  Record: review_bundle/record/comproportionation.md
+
+2026-12-18T12:50 ms_lac_sq m_wb / m_wb_tzd / m_wb_tzd_gas were NOT failures
+  They terminated normally all along; the files are UTF-16LE from a PowerShell
+  redirect, so the grep for the termination line missed them - the same trap as
+  the three re-score outputs.  comproportionation.py now decodes both encodings.
+  UTF-8 copies written beside them as *.utf8.out; originals untouched.
+
+2026-12-18T12:55 CORRECTION to the comproportionation equilibrium fractions
+  The first pass set K = xi^2/(C-xi)^2, treating the reaction as making ONE
+  radical.  Q + QH2 -> 2 QH. makes TWO, so K = (2.xi)^2/(C-xi)^2 and the pool
+  fraction is sqrt(K)/(2+sqrt(K)), not sqrt(K)/(1+sqrt(K)).
+  Reported 6.7 / 20.0 / 22.8 %  ->  CORRECT 3.5 / 11.1 / 12.9 %.
+  r2SCAN-3c contrast 88-95% -> 79-90%.  dE and dG were never affected, and no
+  conclusion changes: the hybrids still say a minority population, r2SCAN-3c
+  still says a majority one.  Caught before anything was published.
+
+2026-12-18T18:00 ASCORBATE CLAIM SOFTENED on the user's instruction
+  Prompted by the parallel revision of FINDINGS.md, which reached the same
+  conclusion independently: "Ascorbate remains unresolved: the raw free energies
+  straddle zero, and a proposed experimental anchor relies on a transferred
+  correction."
+  The panel had been reading the -4.96 CPCM solvation residual as settling
+  AscH- + lac_sq uphill at +4.3.  That residual is measured on a different
+  reaction and transferred, which is the same assumption the panel explicitly
+  refuses to make for the +9.4 barrier correction.  Consistency requires either
+  trusting both transfers or neither; the panel trusts neither.
+  Now stated everywhere as UNRESOLVED - not shown to repair, not ruled out.
+  Unaffected: every polyphenol, 10-22 kcal/mol uphill on raw numbers, no
+  correction needed.  Changed in bde_ladder.txt and on the findings page
+  (headline, Result 3, trust table, BDE chart colour, gaps).
+  What would settle it: explicit solvation, or a correlated reference on THIS
+  reaction rather than a correction carried over from another.
+
+2026-12-18T18:30 ASCORBATE H/D KIE COMPUTED - no new ORCA, from stored Hessians
+  ascorbate__sqa, transferring H = atom index 18 (0-based), charge -2 channel.
+  Semiclassical 4.30 / 4.08 / 3.88 at 298.15 / 310.15 / 323.15 K.
+  With Wigner: 5.49 / 5.16 / 4.85.
+  Eckart implemented but NOT USABLE: V1(ZPE) for H = 0.488 kcal/mol vs
+  kT = 0.616, so there is no barrier left to tunnel through and kappa_H < kappa_D
+  is an artefact.  Same low-barrier collapse r2SCAN-3c shows elsewhere in this
+  panel; electronic barriers were forward 3.17, reverse 6.02.
+  Validation: machinery reproduces ORCA's 87 frequencies to 0.0002 cm-1 for RE,
+  TS and PR; RE/PR have 0 imaginary modes and TS exactly 1; the Eckart code
+  reduces to Wigner in the shallow limit (1.000-1.005); nu*_H/nu*_D = 1.3173.
+  Two bugs caught by those checks before anything was reported: the projection
+  dropped the imaginary mode as a rotation, and the Eckart 2.pi.d term carried a
+  denominator that zeroed transmission above the barrier.
+  Exported with the Hessians to record/kie_hessians/ascorbate__sqa/.
+
+2026-12-18T13:35 KIE RE-SCORED WITH wB97M-V BARRIERS - no new compute
+  The hybrid single points at the r2SCAN-3c geometries already existed in
+  ascorbate__sqa (re_wb, ts_wb_acc, ts_wb_don, pr_wb).  Using them:
+    forward barrier  3.17 -> 11.50 kcal/mol (+8.33)
+    reverse barrier  6.02 -> 14.81         (+8.79)
+  The +8.33 independently echoes the panel's 9.41 headline on a DIFFERENT
+  reaction in the same family.  Second instance, not a second benchmark - there
+  is no correlated reference on this reaction.
+  The two broken-symmetry saddle solutions differ by 0.0026 kcal/mol: degenerate.
+  V1(ZPE) for H rises 0.488 -> 8.820, clear of kT, so Eckart works again and now
+  EXCEEDS Wigner (3.061 vs 1.975), correct at h.nu/kT = 4.84.
+    KIE at 310.15 K: semiclassical 4.08, Wigner 5.16, Eckart 6.68
+  Still r2SCAN-3c: geometry, ZPEs and nu*.
+
+2026-12-18T13:35 START wb_ts - ascorbate__sqa saddle at wB97M-V/def2-SVP
+  OptTS, seeded with ts_wb_acc.gbw orbitals and the r2_ts_freq.hess Hessian so
+  it begins in the right broken-symmetry state.  Recalc_Hess 0 deliberately: a
+  hybrid Hessian is the expensive part and is a separate decision.
+  nprocs 2, to share with the ms_aminochrome jobs still running.
+  Log: wb_ts.log  Output: ascorbate__sqa/wb_ts.out
+  NOTE: this gives the hybrid GEOMETRY only.  nu* still needs a hybrid Hessian;
+  the panel has none anywhere, and NumFreq on 31 atoms is ~186 gradients at
+  roughly 8 min each = ~25 h.  Not started.
+2026-12-18T13:48:12   new peak 12.98 GB (9 processes)
+2026-12-18T13:48:53   new peak 13.01 GB (9 processes)
+2026-12-18T13:54:44 end phenol/sq_dlpno ok 104.5 min
+2026-12-18T13:54:44 start phenol/catechol_dlpno
+2026-12-18T13:56:48   new peak 13.14 GB (9 processes)
+2026-12-18T13:58:31   new peak 13.15 GB (9 processes)
+2026-12-18T13:58:51   new peak 13.30 GB (9 processes)
+2026-12-18T13:59:12   new peak 13.43 GB (9 processes)
+2026-12-18T13:59:32   new peak 13.54 GB (9 processes)
+2026-12-18T14:29:04 end phenol/catechol_dlpno ok 34.3 min
+2026-12-18T14:29:04 benchmark phenol: done (phenol_stacked)
+2026-12-18T14:29:04 benchmark catechol: deferred to the night window (23:00-05:00)
+2026-12-18T14:29:05 catechol__sqa: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T14:29:05 catechol__sqa: relaxed H-O_a scan (A:kcal/mol) 1.75:1.0, 1.66:0.5, 1.58:0.1, 1.49:0.0, 1.40:0.2, 1.32:0.8, 1.23:1.6, 1.14:2.5, 1.06:3.8, 0.97:6.7
+2026-12-18T14:29:05 catechol__sqa: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-18T14:29:05 ascorbate: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T14:29:05 start ascorbate/r2_scan
+
+2026-12-18T14:45 COMPROPORTIONATION: third channel lands, and a published number was wrong
+  The thioether couple's last two hybrid single points (ms_aminochrome/m_wb_tzd,
+  m_wb_tzd_gas) finished, so all three channels now compute.  dG(310 K):
+      channel      r2SCAN-3c   wB97M-V/SVP   wB97M-V/TZVPPD
+      neutral        -2.50        +1.69          +3.24
+      pH 7.4         -3.58        +1.71          +1.50
+      thioether      -2.13        +1.01          +3.04
+  The thioether channel is the useful control: a substituted ring, same sign
+  flip, same size.  The disagreement does not depend on the parent ring.
+  BDE ladder cross-check on the thioether couple agrees to 0.00e+00 at all
+  three levels (-0.8697 / +2.2745 / +4.3008).
+
+  WRONG NUMBER FOUND AND FIXED.  Adding the third channel exposed that the
+  equilibrium populations had been published wrong.  The pH 7.4 channel is
+  Q + QH- -> QH. + Q.-, which makes ONE OF EACH radical, so K carries xi.xi;
+  the two Q + QH2 channels make two of the SAME radical and carry (2.xi)^2.
+  The earlier "correction" applied the (2.xi)^2 form to all three: it fixed the
+  neutral row (6.7 -> 3.5, correct) but broke the pH rows, publishing
+  11.1 / 12.9 against the correct 19.9 / 22.9, and 90.1 against 94.8.
+  Wrong values were live on the landing page and GitHub 13:05-14:45.
+  comproportionation.py now DERIVES the exponents from REACTIONS rather than
+  sharing a constant, and prints K and the pool fraction beside each dG.
+  Checked against an independent bisection solve; f=0.50 reproduces the closed
+  form for both the (1+sqrt(K)) and (2+sqrt(K)) cases.
+  dE and dG were never affected - only the populations derived from them.
+
+  Patched: comproportionation.py, review_bundle/record/comproportionation.md,
+  review_bundle/landing/index.html (dG table gains a thioether column, the
+  figure's curve and peak labels, the 13% -> 23% prose, the limits list).
+  Landing page re-checked in the browser: 3-column table, chart aria-label and
+  both peak labels correct, 94.8% label no longer collides with the 100% rule.
