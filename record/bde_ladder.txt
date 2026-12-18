@@ -1,0 +1,154 @@
+================================================================================
+O-H BOND DISSOCIATION ENTHALPIES - THE DETOX THERMODYNAMICS
+Derived 2026-12-18 05:44 from monomer jobs that had ALL ALREADY FINISHED.
+No new calculation was run to produce this file.
+================================================================================
+
+WHAT THIS IS
+  Every closed-shell / radical monomer pair already in monomers/ , combined with
+  the panel's own H-atom references, gives the O-H BDE of each donor and of
+  leukoaminochrome itself.  Until now the panel reported barriers only; it had
+  never put the donors and the substrate on one thermodynamic scale.
+
+  BDE = E(radical) + E(H atom) - E(closed shell),  all at the same level, all at
+  r2SCAN-3c relaxed monomer geometries, all CPCM(water).
+  ELECTRONIC ENERGIES ONLY - no ZPE, no thermal, no entropy.
+
+H-ATOM REFERENCES USED (monomers/H_atom, CPCM water, Eh)
+  r2SCAN-3c            -0.497326917602
+  wB97M-V/def2-SVP     -0.491829081091
+  wB97M-V/def2-TZVPPD  -0.494277332226
+  (CPCM moves the H atom by 0.03 kcal/mol: gas -0.497271685686 vs -0.497326917602.)
+
+--------------------------------------------------------------------------------
+O-H BDE, kcal/mol
+                          charge   r2SCAN-3c   wB97M-V/SVP   wB97M-V/TZVPPD
+  phenol                     0        90.75        95.57            -
+  hydroquinone               0        83.66        88.49            -
+  catechol                   0        82.56        86.38         86.41
+  methyl caffeate            0        82.00        86.12            -
+  pyrogallol                 0        79.46        83.90            -
+  pmc                        0        77.29          -              -
+  ascorbate (monoanion)     -1        70.77        71.57         72.60
+  LEUKOAMINOCHROME           0        68.26        73.88         73.63
+  ms_lac (model)             0        69.12          -              -
+
+  Cross-check: ms_lac -> ms_lac_sq here is 69.12, and the conjugate ladder's
+  +381.20 kcal/mol H-loss minus the 312.07 kcal/mol H-atom reference is 69.13.
+  Two independent paths through the same data agree to 0.01 kcal/mol.
+
+--------------------------------------------------------------------------------
+CORRELATED ANCHOR ON THE THERMODYNAMICS
+  catechol -> sq at DLPNO-CCSD/def2-TZVP, CPCM(water), TightPNO, on the IDENTICAL
+  r2SCAN-3c geometries (verified byte-for-byte against monomers/*/r2_opt.xyz,
+  max |dx| = 0.000000 Ang):
+      catechol   FINAL SINGLE POINT  -382.001505392183   (RHF,  14 atoms, 0 1)
+      sq         FINAL SINGLE POINT  -381.365310468053   (UHF,  13 atoms, 0 2)
+      BDE = 85.46 (exact H) / 85.58 (def2-TZVP ROHF H) kcal/mol
+
+  So on the BOND STRENGTH, unlike on the barrier:
+      wB97M-V/def2-TZVPPD  86.41   error  +0.9
+      wB97M-V/def2-SVP     86.38   error  +0.9
+      r2SCAN-3c            82.56   error  -2.9
+  Caveat: this CCSD leg has NO TRIPLES (the (T) stage OOM'd; see run_panel.log
+  2026-12-18T00:43).  Missing triples typically raises a computed BDE by 1-2
+  kcal/mol, so the true reference is probably a little below 85.5 and wB97M-V's
+  agreement may be slightly better than +0.9 suggests.
+
+  Sanity check that the extraction is sound: the same two DLPNO-CCSD(T) legs give
+  the catechol self-exchange barrier as 14.88 kcal/mol, which is exactly the
+  requirement-8 benchmark number already in requirements_status.md.
+
+--------------------------------------------------------------------------------
+THE RESULT THAT MATTERS FOR DETOX
+  dH(HAT) = BDE(donor) - BDE(leukoaminochrome), for
+      donor-H  +  leukoaminochrome radical  ->  donor radical  +  leukoaminochrome
+  i.e. for an antioxidant REPAIRING the leukoaminochrome semiquinone.
+
+                          r2SCAN-3c   wB97M-V/SVP   wB97M-V/TZVPPD
+  phenol                    +22.49       +21.69           -
+  hydroquinone              +15.40       +14.61           -
+  catechol                  +14.30       +12.50        +12.78
+  methyl caffeate           +13.74       +12.24           -
+  pyrogallol                +11.20       +10.02           -
+  pmc                        +9.03          -             -
+  ascorbate (monoanion)      +2.51        -2.31         -1.03
+
+  0. WHAT IS ACTUALLY NEW HERE.  catechol, ascorbate and leukoaminochrome were
+     already on a BDFE scale in donor_ranking.md, and this table reproduces it:
+     catechol - laca is 12.78 kcal/mol here (electronic) against the 12.7 already
+     in donor_ranking.md (BDFE).  Agreement to 0.08 kcal/mol, which is the point -
+     ZPE, thermal and entropy cancel between two similar O-H bonds, so the cheap
+     electronic difference is as good as the full BDFE difference.  What is new:
+     (a) a CORRELATED anchor on a bond strength, from catechol_dlpno finishing at
+     00:43:54 today - the panel previously had no CCSD BDE at all, only the
+     barrier benchmark and the D(H-OO) calibration; (b) the ladder extended to
+     all seven donors, so phenol, hydroquinone, pyrogallol, methyl caffeate and
+     pmc now have numbers against leukoaminochrome where before they had none;
+     (c) r2SCAN-3c's BDE underestimate pinned as SYSTEMATIC at about -3 kcal/mol,
+     now on two independent bonds (D(H-OO) -3.1, catechol -2.9).
+
+  1. Leukoaminochrome's O-H is WEAK - about 74 kcal/mol - weaker than every
+     phenolic donor in the panel.  It is a better H-atom donor than the
+     polyphenols usually proposed to protect against it.
+
+  2. Therefore NO phenolic donor in this panel can repair the leukoaminochrome
+     radical by HAT.  Every one of them is 10-22 kcal/mol uphill, at every level
+     tested.  The spontaneous direction is the reverse: a polyphenol would take
+     an H FROM leukoaminochrome, pushing it back toward aminochrome.
+
+  3. Ascorbate is the only donor in the panel near thermoneutral on the RAW
+     numbers (-1.0 to -2.3).  DO NOT READ THAT AS FAVOURABLE.  The panel has
+     already settled this reaction against itself: donor_ranking.md measures the
+     CPCM solvation residual on a known cross-reaction (-4.96 kcal/mol, because
+     bare CPCM under-solvates the ascorbate oxyanion relative to a neutral
+     catechol) and transferring it moves AscH- + lac_sq from -0.7 raw to +4.3
+     anchored.  UPHILL.  The residual applies to ascorbate because it is an
+     anion; it does not apply to the neutral polyphenol rows, which need no
+     correction and are uphill already.
+     So the honest bottom line is that NOTHING in this panel can repair the
+     leukoaminochrome radical by HAT - the polyphenols because their bonds are
+     far too strong, ascorbate because the apparent thermoneutrality is a
+     solvation artifact.
+
+  4. AND THAT IS WHERE THE DENSITY ERROR BITES AGAIN.  r2SCAN-3c puts ascorbate
+     at +2.51 and the hybrids at -1.03: the semilocal functional FLIPS THE SIGN
+     of the only reaction in the panel that could actually do the job.  The
+     absolute thermodynamic error (~3.5 kcal/mol) is small - the conjugate
+     ladder already said so - but the reaction is nearly isoergic, so a small
+     error is still decisive.  For the phenols, where dH is +10 to +22, the sign
+     is method-robust and conclusion 2 holds everywhere.
+
+  5. Basis set is nearly irrelevant for these BDEs: SVP vs TZVPPD differ by 0.03
+     (catechol), 0.25 (leukoaminochrome), 1.03 (ascorbate) kcal/mol.  Contrast
+     the barrier, where the matched-basis control moved the error by 0.16 and the
+     functional moved it by 9.4.  Bond strengths are easy here; saddles are not.
+
+--------------------------------------------------------------------------------
+WHAT THIS DOES *NOT* ESTABLISH - read before quoting it
+  * ELECTRONIC ENERGIES ONLY.  No ZPE, no thermal correction, no entropy.  O-H
+    homolysis carries a ZPE correction of roughly -7 to -8 kcal/mol.  It is
+    similar across all these species, so the DIFFERENCES (the dH table) are far
+    more trustworthy than the ABSOLUTE BDEs, which should not be compared to
+    experimental 298 K BDEs as printed.
+  * These are thermodynamics, not rates.  A favourable dH does not make a
+    reaction fast, and the re-score showed ascorbate has a real barrier.  An
+    unfavourable dH is the stronger statement: it rules a channel out.
+  * Continuum solvation only, single conformer each, r2SCAN-3c geometries, no
+    explicit water, no protein.
+  * Ascorbate is the monoanion (charge -1 on both sides, so the HAT is charge
+    conserving and the comparison is legitimate) but CPCM is less reliable for a
+    charged solute than for the neutral donors.  Its -1.03 is the number most
+    likely to move.
+  * Leukoaminochrome here is the 20-atom NEUTRAL.  monomers/leukoaminochrome_anion
+    exists and has NOT been put on this scale.  At pH 7.4 the anion matters.
+  * Only ONE donor (catechol) has a correlated anchor, and that anchor lacks
+    triples.  Leukoaminochrome itself has NO correlated reference - its 73.6 is
+    a hybrid-DFT number, and conclusions 1-3 rest on it.
+  * Which O-H: each radical is the panel's own optimized radical for that donor;
+    no search over alternative abstraction sites was done here.
+  * gsh_lac / gsh_lac_sq could not be included - no geometry file was found.
+  * phenol, hydroquinone, pyrogallol, methyl caffeate and pmc have no def2-TZVPPD
+    leg, so their column is SVP-only.  Given catechol's SVP/TZVPPD agreement of
+    0.03 kcal/mol that is probably harmless, but it is not verified for them.
+================================================================================

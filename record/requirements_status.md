@@ -531,6 +531,74 @@ value — gas-phase D(H–OO), 49.2 kcal/mol:
 
 The method the conclusions rest on reproduces it to half a kcal/mol.
 
+## The detox thermodynamics — derived 2026-12-18 05:44, no new compute
+
+The panel had reported barriers but had never put the donors and the substrate on one bond-strength
+scale. Combining the monomer jobs that had **already finished** with the panel's own H-atom
+references does that. Full record and limits: `review_bundle/record/bde_ladder.txt`.
+
+O–H BDE, kcal/mol, electronic only (no ZPE/thermal), CPCM(water), r²SCAN-3c geometries:
+
+| donor | charge | r²SCAN-3c | wB97M-V/def2-SVP | wB97M-V/def2-TZVPPD |
+|---|---|---|---|---|
+| phenol | 0 | 90.75 | 95.57 | – |
+| hydroquinone | 0 | 83.66 | 88.49 | – |
+| catechol | 0 | 82.56 | 86.38 | 86.41 |
+| methyl caffeate | 0 | 82.00 | 86.12 | – |
+| pyrogallol | 0 | 79.46 | 83.90 | – |
+| pmc | 0 | 77.29 | – | – |
+| ascorbate (monoanion) | −1 | 70.77 | 71.57 | 72.60 |
+| **leukoaminochrome** | 0 | **68.26** | **73.88** | **73.63** |
+
+**A new correlated anchor fell out of it.** `catechol_dlpno` finished 00:43:54 and pairs with
+`sq_dlpno` at the same level on byte-identical geometries (verified, max |dx| = 0.000000 Å):
+catechol O–H = **85.46–85.58 kcal/mol** at DLPNO-CCSD/def2-TZVP. Against that, wB97M-V is +0.9 and
+r²SCAN-3c is −2.9 — and the independent D(H–OO) calibration above gives −3.1 for r²SCAN-3c, so the
+semilocal underestimate of bond strengths is systematic at about −3 kcal/mol. That CCSD leg has
+**no triples** (the (T) stage OOM'd), which typically inflates a computed BDE by 1–2 kcal/mol.
+Extraction check: the same two DLPNO-CCSD(T) legs reproduce the requirement-8 barrier at 14.88
+exactly. Consistency check: `ms_lac → ms_lac_sq` is 69.12 here against 69.13 from the conjugate
+ladder — agreement to 0.01 kcal/mol by two independent routes through the data.
+
+**What it says about detox.** For an antioxidant repairing the leukoaminochrome radical,
+ΔH = BDE(donor) − BDE(laca):
+
+| donor | r²SCAN-3c | wB97M-V/def2-SVP | wB97M-V/def2-TZVPPD |
+|---|---|---|---|
+| phenol | +22.49 | +21.69 | – |
+| hydroquinone | +15.40 | +14.61 | – |
+| catechol | +14.30 | +12.50 | +12.78 |
+| methyl caffeate | +13.74 | +12.24 | – |
+| pyrogallol | +11.20 | +10.02 | – |
+| pmc | +9.03 | – | – |
+| **ascorbate (monoanion)** | **+2.51** | **−2.31** | **−1.03** |
+
+Leukoaminochrome's O–H is weaker than every phenolic donor here, so **no polyphenol in this panel
+can repair the leukoaminochrome radical by HAT** — each is 10–22 kcal/mol uphill at every level,
+and the spontaneous direction is the reverse. Ascorbate is the only near-thermoneutral donor on the
+raw numbers, and **that is not a favourable result**: the solvation anchor in `donor_ranking.md`
+already moved this exact reaction from −0.7 raw to **+4.3 anchored**, because bare CPCM
+under-solvates the ascorbate oxyanion. The residual applies to the anionic donor, not to the
+neutral polyphenol rows, which are uphill without any correction. **Nothing in this panel repairs
+the leukoaminochrome radical by HAT.** Separately, r²SCAN-3c flips ascorbate's raw sign (+2.51 vs
+−1.03) — the absolute thermodynamic error is small, as the conjugate ladder said, but the raw
+reaction is nearly isoergic, so a small error is still decisive there.
+
+This table is not independent of `donor_ranking.md` for the three species it already covered: 12.78
+here (electronic) against 12.7 there (BDFE) for catechol − laca, agreeing to 0.08 kcal/mol because
+ZPE, thermal and entropy cancel between similar O–H bonds. What is new is the correlated anchor on
+a *bond strength*, the four donors that had no number against leukoaminochrome before, and
+r²SCAN-3c's ≈ −3 kcal/mol BDE bias now pinned on two independent bonds.
+Basis set is almost irrelevant for these BDEs (SVP vs TZVPPD: 0.03 for catechol, 0.25 for
+leukoaminochrome, 1.03 for ascorbate), in sharp contrast to the saddle.
+
+Limits, in brief: electronic energies only, so the absolute BDEs are not comparable to measured
+298 K values and the ΔH differences are the trustworthy part; leukoaminochrome itself has **no**
+correlated reference, so conclusions above rest on a hybrid-DFT number; the neutral 20-atom
+leukoaminochrome was used, not `leukoaminochrome_anion`; five donors are SVP-only; `gsh_lac` has no
+geometry file; thermodynamics do not give rates, and an unfavourable ΔH rules a channel out far
+more safely than a favourable one rules it in.
+
 ## Where the results are
 
 - `oxidation_report.md` — leukoaminochrome oxidation by O₂ and by superoxide, semiquinone

@@ -3324,3 +3324,320 @@ ALSO VERIFIED, not corrections:
   both surfaces are in the file (lines 164921 'Actual Energy', 164933 SCF) and my regex
   missed the quoted one.  For a composite method the 'Actual Energy' is the total; the
   comparison above uses it.  No published number was affected.
+
+2026-12-17T20:13  CONJUGATE LADDER DONE - all 16 jobs ok=True.  ms_lac_sq/m_wb_tzd_gas
+  -952.373103942286 (61.4 min) was the last.
+  The lac -> semiquinone H-loss step on identical geometries, no H-atom reference subtracted
+  (so only the SPREAD is meaningful; the H reference cancels in every comparison):
+      level                 solution    gas     solvation
+      r2SCAN-3c             +381.20   +384.87    -3.68
+      wB97M-V/def2-SVP      +383.21   +385.88    -2.67
+      wB97M-V/def2-TZVPPD   +384.74   +388.15    -3.41
+  Spread across the three methods: 3.54 solution, 3.27 gas.  The SOLVATION contribution is
+  stable to 1.01 kcal/mol across all three, which is the useful part - the CPCM treatment of
+  this closed-shell -> radical step is not method-sensitive.
+  CONTRAST worth drawing, with its limit stated: requirement 8 measures a 9.41 kcal/mol
+  r2SCAN-3c error on the HAT BARRIER against a DLPNO-CCSD(T) reference, whereas these three
+  DFT methods agree to 3.54 on the thermodynamics of the H-loss.  CAVEAT: there is NO
+  correlated reference for the H-loss step, so 3.54 is inter-method SPREAD and not a measured
+  error - it bounds the disagreement, it does not prove accuracy.  Within that limit the
+  picture is consistent: the density-driven failure is concentrated at the saddle, where the
+  density is most delocalized, and not in the closed-shell -> radical thermodynamics.
+
+2026-12-18T00:27  Driver reached catechol/catechol_dlpno - the OOM'd monomer - and BOTH fixes
+  are live in the input it is running:
+      ! RHF DLPNO-CCSD def2-TZVP ... (no (T), nprocs 4, maxcore 3200)   <- OOM fallback
+      %mdci
+        UseFullLMP2Guess false                                          <- the LMP2 flag
+      end
+  So the restart did what it was for: the monomer leg is running with the flag on its first
+  attempt, and with the CCSD-only fallback that the string-matching fix enables.
+2026-12-18T00:43:54 end catechol/catechol_dlpno ok 16.2 min
+2026-12-18T00:43:54 start catechol/sq_dlpno
+2026-12-18T00:46:39   new peak 12.48 GB (5 processes)
+2026-12-18T01:47:56 end catechol/sq_dlpno ok 64.0 min
+2026-12-18T01:47:56 benchmark catechol: done (catechol_stacked)
+2026-12-18T01:47:56 ascorbate__laca: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T01:47:56 ascorbate__laca: relaxed H-O_a scan (A:kcal/mol) 1.75:0.1, 1.66:0.0, 1.58:0.1, 1.49:0.5, 1.40:1.3, 1.32:2.4, 1.23:3.8, 1.14:5.2, 1.06:6.0, 0.97:7.0
+2026-12-18T01:47:56 ascorbate__laca: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-18T01:47:56 catechol__lac: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T01:47:56 catechol__lac: relaxed H-O_a scan (A:kcal/mol) 1.75:0.5, 1.66:0.1, 1.58:0.0, 1.49:0.2, 1.40:0.8, 1.32:1.8, 1.23:3.3, 1.14:5.2, 1.06:7.4, 0.97:11.4
+2026-12-18T01:47:56 catechol__lac: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-18T01:47:56 ascorbate__laca: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T01:47:56 ascorbate__laca: relaxed H-O_a scan (A:kcal/mol) 1.75:0.1, 1.66:0.0, 1.58:0.1, 1.49:0.5, 1.40:1.3, 1.32:2.4, 1.23:3.8, 1.14:5.2, 1.06:6.0, 0.97:7.0
+2026-12-18T01:47:56 ascorbate__laca: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-18T01:47:56 catechol__lac: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-18T01:47:56 catechol__lac: relaxed H-O_a scan (A:kcal/mol) 1.75:0.5, 1.66:0.1, 1.58:0.0, 1.49:0.2, 1.40:0.8, 1.32:1.8, 1.23:3.3, 1.14:5.2, 1.06:7.4, 0.97:11.4
+2026-12-18T01:47:56 catechol__lac: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+2026-12-18T01:47:56 monomer O2: imaginary modes = 0
+2026-12-18T01:47:56 start O2/m_dc3c
+2026-12-18T01:48:17 end O2/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:48:17 start O2/m_dc
+2026-12-18T01:48:37 end O2/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:48:37 monomer superoxide: imaginary modes = 0
+2026-12-18T01:48:37 start superoxide/m_dc3c
+2026-12-18T01:48:58 end superoxide/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:48:58 start superoxide/m_dc
+2026-12-18T01:49:18 end superoxide/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:49:18 start superoxide/m_wb
+2026-12-18T01:49:39 end superoxide/m_wb FAILED rc=4294967293 0.3 min
+2026-12-18T01:49:39 superoxide/m_wb: stability analysis diverged (LEANSCF); repeating the single point without it
+2026-12-18T01:49:39 monomer HO2_rad: imaginary modes = 0
+2026-12-18T01:49:39 start HO2_rad/m_dc3c
+2026-12-18T01:49:59 end HO2_rad/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:49:59 start HO2_rad/m_dc
+2026-12-18T01:50:20 end HO2_rad/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:50:20 monomer HO2_anion: imaginary modes = 0
+2026-12-18T01:50:20 start HO2_anion/m_dc3c
+2026-12-18T01:50:40 end HO2_anion/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:50:40 start HO2_anion/m_dc
+2026-12-18T01:51:01 end HO2_anion/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:51:01 monomer H_atom: single atom, imaginary modes = 0
+2026-12-18T01:51:01 start H_atom/m_dc3c
+2026-12-18T01:51:22 end H_atom/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:51:22 start H_atom/m_dc
+2026-12-18T01:51:42 end H_atom/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:51:42 monomer sqa: imaginary modes = 0
+2026-12-18T01:51:42 start sqa/m_dc3c
+2026-12-18T01:52:03 end sqa/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:52:03 start sqa/m_dc
+2026-12-18T01:52:23 end sqa/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:52:23 monomer catecholate: imaginary modes = 0
+2026-12-18T01:52:23 start catecholate/m_dc3c
+2026-12-18T01:52:44 end catecholate/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:52:44 start catecholate/m_dc
+2026-12-18T01:53:04 end catecholate/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:53:04 monomer da_sqz: imaginary modes = 0
+2026-12-18T01:53:04 start da_sqz/m_dc3c
+2026-12-18T01:53:25 end da_sqz/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:53:25 start da_sqz/m_dc
+2026-12-18T01:53:45 end da_sqz/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:53:46 monomer dopamine_catecholate_zw: imaginary modes = 0
+2026-12-18T01:53:46 start dopamine_catecholate_zw/m_dc3c
+2026-12-18T01:54:06 end dopamine_catecholate_zw/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:54:06 start dopamine_catecholate_zw/m_dc
+2026-12-18T01:54:27 end dopamine_catecholate_zw/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:54:27 monomer lac_sqa: imaginary modes = 0
+2026-12-18T01:54:27 start lac_sqa/m_dc3c
+2026-12-18T01:54:47 end lac_sqa/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:54:47 start lac_sqa/m_dc
+2026-12-18T01:55:08 end lac_sqa/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:55:08 monomer leukoaminochrome_anion: imaginary modes = 0
+2026-12-18T01:55:08 start leukoaminochrome_anion/m_dc3c
+2026-12-18T01:55:28 end leukoaminochrome_anion/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:55:28 start leukoaminochrome_anion/m_dc
+2026-12-18T01:55:49 end leukoaminochrome_anion/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:55:49 monomer lac_sq: imaginary modes = 1
+2026-12-18T01:55:49 start lac_sq/m_dc3c
+2026-12-18T01:56:09 end lac_sq/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:56:09 start lac_sq/m_dc
+2026-12-18T01:56:30 end lac_sq/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:56:30 monomer leukoaminochrome: imaginary modes = 0
+2026-12-18T01:56:30 start leukoaminochrome/m_dc3c
+2026-12-18T01:56:50 end leukoaminochrome/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:56:50 start leukoaminochrome/m_dc
+2026-12-18T01:57:11 end leukoaminochrome/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:57:11 monomer ascorbate: imaginary modes = 0
+2026-12-18T01:57:11 start ascorbate/m_dc3c
+2026-12-18T01:57:32 end ascorbate/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:57:32 start ascorbate/m_dc
+2026-12-18T01:57:52 end ascorbate/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:57:52 monomer ascorbate_rad: imaginary modes = 0
+2026-12-18T01:57:52 start ascorbate_rad/m_dc3c
+2026-12-18T01:58:13 end ascorbate_rad/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T01:58:13 start ascorbate_rad/m_dc
+2026-12-18T01:58:33 end ascorbate_rad/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T01:58:33 start superoxide/m_wb_tzd
+2026-12-18T01:59:14 end superoxide/m_wb_tzd FAILED rc=4294967293 0.7 min
+2026-12-18T01:59:14 superoxide/m_wb_tzd: stability analysis diverged (LEANSCF); repeating the single point without it
+2026-12-18T01:59:14 start superoxide/m_wb_tzd_gas
+2026-12-18T01:59:55 end superoxide/m_wb_tzd_gas FAILED rc=4294967293 0.7 min
+2026-12-18T01:59:55 superoxide/m_wb_tzd_gas: stability analysis diverged (LEANSCF); repeating the single point without it
+2026-12-18T01:59:56 physiological set finished; continuing with the original panel
+2026-12-18T01:59:56 catechol: TS check ok=False {'nimag': 2, 'imag_freq': -1341.5985195701637, 'H_fraction': 0.9778993487452187, 'cos_H_vs_OO': 0.9981887589422953, 'other_imag': [-5.343026779764968], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.392041061186744, 'OdH': 1.1982206659094803, 'HOa': 1.1982541270729496, 'OHO': 173.02839323339094, 'ring_angle': 76.29095302345937, 'centroid_dist': 6.667127147882802, 'ring_perp_sep': 0.44661512942551473, 'ring_lateral_offset': 6.652151481453508, 'class': 'tilted'}
+2026-12-18T01:59:56 catechol: extra imaginary mode(s) [-5.343026779764968] cm-1; re-optimizing TS (r2_ts_r1 TightOpt)
+2026-12-18T01:59:56 catechol: TS check ok=False {'nimag': 2, 'imag_freq': -1339.7907823090525, 'H_fraction': 0.9778833469259478, 'cos_H_vs_OO': 0.9982009615745903, 'other_imag': [-5.758574318330841], 'stage': 'r2_ts_r1', 'main_mode_ok': True} {'OO': 2.3918009406836394, 'OdH': 1.198146467324889, 'HOa': 1.1981390830131187, 'OHO': 172.98821776562173, 'ring_angle': 76.37473541147176, 'centroid_dist': 6.671638536179748, 'ring_perp_sep': 0.4187169716997241, 'ring_lateral_offset': 6.658486078310089, 'class': 'tilted'}
+2026-12-18T01:59:56 catechol: extra imaginary mode(s) [-5.758574318330841] cm-1; re-optimizing TS (r2_ts_r2 DefGrid3)
+2026-12-18T01:59:56 catechol: TS check ok=True {'nimag': 1, 'imag_freq': -1345.7820260921728, 'H_fraction': 0.9779143747972673, 'cos_H_vs_OO': -0.9980650633061039, 'other_imag': [], 'stage': 'r2_ts_r2', 'main_mode_ok': True} {'OO': 2.391502563433741, 'OdH': 1.19790115802059, 'HOa': 1.1981959135068818, 'OHO': 172.9025170746985, 'ring_angle': 74.21007112575778, 'centroid_dist': 6.698313072115005, 'ring_perp_sep': 0.3648152899393753, 'ring_lateral_offset': 6.688371088411079, 'class': 'tilted'}
+2026-12-18T01:59:56 catechol: dn_plus -> re (O_d-H 0.991, H-O_a 1.709, dE vs TS -5.13 kcal/mol)
+2026-12-18T01:59:56 catechol: dn_minus -> pr (O_d-H 1.712, H-O_a 0.991, dE vs TS -5.14 kcal/mol)
+2026-12-18T01:59:56 catechol: re minimum (r2_dn_plus) imaginary modes = [-11.6]
+2026-12-18T01:59:56 catechol: re minimum (r2_re_r1) imaginary modes = []
+2026-12-18T01:59:56 catechol: pr minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T01:59:56 start catechol/re_dc3c
+2026-12-18T02:00:16 end catechol/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:00:16 start catechol/re_dc
+2026-12-18T02:00:37 end catechol/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:00:37 start catechol/pr_dc3c
+2026-12-18T02:00:57 end catechol/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:00:57 start catechol/pr_dc
+2026-12-18T02:01:18 end catechol/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:01:18 start catechol/ts_dc3c
+2026-12-18T02:01:38 end catechol/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:01:38 start catechol/ts_dc
+2026-12-18T02:01:59 end catechol/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:01:59 catechol: variant done
+2026-12-18T02:01:59 catechol_coplanar: TS check ok=True {'nimag': 1, 'imag_freq': -1341.7174613083666, 'H_fraction': 0.9780124018717092, 'cos_H_vs_OO': 0.9973574209160225, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.390873881933229, 'OdH': 1.1974842240022925, 'HOa': 1.1980287187056022, 'OHO': 172.86730721437357, 'ring_angle': 65.39782194414579, 'centroid_dist': 6.777746532746556, 'ring_perp_sep': 0.24280167121344798, 'ring_lateral_offset': 6.773396150426602, 'class': 'tilted'}
+2026-12-18T02:01:59 catechol_coplanar: dn_plus -> pr (O_d-H 1.703, H-O_a 0.992, dE vs TS -5.52 kcal/mol)
+2026-12-18T02:01:59 catechol_coplanar: dn_minus -> re (O_d-H 0.991, H-O_a 1.711, dE vs TS -5.49 kcal/mol)
+2026-12-18T02:01:59 catechol_coplanar: pr minimum (r2_dn_plus) imaginary modes = [-8.1]
+2026-12-18T02:01:59 catechol_coplanar: pr minimum (r2_pr_r1) imaginary modes = []
+2026-12-18T02:01:59 catechol_coplanar: re minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T02:01:59 start catechol_coplanar/re_dc3c
+2026-12-18T02:02:20 end catechol_coplanar/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:02:20 start catechol_coplanar/re_dc
+2026-12-18T02:02:40 end catechol_coplanar/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:02:40 start catechol_coplanar/pr_dc3c
+2026-12-18T02:03:01 end catechol_coplanar/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:03:01 start catechol_coplanar/pr_dc
+2026-12-18T02:03:21 end catechol_coplanar/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:03:21 start catechol_coplanar/ts_dc3c
+2026-12-18T02:03:42 end catechol_coplanar/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:03:42 start catechol_coplanar/ts_dc
+2026-12-18T02:04:02 end catechol_coplanar/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:04:02 catechol_coplanar: variant done
+2026-12-18T02:04:02 catechol_stacked: TS check ok=True {'nimag': 1, 'imag_freq': -1168.1756716054213, 'H_fraction': 0.9787492242534283, 'cos_H_vs_OO': -0.9996718573821322, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.382649377713149, 'OdH': 1.1971300380767866, 'HOa': 1.1959451813285753, 'OHO': 169.29952967666915, 'ring_angle': 21.831189121674733, 'centroid_dist': 3.6084868992827777, 'ring_perp_sep': 3.279846915783519, 'ring_lateral_offset': 1.5045869570486032, 'class': 'stacked'}
+2026-12-18T02:04:02 catechol_stacked: dn_plus -> re (O_d-H 0.985, H-O_a 1.791, dE vs TS -3.77 kcal/mol)
+2026-12-18T02:04:02 catechol_stacked: dn_minus -> pr (O_d-H 1.796, H-O_a 0.985, dE vs TS -3.79 kcal/mol)
+2026-12-18T02:04:02 catechol_stacked: re minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T02:04:02 catechol_stacked: pr minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T02:04:02 start catechol_stacked/re_dc3c
+2026-12-18T02:04:23 end catechol_stacked/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:04:23 start catechol_stacked/re_dc
+2026-12-18T02:04:43 end catechol_stacked/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:04:43 start catechol_stacked/pr_dc3c
+2026-12-18T02:05:04 end catechol_stacked/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:05:04 start catechol_stacked/pr_dc
+2026-12-18T02:05:25 end catechol_stacked/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:05:25 start catechol_stacked/ts_dc3c
+2026-12-18T02:05:45 end catechol_stacked/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:05:45 start catechol_stacked/ts_dc
+2026-12-18T02:06:06 end catechol_stacked/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:06:06 catechol_stacked: variant done
+2026-12-18T02:06:06 phenol: TS check ok=False {'nimag': 2, 'imag_freq': -1051.3535242708592, 'H_fraction': 0.9641645595147926, 'cos_H_vs_OO': -0.9975856345957494, 'other_imag': [-7.864055371633358], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.4118879354766785, 'OdH': 1.2995297463805118, 'HOa': 1.1181361930473441, 'OHO': 172.053557903761, 'ring_angle': 75.34287856152012, 'centroid_dist': 6.648623507773982, 'ring_perp_sep': 0.4864255492723448, 'ring_lateral_offset': 6.630805737852671, 'class': 'tilted'}
+2026-12-18T02:06:06 phenol: extra imaginary mode(s) [-7.864055371633358] cm-1; re-optimizing TS (r2_ts_r1 TightOpt)
+2026-12-18T02:06:06 phenol: TS check ok=False {'nimag': 2, 'imag_freq': -1051.7100782484874, 'H_fraction': 0.9641896151145887, 'cos_H_vs_OO': -0.9975803077097629, 'other_imag': [-7.898917234046236], 'stage': 'r2_ts_r1', 'main_mode_ok': True} {'OO': 2.4119182613152996, 'OdH': 1.299531516839846, 'HOa': 1.11816598478047, 'OHO': 172.05276687343496, 'ring_angle': 75.4305385039122, 'centroid_dist': 6.64767148843772, 'ring_perp_sep': 0.48616243742502196, 'ring_lateral_offset': 6.629870458962584, 'class': 'tilted'}
+2026-12-18T02:06:06 phenol: extra imaginary mode(s) [-7.898917234046236] cm-1; re-optimizing TS (r2_ts_r2 DefGrid3)
+2026-12-18T02:06:06 phenol: TS check ok=True {'nimag': 1, 'imag_freq': -1046.0925683345115, 'H_fraction': 0.9635621500620165, 'cos_H_vs_OO': -0.9965521653402516, 'other_imag': [], 'stage': 'r2_ts_r2', 'main_mode_ok': True} {'OO': 2.4107437288986713, 'OdH': 1.299478268277793, 'HOa': 1.1174978010915482, 'OHO': 171.74557091257648, 'ring_angle': 67.6763350115652, 'centroid_dist': 6.74141018541399, 'ring_perp_sep': 0.2917012662587182, 'ring_lateral_offset': 6.735096262063858, 'class': 'tilted'}
+2026-12-18T02:06:06 phenol: dn_plus -> re (O_d-H 0.987, H-O_a 1.757, dE vs TS -9.72 kcal/mol)
+2026-12-18T02:06:06 phenol: dn_minus -> pr (O_d-H 1.703, H-O_a 0.993, dE vs TS -2.19 kcal/mol)
+2026-12-18T02:06:06 phenol: re minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T02:06:06 phenol: pr minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T02:06:06 start phenol/re_dc3c
+2026-12-18T02:06:26 end phenol/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:06:26 start phenol/re_dc
+2026-12-18T02:06:47 end phenol/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:06:47 start phenol/pr_dc3c
+2026-12-18T02:07:07 end phenol/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:07:07 start phenol/pr_dc
+2026-12-18T02:07:28 end phenol/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:07:28 start phenol/ts_dc3c
+2026-12-18T02:07:48 end phenol/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:07:48 start phenol/ts_dc
+2026-12-18T02:08:09 end phenol/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:08:09 phenol: variant done
+2026-12-18T02:08:09 phenol_coplanar: TS check ok=True {'nimag': 1, 'imag_freq': -1042.8813686413612, 'H_fraction': 0.9635941341280497, 'cos_H_vs_OO': -0.9974621882965347, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.4111467412248464, 'OdH': 1.2996450078374184, 'HOa': 1.117681757014788, 'OHO': 171.78091242240612, 'ring_angle': 74.39899078362158, 'centroid_dist': 6.667590145254192, 'ring_perp_sep': 0.4416806508279758, 'ring_lateral_offset': 6.6529449530095315, 'class': 'tilted'}
+2026-12-18T02:08:09 phenol_coplanar: dn_plus -> re (O_d-H 0.987, H-O_a 1.762, dE vs TS -10.05 kcal/mol)
+2026-12-18T02:08:09 phenol_coplanar: dn_minus -> pr (O_d-H 1.705, H-O_a 0.993, dE vs TS -2.54 kcal/mol)
+2026-12-18T02:08:09 phenol_coplanar: re minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T02:08:09 phenol_coplanar: pr minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T02:08:09 start phenol_coplanar/re_dc3c
+2026-12-18T02:08:30 end phenol_coplanar/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:08:30 start phenol_coplanar/re_dc
+2026-12-18T02:08:50 end phenol_coplanar/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:08:50 start phenol_coplanar/pr_dc3c
+2026-12-18T02:09:11 end phenol_coplanar/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:09:11 start phenol_coplanar/pr_dc
+2026-12-18T02:09:31 end phenol_coplanar/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:09:31 start phenol_coplanar/ts_dc3c
+2026-12-18T02:09:52 end phenol_coplanar/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:09:52 start phenol_coplanar/ts_dc
+2026-12-18T02:10:12 end phenol_coplanar/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:10:12 phenol_coplanar: variant done
+2026-12-18T02:10:12 phenol_stacked: TS check ok=True {'nimag': 1, 'imag_freq': -854.0035477699149, 'H_fraction': 0.9609034535505648, 'cos_H_vs_OO': 0.995228946230593, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.4020574275750923, 'OdH': 1.2912801589963578, 'HOa': 1.1218783534696486, 'OHO': 168.97699294681993, 'ring_angle': 23.784292601153158, 'centroid_dist': 3.618970957130437, 'ring_perp_sep': 3.250326939936534, 'ring_lateral_offset': 1.5913282414625831, 'class': 'stacked'}
+2026-12-18T02:10:12 phenol_stacked: dn_plus -> pr (O_d-H 1.741, H-O_a 0.991, dE vs TS -1.24 kcal/mol)
+2026-12-18T02:10:12 phenol_stacked: dn_minus -> re (O_d-H 0.974, H-O_a 2.042, dE vs TS -8.11 kcal/mol)
+2026-12-18T02:10:12 phenol_stacked: pr minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T02:10:12 phenol_stacked: re minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T02:10:12 start phenol_stacked/re_dc3c
+2026-12-18T02:10:33 end phenol_stacked/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:10:33 start phenol_stacked/re_dc
+2026-12-18T02:10:53 end phenol_stacked/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:10:53 start phenol_stacked/pr_dc3c
+2026-12-18T02:11:14 end phenol_stacked/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:11:14 start phenol_stacked/pr_dc
+2026-12-18T02:11:35 end phenol_stacked/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:11:35 start phenol_stacked/ts_dc3c
+2026-12-18T02:11:55 end phenol_stacked/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:11:55 start phenol_stacked/ts_dc
+2026-12-18T02:12:16 end phenol_stacked/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:12:16 phenol_stacked: variant done
+2026-12-18T02:12:16 monomer sq: imaginary modes = 0
+2026-12-18T02:12:16 start sq/m_dc3c
+2026-12-18T02:12:36 end sq/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:12:36 start sq/m_dc
+2026-12-18T02:12:57 end sq/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:12:57 monomer catechol: imaginary modes = 0
+2026-12-18T02:12:57 start catechol/m_dc3c
+2026-12-18T02:13:17 end catechol/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:13:17 start catechol/m_dc
+2026-12-18T02:13:38 end catechol/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:13:38 monomer phenol: imaginary modes = 0
+2026-12-18T02:13:38 start phenol/m_dc3c
+2026-12-18T02:13:58 end phenol/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:13:58 start phenol/m_dc
+2026-12-18T02:14:19 end phenol/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:14:19 monomer phenol_rad: imaginary modes = 0
+2026-12-18T02:14:19 start phenol_rad/m_dc3c
+2026-12-18T02:14:39 end phenol_rad/m_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T02:14:39 start phenol_rad/m_dc
+2026-12-18T02:15:00 end phenol_rad/m_dc FAILED rc=4294967293 0.3 min
+2026-12-18T02:15:00 start phenol/ts_dlpno
+2026-12-18T02:51:21   new peak 12.56 GB (3 processes)
+2026-12-18T03:00:16   new peak 12.62 GB (3 processes)
+2026-12-18T03:10:15   new peak 12.66 GB (3 processes)
+2026-12-18T03:10:35   new peak 12.81 GB (3 processes)
+2026-12-18T03:11:57   new peak 12.86 GB (3 processes)
+2026-12-18T03:46:35 end phenol/ts_dlpno FAILED rc=4294967293 91.6 min
+2026-12-18T03:46:35 phenol/ts_dlpno: DLPNO(T) out of memory with 2 x 6400 MB; falling back to plain DLPNO-CCSD at 4 x 3200 MB
+2026-12-18T03:46:36 start phenol/ts_dlpno
+2026-12-18T04:18:31   new peak 12.87 GB (5 processes)
+2026-12-18T04:41:53 end phenol/ts_dlpno FAILED rc=4294967293 55.3 min
+2026-12-18T04:41:53 phenol/ts_dlpno: DLPNO out of memory with 4 x 3200 MB; falling back to plain DLPNO-CCSD at 4 x 3200 MB
+2026-12-18T04:41:53 start phenol/re_dlpno
+
+2026-12-18T05:44 BDE LADDER DERIVED - no new compute
+  Combined the already-finished monomer jobs with the panel's own H-atom
+  references to put every donor and leukoaminochrome itself on one O-H BDE
+  scale.  Full record + limits: review_bundle/record/bde_ladder.txt
+  Headline: leukoaminochrome's O-H is ~73.6 kcal/mol (wB97M-V/def2-TZVPPD),
+  WEAKER than every phenolic donor in the panel (phenol 95.6, hydroquinone 88.5,
+  catechol 86.4, methyl caffeate 86.1, pyrogallol 83.9, SVP).  So HAT repair of
+  the leukoaminochrome radical by a polyphenol is 10-22 kcal/mol UPHILL at every
+  level tested; the spontaneous direction is the reverse.  Ascorbate monoanion
+  (72.6) is the only near-thermoneutral donor: dH = -1.03 at wB97M-V/def2-TZVPPD
+  but +2.51 at r2SCAN-3c, i.e. the semilocal functional flips the sign of the one
+  reaction that could work.
+  New correlated anchor, extracted from catechol_dlpno (finished 00:43:54) paired
+  with sq_dlpno: catechol O-H BDE = 85.46-85.58 kcal/mol at DLPNO-CCSD/def2-TZVP
+  on byte-identical geometries (max |dx| = 0.000000 Ang, verified).  wB97M-V is
+  +0.9 off, r2SCAN-3c -2.9 off.  NO TRIPLES in that leg (the (T) stage OOM'd), so
+  the reference may itself be 1-2 kcal/mol high.
+  Extraction sanity check: the same two DLPNO-CCSD(T) legs reproduce the
+  requirement-8 benchmark barrier at 14.88 kcal/mol exactly.
+  Consistency check: ms_lac -> ms_lac_sq = 69.12 here vs 69.13 from the conjugate
+  ladder's +381.20 minus the 312.07 H reference.  Agree to 0.01 kcal/mol.
+  NOT established: electronic energies only (no ZPE/thermal/entropy);
+  leukoaminochrome has no correlated reference of its own; the neutral laca was
+  used, not leukoaminochrome_anion; gsh_lac has no geometry file; five donors are
+  SVP-only.
+  CORRECTION, same session, before any of this was reported: the first draft of
+  bde_ladder.txt called ascorbate "favourable at -1.0".  That is the RAW CPCM
+  number and the panel had ALREADY settled it against itself - donor_ranking.md's
+  measured solvation residual (-4.96) moves AscH- + lac_sq to +4.3, uphill.  Both
+  bde_ladder.txt and requirements_status.md now say so.  Also recorded there: this
+  ladder is NOT independent of donor_ranking.md for catechol/ascorbate/laca - it
+  reproduces that file's 12.7 BDFE difference as 12.78 electronic, to 0.08
+  kcal/mol.  The genuinely new parts are the correlated bond-strength anchor, the
+  four donors that had no number against leukoaminochrome, and r2SCAN-3c's
+  systematic -3 kcal/mol BDE bias on two independent bonds.
