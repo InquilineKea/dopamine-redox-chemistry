@@ -339,3 +339,61 @@ print(f"             C6H7O6-     C6H4O2.-                   C6H6O6.-    C6H5O2-"
 print(f"  charge -2, doublet on both sides, matching the ORCA input.")
 print(f"  H{HIDX}-O9 = {dist(HIDX, 9):.3f} A (covalent), "
       f"H{HIDX}-O19 = {dist(HIDX, 19):.3f} A (hydrogen bond) in the reactant.")
+
+
+# ---------------------------------------------------------------------------
+# 7.  The hybrid saddle: does the functional move the transfer coordinate?
+# ---------------------------------------------------------------------------
+# wb_ts (wB97M-V/def2-SVP, CPCM(water), OptTS) was started from the r2SCAN-3c
+# saddle in saddle.xyz and converged in 37 cycles / 4h43m40s.  No Freq was run,
+# so saddle_wb97mv.xyz is NOT verified as a first-order saddle at that level -
+# it is a converged OptTS structure and nothing more.
+
+def _read_xyz(path):
+    lines = io.open(path, encoding="utf-8").read().split("\n")
+    n = int(lines[0].split()[0])
+    el, xyz = [], []
+    for ln in lines[2:2 + n]:
+        p = ln.split()
+        el.append(p[0]); xyz.append([float(v) for v in p[1:4]])
+    return el, np.array(xyz)
+
+
+def kabsch_rmsd(A, B):
+    """RMSD after removing rigid translation and rotation.
+
+    Without this the comparison is meaningless: the same structure written in a
+    different orientation shows coordinate differences over 1 A.  saddle.xyz and
+    the r2_ts optimiser output differ by 1.35 A raw and 0.0000 A aligned.
+    """
+    Ac, Bc = A - A.mean(0), B - B.mean(0)
+    U, _, Vt = np.linalg.svd(Ac.T @ Bc)
+    d = np.sign(np.linalg.det(U @ Vt))
+    dev = np.linalg.norm(Ac @ (U @ np.diag([1, 1, d]) @ Vt) - Bc, axis=1)
+    return float(np.sqrt((dev ** 2).mean())), dev
+
+
+def compare_saddles():
+    el, r2 = _read_xyz(os.path.join(HERE, "saddle.xyz"))
+    _, wb = _read_xyz(os.path.join(HERE, "saddle_wb97mv.xyz"))
+    print("\n7. r2SCAN-3c saddle vs wB97M-V saddle")
+    print("   transfer coordinate (rotation-invariant, Angstrom):")
+    print(f"     {'':14s} {'H18-O19':>9s} {'H18-O9':>9s} {'O9-O19':>9s}")
+    for tag, X in (("r2SCAN-3c", r2), ("wB97M-V", wb)):
+        h, o19, o9 = X[18], X[19], X[9]
+        print(f"     {tag:14s} {np.linalg.norm(h-o19):9.3f} "
+              f"{np.linalg.norm(h-o9):9.3f} {np.linalg.norm(o9-o19):9.3f}")
+    rmsd, dev = kabsch_rmsd(wb, r2)
+    heavy = [i for i, e in enumerate(el) if e != "H"]
+    print(f"   aligned RMSD over all 31 atoms : {rmsd:.4f} A")
+    print(f"   aligned RMSD, heavy atoms only : "
+          f"{np.sqrt((dev[heavy]**2).mean()):.4f} A")
+    print(f"   displacement of the transferring H18 : {dev[18]:.4f} A")
+    print("   largest displacements:")
+    for i in np.argsort(-dev)[:4]:
+        print(f"     {el[i]}{i:<3} {dev[i]:.4f} A")
+    print("   -> the two functionals agree on where the hydrogen sits at the")
+    print("      saddle, and disagree about the scaffold around it.")
+
+
+compare_saddles()

@@ -3932,3 +3932,42 @@ ALSO VERIFIED, not corrections:
   Honest limit now stated in both documents: nobody has located a hybrid saddle
   for ascorbate__laca either, so the KIE transfers model -> metabolite by
   assumption.  KIE_RESULT.md gained a scope box saying so up front.
+2026-12-18T17:41:55 end ascorbate/r2_scan ok 192.8 min
+2026-12-18T17:41:55 ascorbate: relaxed H-O_a scan (A:kcal/mol) 1.75:8.5, 1.66:8.3, 1.58:8.1, 1.49:7.9, 1.40:7.7, 1.32:7.1, 1.23:5.9, 1.14:2.8, 1.06:0.2, 0.97:0.0
+2026-12-18T17:41:55 ascorbate: no interior maximum on the r2SCAN-3c H-transfer profile (barrierless at this level); variant stopped
+
+2026-12-18T18:23:43  ascorbate__sqa/wb_ts: CONVERGED.  wB97M-V/def2-SVP CPCM(water)
+  OptTS, started from the r2SCAN-3c saddle with that job's Hessian as the initial
+  Hessian and its converged hybrid orbitals as the SCF guess.  37 cycles,
+  4h43m40s, ORCA TERMINATED NORMALLY.  E = -1064.805246394809 Eh.
+
+  Keyword line: ! UKS wB97M-V def2-SVP CPCM(Water) TightSCF OptTS MORead.
+  NO Freq.  Zero VIBRATIONAL FREQUENCIES blocks, no .hess written.  So this is a
+  converged OptTS structure and NOT a verified first-order saddle at the hybrid
+  level, and the panel still has no hybrid Hessian and no hybrid nu* anywhere.
+  The KIE remains r2SCAN-3c-based.
+
+  Geometry comparison against the r2SCAN-3c saddle:
+                     H18-O19   H18-O9   O9-O19
+    r2SCAN-3c          1.170    1.234    2.395
+    wB97M-V            1.166    1.235    2.380
+  Transferring H18 moves 0.1120 A.  Aligned RMSD 0.3932 A over 31 atoms, 0.3302 A
+  heavy-atom; largest shifts H28 0.806, H29 0.669, C22 0.596, H13 0.560, O0 0.558
+  - peripheral OH orientations and ring geometry, not the reaction coordinate.
+
+  Reading: r2SCAN-3c is not getting the saddle STRUCTURE wrong along the transfer
+  coordinate.  It puts the hydrogen where the hybrid puts it and reports the wrong
+  energy there - a density-driven error, consistent with the spin populations.
+  Caveat: the two geometries differ away from the transfer site, so an energy
+  difference taken between them carries a conformational contribution.  Result 1
+  is unaffected; its benchmark used geometries identical to 0.000000 A.
+
+  Trap avoided: raw coordinate differences between saddle.xyz and the r2_ts
+  optimiser output are 1.35 A, which looks like a different structure and is not -
+  Kabsch RMSD is 0.0000 A, the files are just written in different orientations.
+  saddle.xyz, r2_ts.out and ts.xyz are all the same structure.  Every geometry
+  comparison here is alignment-corrected; kabsch_rmsd() in hessian_anatomy.py
+  carries the warning.
+
+  Published: saddle_wb97mv.xyz (31 atoms, warning on its comment line) and
+  section 7 of hessian_anatomy.py, which reproduces every number above.

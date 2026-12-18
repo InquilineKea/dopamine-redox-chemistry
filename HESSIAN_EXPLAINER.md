@@ -190,6 +190,43 @@ available and `NumFreq` is the only route: 187 gradients at roughly 8 minutes
 each on the cores this machine allows, about **25 hours**. The panel currently
 has **no hybrid Hessian anywhere**.
 
+The hybrid *geometry*, by contrast, is now in hand, and it cost 4h43m rather
+than 25 hours. `wb_ts` ran wB97M-V/def2-SVP CPCM(water) `OptTS` from the
+r2SCAN-3c saddle and converged in 37 cycles. That gap - under five hours for the
+structure, a day for the curvature - is the whole reason this section exists:
+the optimiser only ever needs gradients and an approximate Hessian it updates as
+it goes, while nu* needs the real second-derivative matrix.
+
+What the hybrid geometry shows narrows where r2SCAN-3c actually goes wrong here:
+
+| | H18-O19 | H18-O9 | O9-O19 |
+|---|---|---|---|
+| r2SCAN-3c saddle | 1.170 | 1.234 | 2.395 |
+| wB97M-V saddle | 1.166 | 1.235 | 2.380 |
+
+The transferring hydrogen moves **0.112 A** between the two saddles, and the
+three distances that define the transfer agree to within 0.015 A. The rest of
+the complex does not agree: aligned RMSD **0.3932 A** over all 31 atoms, 0.3302
+A over heavy atoms, with 0.56-0.81 A shifts on H28, H29, C22 and O0 - peripheral
+hydroxyl orientations and ring geometry, not the reaction coordinate.
+
+So the screening functional is not getting the saddle *structure* wrong along
+the coordinate that matters. It places the hydrogen where the hybrid places it
+and reports the wrong energy there, which is what a density-driven error looks
+like, and it agrees with the fragment spin populations reported on the results
+page - localised 0.9962:0.0072 at the hybrid saddle, smeared 0.5054:0.5059 at
+the r2SCAN-3c one. The caveat that comes with it: for this system the two geometries are not identical away from the
+transfer site, so an energy difference taken *between* them carries some
+conformational contribution. Result 1 is untouched by that - its benchmark used
+geometries identical to 0.000000 A.
+
+One limit, since the keyword line decides it. `wb_ts` ran
+`! UKS wB97M-V def2-SVP CPCM(Water) TightSCF OptTS MORead` - no `Freq`. The
+structure converged against an optimiser Hessian seeded from r2SCAN-3c, so it is
+**not verified to have exactly one imaginary mode at the hybrid level**. It is a
+converged `OptTS` structure, nothing stronger. `saddle_wb97mv.xyz` carries the
+same warning on its comment line.
+
 ## 6. "Isn't the Hessian only a Taylor approximation?"
 
 Three different things get conflated here, and only the third is a real limit on
