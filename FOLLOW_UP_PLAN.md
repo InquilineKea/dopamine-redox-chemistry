@@ -1,6 +1,6 @@
 # Follow-up plan: test an aminochrome bypass, then test method transfer
 
-**Status: proposed, not run.** See the [corrected findings](FINDINGS.md), [Hessian evidence ledger](HESSIAN_LEDGER.md), and [original validation record](record/requirements_status.md).
+**Status: proposed, not run.** The [steric screening pilot](STERICS_SCREEN.md) defines the capture and product comparisons for a bounded Rowan run. See the [corrected findings](FINDINGS.md), [Hessian evidence ledger](HESSIAN_LEDGER.md), and [original validation record](record/requirements_status.md).
 
 ## 1. Test GSTM2/GSH as a bypass in an NQO1-knockout model
 
