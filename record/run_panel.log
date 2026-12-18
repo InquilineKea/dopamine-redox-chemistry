@@ -3641,3 +3641,35 @@ ALSO VERIFIED, not corrections:
   kcal/mol.  The genuinely new parts are the correlated bond-strength anchor, the
   four donors that had no number against leukoaminochrome, and r2SCAN-3c's
   systematic -3 kcal/mol BDE bias on two independent bonds.
+2026-12-18T10:21:24 end phenol/re_dlpno FAILED rc=4294967293 339.5 min
+2026-12-18T10:21:24 phenol/re_dlpno: DLPNO failed (not a memory problem), see output
+2026-12-18T10:21:24 start phenol/pr_dlpno
+2026-12-18T10:22:26 end phenol/pr_dlpno FAILED rc=4294967295 1.0 min
+2026-12-18T10:22:26 phenol/pr_dlpno: DLPNO failed (not a memory problem), see output
+2026-12-18T10:22:26 start phenol/phenol_dlpno
+
+2026-12-18T10:23 PHENOL BENCHMARK COMPLEXES STOPPED ON USER INSTRUCTION
+  Stopped re_dlpno (339.5 min in, CCSD iteration 13, residual 1.1e-4, the (T)
+  stage not yet reached) and pr_dlpno (1.0 min in).  Killed surgically by command
+  line, only processes matching the job name; the driver (pid 97972) was left
+  running and logged both as FAILED by itself.
+  WHY: ts_dlpno had already crashed twice in ORCA's open-shell PNO code
+  (mdci_pno_openshell.cpp line 2134, exit 0xc0000409) right after reading 77
+  correlated electrons - before any CCSD energy existed.  A barrier needs
+  ts minus re, so re had nothing to subtract from.  Requirement 8 is already met
+  on catechol (14.88 kcal/mol), so the phenol benchmark was a deferred second
+  confirmation, not load-bearing, and no published number cites it.
+  NOTE on the driver's own diagnosis: it logged both as "not a memory problem",
+  which is correct here but was NOT how it read the earlier ts_dlpno crash - there
+  it reported an out-of-memory fallback and retried an IDENTICAL configuration
+  (4 x 3200 MB -> 4 x 3200 MB).  0xc0000409 is a fail-fast abort, not an
+  allocation failure, so that fallback could never have helped.  The memory
+  heuristic in dlpno_job mis-classifies this crash class.
+  DELIBERATELY LEFT RUNNING: the four monomer legs that follow in the same block
+  (phenol, phenol_rad, sq, catechol).  phenol + phenol_rad give a SECOND
+  correlated O-H BDE anchor, which strengthens review_bundle/record/bde_ladder.txt
+  directly - that file currently rests on catechol alone.  They are 13-14 atom
+  jobs, ~15-30 min each, not multi-hour complexes.  phenol_dlpno started 10:22:26.
+  CAUTION FOR ANY RESTART: re_dlpno and pr_dlpno can never satisfy done(), so a
+  driver restart WILL replay both.  Partial outputs were left in place, not
+  renamed, because neither carries a usable number.

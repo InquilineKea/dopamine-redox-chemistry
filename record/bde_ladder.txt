@@ -152,3 +152,49 @@ WHAT THIS DOES *NOT* ESTABLISH - read before quoting it
     leg, so their column is SVP-only.  Given catechol's SVP/TZVPPD agreement of
     0.03 kcal/mol that is probably harmless, but it is not verified for them.
 ================================================================================
+
+================================================================================
+ADDENDUM - THE pH 7.4 GAP IS CLOSED, AND IT MAKES THE CASE STRONGER
+Added 2026-12-18, again with no new calculation: leukoaminochrome_anion and
+lac_sqa were already computed at all three levels.
+================================================================================
+
+  O-H BDE, kcal/mol, same recipe as above:
+                                        r2SCAN-3c   wB97M-V/SVP   wB97M-V/TZVPPD
+    leukoaminochrome, neutral               68.26        73.88          73.63
+    leukoaminochrome ANION (pH 7.4)         67.17        73.95          71.87
+    leukoaminochrome, puckered semiq.       68.18        73.86          73.54
+    catecholate anion                       76.10        80.42          79.15
+    dopamine catecholate zwitterion         75.78        80.37          78.73
+    catechol (reference)                    82.56        86.38          86.41
+
+  At pH 7.4 BOTH partners are anions, so the physiologically correct comparison is
+  catecholate against the leukoaminochrome anion:
+        79.15 - 71.87 = +7.28 kcal/mol, UPHILL.
+  Smaller than the neutral-vs-neutral +12.77, but the sign does not change.
+  Deprotonating leukoaminochrome WEAKENS its O-H further (73.63 -> 71.87), so the
+  physiological form is an even better H-atom donor than the neutral.
+
+  INDEPENDENT CONFIRMATION, and this is the part worth trusting.  oxidation_report.md
+  reached the same place by a completely different route - full BDFEs at 310.15 K
+  with ZPE, thermal and entropy, and explicit reaction free energies - before this
+  ladder existed.  Its "vs catechol" column against this one:
+
+    couple                          this file (electronic)   oxidation_report (BDFE)
+    leukoaminochrome neutral               -12.77                   -12.7
+    leukoaminochrome anion                 -14.54                   -14.5
+    catecholate                             -7.25                    -7.5
+    dopamine catecholate zwitterion         -7.68                    -7.4
+
+  Four couples, agreement within 0.3 kcal/mol.  That is the empirical justification
+  for the claim made above that ZPE, thermal and entropy cancel between similar O-H
+  bonds - it is not an assumption here, it is measured against a full free-energy
+  treatment.  And oxidation_report.md's reaction 3b (catecholate + lac_sq_anion ->
+  sqa + laca_anion, +7.0 at wB97M-V/def2-TZVPPD) is the same number as the +7.28
+  derived here.  Two routes, one conclusion.
+
+  So the detox conclusion now rests on THREE independent derivations: raw bond
+  strengths (this file), reaction free energies (oxidation_report.md), and the
+  electrochemically anchored thermochemistry (donor_ranking.md).  All three say a
+  polyphenol cannot repair the leukoaminochrome semiquinone, at either pH.
+================================================================================

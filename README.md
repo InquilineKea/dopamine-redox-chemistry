@@ -5,6 +5,13 @@ reduced form of aminochrome — a dopamine oxidation metabolite implicated in Pa
 Run on a single 24-core / 64 GB workstation with ORCA 6.1.1. Work in progress; this is a
 snapshot of the record, published so it can be read and criticized.
 
+## Start here
+
+**[FINDINGS.md](FINDINGS.md) — the full account**: the quinone-detox hypothesis this
+started from, what the chemistry did to it, the methods result, the costs, and an explicit
+list of what was *not* established. Read that if you want the argument. Read on here if you
+want the headline numbers first.
+
 ## The result worth your time
 
 A DLPNO-CCSD(T)/def2-TZVP reference (562 basis functions, 632.8 min, T1 = 0.0189) on the catechol
@@ -131,8 +138,11 @@ donors.
 ## Layout
 
 ```
+FINDINGS.md        the full write-up: hypothesis, results, limits, next steps
 REVIEW_BRIEF.md    what to attack, written for a critical reader
 record/
+  FINDINGS.md              (same file, kept with the record)
+  bde_ladder.txt           O-H bond strengths: donors vs leukoaminochrome, both pH forms
   requirements_status.md   requirement-by-requirement status (primary document)
   run_panel.log            full run log, including corrections and their evidence
   donor_ranking.md         O-H BDFEs and the anchored thermochemistry
