@@ -2,7 +2,7 @@
 
 **An electronic barrier was 5.47 kcal/mol with self-consistent r²SCAN-3c and 14.88 kcal/mol with the correlated reference.** That is a 9.41 kcal/mol underestimate on one matched catechol self-exchange case. In a separate calculation, the choice of method also changed whether a scan appeared to peak. This repository records both results and their limits.
 
-**[Read the corrected findings →](FINDINGS.md)** · [Review brief](REVIEW_BRIEF.md) · [Follow-up plan](FOLLOW_UP_PLAN.md) · [Steric screening pilot](STERICS_SCREEN.md) · [Ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md) · [Hessian evidence](HESSIAN_LEDGER.md) · [Comproportionation](record/comproportionation.md) · [Validation ledger](record/requirements_status.md) · [Raw ORCA benchmark outputs](record/raw_benchmark/)
+**[Read the corrected findings →](FINDINGS.md)** · **[Findings page (charts) →](docs/index.html)** · [Review brief](REVIEW_BRIEF.md) · [Follow-up plan](FOLLOW_UP_PLAN.md) · [Steric screening pilot](STERICS_SCREEN.md) · [Ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md) · [Hessian evidence](HESSIAN_LEDGER.md) · [Comproportionation](record/comproportionation.md) · [Validation ledger](record/requirements_status.md) · [Raw ORCA benchmark outputs](record/raw_benchmark/)
 
 | Question | What the calculations show |
 |---|---|

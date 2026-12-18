@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leukoaminochrome HAT panel</title>
+<meta name="claude:search" content="A results page for a density functional theory study of hydrogen-atom transfer to leukoaminochrome, a dopamine metabolite. It reports that the semilocal method r2SCAN-3c underestimates the reaction barrier by 9.4 kcal/mol and wrongly reported one reaction as barrierless, that no polyphenol tested can repair the leukoaminochrome radical while ascorbate remains unresolved, and that the radical is thermally accessible without any oxidant through comproportionation. Reads like a technical findings page or short preprint, with reaction-coordinate and bond-strength charts, numbered results and a limits section.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a single measured column on a cool instrument-paper ground, structured by hairlines like a data sheet; one full-bleed reaction-coordinate chart carries the argument. */
+:root{
+  --paper:#f4f5f7;
+  --panel:#ffffff;
+  --ink:#171c26;
+  --muted:#5b6473;
+  --rule:#d4d8e0;
+  --accent:#1c4f7c;
+  --bad:#b4331f;
+  --good:#0f6b63;
+  --warn:#8a6412;
+  color-scheme:light;
+  --display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#11151c;--panel:#171c25;--ink:#e6e9ef;--muted:#99a2b2;--rule:#2b323e;
+    --accent:#7fb3dd;--bad:#e8775f;--good:#4fb3a6;--warn:#d7a63f;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11151c;--panel:#171c25;--ink:#e6e9ef;--muted:#99a2b2;--rule:#2b323e;
+  --accent:#7fb3dd;--bad:#e8775f;--good:#4fb3a6;--warn:#d7a63f;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 96px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5.2vw,3.1rem);line-height:1.08;font-weight:600;letter-spacing:-.015em}
+h2{font-size:1.5rem;font-weight:600;letter-spacing:-.01em}
+h3{font-size:1.06rem;font-weight:600}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--accent)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+/* masthead */
+header{border-bottom:1px solid var(--rule);padding:48px 0 28px;margin-bottom:40px}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+.lede{font-family:var(--display);font-size:1.22rem;line-height:1.5;color:var(--ink);margin:22px 0 0;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+
+/* figure */
+figure{margin:0 0 14px}
+.fig{background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:20px 16px 12px}
+.fig svg{display:block;width:100%;height:auto}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:12px;max-width:68ch}
+.figlabel{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+
+/* sections */
+section{margin:0 0 56px;scroll-margin-top:20px}
+.rule{border:0;border-top:1px solid var(--rule);margin:0 0 40px}
+.resnum{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+
+/* key figure callout */
+.key{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:26px 0 8px}
+.key .v{font-family:var(--mono);font-size:clamp(2.1rem,6vw,3rem);font-weight:600;line-height:1;color:var(--bad);font-variant-numeric:tabular-nums}
+.key .u{font-family:var(--mono);font-size:.85rem;color:var(--muted);max-width:34ch;line-height:1.45}
+
+/* tables */
+.tbl{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:420px}
+caption{caption-side:bottom;text-align:left;font-size:.8rem;color:var(--muted);padding-top:10px}
+th,td{padding:7px 12px 7px 0;text-align:left;border-bottom:1px solid var(--rule);vertical-align:baseline}
+thead th{font-family:var(--mono);font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom-width:1px}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;padding-right:0}
+tr.hl td{font-weight:600}
+tr.ref td{color:var(--good)}
+tr.fail td{color:var(--bad)}
+
+.amend{font-size:.88rem;color:var(--muted);border-left:2px solid var(--rule);padding-left:14px}
+.amend b{color:var(--ink)}
+/* limits */
+.limits{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--warn);border-radius:3px;padding:20px 22px}
+.limits h3{margin-bottom:10px}
+.limits ul{margin:0;padding-left:1.1em}
+.limits li{margin-bottom:7px;font-size:.9rem;color:var(--muted);max-width:64ch}
+.limits li b{color:var(--ink);font-weight:600}
+
+/* strength chips */
+.chip{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;padding:2px 7px;border-radius:2px;border:1px solid currentColor;white-space:nowrap}
+.chip.s{color:var(--good)}
+.chip.m{color:var(--warn)}
+.chip.o{color:var(--muted)}
+
+/* links out */
+.out{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.out a{display:inline-block;font-family:var(--mono);font-size:.82rem;text-decoration:none;color:var(--ink);
+  border:1px solid var(--rule);background:var(--panel);border-radius:3px;padding:11px 16px}
+.out a:hover{border-color:var(--accent);color:var(--accent)}
+.out a .arrow{color:var(--muted)}
+.out a:hover .arrow{color:var(--accent)}
+a:focus-visible,.out a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{border-top:1px solid var(--rule);padding-top:22px;font-size:.82rem;color:var(--muted)}
+footer p{max-width:70ch}
+@media (max-width:640px){
+  .key{gap:10px}
+  header{padding-top:34px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Computational study &middot; ORCA 6.1.1 &middot; December 2026</p>
+  <h1>A screening functional was wrong by 9.4 kcal/mol, and deleted a reaction</h1>
+  <p class="lede">A DFT panel on hydrogen-atom transfer to leukoaminochrome &mdash; the product of NQO1&rsquo;s &ldquo;detox&rdquo; step on a dopamine metabolite. Two findings: the cheap method everyone screens with fails here in a specific, diagnosable way, and no polyphenol tested can repair the radical anyway.</p>
+  <div class="meta">
+    <span>39 systems</span><span>162 &omega;B97M-V jobs</span><span>DLPNO-CCSD(T) benchmark</span><span>one 24-core workstation</span>
+  </div>
+</header>
+
+<section id="hero-fig">
+  <figure>
+    <p class="figlabel">Figure 1 &middot; the same three geometries, two methods</p>
+    <div class="fig"><div id="chart-scan"></div></div>
+    <figcaption>Energies relative to scan point 1, on identical unrelaxed geometries from an r&sup2;SCAN-3c relaxed scan of ascorbate + leukoaminochrome semiquinone. r&sup2;SCAN-3c is still climbing at the last point, so the scan was logged <em>barrierless</em>. &omega;B97M-V/def2-TZVPPD peaks two points earlier and descends. The closing segment disagrees in sign: <span class="num">+1.85</span> against <span class="num">&minus;1.75</span> kcal/mol.</figcaption>
+  </figure>
+</section>
+
+<hr class="rule">
+
+<section>
+  <p class="resnum">Result 1</p>
+  <h2>The barrier error, against a correlated reference</h2>
+  <div class="key">
+    <span class="v num">9.41</span>
+    <span class="u">kcal/mol &mdash; by how much self-consistent r&sup2;SCAN-3c underestimates the catechol HAT barrier. &omega;B97M-V misses by 0.38.</span>
+  </div>
+  <p>The catechol self-exchange is degenerate and symmetric, which makes it close to an ideal test: exact symmetry requires &Delta;E<sub>rxn</sub> = 0 and degenerate mirror-image SCF solutions, and the panel reproduces both (+0.01 and +0.00). Benchmarked against DLPNO-CCSD(T)/def2-TZVP TightPNO on the same geometries:</p>
+  <figure>
+    <div class="fig"><div id="chart-barrier"></div></div>
+    <figcaption>All CPCM(water), same geometries. The dashed line is the correlated reference at 14.88 kcal/mol.</figcaption>
+  </figure>
+  <p><b>The error is density-driven, not a functional-form error.</b> Evaluating the same functional on a ROHF density instead of its own recovers almost all of it, 5.47 &rarr; 14.15. Three independent observables agree: fragment spin populations (localised <span class="num">0.9962&#8202;:&#8202;0.0072</span> at the hybrid saddle, smeared <span class="num">0.5054&#8202;:&#8202;0.5059</span> at the r&sup2;SCAN-3c saddle), the density correction, and the benchmark fixing which end of the bracket is right.</p>
+  <p>Both obvious objections were tested and both fail. <b>Basis set:</b> a matched def2-TZVP control moved the error by 0.16 kcal/mol &mdash; against the objection &mdash; on geometries RMSD 0.000000 &Aring; from the DLPNO ones, seeded to the same broken-symmetry state. <b>Dispersion and gCP:</b> the qualitative failure in Figure 1 holds on the bare SCF surface too, +2.66.</p>
+</section>
+
+<section>
+  <p class="resnum">Result 2</p>
+  <h2>The error closed a real reaction</h2>
+  <p>Three variants in the panel were written off as &ldquo;barrierless at this level&rdquo; because their relaxed r&sup2;SCAN-3c scans were still rising at the last sampled point. Re-scoring three points of one of them inverts the shape of the profile, as Figure 1 shows. There <em>is</em> an interior maximum inside the scanned window. The window was never the problem; the method was.</p>
+  <p>Mulliken spin locates the cause. The radical sits on leukoaminochrome at points 1 and 8 (<span class="num">+0.9853</span>, <span class="num">+0.9135</span>) and has moved to ascorbate by point 10 (<span class="num">+0.9336</span>), while the transferring hydrogen carries ~0.000 throughout. <b>The electron transfer completes in exactly the segment where the two methods disagree</b>, and the maximum sits just before it. The rate-determining event is the electron arriving, not the proton moving &mdash; which is the regime where a self-interaction-prone functional over-delocalises and flattens the surface.</p>
+  <p>So a screening criterion built on self-consistent r&sup2;SCAN-3c did not merely mis-rank these reactions. It closed them.</p>
+  <div class="limits">
+    <h3>What this does not establish</h3>
+    <ul>
+      <li><b>Three of ten points.</b> Point 8 is the highest <em>sampled</em>; the true maximum could lie at 7 or 9. The barrier is bracketed, not located, and +11.15 is not a barrier height.</li>
+      <li><b>Single points on unrelaxed geometries</b>, referenced to scan point 1 rather than to separated reactants.</li>
+      <li><b>A charge &minus;2 channel</b>, roughly 6.7 kcal/mol above the physiological one.</li>
+      <li><b>One case, not a pattern.</b> The two other variants were closed by the same criterion and have not been re-scored.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <p class="resnum">Result 3</p>
+  <h2>No polyphenol repairs the radical. Ascorbate is unresolved.</h2>
+  <p>The detox hypothesis this started from: NQO1 reduces aminochrome by two electrons to leukoaminochrome precisely to <em>skip the radical</em>, but leukoaminochrome is an <em>o</em>-hydroquinone, hydroquinones autoxidise, and the semiquinone returns. Can an antioxidant break that cycle by handing the radical back its hydrogen?</p>
+  <figure>
+    <div class="fig"><div id="chart-bde"></div></div>
+    <figcaption>O&ndash;H bond dissociation energies at &omega;B97M-V/def2-SVP, CPCM(water), electronic only. A donor can only repair the radical if its own bond is <em>weaker</em> than leukoaminochrome&rsquo;s &mdash; that is, only if its bar falls left of the marked line. Ascorbate is drawn in grey because it falls left on these raw numbers but by less than the methods can resolve; see below.</figcaption>
+  </figure>
+  <p>Leukoaminochrome&rsquo;s O&ndash;H is the weakest in the panel, and deprotonating it to the pH 7.4 anion makes it weaker still (73.6 &rarr; 71.9 at def2-TZVPPD). Every polyphenol therefore sits <b>10 to 22 kcal/mol uphill</b>, at every level tested. The spontaneous direction is the reverse: thermodynamically a polyphenol takes a hydrogen atom <em>from</em> leukoaminochrome, pushing it back toward aminochrome.</p>
+  <p><b>Ascorbate is the exception, and it stays open.</b> It is the one donor that comes out near thermoneutral, and the raw free energies straddle zero &mdash; <span class="num">&minus;1.0</span> to <span class="num">&minus;2.3</span> depending on level, which is inside the error of every method here. There is an argument that it is really uphill: bare CPCM under-solvates a localised oxyanion relative to a neutral catechol, and correcting for that moves ascorbate from <span class="num">&minus;0.7</span> raw to <span class="num">+4.3</span>.</p>
+  <p>But that correction is <em>measured on a different reaction</em> &mdash; a cross-reaction with a known experimental value &mdash; and then transferred. Transferability is the assumption, not the finding, and it is the same assumption this page declines to make for the barrier correction in Result 1. Applying it here and not there would be having it both ways. <b>So ascorbate is unresolved: not shown to repair the radical, and not ruled out either.</b></p>
+  <p><b>This rests on three independent derivations that agree</b> &mdash; raw bond strengths, reaction free energies at 310 K with ZPE and entropy, and electrochemically anchored thermochemistry. Four couples shared between the first two agree to within 0.3 kcal/mol:</p>
+  <div class="tbl">
+  <table>
+    <caption>Relative to catechol, kcal/mol. Negative means a weaker O&ndash;H bond, so a better hydrogen donor.</caption>
+    <thead><tr><th>couple</th><th class="n">bond strengths</th><th class="n">free energies</th></tr></thead>
+    <tbody>
+      <tr><td>leukoaminochrome, neutral</td><td class="n">&minus;12.77</td><td class="n">&minus;12.7</td></tr>
+      <tr><td>leukoaminochrome, pH 7.4 anion</td><td class="n">&minus;14.54</td><td class="n">&minus;14.5</td></tr>
+      <tr><td>catecholate</td><td class="n">&minus;7.25</td><td class="n">&minus;7.5</td></tr>
+      <tr><td>dopamine catecholate zwitterion</td><td class="n">&minus;7.68</td><td class="n">&minus;7.4</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>If polyphenols help in this system, it is not by this mechanism. That is a negative result, and for the polyphenols it is the most secure chemistry claim in the panel &mdash; an unfavourable &Delta;H rules a channel out far more safely than a favourable one rules it in. The same logic is what keeps ascorbate open: its &Delta;H is not unfavourable enough to rule anything out.</p>
+</section>
+
+<section>
+  <p class="resnum">Result 4</p>
+  <h2>The cycle is started by superoxide, not by O<sub>2</sub></h2>
+  <p>Free energies at 310.15 K, CPCM(water), &omega;B97M-V/def2-TZVPPD. Leukoaminochrome does not hand a hydrogen atom to ground-state O<sub>2</sub> &mdash; that is uphill by 9 to 11 kcal/mol. Reaction with <b>superoxide</b> is downhill by 7.7 to 9.5 once the product is written as H<sub>2</sub>O<sub>2</sub>, which it is above 99.9% at pH 7.4.</p>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>reaction</th><th class="n">&Delta;G</th><th>reads as</th></tr></thead>
+    <tbody>
+      <tr><td>leukoaminochrome + O<sub>2</sub> &rarr; semiquinone + HO<sub>2</sub>&bull;</td><td class="n">+10.7</td><td>does not run</td></tr>
+      <tr><td>anion + O<sub>2</sub> (pH 7.4)</td><td class="n">+9.0</td><td>does not run</td></tr>
+      <tr><td>leukoaminochrome + O<sub>2</sub>&bull;&minus; &rarr; semiquinone + H<sub>2</sub>O<sub>2</sub></td><td class="n">&minus;7.7</td><td>runs</td></tr>
+      <tr class="hl"><td>anion + O<sub>2</sub>&bull;&minus; (pH 7.4)</td><td class="n">&minus;9.5</td><td>runs</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>This sharpens the hypothesis rather than confirming it as posed. Superoxide, not O<sub>2</sub>, is what drives the net autoxidation, and the cycle is then self-sustaining because the semiquinone it produces is what generates more superoxide. <b>Whatever starts the superoxide matters more than leukoaminochrome does.</b></p>
+  <p class="amend"><b>Amended 18 December.</b> This section first said the cycle &ldquo;has an ignition barrier: it needs superoxide to already exist.&rdquo; Result 5 shows that is too strong. Superoxide is what drives the <em>flux</em> &mdash; the O<sub>2</sub> consumption, the chain. The radical itself needs no oxidant to be present.</p>
+  <p>Note that &omega;B97M-V/def2-SVP disagrees in sign on these two reactions. That is not noise &mdash; def2-SVP carries no diffuse functions and both involve small hard anions. It is the clearest case in the panel of basis set, rather than functional, being what breaks a result.</p>
+</section>
+
+<section>
+  <p class="resnum">Result 5</p>
+  <h2>The radical needs no oxidant at all</h2>
+  <p>NQO1 reduces aminochrome by <em>two</em> electrons precisely to skip the one-electron semiquinone. But if any aminochrome goes unreduced, it meets the leukoaminochrome NQO1 just made. Those two can trade a hydrogen atom and both become the radical &mdash; comproportionation, no oxidant involved:</p>
+  <div class="tbl">
+  <table>
+    <caption>&Delta;G at 310.15 K, CPCM(water), kcal/mol. Negative would mean it runs on its own.</caption>
+    <thead><tr><th>level</th><th class="n">neutral</th><th class="n">pH 7.4</th></tr></thead>
+    <tbody>
+      <tr class="fail"><td>r2SCAN-3c</td><td class="n">&minus;2.50</td><td class="n">&minus;3.58</td></tr>
+      <tr><td>&omega;B97M-V/def2-SVP</td><td class="n">+1.69</td><td class="n">+1.71</td></tr>
+      <tr class="hl"><td>&omega;B97M-V/def2-TZVPPD</td><td class="n">+3.24</td><td class="n">+1.50</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><b>The two methods disagree in sign for the third time</b> &mdash; and for the first time on something that is not a barrier. This reaction makes two open-shell radicals out of two closed-shell molecules, exactly what a self-interaction-prone functional over-stabilises. Same mechanism as Result 1, different observable. The gap between the two pictures is not subtle:</p>
+  <figure>
+    <div class="fig"><div id="chart-comp"></div></div>
+    <figcaption>Equilibrium semiquinone, as a fraction of the whole aminochrome pool, against how much of it NQO1 has reduced. Same equilibrium expression, same temperature; only the method differs.</figcaption>
+  </figure>
+  <p>Taking the hybrid as right, the answer is <b>uphill, but not by much</b>. There is a standing population of the radical &mdash; peaking near <span class="num">13%</span> of the pool &mdash; wherever both oxidation states coexist. It is a reservoir, not a flux: it says what the population is, not how fast anything turns over.</p>
+  <p>Two further things fall out of the same numbers. First, <b>the second O&ndash;H bond is weaker than the first</b> (69.63 against 73.54 at def2-TZVPPD), so the semiquinone is unstable toward disproportionation and does not accumulate beyond its equilibrium share. r2SCAN-3c inverts that ordering too, and would have it pile up.</p>
+  <p>Second, because the radical population goes as &radic;([Q][QH<sub>2</sub>]), it is <b>largest at partial NQO1 reduction and vanishes at both ends</b>. The curve is broad: 10% reduction already gives 7.0%, more than half the maximum. The honest reading is not that half-reduction is uniquely bad, but that <em>any</em> incomplete reduction gives most of the effect, and only near-complete reduction avoids it. That is a falsifiable prediction about a partial-loss-of-function variant, and it came out of the thermodynamics rather than the literature &mdash; but it is thermodynamics about two molecules, not cell biology.</p>
+  <div class="limits">
+    <h3>What this does not establish</h3>
+    <ul>
+      <li><b>Thermodynamics only.</b> No barrier was computed for comproportionation. An accessible equilibrium does not say how fast it is reached, or whether something else drains the radical first.</li>
+      <li><b>The curve assumes a closed pool at equilibrium</b> with no other sink. In a cell that does not hold. Read it as a bound, not a concentration.</li>
+      <li><b>Still no correlated reference.</b> That the hybrid is the right one here is an argument from mechanism, not a benchmark on this reaction.</li>
+      <li><b>The thioether conjugate channel is unfinished</b> &mdash; its aminochrome was still building when this was written.</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section>
+  <h2>How far to trust each of these</h2>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>finding</th><th>rests on</th><th>strength</th></tr></thead>
+    <tbody>
+      <tr><td>9.41 kcal/mol barrier error</td><td>correlated benchmark, mechanism identified three ways</td><td><span class="chip s">strong</span></td></tr>
+      <tr><td>A real reaction was closed</td><td>sign flip on identical geometries</td><td><span class="chip s">strong</span></td></tr>
+      <tr><td>No <em>polyphenol</em> repairs the radical</td><td>three independent thermodynamic routes, all 10&ndash;22 uphill</td><td><span class="chip s">strong</span></td></tr>
+      <tr><td>Ascorbate does not repair it</td><td>raw values straddle zero; the correction is transferred</td><td><span class="chip o">unresolved</span></td></tr>
+      <tr><td>Superoxide drives the autoxidation</td><td>thermodynamics only, no barriers computed</td><td><span class="chip m">moderate</span></td></tr>
+      <tr><td>Comproportionation is uphill</td><td>exact cross-check against the two O&ndash;H bond strengths</td><td><span class="chip s">strong</span></td></tr>
+      <tr><td>Radical peaks at partial NQO1 reduction</td><td>equilibrium only, closed pool, no kinetics</td><td><span class="chip m">moderate</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="limits">
+    <h3>Gaps, stated plainly</h3>
+    <ul>
+      <li><b>Scope.</b> Only one reaction has a correlated reference. The r&sup2;SCAN-3c failure now shows up three times &mdash; the catechol barrier, the sign-flipped scan, and comproportionation &mdash; and the third is a different reaction class, which is why it is no longer described here as a single case. But two of the three are diagnosed by mechanism and internal consistency, not benchmarked against CCSD(T).</li>
+      <li><b>No correlated reference for leukoaminochrome itself.</b> Every statement about its bond strength is hybrid DFT. The only CCSD anchor is on catechol, and its triples stage ran out of memory, so it lacks (T).</li>
+      <li><b>Aminochrome is newly built</b> (18 December) and has no correlated or experimental comparison here. Its structure was verified as a genuine <em>ortho</em>-quinone &mdash; C=O at 1.2262 and 1.2425 &Aring;, clear quinoid alternation, no imaginary modes &mdash; but that is an internal check, not a validation.</li>
+      <li><b>Ascorbate is the open case.</b> Settling it needs either explicit solvation or a correlated reference on this reaction, not a correction carried over from another one. It is the single cheapest thing that would change a verdict on this page.</li>
+      <li><b>Requirement 7 unmet.</b> Leave-one-donor-out cross-validation needs five donors; the panel has three. No correction model was fitted. Of nine pre-registered requirements: seven met, one partial, one unmet.</li>
+      <li><b>The phenol correlated benchmark never completed</b> &mdash; its saddle leg crashed twice in ORCA&rsquo;s open-shell PNO code, so no second donor confirms Result 1.</li>
+      <li><b>Continuum solvation throughout</b>, single conformers, no explicit water and no protein. O<sub>2</sub> is a single-determinant triplet, so the singlet-coupled product is not represented.</li>
+      <li><b>Literature, not computed here:</b> the reduction potentials and pK<sub>a</sub> values, the aqueous BDFE anchors, the C<sub>G</sub>(H<sub>2</sub>O) constant, the experimental D(H&ndash;OO) of 49.2 kcal/mol, and all of the biological framing.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>The record</h2>
+  <p>Every number above is traceable to an ORCA output in the repository, including the unedited DLPNO outputs behind the benchmark table and the full run log with its corrections and their evidence.</p>
+  <div class="out">
+    <a href="https://github.com/InquilineKea/leukoaminochrome-hat-panel">Repository <span class="arrow">&rarr;</span></a>
+    <a href="https://github.com/InquilineKea/leukoaminochrome-hat-panel/blob/main/FINDINGS.md">Full write-up <span class="arrow">&rarr;</span></a>
+    <a href="https://github.com/InquilineKea/leukoaminochrome-hat-panel/blob/main/record/comproportionation.md">Comproportionation record <span class="arrow">&rarr;</span></a>
+    <a href="https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/main/record/raw_benchmark">Raw benchmark outputs <span class="arrow">&rarr;</span></a>
+  </div>
+</section>
+
+<footer>
+  <p>Work in progress, published so it can be read and criticised. Numbers are electronic energies unless a free energy is named. No warranty.</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var css = getComputedStyle(document.documentElement);
+  function tok(n){ return css.getPropertyValue(n).trim(); }
+  function el(t,a){ var e=document.createElementNS("http://www.w3.org/2000/svg",t);
+    for(var k in a) e.setAttribute(k,a[k]); return e; }
+  function txt(x,y,s,o){ o=o||{}; var t=el("text",{x:x,y:y,
+      "font-family":"IBM Plex Mono, monospace","font-size":o.size||11,
+      fill:o.fill||tok("--muted"),"text-anchor":o.anchor||"start",
+      "font-weight":o.weight||400}); t.textContent=s; return t; }
+
+  /* ---- Figure 1: reaction coordinate, two methods ---- */
+  (function(){
+    var host=document.getElementById("chart-scan"); if(!host) return;
+    var W=820,H=390,L=64,R=168,T=38,B=52;
+    var pts=[{i:1,d:"1.750",a:0.00,b:0.00},{i:8,d:"1.143",a:5.11,b:11.15},{i:10,d:"0.970",a:6.96,b:9.40}];
+    var ymax=13.6, iw=W-L-R, ih=H-T-B;
+    var xs=[0,0.62,1].map(function(f){return L+f*iw;});
+    function Y(v){ return T+ih-(v/ymax)*ih; }
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
+      "aria-label":"Reaction coordinate. r2SCAN-3c rises to 6.96 at the last point. wB97M-V peaks at 11.15 at point 8 then falls to 9.40 at point 10."});
+    [0,3,6,9,12].forEach(function(g){
+      svg.appendChild(el("line",{x1:L,x2:L+iw,y1:Y(g),y2:Y(g),stroke:tok("--rule"),"stroke-width":1}));
+      svg.appendChild(txt(L-10,Y(g)+4,g.toFixed(0),{anchor:"end"}));
+    });
+    svg.appendChild(txt(L-10,Y(12)-14,"kcal/mol",{anchor:"end",size:10}));
+    pts.forEach(function(p,k){
+      svg.appendChild(txt(xs[k],H-26,"point "+p.i,{anchor:"middle"}));
+      svg.appendChild(txt(xs[k],H-11,p.d+" \u00C5",{anchor:"middle",size:10}));
+    });
+    function series(key,color,dash,label,sub){
+      var d=pts.map(function(p,k){return (k?"L":"M")+xs[k]+" "+Y(p[key]);}).join(" ");
+      var path=el("path",{d:d,fill:"none",stroke:color,"stroke-width":2.5,
+        "stroke-linejoin":"round","stroke-linecap":"round"});
+      if(dash) path.setAttribute("stroke-dasharray","7 5");
+      svg.appendChild(path);
+      pts.forEach(function(p,k){
+        svg.appendChild(el("circle",{cx:xs[k],cy:Y(p[key]),r:5,fill:tok("--panel"),stroke:color,"stroke-width":2.5}));
+        if(k) svg.appendChild(txt(xs[k],Y(p[key])-17,"+"+p[key].toFixed(2),
+          {anchor:"middle",fill:color,weight:600,size:12}));
+      });
+      var ly=Y(pts[2][key]);
+      svg.appendChild(txt(L+iw+16,ly-3,label,{fill:color,weight:600,size:12}));
+      svg.appendChild(txt(L+iw+16,ly+13,sub,{size:10}));
+    }
+    series("a",tok("--bad"),true,"r2SCAN-3c","\u201Cstill rising\u201D");
+    series("b",tok("--accent"),false,"\u03C9B97M-V","peaked at point 8");
+    svg.appendChild(el("line",{x1:L,x2:L+iw,y1:Y(0),y2:Y(0),stroke:tok("--muted"),"stroke-width":1}));
+    host.appendChild(svg);
+  })();
+
+  /* ---- Figure 2: barrier ladder ---- */
+  (function(){
+    var host=document.getElementById("chart-barrier"); if(!host) return;
+    var rows=[
+      {m:"DLPNO-CCSD(T)/def2-TZVP",v:14.88,r:true},
+      {m:"\u03C9B97M-V/def2-SVP",v:14.49},
+      {m:"\u03C9B97M-V/def2-TZVP",v:14.33},
+      {m:"r2SCAN-3c @ROHF density",v:14.15},
+      {m:"r2SCAN/def2-SVP @ROHF",v:13.57},
+      {m:"r2SCAN-3c, self-consistent",v:5.47,bad:true},
+      {m:"r2SCAN/def2-SVP, self-cons.",v:4.02,bad:true}
+    ];
+    var L=232,R=62,T=14,rh=30,W=820,H=T+rows.length*rh+30, iw=W-L-R, vmax=16;
+    function X(v){ return L+(v/vmax)*iw; }
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
+      "aria-label":"Barrier heights. Reference 14.88. Self-consistent r2SCAN-3c 5.47 and r2SCAN def2-SVP 4.02."});
+    rows.forEach(function(r,k){
+      var y=T+k*rh, c=r.ref?tok("--good"):(r.bad?tok("--bad"):(r.r?tok("--good"):tok("--accent")));
+      if(r.r) c=tok("--good");
+      svg.appendChild(txt(L-12,y+rh/2+4,r.m,{anchor:"end",fill:r.r?tok("--good"):tok("--ink"),weight:r.r?600:400}));
+      svg.appendChild(el("rect",{x:L,y:y+6,width:Math.max(1,X(r.v)-L),height:rh-14,fill:c,opacity:r.bad?0.95:0.8,rx:1}));
+      svg.appendChild(txt(X(r.v)+9,y+rh/2+4,r.v.toFixed(2),{fill:c,weight:600,size:12}));
+    });
+    var yb=T+rows.length*rh;
+    svg.appendChild(el("line",{x1:X(14.88),x2:X(14.88),y1:T,y2:yb+4,stroke:tok("--good"),
+      "stroke-width":1.5,"stroke-dasharray":"4 4"}));
+    svg.appendChild(txt(X(14.88),yb+20,"reference 14.88",{anchor:"middle",fill:tok("--good"),size:10}));
+    svg.appendChild(txt(L,yb+20,"kcal/mol",{size:10}));
+    host.appendChild(svg);
+  })();
+
+  /* ---- Figure 3: BDE ladder ---- */
+  (function(){
+    var host=document.getElementById("chart-bde"); if(!host) return;
+    var rows=[
+      {m:"phenol",v:95.57},{m:"hydroquinone",v:88.49},{m:"catechol",v:86.38},
+      {m:"methyl caffeate",v:86.12},{m:"pyrogallol",v:83.90},
+      {m:"leukoaminochrome",v:73.88,self:true},{m:"ascorbate",v:71.57,open:true}
+    ];
+    var L=168,R=74,T=14,rh=30,W=820,H=T+rows.length*rh+34,iw=W-L-R,vmin=66,vmax=99;
+    function X(v){ return L+((v-vmin)/(vmax-vmin))*iw; }
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
+      "aria-label":"Bond dissociation energies from 71.57 for ascorbate to 95.57 for phenol. Leukoaminochrome is 73.88."});
+    rows.forEach(function(r,k){
+      var y=T+k*rh;
+      var c=r.self?tok("--ink"):(r.open?tok("--muted"):tok("--bad"));
+      svg.appendChild(txt(L-12,y+rh/2+4,r.m,{anchor:"end",fill:r.self?tok("--ink"):tok("--ink"),weight:r.self?600:400}));
+      svg.appendChild(el("rect",{x:L,y:y+6,width:Math.max(1,X(r.v)-L),height:rh-14,
+        fill:c,opacity:r.self?0.95:0.72,rx:1}));
+      svg.appendChild(txt(X(r.v)+9,y+rh/2+4,r.v.toFixed(2),{fill:c,weight:600,size:12}));
+    });
+    var yb=T+rows.length*rh;
+    svg.appendChild(el("line",{x1:X(73.88),x2:X(73.88),y1:T-2,y2:yb+4,stroke:tok("--ink"),
+      "stroke-width":1.5,"stroke-dasharray":"4 4"}));
+    svg.appendChild(txt(X(73.88)+8,yb+20,"leukoaminochrome 73.88 \u2014 anything to the right is uphill",
+      {fill:tok("--ink"),size:10}));
+    svg.appendChild(txt(L,yb+20,"kcal/mol",{size:10}));
+    host.appendChild(svg);
+  })();
+  /* ---- Figure 4: equilibrium radical vs extent of NQO1 reduction ---- */
+  (function(){
+    var host=document.getElementById("chart-comp"); if(!host) return;
+    var hyb=[0,4.66,7.02,8.68,9.94,10.92,11.66,12.22,12.6,12.82,12.9,12.82,12.6,12.22,11.66,10.92,9.94,8.68,7.02,4.66,0],
+        r2s=[0,9.99,19.97,29.92,39.84,49.7,59.47,69.06,78.24,86.24,90.12,86.24,78.24,69.06,59.47,49.7,39.84,29.92,19.97,9.99,0];
+    var W=820,H=360,L=60,R=176,T=26,B=56,iw=W-L-R,ih=H-T-B;
+    function X(i){ return L+(i/20)*iw; }
+    function Y(v){ return T+ih-(v/100)*ih; }
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img",
+      "aria-label":"Equilibrium semiquinone against extent of NQO1 reduction. r2SCAN-3c peaks near 90 percent, wB97M-V near 13 percent."});
+    [0,25,50,75,100].forEach(function(g){
+      svg.appendChild(el("line",{x1:L,x2:L+iw,y1:Y(g),y2:Y(g),stroke:tok("--rule"),"stroke-width":1}));
+      svg.appendChild(txt(L-10,Y(g)+4,g+"%",{anchor:"end"}));
+    });
+    [[0,"none"],[5,"25%"],[10,"half"],[15,"75%"],[20,"all"]].forEach(function(t){
+      svg.appendChild(txt(X(t[0]),H-30,t[1],{anchor:"middle"}));
+    });
+    svg.appendChild(txt(L+iw/2,H-12,"how much aminochrome NQO1 has reduced",{anchor:"middle",size:10}));
+    function plot(a,color,dash,label,sub){
+      var d=a.map(function(v,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1);}).join(" ");
+      var pa=el("path",{d:d,fill:"none",stroke:color,"stroke-width":2.5,"stroke-linejoin":"round"});
+      if(dash) pa.setAttribute("stroke-dasharray","7 5");
+      svg.appendChild(pa);
+      var pk=Math.max.apply(null,a);
+      svg.appendChild(el("circle",{cx:X(10),cy:Y(pk),r:4.5,fill:tok("--panel"),stroke:color,"stroke-width":2.5}));
+      svg.appendChild(txt(X(10),Y(pk)-14,pk.toFixed(1)+"%",{anchor:"middle",fill:color,weight:600,size:12}));
+      svg.appendChild(txt(L+iw+16,Y(a[20>>1])-3,label,{fill:color,weight:600,size:12}));
+      svg.appendChild(txt(L+iw+16,Y(a[20>>1])+13,sub,{size:10}));
+    }
+    plot(r2s,tok("--bad"),true,"r2SCAN-3c","mostly radical");
+    plot(hyb,tok("--accent"),false,"\u03C9B97M-V","a minority species");
+    svg.appendChild(el("line",{x1:L,x2:L+iw,y1:Y(0),y2:Y(0),stroke:tok("--muted"),"stroke-width":1}));
+    host.appendChild(svg);
+  })();
+})();
+</script>
+</body>
+</html>

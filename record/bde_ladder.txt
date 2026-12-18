@@ -103,9 +103,19 @@ THE RESULT THAT MATTERS FOR DETOX
      CPCM solvation residual on a known cross-reaction (-4.96 kcal/mol, because
      bare CPCM under-solvates the ascorbate oxyanion relative to a neutral
      catechol) and transferring it moves AscH- + lac_sq from -0.7 raw to +4.3
-     anchored.  UPHILL.  The residual applies to ascorbate because it is an
+     anchored.  The residual applies to ascorbate because it is an
      anion; it does not apply to the neutral polyphenol rows, which need no
      correction and are uphill already.
+
+     SOFTENED 2026-12-18 on review.  This passage used to end "+4.3 anchored.
+     UPHILL."  That is stronger than the evidence carries.  The -4.96 residual is
+     measured on a DIFFERENT reaction and then transferred, and transferability is
+     exactly the assumption the panel refuses to make for the +9.4 barrier
+     correction.  Applying it here but not there would be having it both ways.
+     Correct reading: ASCORBATE IS UNRESOLVED.  The raw values straddle zero by
+     less than method error, so it is neither shown to repair lac_sq nor ruled
+     out.  The polyphenols are untouched by this - 10-22 kcal/mol uphill on raw
+     numbers, no correction needed.
      So the honest bottom line is that NOTHING in this panel can repair the
      leukoaminochrome radical by HAT - the polyphenols because their bonds are
      far too strong, ascorbate because the apparent thermoneutrality is a
@@ -202,4 +212,6 @@ lac_sqa were already computed at all three levels.
   strengths (this file), reaction free energies (oxidation_report.md), and the
   electrochemically anchored thermochemistry (donor_ranking.md).  All three say a
   polyphenol cannot repair the leukoaminochrome semiquinone, at either pH.
+  Note the word POLYPHENOL: ascorbate is not a polyphenol and is not covered by
+  this conclusion.  See the softening note above - it remains unresolved.
 ================================================================================
