@@ -1,0 +1,52 @@
+{
+  "density": "converged gas-phase DF-ROHF/STO-3G orbitals at each displaced geometry",
+  "method": "r2SCAN exchange and correlation evaluated separately (not self-consistent DFT)",
+  "step_bohr": 0.07657071008818594,
+  "grid_results": {
+    "2": {
+      "exchange": {
+        "energy_Eh": {
+          "zero": -233.55182329407737,
+          "m04": -233.54879308451396,
+          "p04": -233.5566349531701
+        },
+        "second_difference_Eh": -0.001781449529346446,
+        "curvature_Eh_per_bohr2": -0.30384225709821405,
+        "curvature_kcal_mol_A2": -680.8731287928431
+      },
+      "correlation": {
+        "energy_Eh": {
+          "zero": -8.923401157939308,
+          "m04": -8.923918546655274,
+          "p04": -8.922890946654563
+        },
+        "second_difference_Eh": -7.177431221805364e-06,
+        "curvature_Eh_per_bohr2": -0.0012241755192472943,
+        "curvature_kcal_mol_A2": -2.743226778071508
+      }
+    },
+    "3": {
+      "exchange": {
+        "energy_Eh": {
+          "zero": -233.54952749881076,
+          "m04": -233.54650003293187,
+          "p04": -233.5543340024951
+        },
+        "second_difference_Eh": -0.0017790378054201028,
+        "curvature_Eh_per_bohr2": -0.30343091586782467,
+        "curvature_kcal_mol_A2": -679.9513636861344
+      },
+      "correlation": {
+        "energy_Eh": {
+          "zero": -8.924075352753658,
+          "m04": -8.924594311293768,
+          "p04": -8.923565202338196
+        },
+        "second_difference_Eh": -8.808124647430304e-06,
+        "curvature_Eh_per_bohr2": -0.0015023049654735218,
+        "curvature_kcal_mol_A2": -3.366480660102341
+      }
+    }
+  },
+  "limit": "Only explicit semilocal functional components, not full r2SCAN energy or a correlated wavefunction correction; no HF exchange subtraction, response to self-consistent DFT, CBS, solvent matching or step convergence."
+}

@@ -13,6 +13,8 @@
 
 > **DFT follow-up:** [one-electron attachment pilot](one-electron-pilot/README.md), with structures, converged PBE energies, and recorded limits. Not a measured rate.
 
+> **Vibrational gating:** [distance-dependent HAT pilot and reproducibility package](vibrational-gating/README.md). The leukoaminochrome target remains separate from the ascorbate reference.
+
 ### 1. Pathway and evidence
 
 | Reaction or routing | Status |

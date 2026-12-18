@@ -8,6 +8,8 @@
 
 **[Radical assay development kit](analysis/nqo1-loss/radical-assay/README.md):** a selective EPR plus orthogonal-MS design, exact-mass interference audit, and a spectrum fitter tested on synthetic traces. Not bench validated.
 
+**[Vibrational gating pilot](analysis/nqo1-loss/vibrational-gating/README.md):** Hessian-projected O···O fluctuations, conditional local electronic barriers, archived IRC widths and H/D diagnostics. The cheap method fails the hybrid benchmark; rare-tail rate dominance remains unresolved.
+
 **[Read the corrected findings →](FINDINGS.md)** · **[Findings page (charts) →](docs/index.html)** · [Review brief](REVIEW_BRIEF.md) · [Follow-up plan](FOLLOW_UP_PLAN.md) · [Steric screening pilot](STERICS_SCREEN.md) · [Ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md) · [Hessian evidence](HESSIAN_LEDGER.md) · [What a Hessian holds](HESSIAN_EXPLAINER.md) · [Comproportionation](record/comproportionation.md) · [Validation ledger](record/requirements_status.md) · [Raw ORCA benchmark outputs](record/raw_benchmark/)
 
 | Question | What the calculations show |

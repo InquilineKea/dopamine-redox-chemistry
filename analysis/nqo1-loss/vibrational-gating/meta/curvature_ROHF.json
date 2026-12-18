@@ -1,0 +1,35 @@
+{
+  "method": "DF-ROHF/STO-3G gas phase",
+  "converged": true,
+  "energy_Eh": {
+    "m04": -1779.8274703519255,
+    "zero": -1779.8377154463242,
+    "p04": -1779.846826244684
+  },
+  "relative_kcal_mol": {
+    "m04": 6.428893797189511,
+    "zero": 0.0,
+    "p04": -5.717112286522329
+  },
+  "step_bohr": 0.07657071008818594,
+  "curvature_Eh_per_bohr2": 0.19346440242556745,
+  "curvature_kcal_mol_A2": 433.5299317729696,
+  "gradient_Eh_per_bohr": -0.12639227673511158,
+  "gradient_kcal_mol_A": -149.87862186349997,
+  "original_DFT_curvature_Eh_per_bohr2": -0.09379451135296689,
+  "SOMO_overlap": {
+    "m04": 0.9997669631733044,
+    "p04": 0.9997941860853213
+  },
+  "spin_fragment_CGA": {
+    "m04": 0.975946089695547,
+    "zero": 0.9798513937728579,
+    "p04": 0.9826406932721834
+  },
+  "S2": {
+    "m04": 0.75,
+    "zero": 0.75,
+    "p04": 0.75
+  },
+  "limit": "Mixed method, basis and solvation comparison; no correlation-only attribution; nonstationary geometry and one step size only."
+}
