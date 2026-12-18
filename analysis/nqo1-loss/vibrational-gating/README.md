@@ -62,6 +62,8 @@ The archived CGA spin partitions move from about **0.002/1.000** (CGA/acceptor) 
 
 The reused [SimuBox projected-curvature records](meta/curvature_ROHF.json) give a gas-phase minimal-basis ROHF directional curvature of +434 kcal/mol/Å² compared to −210 for the archived solvated r²SCAN-3c local mode. The ROHF geometry is nonstationary on that surface. [Fixed-density r²SCAN exchange/correlation terms](meta/component_curvatures.json) are separate functional components, not a full DFT or coupled-cluster Hessian. Do not infer a correlation-only tunneling change from the disagreement.
 
+> **Follow-up:** [fixed-distance attempts, ORCA input kit and microstate audit](follow-up/README.md). Six compact hybrid checkpoints did not converge. The charge −1 target panel is now staged separately from the dianion.
+
 ## Next calculation that could change the answer
 
 Use a bounded hybrid check at **measured O···O distances**: for CGA, bracket the archived saddle distance and the reactant's two-sigma compression distance (about 2.42 Å), with a less-compressed overlap point around 2.58 Å. Check both localized solutions at each distance, use same-method constrained encounter/saddle calculations, and sample both sides of the H coordinate before reporting a width. For the actual LACA target, first recover or generate a validated saddle and both endpoint assignments; the reference SQA Hessians cannot stand in for it. Only consider a biased distance PMF or multidimensional tunneling calculation once a cheaper model reproduces **height changes, width changes and spin branch ordering**, not just one energy.
