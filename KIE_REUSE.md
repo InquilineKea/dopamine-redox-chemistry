@@ -1,5 +1,15 @@
 # H/D isotope pilot and Hessian reuse
 
+> **The files requested here have been exported.** The raw `ascorbate__sqa`
+> reactant-complex and saddle Hessians, both geometries, and the ORCA jobs that
+> produced them are in
+> [`record/kie_hessians/ascorbate__sqa/`](record/kie_hessians/ascorbate__sqa/).
+> **The transferring hydrogen is atom index 18, 0-based** (the 19th atom counting
+> from one), identical in both files. Read that directory's README before using
+> them: these Hessians come from r2SCAN-3c, the method this repository's main
+> result impeaches, so the barrier is unreliable and the KIE should be reported
+> as an r2SCAN-3c KIE. Nothing was recomputed and Rowan was not contacted.
+
 **Status: workflow validated; no ascorbate KIE.** The [Hessian ledger](HESSIAN_LEDGER.md) records the published `ascorbate__sqa` reference saddle and its endpoints. The corresponding original Cartesian reactant and saddle Hessians were not found in the accessible project copies, public repo, or targeted storage searches. Reported mode summaries are not enough to reweight an isotope substitution. The ascorbate/leukoaminochrome re-score remains a constrained scan, not a validated saddle.
 
 ## What ran on the Dot VM
