@@ -7,6 +7,8 @@ both, using the two Hessians actually sitting in
 [`record/kie_hessians/ascorbate__sqa/`](record/kie_hessians/ascorbate__sqa/)
 rather than a textbook example.
 
+> **Scope:** The archived r²SCAN-3c Hessians below are for ascorbate + *o*-benzosemiquinone, not aminochrome or leukoaminochrome. The Eckart calculation is a mixed-level, one-dimensional model; its transmission coefficient does not directly partition observable solution-phase flux. See the [matched monomer pilot](analysis/dopamine-curvature/README.md) for the separate dopamine oxidation comparison.
+
 Everything quoted below is printed by
 [`hessian_anatomy.py`](record/kie_hessians/ascorbate__sqa/hessian_anatomy.py),
 which reads only those two files and starts no new calculation:
@@ -410,9 +412,7 @@ for the zero-point energies. For `ascorbate__laca`:
   still climbing at the last sampled point;
 - so the variant was logged **barrierless at this level** and stopped.
 
-No maximum means no stationary point, which means no Hessian, no `nu*`, and no
-KIE. The only DFT Hessians that exist for `laca` are GFN2-xTB ones from the
-failed TS searches.
+No maximum was resolved on the sampled semilocal scan and no target saddle was validated. The GFN2-xTB seed Hessians used in those searches are semiempirical, not DFT target Hessians.
 
 **And that "barrierless" is the panel's own Result 2 - an artifact.** Re-scoring
 three fixed points of that scan with wB97M-V reverses the final segment from
@@ -420,21 +420,11 @@ three fixed points of that scan with wB97M-V reverses the final segment from
 r2SCAN-3c is still climbing, because r2SCAN-3c flattens the surface in exactly
 the region where the electron transfer completes.
 
-So the stand-in exists **because of the failure this panel is about**. The
-screening functional deleted the saddle in the real system, and the model is the
-only place in the panel where a saddle survived to be differentiated twice.
-
-Which sets the honest limit on the KIE. The model behaves the same *in kind* -
-r2SCAN-3c puts its barrier at 3.17 kcal/mol and wB97M-V at 11.50, the same
-underestimate - but **nobody has located a hybrid saddle for the real
-leukoaminochrome system either**. That `ascorbate__laca` has a barrier at all is
-an inference from the re-scored scan, not a converged result. The KIE transfers
-from model to metabolite by assumption.
+The three-point hybrid re-score invalidates the reason for stopping, but it does not establish a full hybrid profile, an electronic rate-limiting step, or a target saddle. The archived ascorbate reference pair makes the isotope calculation reproducible for that model. **The KIE does not transfer to the metabolite without a new calculation or measurement.**
 
 ## 11. What this leaves uncertain
 
-The Taylor truncation is handled - that is what choosing Eckart over Wigner
-does, and the size of it is measured above rather than assumed.
+Eckart and Wigner are different barrier models. Their spread is a sensitivity check, not a measured correction for the true barrier shape.
 
 The remaining uncertainty is narrower and harder. `nu* = 1042.53` feeds both the
 H and D columns, and it comes from r2SCAN-3c - **the same functional that missed

@@ -4,6 +4,8 @@
 
 [Overview](README.md) · [Validation record](record/requirements_status.md) · [Raw benchmark outputs](record/raw_benchmark/) · [Review brief](REVIEW_BRIEF.md)
 
+> **Separate mechanical comparison:** See the [six-Hessian dopamine/DOQ/leukoaminochrome/aminochrome pilot](analysis/dopamine-curvature/README.md). It uses GFN2-xTB on monomers and does not validate the radical-transfer barriers or the proposed cycle.
+
 ## 1. What the benchmark establishes
 
 The comparison below uses fixed catechol reactant-complex and saddle geometries with CPCM water. These are **electronic energies relative to the associated reactant complex**, not activation free energies from separated reactants. The deposited reference totals are −763.508958661555 and −763.485249843514 hartree. Subtracting and multiplying by 627.509474 gives **14.8775 kcal/mol**. Both reference jobs terminated normally; the saddle output reports a T₁ diagnostic of 0.01892.
@@ -87,7 +89,7 @@ NQO1 reduces aminochrome by two electrons specifically to skip the one-electron 
 
     aminochrome + leukoaminochrome  ->  2 semiquinone
 
-Free energies at 310.15 K, CPCM water, kcal/mol. Negative would mean the reaction proceeds on its own.
+Free energies at 310.15 K, CPCM water, kcal/mol. A negative standard free energy favors products at standard activities; it does not establish a rate.
 
 | Method | Neutral | pH 7.4 |
 |---|---:|---:|
@@ -102,11 +104,11 @@ The electronic terms were checked against the two successive O–H bond strength
 Two consequences follow if the hybrid ordering is the right one:
 
 - **The second O–H bond is weaker than the first** (69.63 versus 73.54 kcal/mol at def2-TZVPPD), so the semiquinone is unstable toward disproportionation and does not accumulate past its equilibrium share. r²SCAN-3c inverts this ordering as well.
-- **The reaction is uphill but not steeply**, so a standing equilibrium population of the radical exists wherever both oxidation states are present, peaking near 23% of the pool. Because the population goes as √([Q][QH₂]) it vanishes at both ends and is largest at partial reduction, but the curve is broad: 10% reduction already gives 11.3%, half the maximum. The defensible reading is that any incomplete reduction gives most of the effect, not that half-reduction is uniquely bad.
+- **The reaction is uphill but not steeply**, so a standing equilibrium population of the radical exists wherever both oxidation states are present, peaking near 23% of the pool. Because the population goes as √([Q][QH₂]) it vanishes at both ends and is largest at partial reduction, but the curve is broad: 10% reduction already gives 11.3%, half the maximum. This is sensitivity to an assumed starting redox mixture in a closed model, not a relationship between enzyme activity and radical level in cells.
 - **A third channel, the 5-*S*-cysteinyl-type thioether couple, was added 18 December and repeats the pattern** (r2SCAN-3c −2.13, ωB97M-V/def2-SVP +1.01, def2-TZVPPD +3.04 kcal/mol). Same sign flip, same size, on a substituted ring — the disagreement does not depend on the parent ring. Across all three channels the hybrid population runs 3.5–23%; the basis-set spread is as wide as the channel spread, so read the range rather than any single entry.
 - *Correction, 18 December:* the equilibrium populations here were published wrong twice — once too low by the stoichiometry, then too low again on the pH 7.4 channel by over-applying the fix, because that channel makes one of each radical rather than two of the same. The ΔG values were never affected. See `record/comproportionation.md`.
 
-**Scope:** thermodynamics only. No barrier was computed for this reaction, so these numbers describe an equilibrium population, not a rate or a flux. The population figures assume a closed pool at equilibrium with no other sink, which does not hold in a cell; read them as a bound. There is no correlated reference for this reaction, and aminochrome itself has no correlated or experimental comparison in this panel — its structure was verified internally as an *ortho*-quinone (C=O 1.2262 and 1.2425 Å, no imaginary modes), which is a consistency check and not a validation. The thioether conjugate channel is unfinished.
+**Scope:** thermodynamics only. No barrier was computed for this reaction, so these numbers describe an equilibrium population, not a rate or a flux. The population figures assume a closed pool at equilibrium with no other sink, which does not hold in a cell; they are scenario estimates, not cellular predictions or bounds. There is no correlated reference for this reaction, and aminochrome itself has no correlated or experimental comparison in this panel — its structure was verified internally as an *ortho*-quinone (C=O 1.2262 and 1.2425 Å, no imaginary modes), which is a consistency check and not a validation. The thioether thermodynamic scenario is included; its kinetics were not tested.
 
 This narrows §4 rather than supporting it: it does not show a self-sustaining cycle, and it does not show net superoxide production. What it does show is that the one-electron species is thermally accessible without any oxidant, so the absence of an oxidant is not by itself a reason to expect the radical to be absent.
 
@@ -120,4 +122,4 @@ Record and full limits: [`record/comproportionation.md`](record/comproportionati
 - **Next for the chemistry:** establish protonation equilibria, then test the missing semiquinone-to-aminochrome leg and competing routes. Do not expand the donor screen first.
 - **Next for the methods:** obtain a second chemically distinct validated saddle with an independent correlated check; compare matched geometries, basis, and reference states. Re-score the two other stopped scans without calling an unoptimized profile a transition state.
 
-The files under [record/](record/) preserve historical analyses and may use stronger wording than this corrected interpretation. No calculation outputs were changed in this revision.
+The model [ascorbate/*o*-benzosemiquinone KIE](KIE_REUSE.md) is separate from the leukoaminochrome target and uses recovered r²SCAN-3c Hessians. The files under [record/](record/) preserve historical analyses and may use stronger wording than this corrected interpretation. No calculation outputs were changed in this revision.

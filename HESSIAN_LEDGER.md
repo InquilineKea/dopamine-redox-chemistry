@@ -1,6 +1,6 @@
 # Hessian and transition-state evidence ledger
 
-This is an index of **deposited validation summaries**, not a collection of raw Hessians. At the documentation revision, the public repository did not contain a published ORCA Hessian matrix, full vibrational spectrum, or normal-mode vectors for these rows. No Hessians were recomputed. The modes and endpoint assignments below are transcribed from the eight saved summaries; the summary for each case reports no additional imaginary mode.
+This table indexes **historical validation summaries**, not a raw matrix for every row. The reported modes and endpoint assignments are transcribed from the saved summaries. The archive now includes [raw r²SCAN-3c reactant-complex and saddle Hessians for ascorbate + *o*-benzosemiquinone](record/kie_hessians/ascorbate__sqa/), not the leukoaminochrome target. A separate [monomer pilot](analysis/dopamine-curvature/README.md) includes six GFN2-xTB Hessians; those are not ORCA calculations or HAT saddles.
 
 | Variant and evidence | Recorded stage | Imaginary modes | Frequency (cm⁻¹) | H fraction (reported) | Absolute cosine with O···O axis | Reactant displacement | Product displacement |
 |---|---|---:|---:|---:|---:|---|---|
@@ -23,6 +23,6 @@ These are r²SCAN-3c validation stages, **not** ωB97M-V or DLPNO-CCSD(T) Hessia
 
 For any new or recovered job, archive the exact input and geometry, atom indexing, charge/multiplicity, method and solvation, Hessian and full mode output (or their checksums and durable locations), the mode assignment, and both endpoint geometry/frequency checks. Record failures and missing artifacts explicitly.
 
-## Reuse a recovered Hessian
+## Reuse the recovered reference pair
 
-See [the H/D reuse note](KIE_REUSE.md) and [the mass-reweighting utility](scripts/reweight_orca_hessian.py). The importer was tested against a real public ORCA file; the ascorbate reactant/saddle matrices were not recovered. The new validation does not add an antioxidant KIE to this ledger.
+See [the H/D reuse note](KIE_REUSE.md) for the recovered files, exact atom index, and the distinction between same-level frequencies and hybrid single-point barriers. No validated Hessian or KIE exists here for the `ascorbate__laca` target saddle.
