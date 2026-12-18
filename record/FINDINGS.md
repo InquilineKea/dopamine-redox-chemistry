@@ -59,9 +59,11 @@ A panel of hydrogen-atom-transfer (HAT) reactions, each one
 
 run at several levels of theory, with transition states located and validated,
 and benchmarked against a correlated wavefunction method. Governed by nine
-pre-registered validation requirements (`record/requirements_status.md`), of
-which **8 of 9 are met**; requirement 7 cannot be met with the donors available
-and is honestly marked unmet.
+pre-registered validation requirements (`record/requirements_status.md`): **7 are
+met, 1 is partial** (requirement 4 — `phenol` converges to two ωB97M-V SCF
+solutions 3.734 kcal/mol apart, though no reported barrier rests on the higher
+one) **and 1 is not met** (requirement 7, which cannot be met with the donors
+available and is marked unmet rather than quietly dropped).
 
 **Systems:** 39 distinct species and complexes, 162 completed ωB97M-V jobs,
 27.8 hours of ωB97M-V wall time alone — on 6 CPU cores during the day and 12 at
