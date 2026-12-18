@@ -76,3 +76,65 @@ Harmonic throughout, continuum solvation, one conformer. Rigid-rotor harmonic
 oscillator partition functions; the rotational contribution is 1.0000 because
 the moment-of-interia ratios cancel between saddle and reactant complex to four
 figures. No variational transition state, no multidimensional tunnelling.
+
+---
+
+# Update: re-scored with wB97M-V barriers
+
+The section above reports Eckart as unusable because the r2SCAN-3c barrier
+nearly vanishes after zero-point correction.  That is fixable without new
+calculations: wB97M-V/def2-SVP single points at these same geometries were
+already in the panel (`re_wb.out`, `ts_wb_acc.out`, `ts_wb_don.out`,
+`pr_wb.out`).  Script: `kie_hybrid.py`.
+
+|  | r2SCAN-3c | wB97M-V | shift |
+|---|---:|---:|---:|
+| forward barrier | 3.17 | **11.50** | **+8.33** |
+| reverse barrier | 6.02 | 14.81 | +8.79 |
+
+**The +8.33 kcal/mol shift is an independent echo of this repository's headline
+result.**  That number was 9.41 for the catechol self-exchange against
+DLPNO-CCSD(T).  Here, on a different reaction in the same family and against a
+hybrid rather than a correlated reference, the same functional is low by a
+similar amount in the same direction.  It is not a second benchmark - there is
+no correlated reference on this reaction - but it is a second instance.
+
+The two broken-symmetry saddle solutions differ by 0.0026 kcal/mol, so they are
+degenerate as the symmetry requires, and the choice between them is immaterial.
+
+## The tunnelling correction now works
+
+| iso | V1 (ZPE) | V2 (ZPE) | nu* | kappa_Eckart | kappa_Wigner |
+|---|---:|---:|---:|---:|---:|
+| H | **8.820** | 11.974 | 1042.53 | 3.061 | 1.975 |
+| D | 9.645 | 12.886 | 791.39 | 1.871 | 1.562 |
+
+The ZPE-corrected barrier for H rises from 0.488 to **8.820 kcal/mol**, well
+clear of kT = 0.616, so there is a real barrier to tunnel through.  Eckart now
+exceeds Wigner (3.061 against 1.975), which is what should happen at
+`h.nu/kT = 4.84`, where Wigner is known to understate tunnelling.
+
+## Revised answer
+
+| | 298.15 K | 310.15 K | 323.15 K |
+|---|---:|---:|---:|
+| semiclassical | 4.30 | 4.08 | 3.88 |
+| with Wigner | 5.49 | 5.16 | 4.85 |
+| **with Eckart** | **7.38** | **6.68** | **6.07** |
+
+**Quote 6.7 at body temperature.**  Tunnelling contributes a factor of 1.64,
+and kappa_H = 3.06 means roughly two thirds of the hydrogen flux at 310 K goes
+through the barrier rather than over it.
+
+## What is still r2SCAN-3c here
+
+Only the barrier was re-scored.  **The geometry, the zero-point energies and
+`nu*` are all still r2SCAN-3c's**, because that is all the stored Hessians can
+give.  That matters more than it sounds: a functional that misplaces the barrier
+height by 8 kcal/mol has probably also moved the saddle along the reaction
+coordinate, and `nu*` sets the tunnelling directly.  A saddle optimised at
+wB97M-V with its own Hessian would settle it.  Until then, treat 6.7 as a
+hybrid-barrier estimate on an r2SCAN-3c saddle, not a converged prediction.
+
+The semiclassical value of 4.08 is unchanged by any of this, because it never
+depended on the barrier.
