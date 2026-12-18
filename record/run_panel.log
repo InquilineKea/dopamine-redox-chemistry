@@ -3861,3 +3861,41 @@ ALSO VERIFIED, not corrections:
 
   Also fixed the published README's comproportionation row, which still carried
   the superseded 13% and 79-90% figures.
+
+2026-12-18T20:40 LOW-MODE ASSIGNMENT, and two corrections it forced
+  Decomposed each low mode of ascorbate__sqa into rigid translation, rigid
+  libration and internal deformation of the two molecules (orthogonal in the
+  mass metric, so the weights partition the mode exactly).
+
+    cm-1    ascorbate tr/lib/int   semiquinone tr/lib/int   intermol   H18
+   -1043         0 /  1 / 11            0 /  0 /  9            1%      79%
+      31        10 / 36 / 11           17 / 26 /  0           89%       0%
+      35        11 / 27 /  5           17 / 39 /  1           94%       0%
+      54        11 / 24 / 23           17 / 24 /  1           76%       0%
+      62         3 / 12 / 52            5 / 27 /  2           47%       0%
+      68        12 / 22 / 25           20 / 19 /  1           73%       0%
+      83         0 / 19 / 37            0 / 42 /  2           62%       0%
+      99         8 /  4 / 45           13 / 23 /  6           49%       0%
+
+  The lowest modes are NOT torsions.  They are the six intermolecular degrees of
+  freedom - free translations and rotations of the separated monomers that only
+  became vibrations on forming the complex.  83 cm-1 is near-pure counter-
+  rotation.  Internal torsion first dominates at 62 cm-1 (ascorbate side chain).
+  That makes them artifacts of the supermolecule model, not physical soft modes:
+  the entropy-of-association problem.  Affects any dG for the complex; affects
+  the KIE far less (they nearly cancel between RE and TS) and nu* not at all.
+
+  CORRECTION 1 - composition.  ascorbate__sqa is C12H11O8, charge -2, doublet:
+  ascorbate C6H6O6 + o-benzosemiquinone C6H4O2 + one H in flight.  There is NO
+  NITROGEN in the file, so `sqa` is the catechol-derived MODEL semiquinone, not
+  leukoaminochrome (the panel's leukoaminochrome variants are lac / laca).
+  Nothing published claimed otherwise, but the explainer now states it outright.
+
+  CORRECTION 2 - the quasi-RRHO caveat I added at 20:10 quoted "~31 cm-1" for
+  the comproportionation species.  That 31 belongs to the ascorbate COMPLEX.
+  The comproportionation species are isolated monomers and are stiffer:
+  leukoaminochrome 131.7, leukoaminochrome_anion 116.3, lac_sqa 106.7,
+  lac_sq_puck 92.2, ms_aminochrome 57.9, ms_lac_sq 57.6, aminochrome 54.4,
+  ms_lac 48.6 cm-1.  Worst case ~4 populated quanta, not 7.  The caveat is real
+  but falls hardest on the aminochrome and thioether channels, not uniformly.
+  Record corrected with the per-species table.

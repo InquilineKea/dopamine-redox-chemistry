@@ -204,3 +204,77 @@ real = sorted(x for x in f if x > 0)
 print(f"\n  six lowest real modes : " + "  ".join(f"{x:.0f}" for x in real[:6]))
 print(f"  four highest modes    : " + "  ".join(f"{x:.0f}" for x in real[-4:]))
 print(f"  quanta of the lowest mode populated at {T} K: kT/h.nu = {kT_cm/real[0]:.0f}")
+
+rule("8.  What the lowest real modes actually are")
+el, mass, xyz, H, _ = TS
+f, V = modes_with_vectors(mass, xyz, H)
+
+# Split the complex into its two molecules.  H18 is in flight at the saddle, so
+# take it out of both fragments and report its share separately.
+COV = {"H": 0.31, "C": 0.76, "O": 0.66}
+def fragments(skip):
+    adj = {a: set() for a in range(len(el))}
+    for a in range(len(el)):
+        for b in range(a + 1, len(el)):
+            if a in skip or b in skip:
+                continue
+            d = np.linalg.norm(xyz[a] - xyz[b]) * BOHR
+            if d < 1.25 * (COV[el[a]] + COV[el[b]]):
+                adj[a].add(b); adj[b].add(a)
+    seen, out = set(), []
+    for a in range(len(el)):
+        if a in skip or a in seen:
+            continue
+        st, c = [a], set()
+        while st:
+            u = st.pop()
+            if u in c:
+                continue
+            c.add(u); st += list(adj[u] - c)
+        seen |= c; out.append(sorted(c))
+    return out
+
+frags = fragments({HIDX})
+assert len(frags) == 2, f"expected two molecules, got {len(frags)}"
+for fr in frags:
+    tally = {}
+    for a in fr:
+        tally[el[a]] = tally.get(el[a], 0) + 1
+    print(f"  fragment: {len(fr):>2} atoms  " + "".join(f"{k}{v}" for k, v in sorted(tally.items())))
+print(f"  plus the in-flight H{HIDX}.  No nitrogen in this file: the acceptor is the")
+print(f"  o-benzosemiquinone MODEL, not leukoaminochrome itself.\n")
+
+def partition(u, idx):
+    """Split a fragment's motion into rigid translation, rigid libration and
+    internal deformation.  The three are orthogonal in the mass metric, so the
+    weights add up to that fragment's share of the mode."""
+    m, r, uu = mass[idx], xyz[idx], u[idx]
+    M = m.sum()
+    R = (m[:, None] * r).sum(0) / M
+    d = r - R
+    Tr = (m[:, None] * uu).sum(0) / M
+    L = (m[:, None] * np.cross(d, uu)).sum(0)
+    I = sum(m[k] * (np.dot(d[k], d[k]) * np.eye(3) - np.outer(d[k], d[k]))
+            for k in range(len(idx)))
+    om = np.linalg.solve(I, L)
+    res = uu - Tr - np.cross(om, d)
+    return M * Tr @ Tr, L @ om, (m[:, None] * res ** 2).sum()
+
+axis = xyz[OA] - xyz[OB]
+axis = axis / np.linalg.norm(axis)
+print(f"  weights are % of each mode's mass-weighted motion")
+print(f"  {'cm^-1':>7}  {'frag A  tr/lib/int':>20}  {'frag B  tr/lib/int':>20}  "
+      f"{'inter':>6} {'H'+str(HIDX):>6}")
+for k in range(8):
+    u = (V[:, k] / np.sqrt(np.repeat(mass, 3))).reshape(len(el), 3)
+    u /= math.sqrt((mass[:, None] * u ** 2).sum())
+    a = partition(u, frags[0]); b = partition(u, frags[1])
+    inter = a[0] + a[1] + b[0] + b[1]
+    h = mass[HIDX] * (u[HIDX] ** 2).sum()
+    print(f"  {f[k]:7.0f}  {100*a[0]:6.0f}{100*a[1]:7.0f}{100*a[2]:7.0f}  "
+          f"{100*b[0]:6.0f}{100*b[1]:7.0f}{100*b[2]:7.0f}  {100*inter:5.0f}% {100*h:5.0f}%")
+print("""
+  'inter' = rigid translation + libration of BOTH fragments, i.e. the six
+  degrees of freedom that were free translations and rotations of the separated
+  molecules and became soft vibrations only on forming the complex.  They
+  dominate every mode below ~70 cm^-1 here.""")

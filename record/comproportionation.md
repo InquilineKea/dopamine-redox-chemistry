@@ -162,15 +162,25 @@ biology - but it is falsifiable and it did not come from the literature.
 - **Still no correlated reference.**  The sign here rests on the hybrids being
   right, which the catechol benchmark supports for *one* reaction.  The argument
   that it transfers to this one is mechanistic, not benchmarked.
-- **Low-frequency modes are treated harmonically.**  The thermal corrections
-  include modes down to ~31 cm-1 as harmonic oscillators, but at 310 K that is
-  about seven thermally populated quanta, where a torsion or ring pucker is
-  nowhere near its minimum and the harmonic form is the wrong shape rather than
-  merely an inexact one.  A quasi-RRHO treatment, interpolating the low modes
-  toward a free rotor, is the standard fix and was **not** applied here.  The
-  same correction enters every channel with the same sign, so the *comparison*
-  between methods is largely protected; the absolute dG values are not good to
-  0.1 kcal/mol.  See `HESSIAN_EXPLAINER.md` section 8.
+- **Low-frequency modes are treated harmonically, and this falls unevenly on
+  the three channels.**  Lowest real mode of each species, r2SCAN-3c, cm-1:
+
+  | species | lowest | | species | lowest |
+  |---|---:|---|---|---:|
+  | leukoaminochrome | 131.7 | | ms_aminochrome | 57.9 |
+  | lac_sqa | 106.7 | | ms_lac_sq | 57.6 |
+  | lac_sq_puck | 92.2 | | **aminochrome** | **54.4** |
+  | leukoaminochrome_anion | 116.3 | | **ms_lac** | **48.6** |
+
+  At 310 K, kT = 216 cm-1, so the softest of these has about four thermally
+  populated quanta - a torsion nowhere near its minimum, where the harmonic form
+  is the wrong shape rather than merely an inexact one.  A quasi-RRHO treatment,
+  interpolating low modes toward a free rotor, is the standard fix and was
+  **not** applied here.  Every channel contains aminochrome or ms_aminochrome on
+  the left, so the error partly cancels within a channel and largely cancels
+  between methods, which is what protects the sign.  The absolute dG values are
+  not good to 0.1 kcal/mol, and the thioether channel is the most exposed.
+  See `HESSIAN_EXPLAINER.md` sections 8 and 9.
 - **The basis-set spread is as wide as the channel spread.**  Over the three
   channels the hybrid population runs 3.5-23%, and def2-SVP against
   def2-TZVPPD moves it by as much as changing channel does.  The sign is robust

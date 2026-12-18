@@ -24,6 +24,13 @@ the electrons fully relax, and get back one number. Do that everywhere and you
 have a function `E(R)` of the 3N nuclear Cartesian coordinates. For this system,
 31 nuclei x (x, y, z) = **93 coordinates**.
 
+> **What this system is.** `ascorbate__sqa` is **C12H11O8, charge -2, doublet**:
+> an ascorbate fragment (C6H6O6) and an *o*-benzosemiquinone fragment (C6H4O2)
+> with one hydrogen in flight between them. There is **no nitrogen anywhere in
+> the file**, so the acceptor is the catechol-derived *model* semiquinone, not
+> leukoaminochrome itself - the panel's leukoaminochrome variants are named
+> `lac` and `laca`. Read the KIE as a result on the model system.
+
 The Hessian is the 93x93 matrix of second derivatives
 
     H_ij = d2E / dx_i dx_j
@@ -296,14 +303,68 @@ anharmonicity, the opposite of the guess.
   instead. At 56 cm^-1 you are deep in the regime where whether a mode is
   "imaginary" at all depends on where you sit on a nearly flat, multi-welled
   surface.
-- **The same softness reaches the comproportionation free energies.** Their
-  thermal corrections treat 31 cm^-1 modes harmonically. That is the largest
-  quiet soft spot in those `dG` values, and the standard fix - a quasi-RRHO
-  treatment that interpolates low modes toward a free rotor - was not applied
-  here. The *signs* are robust across a 1-3 kcal/mol spread; individual values
-  to 0.1 kcal/mol are not.
+- **The same softness reaches the comproportionation free energies, but less
+  than the 31 cm^-1 above suggests.** That 31 belongs to *this* complex. The
+  comproportionation species are isolated monomers, and their own lowest modes
+  are stiffer: 131.7 cm^-1 for leukoaminochrome, 92.2 for `lac_sq_puck`, 106.7
+  for `lac_sqa`, but only **54.4 for aminochrome** and **48.6-57.9 for the three
+  thioether species**, whose flexible substituent adds soft torsions. At
+  `kT` = 216 cm^-1 the worst of those has about 4 quanta populated. Quasi-RRHO
+  was not applied. So the caveat is real and falls hardest on the aminochrome
+  and thioether channels, not uniformly - and the *signs* are robust across a
+  1-3 kcal/mol spread even so.
 
-## 9. What this leaves uncertain
+## 9. What the lowest modes actually are
+
+"31 cm^-1" names a frequency, not a motion. Decomposing each mode into rigid
+translation, rigid libration and internal deformation of the two molecules says
+what is moving. The three parts are orthogonal in the mass metric, so the
+weights below add up to the whole mode.
+
+| cm^-1 | ascorbate tr/lib/int | semiquinone tr/lib/int | intermolecular | H18 |
+|---:|---:|---:|---:|---:|
+| **-1043** | 0 / 1 / 11 | 0 / 0 / 9 | 1% | **79%** |
+| 31 | 10 / 36 / 11 | 17 / 26 / 0 | **89%** | 0% |
+| 35 | 11 / 27 / 5 | 17 / 39 / 1 | **94%** | 0% |
+| 54 | 11 / 24 / 23 | 17 / 24 / 1 | **76%** | 0% |
+| 62 | 3 / 12 / **52** | 5 / 27 / 2 | 47% | 0% |
+| 68 | 12 / 22 / 25 | 20 / 19 / 1 | **73%** | 0% |
+| 83 | 0 / 19 / 37 | 0 / **42** / 2 | 62% | 0% |
+| 99 | 8 / 4 / **45** | 13 / 23 / 6 | 49% | 0% |
+
+**They are overwhelmingly intermolecular.** 89% and 94% of the two lowest modes
+is rigid translation and libration of the two molecules against each other.
+These are the six degrees of freedom that were *free translations and rotations
+of the separated monomers* and only became vibrations when the complex formed.
+`31` and `35` are the hydrogen-bonded pair rocking and sliding, with 0.68 and
+0.77 of their relative-translation direction lying along the O...O axis. `83` is
+almost pure counter-rotation - the two rings twisting against each other with no
+net relative translation at all.
+
+Internal torsion only takes over gradually: it first dominates at **62 cm^-1**
+(52% internal to ascorbate - the side-chain rotation), and by 99 cm^-1 the modes
+are mostly intramolecular.
+
+The saddle mode is the clean contrast. At -1043 it is **79% one hydrogen**, with
+the remaining ~20% skeletal relaxation and essentially zero intermolecular
+character.
+
+### Why this is the sharpest caveat on any `dG` here
+
+The softest modes in this calculation are not torsions that would exist in a
+real molecule. They are **artifacts of modelling a bimolecular reaction as one
+supermolecule in a continuum**. In solution those six degrees of freedom are
+hindered, damped and coupled to the solvent; in this model they are harmonic
+oscillators at 31 cm^-1 contributing freely to the entropy.
+
+This is the well-known entropy-of-association problem, and it is *worse* than
+ordinary low-mode anharmonicity because the modes themselves are not physical.
+It affects any free energy computed for the complex. It affects the KIE far
+less, because these modes are nearly identical in the reactant complex and the
+saddle and cancel in the difference - and not at all for `nu*`, which is 79% a
+single hydrogen.
+
+## 10. What this leaves uncertain
 
 The Taylor truncation is handled - that is what choosing Eckart over Wigner
 does, and the size of it is measured above rather than assumed.
