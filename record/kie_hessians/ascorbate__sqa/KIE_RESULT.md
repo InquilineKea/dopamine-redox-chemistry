@@ -4,6 +4,15 @@ Computed 2026-12-18 on the workstation that holds the Hessians, from the files
 in this directory. Nothing was recomputed in ORCA. Scripts: `kie.py` (parsing,
 projection, isotopic frequencies) and `eckart.py` (tunnelling and the KIE).
 
+> **Scope: this is the model system, not leukoaminochrome.** `ascorbate__sqa` is
+> C12H11O8, charge -2, doublet - ascorbate monoanion donating its enol O-H to an
+> ***o*-benzosemiquinone radical anion**. There is no nitrogen anywhere in these
+> files. The panel's leukoaminochrome variants are `lac` and `laca`, and
+> `ascorbate__laca` produced **no r2SCAN-3c saddle at all** (its scan was logged
+> barrierless), so no Hessian and no KIE exist for it. The model is the only
+> place in the panel where a saddle survived to be differentiated twice. See
+> [HESSIAN_EXPLAINER.md](../../../HESSIAN_EXPLAINER.md) sections 1 and 10.
+
 ## Answer
 
 | | 298.15 K | 310.15 K | 323.15 K |

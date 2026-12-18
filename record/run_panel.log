@@ -3899,3 +3899,36 @@ ALSO VERIFIED, not corrections:
   ms_lac 48.6 cm-1.  Worst case ~4 populated quanta, not 7.  The caveat is real
   but falls hardest on the aminochrome and thioether channels, not uniformly.
   Record corrected with the per-species table.
+
+2026-12-18T21:05 WHY THE MODEL STANDS IN - identified and recorded
+  Structural identification of ascorbate__sqa from connectivity in the REACTANT
+  geometry (H still on the donor), added to hessian_anatomy.py section 9:
+    acceptor: 6-membered all-carbon ring, two O on ADJACENT carbons (C20, C25,
+      bonded), neither protonated, C-O 1.281 and 1.265 A -> delocalised
+      o-benzosemiquinone RADICAL ANION, C6H4O2.-
+    donor: gamma-lactone ring C4-O5-C6-C8-C10, lactone C=O at O7 (1.231),
+      enediol C8-C10 with O11 deprotonated (1.257, short) and O9 protonated
+      (1.373), two aliphatic OH -> ascorbate monoanion C6H7O6-
+    transferring H is the remaining enol O-H: 0.998 A to O9, 1.679 A to O19.
+  Reaction: ascorbate- + o-benzosemiquinone.- -> ascorbyl.- + catecholate-
+  charge -2, doublet both sides, matching the ORCA input.
+
+  WHY A STAND-IN.  Not cost: ascorbate__laca is 37 atoms against sqa's 31.
+  The real system never produced a saddle to take a Hessian at:
+    - r2SCAN-3c TS did not converge from the GFN2-xTB Hessian
+    - the relaxed-scan fallback found NO interior maximum; the profile runs
+      1.75:0.1  1.66:0.0  1.58:0.1  1.49:0.5  1.40:1.3  1.32:2.4  1.23:3.8
+      1.14:5.2  1.06:6.0  0.97:7.0  - still climbing at the last point
+    - logged barrierless at this level, variant stopped
+  No maximum -> no stationary point -> no Hessian -> no nu* -> no KIE.  The only
+  Hessians in ascorbate__laca are GFN2-xTB ones from the failed TS searches.
+
+  And that "barrierless" is the panel's own Result 2, an artifact: re-scoring
+  three fixed scan points with wB97M-V flips the last segment +1.85 -> -1.75.
+  So THE STAND-IN EXISTS BECAUSE OF THE FAILURE THIS PANEL IS ABOUT.  The
+  screening functional deleted the saddle in the real system; the model is the
+  only place in the panel where a saddle survived to be differentiated twice.
+
+  Honest limit now stated in both documents: nobody has located a hybrid saddle
+  for ascorbate__laca either, so the KIE transfers model -> metabolite by
+  assumption.  KIE_RESULT.md gained a scope box saying so up front.

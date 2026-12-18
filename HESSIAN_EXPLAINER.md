@@ -24,12 +24,35 @@ the electrons fully relax, and get back one number. Do that everywhere and you
 have a function `E(R)` of the 3N nuclear Cartesian coordinates. For this system,
 31 nuclei x (x, y, z) = **93 coordinates**.
 
-> **What this system is.** `ascorbate__sqa` is **C12H11O8, charge -2, doublet**:
-> an ascorbate fragment (C6H6O6) and an *o*-benzosemiquinone fragment (C6H4O2)
-> with one hydrogen in flight between them. There is **no nitrogen anywhere in
-> the file**, so the acceptor is the catechol-derived *model* semiquinone, not
-> leukoaminochrome itself - the panel's leukoaminochrome variants are named
-> `lac` and `laca`. Read the KIE as a result on the model system.
+> **What this system is.** `ascorbate__sqa` is **C12H11O8, charge -2, doublet**.
+> Identified from connectivity in the reactant geometry, where the transferring
+> hydrogen is still on the donor:
+>
+> - **Acceptor:** an all-carbon six-membered ring with two oxygens on *adjacent*
+>   carbons (C20 and C25, which are bonded), neither carrying a hydrogen, with
+>   near-equal C-O bonds of **1.281 and 1.265 A** - between a C=O at ~1.22 and a
+>   C-O(-) at ~1.36. Two equivalent delocalised C-O and no O-H is the signature
+>   of the one-electron-reduced quinone: the ***o*-benzosemiquinone radical
+>   anion**, C6H4O2.-
+> - **Donor:** a gamma-lactone ring (C4-O5-C6-C8-C10, lactone C=O at O7, 1.231 A),
+>   an enediol across C8-C10 with **O11 deprotonated** (1.257 A, short and
+>   delocalised) and **O9 still protonated** (1.373 A), plus two aliphatic
+>   hydroxyls. That is **ascorbate monoanion**, C6H7O6-, as it exists at
+>   physiological pH.
+> - **The transferring hydrogen is the remaining enol O-H**: 0.998 A from O9 and
+>   1.679 A from O19 in the reactant.
+>
+> So the reaction is
+>
+> ```
+> ascorbate-  +  o-benzosemiquinone.-   ->   ascorbyl.-  +  catecholate-
+>  C6H7O6-          C6H4O2.-                  C6H6O6.-      C6H5O2-
+> ```
+>
+> charge -2 and a doublet on both sides. There is **no nitrogen anywhere in the
+> file**, so the acceptor is the catechol-derived *model* semiquinone, not
+> leukoaminochrome - the panel's leukoaminochrome variants are named `lac` and
+> `laca`. Section 10 explains why the model had to stand in.
 
 The Hessian is the 93x93 matrix of second derivatives
 
@@ -364,7 +387,51 @@ less, because these modes are nearly identical in the reactant complex and the
 saddle and cancel in the difference - and not at all for `nu*`, which is 79% a
 single hydrogen.
 
-## 10. What this leaves uncertain
+## 10. Why a model system had to stand in
+
+The obvious question is why a KIE for a leukoaminochrome paper was computed on
+*o*-benzosemiquinone. The answer is not cost - `ascorbate__laca`, the real
+leukoaminochrome variant, is **37 atoms against this system's 31**, a difference
+of no consequence.
+
+It is that **the real system never produced a saddle to take a Hessian at.**
+
+A KIE needs a converged transition state *and* a Hessian at it, for `nu*` and
+for the zero-point energies. For `ascorbate__laca`:
+
+- the r2SCAN-3c TS optimisation did not converge from the GFN2-xTB Hessian;
+- the relaxed-scan fallback found **no interior maximum**. The r2SCAN-3c profile
+  along the H-O(acceptor) coordinate runs
+
+  | H-O, A | 1.75 | 1.66 | 1.58 | 1.49 | 1.40 | 1.32 | 1.23 | 1.14 | 1.06 | 0.97 |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | kcal/mol | 0.1 | **0.0** | 0.1 | 0.5 | 1.3 | 2.4 | 3.8 | 5.2 | 6.0 | 7.0 |
+
+  still climbing at the last sampled point;
+- so the variant was logged **barrierless at this level** and stopped.
+
+No maximum means no stationary point, which means no Hessian, no `nu*`, and no
+KIE. The only DFT Hessians that exist for `laca` are GFN2-xTB ones from the
+failed TS searches.
+
+**And that "barrierless" is the panel's own Result 2 - an artifact.** Re-scoring
+three fixed points of that scan with wB97M-V reverses the final segment from
+**+1.85 to -1.75 kcal/mol**: the hybrid peaks earlier and descends while
+r2SCAN-3c is still climbing, because r2SCAN-3c flattens the surface in exactly
+the region where the electron transfer completes.
+
+So the stand-in exists **because of the failure this panel is about**. The
+screening functional deleted the saddle in the real system, and the model is the
+only place in the panel where a saddle survived to be differentiated twice.
+
+Which sets the honest limit on the KIE. The model behaves the same *in kind* -
+r2SCAN-3c puts its barrier at 3.17 kcal/mol and wB97M-V at 11.50, the same
+underestimate - but **nobody has located a hybrid saddle for the real
+leukoaminochrome system either**. That `ascorbate__laca` has a barrier at all is
+an inference from the re-scored scan, not a converged result. The KIE transfers
+from model to metabolite by assumption.
+
+## 11. What this leaves uncertain
 
 The Taylor truncation is handled - that is what choosing Eckart over Wigner
 does, and the size of it is measured above rather than assumed.

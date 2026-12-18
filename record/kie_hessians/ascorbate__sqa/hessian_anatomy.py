@@ -278,3 +278,64 @@ print("""
   degrees of freedom that were free translations and rotations of the separated
   molecules and became soft vibrations only on forming the complex.  They
   dominate every mode below ~70 cm^-1 here.""")
+
+rule("9.  What the two molecules actually are, from connectivity")
+# Read the REACTANT geometry: there the transferring H is still on the donor,
+# so ordinary covalent-radius connectivity gives the right Lewis picture.
+el, mass, xyz, H, _ = RE
+COVR = {"H": 0.31, "C": 0.76, "O": 0.66}
+bond = {a: set() for a in range(len(el))}
+for a in range(len(el)):
+    for b in range(a + 1, len(el)):
+        if np.linalg.norm(xyz[a] - xyz[b]) * BOHR < 1.25 * (COVR[el[a]] + COVR[el[b]]):
+            bond[a].add(b); bond[b].add(a)
+
+def dist(a, b):
+    return np.linalg.norm(xyz[a] - xyz[b]) * BOHR
+
+def smallest_rings():
+    found = set()
+    for start in range(len(el)):
+        stack = [(start, [start])]
+        while stack:
+            u, path = stack.pop()
+            for v in bond[u]:
+                if v == start and len(path) > 2:
+                    found.add(tuple(sorted(path)))
+                elif v not in path and len(path) < 7:
+                    stack.append((v, path + [v]))
+    keep = []
+    for r in sorted(found, key=len):
+        if not any(set(r) <= set(k) for k in keep):
+            keep.append(r)
+    return keep
+
+print("  rings:")
+for r in smallest_rings():
+    print(f"    {len(r)}-membered  " + " ".join(f"{el[a]}{a}" for a in r))
+
+print("\n  ACCEPTOR (atoms 19-30)")
+ox = [a for a in range(19, 31) if el[a] == "O"]
+cs = [next(c for c in bond[o] if el[c] == "C") for o in ox]
+print(f"    two oxygens on C{cs[0]} and C{cs[1]}; those carbons bonded: "
+      f"{cs[1] in bond[cs[0]]}  -> {'ORTHO' if cs[1] in bond[cs[0]] else 'not ortho'}")
+for o, c in zip(ox, cs):
+    hs = [h for h in bond[o] if el[h] == "H"]
+    print(f"    O{o}-C{c} = {dist(o, c):.3f} A   H on O{o}: {hs or 'none'}")
+print("    two near-equal C-O of ~1.27 A with no O-H: the delocalised")
+print("    o-benzosemiquinone RADICAL ANION, C6H4O2.-")
+
+print("\n  DONOR (atoms 0-18)")
+for o in [a for a in range(19) if el[a] == "O"]:
+    hs = [f"H{h}" for h in bond[o] if el[h] == "H"]
+    cl = ", ".join(f"C{c} {dist(o, c):.3f}" for c in bond[o] if el[c] == "C")
+    tag = "  <-- carries the transferring H" if HIDX in bond[o] else ""
+    print(f"    O{o}: {cl:<22} H: {', '.join(hs) if hs else '-':<6}{tag}")
+print("    gamma-lactone ring + an enediol with ONE oxygen deprotonated")
+print("    (short, delocalised C-O) + two aliphatic OH: ascorbate monoanion")
+
+print(f"\n  reaction:  ascorbate- + o-benzosemiquinone.-  ->  ascorbyl.- + catecholate-")
+print(f"             C6H7O6-     C6H4O2.-                   C6H6O6.-    C6H5O2-")
+print(f"  charge -2, doublet on both sides, matching the ORCA input.")
+print(f"  H{HIDX}-O9 = {dist(HIDX, 9):.3f} A (covalent), "
+      f"H{HIDX}-O19 = {dist(HIDX, 19):.3f} A (hydrogen bond) in the reactant.")
