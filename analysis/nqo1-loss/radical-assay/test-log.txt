@@ -1,0 +1,11 @@
+test_bad_sample_grid (__main__.Synthetic.test_bad_sample_grid) ... ok
+test_competitor_not_false_target (__main__.Synthetic.test_competitor_not_false_target) ... ok
+test_exactly_indistinguishable (__main__.Synthetic.test_exactly_indistinguishable) ... ok
+test_near_collinearity_flagged_in_metric (__main__.Synthetic.test_near_collinearity_flagged_in_metric) ... ok
+test_no_biological_identity_call (__main__.Synthetic.test_no_biological_identity_call) ... ok
+test_target_and_two_interferents (__main__.Synthetic.test_target_and_two_interferents) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK

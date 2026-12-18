@@ -9,6 +9,8 @@
 
 **New measurement benchmark:** [which readouts distinguish the routes?](DESIGN_BENCHMARK.md) · [Watch the corrected movie](media/Dopamine_in_Motion_NQO1_and_Radical.mp4) · [Download the model and full results](NQO1_Dopamine_Project.zip)
 
+> **Assay follow-up:** [chemically specific radical assay brief and software](radical-assay/README.md). The design is not a validated biological assay.
+
 ### 1. Pathway and evidence
 
 | Reaction or routing | Status |
