@@ -1,5 +1,13 @@
 # H/D isotope pilot and Hessian reuse
 
+>  **The KIE has also been computed** and is in
+> [`record/kie_hessians/ascorbate__sqa/KIE_RESULT.md`](record/kie_hessians/ascorbate__sqa/KIE_RESULT.md):
+> **4.08 semiclassical at 310.15 K, 5.16 with Wigner.** Eckart was implemented
+> and is reported as unusable here, because the ZPE-corrected forward barrier
+> for H (0.488 kcal/mol) falls below kT (0.616) - the same low-barrier collapse
+> this repository documents for r2SCAN-3c. No need to redo it; the scripts and
+> the validation are in that directory.
+
 > **The files requested here have been exported.** The raw `ascorbate__sqa`
 > reactant-complex and saddle Hessians, both geometries, and the ORCA jobs that
 > produced them are in
