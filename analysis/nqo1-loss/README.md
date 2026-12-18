@@ -11,6 +11,8 @@
 
 > **Assay follow-up:** [chemically specific radical assay brief and software](radical-assay/README.md). The design is not a validated biological assay.
 
+> **DFT follow-up:** [one-electron attachment pilot](one-electron-pilot/README.md), with structures, converged PBE energies, and recorded limits. Not a measured rate.
+
 ### 1. Pathway and evidence
 
 | Reaction or routing | Status |
