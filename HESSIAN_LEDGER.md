@@ -22,3 +22,7 @@ These are r²SCAN-3c validation stages, **not** ωB97M-V or DLPNO-CCSD(T) Hessia
 - [Correlated catechol benchmark](record/raw_benchmark/): fixed-geometry single-point outputs, not a correlated Hessian.
 
 For any new or recovered job, archive the exact input and geometry, atom indexing, charge/multiplicity, method and solvation, Hessian and full mode output (or their checksums and durable locations), the mode assignment, and both endpoint geometry/frequency checks. Record failures and missing artifacts explicitly.
+
+## Reuse a recovered Hessian
+
+See [the H/D reuse note](KIE_REUSE.md) and [the mass-reweighting utility](scripts/reweight_orca_hessian.py). The importer was tested against a real public ORCA file; the ascorbate reactant/saddle matrices were not recovered. The new validation does not add an antioxidant KIE to this ledger.
