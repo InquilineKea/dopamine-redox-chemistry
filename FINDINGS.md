@@ -34,6 +34,31 @@ Energies are kcal/mol relative to point 1 at each level. The last sampled segmen
 
 **11.15 is not a barrier.** The samples lie on a constrained path relaxed at a different level; no hybrid saddle or downhill connectivity was established for this pair. The fragment spin redistribution is compatible with coupled proton/electron transfer, but cannot settle its temporal ordering or rate-limiting event. This is a dianionic model, not an ensemble at physiological pH. The two catechol-containing closures remain unretested. The separate ascorbate/reference-radical saddles documented in the [validation files](record/validation/) should not be confused with this particular pair. [Scan evidence](record/barrierless_scans/ascorbate__laca.txt)
 
+## 2a. Why a variable offset changes the scientific conclusion
+
+A constant **barrier** offset shared by all reactions changes their absolute barriers but preserves their ranking. A constant **energy** shift applied to every point of a single scan cancels on referencing the scan to its first point. These are different statements, and neither implies that the high-level correction is constant for this panel.
+
+Write the correction to reaction i's barrier as δᵢ = Bᵢ(high) − Bᵢ(low). The change in the barrier gap between routes i and j is **δᵢ − δⱼ**. A shared offset cancels; a difference between offsets can narrow, erase, or reverse the original gap. The same logic applies along a reaction coordinate: if the correction changes between two points, it can change the slope. In the archived ascorbate dianion scan, the last sampled segment is **+1.85** at r²SCAN-3c and **−1.75 kcal/mol** at the hybrid level, a **−3.60 kcal/mol difference in the segment's correction**. Adding +9.4 to every point leaves that segment unchanged. Re-scoring changed the decision to stop, not merely the estimated scale of a barrier. This shows a **method-dependent path shape**, not which path is exact.
+
+### Exact-exchange ladder reported in discussion: hypothesis-generating, not a deposited benchmark
+
+The following def2-SVP values were supplied in discussion for a pair labeled chlorogenic acid / dopamine. The exact structural identities (including any truncated surrogate), charge/protonation states, reactant reference, geometry matching, dispersion/solvation settings, and raw outputs have not been verified here. Do not merge this table with the deposited catechol self-exchange benchmark or the leukoaminochrome dianion scan. Spin values are the reported saddle fragment populations in that order.
+
+| Functional | Exact exchange | Reported barrier (kcal/mol) | Reported fragment spin |
+|---|---:|---:|---|
+| r²SCAN | 0% | 6.4 | 0.48 / 0.52 |
+| r²SCANh | 10% | 9.1 | 0.48 / 0.52 |
+| TPSSh | 10% | 8.9 | 0.48 / 0.52 |
+| r²SCAN0 | 25% | 13.1 | 0.58 / 0.42 |
+| PBE0 | 25% | 11.7 | 0.48 / 0.52 |
+| r²SCAN50 | 50% | 15.7 | 0.97 / 0.03 |
+| M06-2X | 54% | 14.3 | 0.95 / 0.05 |
+| ωB97M-V | Range separated | 15.7 | 0.97 / 0.03 |
+
+Within the r²SCAN family, the barrier rises **2.7 kcal/mol** from 0% to 10% with no change at the precision of the reported fragment spin, and **6.7** by 25% before near-complete localization appears. At nominally 25%, r²SCAN0 and PBE0 differ by **1.4 kcal/mol** and have different spin partitions. These are clues that neither the percentage of exact exchange nor a single fragment-spin number is a universal correction. Changing the functional can affect the energies of both endpoints of the barrier directly as well as via its self-consistent orbitals. A step in localization may instead reflect a switch between SCF solutions. Agreement between two functionals on one value is not a correlated accuracy check. [r²SCAN global hybrid definitions](https://pubs.aip.org/aip/jcp/article-abstract/156/13/134105/2840951/Dispersion-corrected-r2SCAN-based-global-hybrid) · [Density-corrected DFT framework](https://arxiv.org/abs/2110.07849)
+
+**Discriminating calculation, not yet run:** Verify the inputs, then seed localized and delocalized SCF solutions near 25%, an intermediate fraction (about 35%), and 50% exchange within the same functional family. Follow each solution from adjacent exchange values using matched geometries, basis, solvation, dispersion treatment, and barrier reference. Check stability, fragment spin **and charge**, and separate reactant and saddle energies. At a few points cross-evaluate lower- and higher-exchange energy expressions on the **same** compatible orbitals, and each expression on **both** orbital solutions, with consistent treatment of orbital-dependent terms. That separates direct energy-expression sensitivity from orbital sensitivity without claiming access to an exact-density decomposition. Report any branch switch or failure, rather than fitting a single curve through unrelated SCF states.
+
 ## 3. Direct radical repair: a useful negative screen, with one open case
 
 The modeled process is donor–H + leukoaminochrome semiquinone → donor radical + leukoaminochrome. For this specified H-atom transfer (HAT), the electronic reaction energy is the donor electronic bond dissociation energy minus that of the acceptor's newly formed bond. Analogously, a difference of bond **free** energies gives a standard reaction free energy for matched microstates and conventions.
