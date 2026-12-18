@@ -164,6 +164,11 @@ lac_sqa were already computed at all three levels.
     leukoaminochrome, neutral               68.26        73.88          73.63
     leukoaminochrome ANION (pH 7.4)         67.17        73.95          71.87
     leukoaminochrome, puckered semiq.       68.18        73.86          73.54
+      ^ THIS is the true minimum.  The headline leukoaminochrome row above uses
+        lac_sq, which carries one imaginary mode at -56.5 cm-1 and is a saddle,
+        not a minimum (checked 2026-12-18).  The puckered conformer is 0.08
+        kcal/mol lower.  The difference changes nothing - every polyphenol stays
+        10-22 kcal/mol uphill either way - but quote the puckered row.
     catecholate anion                       76.10        80.42          79.15
     dopamine catecholate zwitterion         75.78        80.37          78.73
     catechol (reference)                    82.56        86.38          86.41

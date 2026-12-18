@@ -81,6 +81,35 @@ Values are kcal/mol at 310.15 K, ωB97M-V/def2-TZVPPD, CPCM water. The last row 
 
 Direct HAT to triplet O₂ was uphill in the modeled channel; that does **not** rule out O₂-dependent autoxidation through other paths. The superoxide channel consumes superoxide and may be thermodynamically accessible under the model. Whether it competes kinetically or whether superoxide is regenerated requires further evidence. **Aminochrome itself, the semiquinone-to-aminochrome leg, and NQO1 turnover were not computed.** No self-sustaining cycle, cellular flux, or therapeutic effect was established. [Oxidation evidence](record/oxidation_report.md)
 
+## 4a. Comproportionation: the radical does not need an oxidant
+
+NQO1 reduces aminochrome by two electrons specifically to skip the one-electron semiquinone. Aminochrome was absent from the panel until 18 December; with it built, the comproportionation can be evaluated directly:
+
+    aminochrome + leukoaminochrome  ->  2 semiquinone
+
+Free energies at 310.15 K, CPCM water, kcal/mol. Negative would mean the reaction proceeds on its own.
+
+| Method | Neutral | pH 7.4 |
+|---|---:|---:|
+| r²SCAN-3c | −2.50 | −3.58 |
+| ωB97M-V/def2-SVP | +1.69 | +1.71 |
+| ωB97M-V/def2-TZVPPD | +3.24 | +1.50 |
+
+The electronic terms were checked against the two successive O–H bond strengths, since `Q + QH2 -> 2 QH.` is `[QH2 -> QH. + H]` minus `[QH. -> Q + H]`. The two routes agree exactly at all three levels. This verifies the stoichiometry and the arithmetic; it reuses the same energies and is not an independent check of them.
+
+**The semilocal and hybrid methods disagree in sign, for the third time in this panel and the first time on something that is not a barrier.** The reaction forms two open-shell radicals from two closed-shell molecules, which is the situation where a self-interaction-prone functional is expected to over-stabilize the products. Converted to an equilibrium population of the whole aminochrome pool, r²SCAN-3c gives 79–90% and the hybrids give 3–13%. That is a qualitative difference, but note that it is a consistency argument from the earlier benchmark, not a correlated reference on this reaction.
+
+Two consequences follow if the hybrid ordering is the right one:
+
+- **The second O–H bond is weaker than the first** (69.63 versus 73.54 kcal/mol at def2-TZVPPD), so the semiquinone is unstable toward disproportionation and does not accumulate past its equilibrium share. r²SCAN-3c inverts this ordering as well.
+- **The reaction is uphill but not steeply**, so a standing equilibrium population of the radical exists wherever both oxidation states are present, peaking near 13% of the pool. Because the population goes as √([Q][QH₂]) it vanishes at both ends and is largest at partial reduction, but the curve is broad: 10% reduction already gives 7.0%. The defensible reading is that any incomplete reduction gives most of the effect, not that half-reduction is uniquely bad.
+
+**Scope:** thermodynamics only. No barrier was computed for this reaction, so these numbers describe an equilibrium population, not a rate or a flux. The population figures assume a closed pool at equilibrium with no other sink, which does not hold in a cell; read them as a bound. There is no correlated reference for this reaction, and aminochrome itself has no correlated or experimental comparison in this panel — its structure was verified internally as an *ortho*-quinone (C=O 1.2262 and 1.2425 Å, no imaginary modes), which is a consistency check and not a validation. The thioether conjugate channel is unfinished.
+
+This narrows §4 rather than supporting it: it does not show a self-sustaining cycle, and it does not show net superoxide production. What it does show is that the one-electron species is thermally accessible without any oxidant, so the absence of an oxidant is not by itself a reason to expect the radical to be absent.
+
+Record and full limits: [`record/comproportionation.md`](record/comproportionation.md). Script: [`comproportionation.py`](comproportionation.py).
+
 ## 5. Provenance and priorities
 
 - **Protocol:** ORCA 6.1.1; selected conformers in continuum water, r²SCAN-3c geometries and Hessians, hybrid single points, and a single correlated barrier check. No explicit-solvent ensemble or protein calculation. A valid saddle for a particular model is checked by its imaginary mode and the endpoints reached by displacement; a constrained scan is not equivalent.
