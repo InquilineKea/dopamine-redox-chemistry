@@ -22,6 +22,8 @@ Use NQO2 as a **literature comparison** for reduction versus net reactive-oxygen
 
 ## Credit ask and stopping rule
 
+**First optional extension, separate from this capture pilot:** compare the neutral and anionic leukoaminochrome radical + ascorbate pathways with matched references and a checked radical pKa. Do not substitute barriers from distinct acceptors for that comparison. See the [ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md).
+
 Request a capped Rowan pilot covering a common low-cost pose screen plus **two** higher-level pathways: the known aminochrome/GSH product channel and a matched competing thiol channel, preferably differing in approach geometry. For each finalist, obtain reaction energies, a validated saddle and both connected endpoints where possible, and comparable barriers relative to both encounter complex and separated reactants with an explicit convention. If feasible report an activation-strain diagnostic on consistent fragments to distinguish deformation from interaction; use it as a diagnostic, not a unique energy decomposition. Ask whether raw Hessians, modes, input and trajectory files are exportable. Quote any correlated single-point benchmark separately.
 
 Stop if no defensible reaction path or common proton inventory can be established. A steric result worth reporting would be a **stable product with a consistently higher approach barrier**, or a rank reversal between the capped and crowded models that survives conformer/protonation checks. A missing saddle is not evidence for a blocked reaction. If no ordering survives method and microstate changes, report that uncertainty and use product/adduct measurements rather than extending the compound list.
