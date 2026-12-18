@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leukoaminochrome HAT panel</title>
-<meta name="claude:search" content="A results page for a density functional theory study of hydrogen-atom transfer to leukoaminochrome, a dopamine metabolite. It reports that the semilocal method r2SCAN-3c underestimates the reaction barrier by 9.4 kcal/mol and wrongly reported one reaction as barrierless, that no polyphenol tested can repair the leukoaminochrome radical while ascorbate remains unresolved, and that the radical is thermally accessible without any oxidant through comproportionation. Reads like a technical findings page or short preprint, with reaction-coordinate and bond-strength charts, numbered results and a limits section.">
+<meta name="claude:search" content="A results page for a density functional theory study of hydrogen-atom transfer to leukoaminochrome, a dopamine metabolite. It reports that the semilocal method r2SCAN-3c underestimates the reaction barrier by 9.4 kcal/mol - a factor of 4.3 million in transition-state-theory rate at body temperature - and wrongly reported one reaction as barrierless, that no polyphenol tested can repair the leukoaminochrome radical while ascorbate remains unresolved, and that the radical is thermally accessible without any oxidant through comproportionation. Reads like a technical findings page or short preprint, with reaction-coordinate and bond-strength charts, numbered results and a limits section.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -88,6 +88,7 @@ tr.fail td{color:var(--bad)}
 .amend{font-size:.88rem;color:var(--muted);border-left:2px solid var(--rule);padding-left:14px}
 .amend b{color:var(--ink)}
 /* limits */
+.callout{border-left:3px solid var(--accent);background:var(--panel);padding:.85rem 1.1rem;margin:1.1rem 0;font-size:.95rem;line-height:1.55}
 .limits{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--warn);border-radius:3px;padding:20px 22px}
 .limits h3{margin-bottom:10px}
 .limits ul{margin:0;padding-left:1.1em}
@@ -121,8 +122,9 @@ footer p{max-width:70ch}
 
 <header>
   <p class="eyebrow">Computational study &middot; ORCA 6.1.1 &middot; December 2026</p>
-  <h1>A screening functional was wrong by 9.4 kcal/mol, and deleted a reaction</h1>
-  <p class="lede">A DFT panel on hydrogen-atom transfer to leukoaminochrome &mdash; the product of NQO1&rsquo;s &ldquo;detox&rdquo; step on a dopamine metabolite. Two findings: the cheap method everyone screens with fails here in a specific, diagnosable way, and no polyphenol tested can repair the radical anyway.</p>
+  <h1>The cheap screen was wrong by a factor of four million &mdash; then deleted the reaction entirely</h1>
+  <p class="lede"><b>If you screen hydrogen-transfer barriers with r&sup2;SCAN-3c before committing to anything expensive, this is a case where it fails.</b> On a matched catechol pair it put the barrier <span class="num">9.41</span> kcal/mol below DLPNO-CCSD(T) &mdash; at body temperature, a factor of <span class="num">4.3 million</span> in rate. On a second system it found no barrier at all, and a hybrid re-score put one back. <b>Both failures have the same cause, and you can spot it before you trust the number.</b></p>
+  <p class="lede" style="font-size:0.94em">The chemistry is hydrogen-atom transfer to leukoaminochrome, the product of NQO1&rsquo;s &ldquo;detox&rdquo; step on a dopamine metabolite. That question did not resolve: no polyphenol tested can repair the radical, and ascorbate is still open. The method result is what held.</p>
   <div class="meta">
     <span>39 systems</span><span>162 &omega;B97M-V jobs</span><span>DLPNO-CCSD(T) benchmark</span><span>one 24-core workstation</span>
   </div>
@@ -150,6 +152,7 @@ footer p{max-width:70ch}
     <div class="fig"><div id="chart-barrier"></div></div>
     <figcaption>All CPCM(water), same geometries. The dashed line is the correlated reference at 14.88 kcal/mol.</figcaption>
   </figure>
+  <p class="callout"><b>What 9.41 kcal/mol is, in units anyone feels.</b> One decade of transition-state-theory rate costs 1.42 kcal/mol at 310&nbsp;K, so this is <b>6.6 orders of magnitude</b>. A reaction the screen says is over in <b>one second</b> actually takes <b>seven weeks</b>. That conversion assumes TST with an unchanged prefactor &mdash; it is a scale for the error, not a measured rate.</p>
   <p><b>The error is density-driven, not a functional-form error.</b> Evaluating the same functional on a ROHF density instead of its own recovers almost all of it, 5.47 &rarr; 14.15. Three independent observables agree: fragment spin populations (localised <span class="num">0.9962&#8202;:&#8202;0.0072</span> at the hybrid saddle, smeared <span class="num">0.5054&#8202;:&#8202;0.5059</span> at the r&sup2;SCAN-3c saddle), the density correction, and the benchmark fixing which end of the bracket is right.</p>
   <p>Both obvious objections were tested and both fail. <b>Basis set:</b> a matched def2-TZVP control moved the error by 0.16 kcal/mol &mdash; against the objection &mdash; on geometries RMSD 0.000000 &Aring; from the DLPNO ones, seeded to the same broken-symmetry state. <b>Dispersion and gCP:</b> the qualitative failure in Figure 1 holds on the bare SCF surface too, +2.66.</p>
 </section>
