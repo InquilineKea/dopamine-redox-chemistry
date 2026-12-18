@@ -34,6 +34,32 @@ This rests on **one reaction, one geometry pair, one correlated reference**. It 
 single-point result, not a benchmark study. Whether the ~9 kcal/mol correction is transferable
 across donors and reaction classes is exactly the open question.
 
+## Third result: the screening method changed a qualitative verdict
+
+The same density-driven failure does not merely shift numbers. Three reactions in this panel
+were closed as "barrierless" because their relaxed r2SCAN-3c scans rose to the last sampled
+point. Re-scoring three points of one of them at ωB97M-V/def2-TZVPPD, on the *identical*
+geometries, moves the maximum off the endpoint and into the window:
+
+| point | O–H | r2SCAN-3c | ωB97M-V/def2-TZVPPD |
+|---|---|---|---|
+| 1 | 1.750 Å | +0.00 | +0.00 |
+| 8 | 1.143 Å | +5.11 | **+11.15** |
+| 10 | 0.970 Å | **+6.96** | +9.40 |
+
+The closing segment disagrees in sign: +1.85 against −1.75 kcal/mol. The cheap method says
+"still climbing, no saddle"; the better one says the profile peaked two points ago. Mulliken
+spin locates the cause — the radical transfers from leukoaminochrome to ascorbate across
+precisely that segment, and the maximum sits just before the transfer completes.
+
+**So a screening criterion built on self-consistent r2SCAN-3c did not just mis-rank these
+reactions, it closed them.** That is the practical cost of the 9.4 kcal/mol error above.
+
+Limits are stated in full in `record/barrierless_scans/ascorbate__laca.txt`: 3 of 10 points,
+so the maximum is bracketed rather than located and +11.15 is not a barrier height; single
+points on unrelaxed geometries; referenced to scan point 1 rather than separated reactants;
+and a charge −2 channel roughly 6.7 kcal/mol above the physiological one.
+
 ## Second result: an implicit-solvation sign flip
 
 Bare CPCM under-solvates a localized oxyanion relative to a neutral catechol. The panel's own
@@ -87,9 +113,17 @@ donors.
   (fragment spin 0.9938 : 0.0062 vs 0.9962 : 0.0072 at SVP). The matched error is slightly
   larger than the mixed one, so the −0.39 agreement did flatter the hybrid — by 0.16 kcal/mol.
   The 9.4 kcal/mol semilocal gap is unaffected and was never a basis effect.
-- Three variants were closed as "barrierless" on relaxed scans that end while the energy is
-  still rising. See `record/barrierless_scans/` — the verdict is argued both ways there, not
-  settled.
+- ~~Three variants were closed as "barrierless" on relaxed scans that end while the energy is
+  still rising.~~ **Settled 2026-12-18, against the panel.** Re-scoring three points of the
+  `ascorbate__laca` scan at ωB97M-V/def2-TZVPPD on the identical geometries inverts the
+  profile's shape: r2SCAN-3c puts its maximum at the last point (+6.96, "still rising"),
+  the hybrid puts it at point 8 (+11.15) and then *descends* to point 10 (+9.40). The 8→10
+  segment flips sign, +1.85 against −1.75. There is an interior maximum inside the window,
+  so "barrierless" was method error rather than chemistry. The spin shows why — the radical
+  moves from leukoaminochrome to ascorbate in exactly that segment, and the maximum sits
+  just before the transfer completes. The two catechol variants were closed by the same
+  criterion and have **not** been re-scored. Details and limits in
+  `record/barrierless_scans/ascorbate__laca.txt`.
 - The density-corrected jobs run r²SCAN on a ROHF density with `MaxIter 1` and crash in LEANSCF
   after printing the energy. All 104 were checked to have emitted their energy first. The crash
   is cosmetic; the protocol is unusual.

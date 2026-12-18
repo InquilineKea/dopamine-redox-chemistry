@@ -52,3 +52,54 @@ scan endpoint here is only +6.96 kcal/mol, so a real barrier of roughly 14-16 kc
 would be flattened below visibility.  "Barrierless" for ascorbate__laca is most likely
 an artifact of the same density-driven error the benchmark measured.  The three-point
 def2-TZVPPD re-score running in ascorbate__laca/rescore_tzd/ tests exactly this.
+
+================================================================================
+RESOLVED 2026-12-18 00:23 - THE "BARRIERLESS" VERDICT IS AN ARTIFACT OF THE METHOD
+================================================================================
+
+Reading (b) above is the correct one, and it can now be stated from data rather than
+argued.  Three points of this scan - 1, 8 and 10 - were re-scored as single points at
+wB97M-V/def2-TZVPPD on the IDENTICAL r2SCAN-3c geometries.  All three terminated
+normally, all three passed the stability analysis, <S^2> = 0.769, 0.769, 0.759.
+
+                            kcal/mol relative to point 1
+  pt   O-H        r2SCAN-3c ('Actual Energy')    wB97M-V/def2-TZVPPD
+   1   1.750 A              +0.00                      +0.00
+   8   1.143 A              +5.11                     +11.15
+  10   0.970 A              +6.96                      +9.40
+
+  segment 8 -> 10:   r2SCAN-3c  +1.85  (point 10 highest -> "still rising", barrierless)
+                     re-score   -1.75  (point 8 highest  -> INTERIOR MAXIMUM)
+
+The sign flips.  At the higher level the profile does NOT end at its maximum: it peaks
+near point 8 and DESCENDS 1.75 kcal/mol to point 10.  So there is an interior maximum
+inside the scanned window, and the window never was the problem - the method was.  The
+same disagreement appears on the bare SCF surface (+2.66), so it is not an artifact of
+r2SCAN-3c's D4/gCP corrections either.
+
+WHY IT HAPPENS, from the spin:
+  Mulliken spin, ascorbate (atoms 0-17 + the transferring H18) | leukoaminochrome (19-36)
+    point  1   ascorbate +0.0145 | H +0.0002 | laca +0.9853     radical on the ACCEPTOR
+    point  8   ascorbate +0.0868 | H -0.0003 | laca +0.9135     still on the acceptor
+    point 10   ascorbate +0.9336 | H -0.0029 | laca +0.0693     radical on the DONOR
+  The electron transfer COMPLETES between points 8 and 10 - exactly the segment where
+  the two methods disagree.  The maximum sits just before the spin flip, and the descent
+  to point 10 is the post-transfer relaxation.  Self-consistent r2SCAN-3c smears that
+  transfer out and loses the top, which is the same density-driven failure the catechol
+  benchmark measures as 9.4 kcal/mol on a converged saddle.
+
+WHAT THIS DOES *NOT* ESTABLISH - read before quoting it:
+  - Only 3 of the 10 points were re-scored.  Point 8 is the highest of the three SAMPLED;
+    the true maximum could lie at point 7 or 9.  The barrier is BRACKETED, not located,
+    and +11.15 is not a barrier height.
+  - These are single points on r2SCAN-3c geometries.  Nothing was re-optimized at
+    wB97M-V/def2-TZVPPD, so the saddle itself has not been found at that level.
+  - +11.15 is relative to scan point 1 (O-H 1.750 A), NOT to separated reactants, so it
+    is not a dG(double-dagger) and is not comparable to the panel's barrier table.
+  - The complex carries charge -2.  The protonation-state analysis puts this dianion
+    channel about 6.7 kcal/mol above the physiological one at pH 7.4, so this is a
+    METHOD result on a model channel, not a statement about ascorbate in vivo.
+
+The honest summary: "barrierless at r2SCAN-3c" was method error, not chemistry, and the
+variant should not have been closed on it.  Whether a true saddle exists, and where, needs
+the window extended past 0.97 A and a TS optimization at the higher level - neither done.

@@ -58,6 +58,37 @@ profiles are re-scored on a surface that reproduces the benchmark. The re-score 
 `ascorbate__laca` at wB97M-V/def2-TZVPPD tests this for one of the three; `catechol__lac` has
 the steepest profile of them and is the most likely to be hiding a real saddle.
 
+**THE RE-SCORE HAS NOW RETURNED, 2026-12-18 00:23, and it is worse than "unsafe" - the label is
+wrong.** Points 1, 8 and 10 of the `ascorbate__laca` scan were re-scored at wB97M-V/def2-TZVPPD
+on the identical r2SCAN-3c geometries (sp001 237.4 min, sp010 126.4 min, sp008 123.2 min; all
+terminated normally, all stable, <S^2> 0.769 / 0.769 / 0.759):
+
+| point | O-H | r2SCAN-3c | wB97M-V/def2-TZVPPD |
+|---|---|---|---|
+| 1 | 1.750 A | +0.00 | +0.00 |
+| 8 | 1.143 A | +5.11 | **+11.15** |
+| 10 | 0.970 A | **+6.96** | +9.40 |
+
+On the segment 8 -> 10 the two methods disagree **in sign**: r2SCAN-3c rises +1.85 (so point 10
+is its maximum, hence "still rising, barrierless"), the hybrid falls **-1.75** (so point 8 is a
+maximum and the profile DESCENDS to point 10). There is an interior maximum inside the scanned
+window. The window was never the problem; the method was. The same sign appears on the bare SCF
+surface (+2.66), so this is not a D4/gCP artifact.
+
+The spin says why: the radical sits on leukoaminochrome at points 1 and 8 (+0.985, +0.914) and
+has moved to ascorbate by point 10 (+0.934). **The electron transfer completes between points 8
+and 10 - precisely the segment where the methods disagree.** The maximum sits just before the
+spin flip. This is the same density-driven failure requirement 8 measures as 9.4 kcal/mol on a
+converged saddle, now shown to change a qualitative conclusion and not merely a number.
+
+Limits, because this is easy to over-read: only 3 of 10 points were re-scored, so point 8 is the
+highest **sampled** and the true maximum may be at 7 or 9 - the barrier is bracketed, not located,
+and +11.15 is not a barrier height. Nothing was re-optimized at the hybrid level. The reference
+is scan point 1, not separated reactants. And the complex is the charge -2 dianion, about 6.7
+kcal/mol above the physiological channel at pH 7.4. So: `ascorbate__laca` should not have been
+closed, and the two catechol variants - closed by the same criterion, never re-scored - are now
+under the same doubt.
+
 A curved correction would show the label is unsafe; it would not locate a barrier. That needs a
 transition-state search on the hybrid surface, which is a far larger job than re-scoring fixed
 geometries. See `oxidation_report.md` for what the thermodynamics say regardless.

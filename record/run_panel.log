@@ -3230,3 +3230,97 @@ ALSO VERIFIED, not corrections:
   correlated reference while self-consistent r2SCAN-3c is out by 9.4.  That gap was never a
   basis effect anyway, since r2SCAN-3c's def2-mTZVPP is already near triple-zeta quality.
   Three families still running: driver 86728, re-score 55752, conjugate 117312.
+2026-12-17T19:11:03   new peak 3.23 GB (13 processes)
+2026-12-17T19:14:50   new peak 3.85 GB (13 processes)
+2026-12-17T19:15:11   new peak 3.89 GB (13 processes)
+2026-12-17T19:44:21 end ascorbate/r2_ts ok 269.9 min
+2026-12-17T19:44:21 ascorbate: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback
+2026-12-17T19:44:21 start ascorbate/r2_scan
+2026-12-17T19:49:43 panel v2 start (validated protocol); waiting for any running ORCA job to finish
+
+2026-12-17T19:49  DRIVER RESTARTED as pid 97972 with UseFullLMP2Guess active.
+  Verified on the fresh module: closed shell emits the flag, open shell unchanged.
+  Surgical stop, because three families now have ORCA running: only processes whose command line
+  matched "r2_scan" were killed (orca 92860 + four orca_leanscf_mpi), then the driver.  The
+  re-score's sp001 (orca 47584 + 4 workers) and the conjugate's m_wb_tzd_gas (orca 109780 + 2)
+  were confirmed still alive afterwards, as was the keeper.  Cost of the restart: 4 min of
+  r2_scan, plus the usual ~40 min DC replay.  New driver is waiting for the running ORCA jobs to
+  finish before taking cores, which is its own gate working correctly.
+
+2026-12-17  CORRECTION to what was reported to the user about ascorbate/r2_ts.
+  It was described as "converged - 269.9 min, ok".  THAT IS WRONG.  The log's "ok" means ORCA
+  exited cleanly, not that the optimizer converged.  r2_ts.out contains ORCA TERMINATED NORMALLY
+  but has NO "OPTIMIZATION HAS CONVERGED" / "HURRAY" line, and used exactly 100 geometry cycles -
+  the cap.  The driver itself detected this and logged, in the same second as the end line:
+  "ascorbate: r2SCAN-3c TS not converged from the xTB Hessian; trying the relaxed-scan fallback".
+  CONSEQUENCE: the ascorbate control variant has NO transition state after 4.5 h.  It is now on
+  the relaxed-scan fallback - the same path that produced the three contested "barrierless"
+  verdicts, with the same interpretive problem (a scan that may end before the saddle).  So this
+  variant should NOT be presented tomorrow as a validated saddle, and it is a fourth instance of
+  the panel's TS searches struggling on ascorbate-containing complexes.
+2026-12-18T00:23:36 ascorbate__sqa: TS check ok=True {'nimag': 1, 'imag_freq': -1042.5324528486728, 'H_fraction': 0.9795641635049288, 'cos_H_vs_OO': -0.9993428912199243, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.3947733332704724, 'OdH': 1.2343127271543193, 'HOa': 1.1701213363186662, 'OHO': 169.72061988335562}
+2026-12-18T00:23:36 ascorbate__sqa: dn_plus -> re (O_d-H 0.998, H-O_a 1.679, dE vs TS -3.17 kcal/mol)
+2026-12-18T00:23:36 ascorbate__sqa: dn_minus -> pr (O_d-H 3.297, H-O_a 0.985, dE vs TS -6.02 kcal/mol)
+2026-12-18T00:23:36 ascorbate__sqa: re minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T00:23:36 ascorbate__sqa: pr minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T00:23:36 start ascorbate__sqa/re_dc3c
+2026-12-18T00:23:57 end ascorbate__sqa/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:23:57 start ascorbate__sqa/re_dc
+2026-12-18T00:24:17 end ascorbate__sqa/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:24:17 start ascorbate__sqa/pr_dc3c
+2026-12-18T00:24:38 end ascorbate__sqa/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:24:38 start ascorbate__sqa/pr_dc
+2026-12-18T00:24:58 end ascorbate__sqa/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:24:58 start ascorbate__sqa/ts_dc3c
+2026-12-18T00:25:19 end ascorbate__sqa/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:25:19 start ascorbate__sqa/ts_dc
+2026-12-18T00:25:40 end ascorbate__sqa/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:25:40 ascorbate__sqa: variant done
+2026-12-18T00:25:40 ascorbate__daz: TS check ok=True {'nimag': 1, 'imag_freq': -880.5143737687066, 'H_fraction': 0.9716455186137255, 'cos_H_vs_OO': 0.9983788267845336, 'other_imag': [], 'stage': 'r2_ts', 'main_mode_ok': True} {'OO': 2.3966787445083124, 'OdH': 1.258350587842667, 'HOa': 1.14512988257857, 'OHO': 171.36737895529495}
+2026-12-18T00:25:40 ascorbate__daz: dn_plus -> pr (O_d-H 3.303, H-O_a 0.985, dE vs TS -5.28 kcal/mol)
+2026-12-18T00:25:40 ascorbate__daz: dn_minus -> re (O_d-H 0.998, H-O_a 1.666, dE vs TS -3.67 kcal/mol)
+2026-12-18T00:25:40 ascorbate__daz: pr minimum (r2_dn_plus) imaginary modes = []
+2026-12-18T00:25:40 ascorbate__daz: re minimum (r2_dn_minus) imaginary modes = []
+2026-12-18T00:25:40 start ascorbate__daz/re_dc3c
+2026-12-18T00:26:00 end ascorbate__daz/re_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:26:00 start ascorbate__daz/re_dc
+2026-12-18T00:26:21 end ascorbate__daz/re_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:26:21 start ascorbate__daz/pr_dc3c
+2026-12-18T00:26:41 end ascorbate__daz/pr_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:26:41 start ascorbate__daz/pr_dc
+2026-12-18T00:27:02 end ascorbate__daz/pr_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:27:02 start ascorbate__daz/ts_dc3c
+2026-12-18T00:27:22 end ascorbate__daz/ts_dc3c FAILED rc=4294967293 0.3 min
+2026-12-18T00:27:22 start ascorbate__daz/ts_dc
+2026-12-18T00:27:43 end ascorbate__daz/ts_dc FAILED rc=4294967293 0.3 min
+2026-12-18T00:27:43 ascorbate__daz: variant done
+2026-12-18T00:27:43 start catechol/catechol_dlpno
+2026-12-18T00:28:04   new peak 0.37 GB (5 processes)
+2026-12-18T00:28:24   new peak 0.41 GB (5 processes)
+2026-12-18T00:28:45   new peak 10.18 GB (5 processes)
+2026-12-18T00:29:05   new peak 10.42 GB (5 processes)
+2026-12-18T00:30:28   new peak 11.52 GB (5 processes)
+
+2026-12-18T00:23  THREE-POINT RE-SCORE FINISHED - and it overturns the "barrierless" closure.
+  sp001 -1198.885071881618 (237.4 min), sp010 -1198.870087545603 (126.4 min),
+  sp008 -1198.867304700566 (123.2 min).  All ORCA TERMINATED NORMALLY, all stable,
+  <S^2> 0.768525 / 0.759383 / 0.769298.  wB97M-V/def2-TZVPPD, charge -2 mult 2, on the
+  unchanged r2SCAN-3c scan geometries g001/g008/g010.
+  Relative to point 1:  r2SCAN-3c  p8 +5.11, p10 +6.96   (p10 highest -> "barrierless")
+                        re-score   p8 +11.15, p10 +9.40  (p8 highest -> INTERIOR MAXIMUM)
+  The 8->10 segment flips sign: +1.85 vs -1.75.  Also +2.66 on the bare SCF surface, so it
+  is not a D4/gCP artifact.  Spin: radical on laca at p1 (+0.985) and p8 (+0.914), on
+  ascorbate by p10 (+0.934) - the electron transfer completes in exactly that segment, and
+  the maximum sits just before it.
+  LIMITS recorded in the files: 3 of 10 points only (maximum bracketed, not located, and
+  +11.15 is not a barrier height); single points on r2SCAN-3c geometries with nothing
+  re-optimized; referenced to scan point 1, not separated reactants; charge -2 dianion,
+  ~6.7 kcal/mol above the physiological channel.
+  Corrected in barrierless_scans/ascorbate__laca.txt and requirements_status.md.  The two
+  catechol variants were closed by the same criterion and have NOT been re-scored - they
+  now carry the same doubt.
+  NOTE on my own extraction: I first read the SCF surface from r2_scan.out and got p1
+  -1198.59344661, which disagreed with the bundle's -1198.58832132.  The bundle was right:
+  both surfaces are in the file (lines 164921 'Actual Energy', 164933 SCF) and my regex
+  missed the quoted one.  For a composite method the 'Actual Energy' is the total; the
+  comparison above uses it.  No published number was affected.
