@@ -28,6 +28,14 @@
 
 Other removal and return rates are effective bookkeeping terms, not identified enzymes or claims of net ROS production. Prior NQO1 P187S homozygote tissue work supports considering a near-null regime, but neither the **illustrative 5% setting** nor any model output measures residual activity in an individual, tissue or neuron. [Genotype–phenotype study](https://pubmed.ncbi.nlm.nih.gov/10208650/).
 
+### How bound FAD lets NQO1 reduce aminochrome
+
+**NQO1 (DT-diaphorase) uses its own bound FAD to reduce aminochrome back to leukoaminochrome.** NADH or NADPH first reduces the bound FAD. The reduced flavin then passes two reducing equivalents to aminochrome, regenerating FAD without releasing a free semiquinone in that step. FAD is the reusable relay, not a freely circulating reagent. [NQO1 catalytic study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7554937/) · [Aminochrome study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4833033/)
+
+**The P187S bottleneck appears to be recharging the flavin.** In one purified-enzyme study, that step was about **300× slower with NADH and 70× slower with NADPH**, based on bimolecular rate constants. Once the flavin was reduced, it still reduced **benzoquinone and menadione** within the instrument’s ~5 ms dead time. Those were model quinones: the slowdown numbers aren’t aminochrome-specific and do not measure cellular flux. [P187S kinetics study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4612375/)
+
+That makes **NQO1 the two-electron bypass** and **GSTM2 the trapping route**. NQO1 returns aminochrome to the unconjugated catechol; GSTM2 makes the distinct product 4-S-glutathionyl-5,6-dihydroxyindoline, which resisted reoxidation under the published test conditions. Avoiding the radical on one turnover and trapping the quinone in a more oxidation-resistant product are different wins. [GSTM2 product study](https://pubmed.ncbi.nlm.nih.gov/9038184/)
+
 ### 2. Computation and results
 
 One unit of DOQ enters a linear, mass-conserving network. Rate constants and time are dimensionless for interpretation (per arbitrary model time unit). AUC is the modeled concentration-fraction integral, not exposure in a person. Lifetime AUC and finite follow-up at model time 12 are reported separately. WT denotes the model reference rate of 0.8; near-null uses 0.04. No rate was fit to biological data.
