@@ -1,5 +1,14 @@
 # Pathway Diversion & Post-Handoff Fate of the Cysteine-Persulfide Radical (`CysSS•`)
 
+## Current follow-up: which diversions survived the first checks?
+
+1. **Sulfur radical fate / pH.** The two PBE0 initializations agree for the rigid 2.75 Å methylthiolate contact (−2.22 electronic kcal/mol; roughly 30% Mulliken spin on methylthiolate). At 3.45 Å the contact is still −1.71, so the shorter distance only adds about 0.51 kcal/mol of stabilization; this is not a validated hemibond. The two 2.85 Å O₂ nominal-doublet starts converge to essentially the same broken-symmetry solution (⟨S²⟩ ≈ 1.761 vs 0.750), rejected as a pure doublet. [Full methods, raw results and limits](IMPLEMENTATION_LEDGER.md). Compared with the original pH proposal, the [recalculated scenario](diversion-gate-reanalysis.json) shows why a **77× thiolate decrease is not a 77× reduction in total radical loss**: if the assumed direct O₂ term stays at 102 s⁻¹, shifting pH 7.4 → 5.5 reduces the sum of those two competing terms only **1.09–1.88×**. The model crossover shifts from **32.7–57.0 nM to 30.0–30.4 nM**. With no direct oxygen term the thiolate component scales 77× by construction. This is an assumption sensitivity check, not a prediction of superoxide emission or vesicular chemistry.
+2. **DOPAL–carnosine.** A reported reaction signal does not assign the product, and the later [LC–MS/MS study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527522/) did not detect a DOPAL–carnosine conjugate. The proposed dehydration-product composition C₁₇H₂₀N₄O₅ gives **m/z 361.15065 [M+H]⁺ or 359.13609 [M−H]⁻**. These are theoretical targets, not detections or structural assignments; an open imine and cyclic isomer share them. Use product fragments and authenticated controls before computing named-adduct oxidation. [DOPAL hydrate/explicit-water controls](../redox-mechanism-notes/DOPAL_BRANCH.md) are separate and complete at their stated levels.
+3. **Zn/Fe competition.** Under an ideal matched one-ligand, 1:1 model, ( [ZnL]/[FeL]=(K_{Zn}/K_{Fe}) (a_{Zn}/a_{Fe}) ). Even 100× more **free** zinc yields only a tie if iron's conditional affinity is 100× greater. This is a sensitivity example, not a measured zinc or iron affinity. The [aqueous Fe(III) dopamine study](https://pubmed.ncbi.nlm.nih.gov/16634598/) finds pH-dependent mono/bis/tris complexes; the [Zn(II) dopamine study](https://doi.org/10.1002/cjoc.200990179) uses a different solvent/ionic-strength regime. Do not divide those constants or assume the aquo ions dominate, and do not substitute a fixed cluster for a measured competition experiment. A matched speciation/product check is the next gate; no new metal DFT or experiment was run.
+
+The dated proposals below are retained for provenance. Where they give untested product structures, idealized metal exchanges, expected compute times or single-number thresholds, use the gates above. [Numerical inputs and reproducible scenario script](diversion-gate-reanalysis.json).
+
+
 **Current decisions:** [Queue policy](QUEUE_POLICY.json) specifies what to keep, limit, freeze or prune, without deleting data. [Execution tracker](SWARM_EXECUTION_TRACKER.md) and [implementation ledger](IMPLEMENTATION_LEDGER.md) reflect later accepted, rejected and pending calculations. The pruning table records the original review, not a warrant to ignore newer results.
 
 **Scope:** Independent chemistry audit of this repository's branch snapshots (`DOPAL_BRANCH.md`, `INTERCEPTION_MAP.md`, `GAP_MAP.md`, `recombination-path/`, `matched-donor-fate/`, `polarized-basis/`, `LIPOATE_AND_ANTIOXIDANTS.md`, `thiol-reduction-vs-trapping/`, `oxygen-repair-benchmark/`) cross-checked against existing public campaign logs (`nqo1.wordpress.com` posts #3, #7, #8, #12–13, #42–43) to eliminate duplication and stop low-information queue sprawl.
@@ -219,10 +228,9 @@ $$\text{DOPAL}\;(\text{C}_8\text{H}_8\text{O}_3,\; q=0,\; 2S+1=1) \;+\; \text{Ca
 
 ---
 
-## 4. Recommended Execution Sequence (Zero Sprawl)
+## 4. Current execution order
 
-1. **Today (low-memory CPU VM, `< 10 min` CPU):** Run the **2-point `PBE0/def2-SVPD` `CysSS•` Branch B vs. Branch C check** (`CysSSOO•` and `[CysSS∴SCH₃]•⁻` + already-verified `O₂·(H₂O)₃` ET) — settles whether `GS⁻` hemibonding beats direct `O₂` addition.
-2. **Next (low-memory CPU VM, `< 15 min` CPU):** Run **Diversion 2** (`DOPAL–carnosine` `cat`/`quinone` matched 2H exchange vs. `DOPAL` aldehyde) alongside the **1 missing `DOPAL` hydrate `PBE/def2-SVPD` pair**, to prove whether aldehyde capture avoids the `−5.185 kcal/mol` `DOPAC⁻` ring-oxidation penalty.
-3. **Close legacy P0/P1 blockers (per `GAP_MAP.md`):** Finish the **1 missing oxidized full `GSH–C4` adduct** point and the **2 matched `ascorbate + cyclic SQ` hybrid midpoint** starts.
-4. **Bench handoff (1 afternoon, 2 cheap tube assays):** (a) `CysSS•` slow-flux `± GSH` at **pH 7.4 vs. 5.5** (`N₂` vs. air; LC-MS `Cys-S₄-Cys : CysSSSG` + SOD-sensitive `O₂•⁻`); (b) `Zn²⁺` vs. `Fe²⁺` `2×2` Chelex-treated dopamine autoxidation (`480 nm` + `O₂`).
-5. **Freeze/prune immediately:** `modafinil`, the 109 pending `selenium-followup` rows, extra polyphenol/H-donor repeats, `allylSSH` saddle retries, and superoxide overtone fits.
+1. Finish only the already-queued sulfur contact states. Test a relaxed, electronically stable contact before assigning a hemibond. Do not treat a two-point comparison as a rate ranking.
+2. Keep DOPAL–carnosine behind product identification. Matched covalent hydrate and explicit-water sensitivity checks are already logged.
+3. Keep zinc/iron behind matched speciation and product controls. The simplified competition model is a sensitivity check, not evidence of protection.
+4. Follow the [queue policy](QUEUE_POLICY.json). The archived experimental ideas and computational proposals are not completed assays.
