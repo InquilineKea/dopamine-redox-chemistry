@@ -1,0 +1,4423 @@
+{
+  "semiempirical": [
+    {
+      "model": "GFN2-xTB ALPB water, ASE 3.30.0/tblite 0.8.0, default quadrature, accuracy .18",
+      "load": "uncapped",
+      "threads": 1,
+      "peak_rss_MiB": 139.27734375,
+      "wall_s": 401.42842612500004,
+      "states": {
+        "AC": {
+          "formula": {
+            "O": 2,
+            "C": 8,
+            "N": 1,
+            "H": 7
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -863.5228884382678,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "e2596a69e1523cfcc1a2f3fa2775ced565989fda5b7664b284421c6cf2c354d5"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -863.5224836301927,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "c4fec3b293a80964b8282b111d5082c71d014b7adc29474f9dd87d9f262c063e"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -863.5228884382678,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "e2596a69e1523cfcc1a2f3fa2775ced565989fda5b7664b284421c6cf2c354d5"
+          },
+          "wall_s": 0.7320634499999983
+        },
+        "LAC": {
+          "formula": {
+            "O": 2,
+            "C": 8,
+            "N": 1,
+            "H": 9
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -892.494573524169,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "14ca721fd5cd5cfcfdeec8c69c86f06ebd1c698661f9d37cdad720589d09d886"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -892.3740756649613,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "f571c432828b13ba7e0420d46d8464f60ba86522cd22fae3a0a235145532b58f"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -892.494573524169,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "14ca721fd5cd5cfcfdeec8c69c86f06ebd1c698661f9d37cdad720589d09d886"
+          },
+          "wall_s": 0.38967645200000334
+        },
+        "O2": {
+          "formula": {
+            "O": 2
+          },
+          "charge": 0,
+          "multiplicity": 3,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -215.63456941884692,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "cae1e16ff8f684d6888409687c36aab27b846e4c26adf1f41ec60f42b9cdf93d"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -215.63456941884692,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "cae1e16ff8f684d6888409687c36aab27b846e4c26adf1f41ec60f42b9cdf93d"
+          },
+          "wall_s": 0.002343621000022722
+        },
+        "peroxide": {
+          "formula": {
+            "O": 2,
+            "H": 2
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -246.81723786624286,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "0240995a2d28c5eb2a4508659a689ba9870389a7761ce6f949331a5b0e80753e"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -246.81748949922374,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "c30a7a527d6951d739af984fadf2cc409601dc1c463fb70b93c4c48ace2fdd6d"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -246.81748949922374,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "c30a7a527d6951d739af984fadf2cc409601dc1c463fb70b93c4c48ace2fdd6d"
+          },
+          "wall_s": 0.022602414000004956
+        },
+        "formic": {
+          "formula": {
+            "O": 2,
+            "C": 1,
+            "H": 2
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -307.31245339583774,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "a36e7ee49abae961bf977ff8c42e27d0cce28d868003dc1f608dcafb32af2984"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -307.31292137356456,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "7ccc3827f66da8e1a6d6a83056982df10ee1d464ba77f78c90ea6ecc2efbe3d7"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -307.31292137356456,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "7ccc3827f66da8e1a6d6a83056982df10ee1d464ba77f78c90ea6ecc2efbe3d7"
+          },
+          "wall_s": 0.044037065999987135
+        },
+        "formate": {
+          "formula": {
+            "O": 2,
+            "C": 1,
+            "H": 1
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -302.25944429321464,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "4095b7f789241d70cd1c34d58e00915c07db769e26b8e20f7af5c4b515651b56"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -302.2593883708209,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "9beb20e6cafed293decc3ce843fcd25e61ce2ecbbe4a475bd6c140e193a28fba"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -302.25944429321464,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "4095b7f789241d70cd1c34d58e00915c07db769e26b8e20f7af5c4b515651b56"
+          },
+          "wall_s": 0.022493419999989328
+        },
+        "GSH": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 1,
+            "H": 16
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1806.7196324699316,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "ecab598b5869a980c824bc827ec343cfe1b8fa958b689883b5b2ddf0c8c4e69f"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1807.043446222798,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "878215a6f683998caabacbebefc7b2d61acabc9b6148318a94562fb1213b4ac2"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1806.9429509646072,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "90af8af7e45a41d0d5f5c73279a81566caa1c3a10c39124396f25c519c4c8248"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -1807.043446222798,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "878215a6f683998caabacbebefc7b2d61acabc9b6148318a94562fb1213b4ac2"
+          },
+          "wall_s": 11.405608967000006
+        },
+        "GSH_Sminus": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 1,
+            "H": 15
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1801.57464574288,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "69bf957db14ebaefcf4fba0ed461181382ce4ff6960e78222d42a66da000a5b3"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1801.0745030278592,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "dc603cb315116cb3bfa7f3cdadbc19c15f2b9c3d6c28d168d4c289ee0b4b4ec8"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1801.2594038245106,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "6bd939b2fa695abe20a8f96db1b119ecf1224606ba0e35ab19087a6312ed2c23"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -1801.57464574288,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "69bf957db14ebaefcf4fba0ed461181382ce4ff6960e78222d42a66da000a5b3"
+          },
+          "wall_s": 6.782951705000016
+        },
+        "GSH_red": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 23
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2671.8431134698467,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.793828897851923,
+              "sha256": "5f582139ef14627f0280c4026e83c05bef8b6814c912ffe13e05b4c7168ab58f"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2672.008154594126,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7858440295838007,
+              "sha256": "a1eb3d5cc5b24eb002b9f870002df9d60f9806bf2737816d22fd6a74d87c4bda"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2672.066440673261,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7912032321517664,
+              "sha256": "5354cb827fdf8dbbf83c6c0fbb6d514d7026fa6d82318f408cd85545b96a2012"
+            },
+            {
+              "seed": 3,
+              "archived_authentic_start": true,
+              "energy_eV": -2671.990254524183,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7777580017667105,
+              "sha256": "0138ad80386dbf31539d0fb39c60d7b40b2e26585c9b070c8bf068d0e4fecc8a"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2672.066440673261,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7912032321517664,
+            "sha256": "5354cb827fdf8dbbf83c6c0fbb6d514d7026fa6d82318f408cd85545b96a2012"
+          },
+          "wall_s": 26.739358246000023
+        },
+        "GSH_ox": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 21
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2642.9365961932226,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7616677589662801,
+              "sha256": "98c64248ef0ffaf212a3eb25fc458209843be4329d91e2b7cec07ab49312b808"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2643.0738052793495,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7693640478179498,
+              "sha256": "556819457b0eab9f4e269ee863b2a121597b7a1639ae542d7bc824f5047c3e54"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2642.8320046025074,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7693844958372278,
+              "sha256": "c8634441acaa1780b6eb88279e33b42cf3d537b18963ea63156b0f06a05e46e4"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2643.0738052793495,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7693640478179498,
+            "sha256": "556819457b0eab9f4e269ee863b2a121597b7a1639ae542d7bc824f5047c3e54"
+          },
+          "wall_s": 26.204215906
+        },
+        "GSH_red_O5": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2666.366539186929,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7836114170428972,
+              "sha256": "777d96e04dc20a1c28287c456dec995a8c699574bd29623d94bbbfb4765f409c"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2665.7312072997347,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7771171882994528,
+              "sha256": "c959c938fb9339fe0afb44489fad72ab6f2d29a3ad454dfcaf96c3e7c843d84f"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2666.4147138562603,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7807697569370733,
+              "sha256": "bf025175ff71da1dd705554d1874ba82ff415f91deff4e529899f7e40a7685af"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2666.4147138562603,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7807697569370733,
+            "sha256": "bf025175ff71da1dd705554d1874ba82ff415f91deff4e529899f7e40a7685af"
+          },
+          "wall_s": 38.87393181799996
+        },
+        "GSH_red_O6": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2666.229825829807,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.787825331110317,
+              "sha256": "7699d9cd657335108af6c2ed2171a334736200148c8a019ff1caecdbe7c5467c"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2666.2445374180325,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7890802752889228,
+              "sha256": "2a7301158988090f437125ee7c51bdfb06e0bafe003deb6ce5c89f24f197c6af"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2665.951118584337,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7786769681322903,
+              "sha256": "d685e75d713be01d098d0a669ecddee84cc3c97e3ef125895473ad6a511753af"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2666.2445374180325,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7890802752889228,
+            "sha256": "2a7301158988090f437125ee7c51bdfb06e0bafe003deb6ce5c89f24f197c6af"
+          },
+          "wall_s": 46.312382678000006
+        },
+        "GSSH": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 2,
+            "H": 16
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1895.8418405483528,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "804fce4387542c96fe997d105f6e71a678ac8b7c51932328ada5dcd903185a7b"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1895.3654565585991,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "1eb340f5fe287fce348472f69934bc8042de92a4eca5f8e3ee0f8c6d7dea4e34"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1895.876401051104,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "c02317eda429e68e613236fb3fa490ed3173d033d5c5445482909cecef9bda76"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1895.876401051104,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "c02317eda429e68e613236fb3fa490ed3173d033d5c5445482909cecef9bda76"
+          },
+          "wall_s": 11.711554999999976
+        },
+        "GSSH_Sminus": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 2,
+            "H": 15
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1890.0820462538238,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "ce82d1102990afff5c6da8370aa60d01eed22f5a3c1909cf345b593fa7d046cd"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1890.2288346510381,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "9888da58e22e97097aa03f927209860e591a315e25210ddf851f3b28e5a57f2f"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1890.6431725424573,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "fb9b69a0d71ca6828e81df62ffaeab648654b8cff05ea5285691922885e540ee"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1890.6431725424573,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "fb9b69a0d71ca6828e81df62ffaeab648654b8cff05ea5285691922885e540ee"
+          },
+          "wall_s": 7.639216746999978
+        },
+        "GSSH_red": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 23
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2760.5624765239136,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7919309692294993,
+              "sha256": "7df627918f8c8d4901154b87a9a54de60de467168798368a15965212462b948b"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2760.798962587618,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7846156481808537,
+              "sha256": "8458901bdda593fc1d95c52be9d677c61123e340519376a399de5ddc19855164"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2760.8985505636383,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.8019378925798555,
+              "sha256": "e0a3c49f2ff1ce501084476041956053d70cb7340fe21ede569830591dcb172f"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2760.8985505636383,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.8019378925798555,
+            "sha256": "e0a3c49f2ff1ce501084476041956053d70cb7340fe21ede569830591dcb172f"
+          },
+          "wall_s": 33.01172484700004
+        },
+        "GSSH_ox": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 21
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2731.841673628612,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7872832804039718,
+              "sha256": "95723c3982dffdffcc964471337bb0eb7852048809e01e70b1a5ef9a0d504b65"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2731.977524583374,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7906294285824762,
+              "sha256": "5d3ad4efc3ff0b7ccf2a8ba876e02fc866f220ed51fc06bb95e15b5b90c04161"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2732.153978072924,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.779241177878901,
+              "sha256": "55e8f7d6ba01cfc37df0dc590e0acc7c1ede9d57cb04e22e733d1de5d5883771"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2732.153978072924,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.779241177878901,
+            "sha256": "55e8f7d6ba01cfc37df0dc590e0acc7c1ede9d57cb04e22e733d1de5d5883771"
+          },
+          "wall_s": 39.068021525000006
+        },
+        "GSSH_red_O5": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2755.0671623724165,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7840485346930364,
+              "sha256": "2e6d5af039ec3bd3b4d91d3e8b3b2d61fa9772fd5f826da7fe9f3278782fc681"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2755.2334228517398,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7730654934273136,
+              "sha256": "4e1abceb88f97c84544b76cec7f4f8ee744037d4b12adc67d9fc6b6c9625f90b"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2755.235598742817,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7825325719386598,
+              "sha256": "dcff4bdc23ef353038ec314f8ee2435b7a5af27ecf2777e0071f19eeb01dc7d6"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2755.235598742817,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7825325719386598,
+            "sha256": "dcff4bdc23ef353038ec314f8ee2435b7a5af27ecf2777e0071f19eeb01dc7d6"
+          },
+          "wall_s": 40.29725827100003
+        },
+        "GSSH_red_O6": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2755.255522033185,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7944992756535723,
+              "sha256": "dcf33f1b67e248964d8afd76ed78fdd73420ea9a690b5c4e47a2faecb38a4d07"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2754.7820011239437,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7871618413481232,
+              "sha256": "d4ae81e88fad9678c25c0b0e3932c7af3a13942f38ef9776f43ab10c172059f6"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2755.0988378936863,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7869101538711343,
+              "sha256": "51a0baaec1e5a6942eadb426ab2a40c474100fc0b7e674ccd92c5b062bb92c26"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -2755.255522033185,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7944992756535723,
+            "sha256": "dcf33f1b67e248964d8afd76ed78fdd73420ea9a690b5c4e47a2faecb38a4d07"
+          },
+          "wall_s": 35.638820082999985
+        },
+        "NAC": {
+          "formula": {
+            "C": 5,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 8
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -912.0767009024892,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "92d15fafde6a1fed38b58a49fcd124fdd965fd05cfae28275777a6d3c4d6c131"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -912.1131603141569,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "23ab4bd8e92509d3b5855b69a15eeaa69c7685ae5d9484818a7bb2c6f74b4c11"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -912.1131603141569,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "23ab4bd8e92509d3b5855b69a15eeaa69c7685ae5d9484818a7bb2c6f74b4c11"
+          },
+          "wall_s": 0.6317117479999297
+        },
+        "NAC_Sminus": {
+          "formula": {
+            "C": 5,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 7
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -906.4709662811426,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "c06382b0ac929f9587982be8a28d5f4e10cbc8e4f7ff894ba3088f641066fb76"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -906.4718319486996,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "250621f07c1df89b2d9d6d43f5af022c0a721be9b128ef9f375b9967eea0ca09"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -906.4718319486996,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "250621f07c1df89b2d9d6d43f5af022c0a721be9b128ef9f375b9967eea0ca09"
+          },
+          "wall_s": 1.0668338149999954
+        },
+        "NAC_red": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 15
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1777.2581936915715,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7953394213364717,
+              "sha256": "232fc536eea8ada1ff1c1d89162d1f51673474a9ceca543e88da752079604dd3"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1777.2119753396996,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7850503254453334,
+              "sha256": "e5b794e391502aa4263e39a157da46d53d0538e27e272a4d237f69245d108239"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1777.2854332493591,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.794323921200086,
+              "sha256": "20759d31c908193f77c57e92fe76e34fca8ff7f8b3435b6b9872a6a173566672"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1777.2854332493591,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.794323921200086,
+            "sha256": "20759d31c908193f77c57e92fe76e34fca8ff7f8b3435b6b9872a6a173566672"
+          },
+          "wall_s": 7.266232142000035
+        },
+        "NAC_ox": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 13
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1748.576333709081,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7674346025601675,
+              "sha256": "a3d9050261b494d0e532be9050c85d678f1c5024f5eda0d02bf8babb6224a23d"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1748.0361767642075,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7953845252457665,
+              "sha256": "b5e6ddcfb42bce72d5ebb9231e94d7cdabbe7b26c066880b048a17a836da734d"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1748.6242623679198,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7710003907272223,
+              "sha256": "6460b3e2cf3a31c41a0155ac336e39420f47ca477e95f300911b9f9bdcb0afec"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1748.6242623679198,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7710003907272223,
+            "sha256": "6460b3e2cf3a31c41a0155ac336e39420f47ca477e95f300911b9f9bdcb0afec"
+          },
+          "wall_s": 11.43038935200002
+        },
+        "NAC_red_O5": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 14
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.2489686449858,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7847031763606644,
+              "sha256": "f4c2d565acd6c1df2b309c5da1a2c795a69ff395def88fe4d97fd653c578447f"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.1814814695522,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.785300263619427,
+              "sha256": "8f43c52ebb22e28c2c0c5521f13be2aba6d595f694733707497f65923f1658a2"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.1865827842148,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.785827410187307,
+              "sha256": "0a9fccd1033fb4a9eb2460c586a8a9164e9922aa6fc65bdc6edb7616a165430b"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -1771.2489686449858,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7847031763606644,
+            "sha256": "f4c2d565acd6c1df2b309c5da1a2c795a69ff395def88fe4d97fd653c578447f"
+          },
+          "wall_s": 5.57306529799996
+        },
+        "NAC_red_O6": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 14
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.205248278929,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7988628937560962,
+              "sha256": "3bbdcf8601277024240f1acce80f5657e668c5f3dba99a4b41d7b1e9fa8985d1"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.2271487330022,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7941344375738755,
+              "sha256": "8297ba7b9c08b18fd1822a9d6a7d3c3eab0fe3cb45f6648d429b86580dc6e221"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1771.5398932145004,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7857096427938102,
+              "sha256": "52ee59153660b20a03cebc4335c3c8e5046ec605713ecc3aecc95465a8d219e4"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1771.5398932145004,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7857096427938102,
+            "sha256": "52ee59153660b20a03cebc4335c3c8e5046ec605713ecc3aecc95465a8d219e4"
+          },
+          "wall_s": 9.393216422000023
+        },
+        "NACET": {
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 13
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1089.0817023877094,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "991d6052f7685bc40a59d79be0b12cb0aa23edf47c1005f2ce2e37e06c9419c3"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1089.0922046105748,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "efb6697be04a19a2aa5025e22c73a6d3878938a698a7bda6b04b5db85e7f1451"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1089.0735375172737,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "bfba80f5e489654db92d8b1b36bf6dc33be062c12eff900317bad155ced5cf22"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -1089.0922046105748,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "efb6697be04a19a2aa5025e22c73a6d3878938a698a7bda6b04b5db85e7f1451"
+          },
+          "wall_s": 1.341518396999959
+        },
+        "NACET_Sminus": {
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 12
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1083.6883918014346,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "07322f8251c90c466eb0b1a1461107cab1ad2929a26734338012c735b3eb06ee"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1083.6930032088958,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "03c538e8953d6bf8155b837e8aa201d08ebefd0d45bd7836468188bdb41aad91"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1083.5655254126686,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "cb17118e99e337620e31929fc3555b01f1a36a21937bd67eb2a8d03601f13556"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -1083.6930032088958,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "03c538e8953d6bf8155b837e8aa201d08ebefd0d45bd7836468188bdb41aad91"
+          },
+          "wall_s": 2.3645036439999103
+        },
+        "NACET_red": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 20
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1954.195217287638,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7862962082727323,
+              "sha256": "5a8fc24e21ca1b96d37e9cbe5b0406f2ec316dd9df88017238ababebddc7a7f8"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1954.0081427808402,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7855096775468686,
+              "sha256": "e8257cecddf087ba3149810846072b3b0eb91d10f4a368bd53cafa1c83b43bb3"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1954.1769377564656,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7878231937772135,
+              "sha256": "47c7dada102ec0cad2f9b99cbfcc137545daf65b35f5ca96a8e2b60daff4e825"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -1954.195217287638,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7862962082727323,
+            "sha256": "5a8fc24e21ca1b96d37e9cbe5b0406f2ec316dd9df88017238ababebddc7a7f8"
+          },
+          "wall_s": 6.299548697999967
+        },
+        "NACET_ox": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 18
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1925.5554723102905,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7844024181690612,
+              "sha256": "e228a87df3d9c79d88814bf0da8764a1720d0649c3f932d7bb5f687b4b8c6c55"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1925.3649634660126,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7708738520540188,
+              "sha256": "aaa96107d92eeca25c47ab8025cd0d90e0adfd2a8783c969323a6f039bc03761"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1925.4492197030718,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.775492518005478,
+              "sha256": "70ccefa5392da11dac35e1a30fb74406a8ce8c9b5dd9ee725c42b321c829fe51"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -1925.5554723102905,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7844024181690612,
+            "sha256": "e228a87df3d9c79d88814bf0da8764a1720d0649c3f932d7bb5f687b4b8c6c55"
+          },
+          "wall_s": 10.848096951000002
+        },
+        "NACET_red_O5": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 19
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.7562918576868,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7792121824253189,
+              "sha256": "3115f0bfbce914ab1a6f217dedfde495f225e17a106bf8d626313b0638ee88bf"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.4537539640198,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7847684704703957,
+              "sha256": "1adc6d08da0e686a58ec5fb69778d37108ca851e3d93347f9dca3c1bfb47f3ed"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.7826723283551,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7781057421418496,
+              "sha256": "1446c7a2e06c3209a5fb38628e219e5badc8e82db3eecb9723aa461c5231c2e0"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1948.7826723283551,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7781057421418496,
+            "sha256": "1446c7a2e06c3209a5fb38628e219e5badc8e82db3eecb9723aa461c5231c2e0"
+          },
+          "wall_s": 10.21244452399992
+        },
+        "NACET_red_O6": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 19
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.3319894437543,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7895468850476615,
+              "sha256": "ebbc716843be40a53fa6304d65577961c870a277e55f9f4de32d04c49d3d4444"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.3546553814726,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7914894201269862,
+              "sha256": "586d810cbff73a84f306bb8e31fe0442cb123805de3a9b476a826b37e211e126"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1948.5637106830777,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.791979613354426,
+              "sha256": "7bc20af271763d6dddebcc1ecb5b94fae0848e7af5173813511bd4d7de050f84"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1948.5637106830777,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.791979613354426,
+            "sha256": "7bc20af271763d6dddebcc1ecb5b94fae0848e7af5173813511bd4d7de050f84"
+          },
+          "wall_s": 10.073139905999938
+        }
+      },
+      "reactions": {
+        "GSH_SH_C4": {
+          "reactants": [
+            "GSH",
+            "AC"
+          ],
+          "products": [
+            "GSH_red"
+          ],
+          "deltaE_kcal_mol": -34.59326639928832
+        },
+        "GSH_red_AC_exchange": {
+          "reactants": [
+            "GSH_red",
+            "AC"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": 0.4831255792896703
+        },
+        "GSH_red_O2_to_peroxide": {
+          "reactants": [
+            "GSH_red",
+            "O2"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -50.509164707845095
+        },
+        "GSH_Sminus_C4_O5": {
+          "reactants": [
+            "GSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSH_red_O5"
+          ],
+          "deltaE_kcal_mol": -30.37488485912221
+        },
+        "GSH_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "GSH_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -13.312841069073354
+        },
+        "GSH_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "GSH_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -64.3051313562186
+        },
+        "GSH_Sminus_C4_O6": {
+          "reactants": [
+            "GSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSH_red_O6"
+          ],
+          "deltaE_kcal_mol": -26.45052297093566
+        },
+        "GSH_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "GSH_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -17.237202957259907
+        },
+        "GSH_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "GSH_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -68.22949324440515
+        },
+        "GSSH_SH_C4": {
+          "reactants": [
+            "GSSH",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red"
+          ],
+          "deltaE_kcal_mol": -34.57378166780294
+        },
+        "GSSH_red_AC_exchange": {
+          "reactants": [
+            "GSSH_red",
+            "AC"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -5.237340857292071
+        },
+        "GSSH_red_O2_to_peroxide": {
+          "reactants": [
+            "GSSH_red",
+            "O2"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -56.22963114443732
+        },
+        "GSSH_Sminus_C4_O5": {
+          "reactants": [
+            "GSSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red_O5"
+          ],
+          "deltaE_kcal_mol": -24.66412668662392
+        },
+        "GSSH_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "GSSH_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -19.292162242824038
+        },
+        "GSSH_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "GSSH_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -70.28445252996929
+        },
+        "GSSH_Sminus_C4_O6": {
+          "reactants": [
+            "GSSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red_O6"
+          ],
+          "deltaE_kcal_mol": -25.12356867649531
+        },
+        "GSSH_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "GSSH_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -18.832720252952647
+        },
+        "GSSH_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "GSSH_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -69.82501054009789
+        },
+        "NAC_SH_C4": {
+          "reactants": [
+            "NAC",
+            "AC"
+          ],
+          "products": [
+            "NAC_red"
+          ],
+          "deltaE_kcal_mol": -38.035710032132776
+        },
+        "NAC_red_AC_exchange": {
+          "reactants": [
+            "NAC_red",
+            "AC"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -7.160627654573177
+        },
+        "NAC_red_O2_to_peroxide": {
+          "reactants": [
+            "NAC_red",
+            "O2"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -58.15291794170794
+        },
+        "NAC_Sminus_C4_O5": {
+          "reactants": [
+            "NAC_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NAC_red_O5"
+          ],
+          "deltaE_kcal_mol": -28.923651907099554
+        },
+        "NAC_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "NAC_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -29.828858439119102
+        },
+        "NAC_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "NAC_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -80.82114872625387
+        },
+        "NAC_Sminus_C4_O6": {
+          "reactants": [
+            "NAC_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NAC_red_O6"
+          ],
+          "deltaE_kcal_mol": -35.63253184858478
+        },
+        "NAC_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "NAC_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -23.119978497633873
+        },
+        "NAC_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "NAC_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -74.11226878476863
+        },
+        "NACET_SH_C4": {
+          "reactants": [
+            "NACET",
+            "AC"
+          ],
+          "products": [
+            "NACET_red"
+          ],
+          "deltaE_kcal_mol": -36.43853053868008
+        },
+        "NACET_red_AC_exchange": {
+          "reactants": [
+            "NACET_red",
+            "AC"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -7.65472074003935
+        },
+        "NACET_red_O2_to_peroxide": {
+          "reactants": [
+            "NACET_red",
+            "O2"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -58.6470110271846
+        },
+        "NACET_Sminus_C4_O5": {
+          "reactants": [
+            "NACET_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NACET_red_O5"
+          ],
+          "deltaE_kcal_mol": -36.13082079073616
+        },
+        "NACET_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "NACET_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -15.935022725614246
+        },
+        "NACET_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "NACET_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -66.9273130127595
+        },
+        "NACET_Sminus_C4_O6": {
+          "reactants": [
+            "NACET_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NACET_red_O6"
+          ],
+          "deltaE_kcal_mol": -31.0814453034493
+        },
+        "NACET_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "NACET_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -20.9843982129011
+        },
+        "NACET_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "NACET_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -71.97668850004635
+        }
+      }
+    },
+    {
+      "model": "GFN1-xTB ALPB water, ASE 3.30.0/tblite 0.8.0, default quadrature, accuracy .18",
+      "load": "uncapped",
+      "threads": 1,
+      "peak_rss_MiB": null,
+      "wall_s": null,
+      "states": {
+        "AC": {
+          "formula": {
+            "O": 2,
+            "C": 8,
+            "N": 1,
+            "H": 7
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -905.0188551065643,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "d47eb7bffffa64fd6671f8b372d962fd2c9a55c510634cb47d45d9f96052f69b"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -905.0213821945953,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "f0b67c9f14ecca5c7c58c3998eb4cdd05a316b815ffcb7def13a89b1df4297f5"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -905.0213821945953,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "f0b67c9f14ecca5c7c58c3998eb4cdd05a316b815ffcb7def13a89b1df4297f5"
+          },
+          "wall_s": 0.6305633449999846
+        },
+        "LAC": {
+          "formula": {
+            "O": 2,
+            "C": 8,
+            "N": 1,
+            "H": 9
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -935.9796151396856,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "575a52f1ee9471e5f7b90421b8c41da759a364244bdce37c67e823d301bc3a65"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -935.9079532912147,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "47b6fd2033bd8104059cac90499ea7db3d9d3b5b8a405a977bed17f21320fa9c"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -935.9796151396856,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "575a52f1ee9471e5f7b90421b8c41da759a364244bdce37c67e823d301bc3a65"
+          },
+          "wall_s": 0.5469506120000176
+        },
+        "O2": {
+          "formula": {
+            "O": 2
+          },
+          "charge": 0,
+          "multiplicity": 3,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -248.66219843353628,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "f3a0d0ab4f43b221e51c8d003f1b32fa3a6eefc4903d52464c369c6a28582de7"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -248.66219843353628,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "f3a0d0ab4f43b221e51c8d003f1b32fa3a6eefc4903d52464c369c6a28582de7"
+          },
+          "wall_s": 0.004969882000011694
+        },
+        "peroxide": {
+          "formula": {
+            "O": 2,
+            "H": 2
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -282.34940196708965,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "25816836a1cf6d7214c861e01aa4c9e2468829bb192f7aa20f69c861d2562437"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -282.347397228974,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "ed55fe4fb5b566b4d41411d22579891f9a2b4e01a6bf8b67306bc4429ef584ae"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -282.34940196708965,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "25816836a1cf6d7214c861e01aa4c9e2468829bb192f7aa20f69c861d2562437"
+          },
+          "wall_s": 0.020324735999992072
+        },
+        "formic": {
+          "formula": {
+            "O": 2,
+            "C": 1,
+            "H": 2
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -342.8662422297929,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "a1983345c7fcfbada5d10460623f49bd142dada66cc0d8ab7f0ddefeecd48f7e"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -342.86529440734296,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "a8f6af24017a1ded55c8b5c224ae0dd12e57b694689019209a599620b49f28f9"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -342.8662422297929,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "a1983345c7fcfbada5d10460623f49bd142dada66cc0d8ab7f0ddefeecd48f7e"
+          },
+          "wall_s": 0.05402397200001019
+        },
+        "formate": {
+          "formula": {
+            "O": 2,
+            "C": 1,
+            "H": 1
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -336.95800090255733,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "5cccaae3889dd95d9d85ab8d7c59d7f637979078a5ed7c530ede9d28a52350c3"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -336.95802727607656,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "2d381a82aa6c1d942b77aa9e3e73b41e8578849490a48920d5669ba3cc19a994"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -336.95802727607656,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "2d381a82aa6c1d942b77aa9e3e73b41e8578849490a48920d5669ba3cc19a994"
+          },
+          "wall_s": 0.022566737000005332
+        },
+        "GSH": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 1,
+            "H": 16
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1951.5962664866179,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "0283b3c03867973213a108a9410d3ce1c1d525e91db184cc5e38bc6c30ac12a8"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1951.8795325893957,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "61798d77b2f86d1dcc17350373050a86f3d648869560f72ac9f4c9d7aef15782"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1951.7311922521847,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "6dce8ba0d1eb3c3bce446d1b68c7dd3ac8c7d452d5cbe96217e692f7547eca0f"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -1951.8795325893957,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "61798d77b2f86d1dcc17350373050a86f3d648869560f72ac9f4c9d7aef15782"
+          },
+          "wall_s": 9.485405565000008
+        },
+        "GSH_Sminus": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 1,
+            "H": 15
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1945.6435214349779,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "e0159f4b3b5451c6591dbf91ee6b81cb51f3bbbbfe903ed38666ab254afee76f"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1945.199353209574,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "c240113d870f55705e6db231fa65c161ae83db0bb1c32e2fd1b89ce9ac97c455"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1945.5540025696505,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "d65c732d599e032731edf485d585febe749584052262259767561383f7174f5e"
+            }
+          ],
+          "best": null,
+          "wall_s": 17.986632858999997
+        },
+        "GSH_red": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 23
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2858.337005669144,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7791507810971212,
+              "sha256": "c78b7110064ec22d00bd0a96114326597ac6beb8eef625cf2952d341254dc89e"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2858.8456529848177,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7787134144815782,
+              "sha256": "55c329fec49f39bbca45ae8f1626ed364fea2cccac48606f53e7cf25d3571ee1"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2858.588876972584,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.778289080049528,
+              "sha256": "55c324dcf0f14459460a7cbdd51fc98815ac9b77374c6dd706cf49ffc1721450"
+            },
+            {
+              "seed": 3,
+              "archived_authentic_start": true,
+              "energy_eV": -2858.4140690305544,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7794291849336192,
+              "sha256": "cf48d2f0bb8b3bf9aff00f28bafb32965cb66d03f350c9c9dfb8a21b85c36b2c"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2858.8456529848177,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7787134144815782,
+            "sha256": "55c329fec49f39bbca45ae8f1626ed364fea2cccac48606f53e7cf25d3571ee1"
+          },
+          "wall_s": 37.459708527000004
+        },
+        "GSH_ox": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 21
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2827.6375164885376,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.751936777970982,
+              "sha256": "f4b52224c0840d18e770e5eabc6428ad1c431f8952dba3a3371edb766ce5fc90"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2827.710848330382,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7670578219049415,
+              "sha256": "fb1fea6423b6ca5067c390f3f9c1bcb844adeffea7ff8805fa48da812aa842c4"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2827.5967964280326,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7479632692128126,
+              "sha256": "25f327b29a6e23598315669e68bc48c449808dcaa419a14e4b8ab2381b4e5aa5"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2827.710848330382,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7670578219049415,
+            "sha256": "fb1fea6423b6ca5067c390f3f9c1bcb844adeffea7ff8805fa48da812aa842c4"
+          },
+          "wall_s": 29.239478888999997
+        },
+        "GSH_red_O5": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2852.5848886638273,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.773165802935529,
+              "sha256": "d32c565a84c4b50a8c0d442521d3604d20887d70152143fcea877c5762362e04"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2852.00715555857,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.776154826003999,
+              "sha256": "f18a0803e7abcb814a1ef1d2caf08a29bd09775a6a6d4a888a142273e756e649"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2852.61134312838,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.778524907421473,
+              "sha256": "ba71a5c15a81921c641239de5e88b50009db6c5e107621c2975445f778b08247"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2852.61134312838,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.778524907421473,
+            "sha256": "ba71a5c15a81921c641239de5e88b50009db6c5e107621c2975445f778b08247"
+          },
+          "wall_s": 50.71007984100004
+        },
+        "GSH_red_O6": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 1,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2852.2530280703018,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7784812020945746,
+              "sha256": "e75901a4d3c0855111f509a9988abdf972beb14ba5644388107864cdfb567048"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2852.4877251150065,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7784766118111754,
+              "sha256": "03a572934dbe65cb07f303c35a085d90f1c27208e9dd3b04159013fdf1266dc1"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2851.9753918258693,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7812969593964942,
+              "sha256": "74a3d8f6803aa919c6222b45c3af82755918f8cb4a36cd11f442e8c8b7eeef74"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2852.4877251150065,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7784766118111754,
+            "sha256": "03a572934dbe65cb07f303c35a085d90f1c27208e9dd3b04159013fdf1266dc1"
+          },
+          "wall_s": 32.442806751000035
+        },
+        "GSSH": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 2,
+            "H": 16
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2052.430208810382,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "ac817bebbd1b31cfb11951a8feb911e1af4b1a66b08ad1a1be320cdc693736d1"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2052.2218313012318,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "658c90ff9075ea70f93371c84ac6c9081c10efd008387d6d20ebc6c63ff4fc63"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2052.7294146200807,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "25483fc1140a1c4648e85d229b280ece89d5f2c1960523e4fc2a01bda05c9774"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2052.7294146200807,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "25483fc1140a1c4648e85d229b280ece89d5f2c1960523e4fc2a01bda05c9774"
+          },
+          "wall_s": 13.892868349000025
+        },
+        "GSSH_Sminus": {
+          "formula": {
+            "N": 3,
+            "C": 10,
+            "O": 6,
+            "S": 2,
+            "H": 15
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2044.2639316832124,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "209d09c91f0a272dcd44e8002f0cc1bd9eedb682d5152bd43e08b4adb2def82f"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2044.6618111380935,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "3d9f3b38b3a024f1b471bcfef598b71db552b2b3795f7ae65d42b759e474f424"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2044.788664043925,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "2c9dcb359f2f99efb604dacbc91f89bf0afe2dd77af35bd3391bc7f2cbd712df"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2044.788664043925,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "2c9dcb359f2f99efb604dacbc91f89bf0afe2dd77af35bd3391bc7f2cbd712df"
+          },
+          "wall_s": 22.97049003899997
+        },
+        "GSSH_red": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 23
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2959.1718207307003,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.775546255539659,
+              "sha256": "5552d1de9841e96c733ba25e824e28a494c64abf444a97481241107bdc9af40a"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2959.418503814036,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7806395031767455,
+              "sha256": "9ff06b4d57d825d50caaa291b18dc884863a09f66be5bbe6bb0ed50d1c37326d"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2959.154804050566,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7801772762535168,
+              "sha256": "618b0e6b40fd058ea26aa5314bf5d792625d62725f5f1ab2e2806505a6bf972c"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2959.418503814036,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7806395031767455,
+            "sha256": "9ff06b4d57d825d50caaa291b18dc884863a09f66be5bbe6bb0ed50d1c37326d"
+          },
+          "wall_s": 48.70036485999998
+        },
+        "GSSH_ox": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 21
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2928.619974424355,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7703299038038296,
+              "sha256": "a66c4542ed2aec6faa02e40ea693a8c39ff51e117b321eaddabf55af8b91d91a"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2928.3738993163106,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7829708449391584,
+              "sha256": "da353b29f3e98c8bad82b2d05bda0227e0aaf610967c589f731859ab60ca8611"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2928.6658620368344,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.762217231553778,
+              "sha256": "2b331f0c95bf2410991384de8f45de00e449383c7552669845f7ec76b96ce5a9"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2928.6658620368344,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.762217231553778,
+            "sha256": "2b331f0c95bf2410991384de8f45de00e449383c7552669845f7ec76b96ce5a9"
+          },
+          "wall_s": 35.476182093000034
+        },
+        "GSSH_red_O5": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.2187785085043,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7832892375744467,
+              "sha256": "3ad5430a0eb7ee7110ae898aab39d597cf882dec9d2a3df319e6619dd1692251"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.3308725067773,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.775535685711002,
+              "sha256": "993641cbaa0cc60944b11647843f330b5b4c47f65edf01c9f37f966e64d5d171"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.309666124052,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7764956396629776,
+              "sha256": "0b447f8f29ed5b1a96ff54d110970da40cdcb86ad24652258bcedbce85ae895e"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -2953.3308725067773,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.775535685711002,
+            "sha256": "993641cbaa0cc60944b11647843f330b5b4c47f65edf01c9f37f966e64d5d171"
+          },
+          "wall_s": 43.801735484999995
+        },
+        "GSSH_red_O6": {
+          "formula": {
+            "N": 4,
+            "C": 18,
+            "O": 8,
+            "S": 2,
+            "H": 22
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.372451962798,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.783394136659933,
+              "sha256": "3d995ad375d6b6795c2acc0bbd775e2119a74acc4950f09c4923707a3c020bdb"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.057150336917,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7865900531985663,
+              "sha256": "172d4f2f1376aac42a79298c595ce22e2c56b45820ae89b4e29e2078b1ff1881"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2953.211066531234,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7830381874866683,
+              "sha256": "49a4f25eda9a8ef72d6150639ec838417a8a2d6591b5105c2da98f7969eb2a1d"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -2953.372451962798,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.783394136659933,
+            "sha256": "3d995ad375d6b6795c2acc0bbd775e2119a74acc4950f09c4923707a3c020bdb"
+          },
+          "wall_s": 38.411927073000015
+        },
+        "NAC": {
+          "formula": {
+            "C": 5,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 8
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -986.7442012884325,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "9e4d7bf248c350b6820042368544ea686826f3b87dc205aadb17fc2f4c15fe68"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -986.7605982590125,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "d5c80846b94ac0cf07363e72bdb8abd6f567ee3b329d9caaea9f3ea795152c2e"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -986.7605982590125,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "d5c80846b94ac0cf07363e72bdb8abd6f567ee3b329d9caaea9f3ea795152c2e"
+          },
+          "wall_s": 0.7099946580000278
+        },
+        "NAC_Sminus": {
+          "formula": {
+            "C": 5,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 7
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -979.241981331264,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "f5fe7011c85ae47d118b2a4cf56f579b0eb554d7e3bc155cec033d00832e86ba"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -979.2425378715596,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "98c52a553c74358f4ff17651163e0d10c131345cd303ac6f5e1163020bde0d67"
+            }
+          ],
+          "best": null,
+          "wall_s": 2.0702401160000363
+        },
+        "NAC_red": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 15
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1893.6464366786697,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.776184259233341,
+              "sha256": "0647705374e3bc18413c8056976f3d2b05fa604c2c7835db8cbcf4f65a81f5de"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1893.7452648975766,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.777133093845548,
+              "sha256": "d724416156dd778be4428ceb759232957690ae466f14cc063a3cbf3214ab1b39"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1893.6284560002787,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.77972005791717,
+              "sha256": "03f80b70fe4d979d9307f19cadbabacfdd01ff372f783502b4bc9a8a61b5eed5"
+            }
+          ],
+          "best": {
+            "seed": 1,
+            "archived_authentic_start": false,
+            "energy_eV": -1893.7452648975766,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.777133093845548,
+            "sha256": "d724416156dd778be4428ceb759232957690ae466f14cc063a3cbf3214ab1b39"
+          },
+          "wall_s": 8.650662711999985
+        },
+        "NAC_ox": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 13
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1862.8200470744953,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.767097076991475,
+              "sha256": "bfd904abd070682d7b4f4268872f8c30eceb6431b0d32d7bea3d5b6c91b16b51"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1862.7309553880602,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7760137403854421,
+              "sha256": "a047d50d6e0566b7a8115d660e703f577ee8009422497e6f65f3cce3bfd824a3"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1863.0607047804783,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7574038219678594,
+              "sha256": "70a59800a2bd93067b04159ebdb69d1b8e57da2a46791bd2f4216cb028e06a6b"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1863.0607047804783,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7574038219678594,
+            "sha256": "70a59800a2bd93067b04159ebdb69d1b8e57da2a46791bd2f4216cb028e06a6b"
+          },
+          "wall_s": 6.751226793000001
+        },
+        "NAC_red_O5": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 14
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.073132569626,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7796804500140808,
+              "sha256": "ce117a443572554ea4d81b0bc8f8bac387962d57cb5b82851f22d61b38b064ec"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.0809650861531,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.782041535114089,
+              "sha256": "3dc33fdf6cc4d9f754e62426267cb1a2f297aa8f9ac54d937e646d10daefef8f"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.1377088528293,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7795597325450772,
+              "sha256": "15afbd6b7dd2d1a2179872cba04f1bbab9a0f1aa3c8b2ff02803d2adb7f5aea3"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1887.1377088528293,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7795597325450772,
+            "sha256": "15afbd6b7dd2d1a2179872cba04f1bbab9a0f1aa3c8b2ff02803d2adb7f5aea3"
+          },
+          "wall_s": 11.630983280999999
+        },
+        "NAC_red_O6": {
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 14
+          },
+          "charge": -2,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.2595481981107,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7818318189143556,
+              "sha256": "b852d4353a674dfd183dffef36fd158e428d3b055b1ad2339cb8d9823c2ed460"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.2052973014372,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7870235454434462,
+              "sha256": "4997a48bcd416fccbb32687e9f41c89bc442cc34c74bbf44db382d5f37b4fb7b"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1887.3341573503162,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7825947123225283,
+              "sha256": "e8dba7e8275e136a0f1a3755413122009cf4eccfe3333cb70a5aa693c76f9fcd"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1887.3341573503162,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7825947123225283,
+            "sha256": "e8dba7e8275e136a0f1a3755413122009cf4eccfe3333cb70a5aa693c76f9fcd"
+          },
+          "wall_s": 11.86328461800008
+        },
+        "NACET": {
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 13
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1166.2850540129405,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "624129da43e1bf3a885d8cc36d85cd35bd34b84758e98413a7841bff66013ba0"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1166.2270038033882,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "021258a27faa7348e8b833cdec47239dd8d9a6741468ff31f479b6c543fdb457"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1166.2766741489725,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "9e6042f76f070e0de0e0c4fc68bf90c43e541d27a1c257f1491ab2675cc31944"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -1166.2850540129405,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "624129da43e1bf3a885d8cc36d85cd35bd34b84758e98413a7841bff66013ba0"
+          },
+          "wall_s": 2.1164827979999927
+        },
+        "NACET_Sminus": {
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 12
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -1159.5858140181786,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "6c8ea08146e6ca75ceb15300890af771d499a75ca865129d477aed086e9adf28"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -1159.6205916976419,
+              "accepted": false,
+              "converged": true,
+              "hydrogen_owner": false,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "e08a7f47c63584ef461518db3dab9dd2e7efeb924f83320c7bad8cedf3928b5c"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -1158.6147800784015,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": null,
+              "sha256": "24059cfca77adb0debda947218c2df2da43dfa26fcc4278767775f3604f4cb37"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -1158.6147800784015,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": null,
+            "sha256": "24059cfca77adb0debda947218c2df2da43dfa26fcc4278767775f3604f4cb37"
+          },
+          "wall_s": 4.249378441999966
+        },
+        "NACET_red": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 20
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2073.1199863506176,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7817403677717425,
+              "sha256": "80c176b760f44bc0c2e28f5ba06cf38d8d381dec80bf15e01080c82434c03648"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2072.9363708518617,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.774770977183234,
+              "sha256": "7f0e588894775a993cfc2f38d63242351176aba484eb6249b0b35c39d7412489"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2073.1025311270723,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7752787685693225,
+              "sha256": "c707b209c7f8ef9750b2c5ba0f47cda1cb0e57a8109a14d506823eeaa6c356b9"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -2073.1199863506176,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7817403677717425,
+            "sha256": "80c176b760f44bc0c2e28f5ba06cf38d8d381dec80bf15e01080c82434c03648"
+          },
+          "wall_s": 6.6785043170000336
+        },
+        "NACET_ox": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 18
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2042.4080743259717,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7798170946524354,
+              "sha256": "a3e154c1dbb7d9def2f36e16eee755aa067f3a1b2ded2d00fa044b60d0db5d59"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2042.3444224110615,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7549509978887146,
+              "sha256": "7e97f15604f23210fba4b7b10b69610d0c512537c42f20b3dd5a2ff8c4c2315a"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2042.3634159373917,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7716000565887142,
+              "sha256": "e51e1673b7a1842c3382297db7348118c1cde6be9199898c8ce3e367803c4a6d"
+            }
+          ],
+          "best": {
+            "seed": 0,
+            "archived_authentic_start": false,
+            "energy_eV": -2042.4080743259717,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7798170946524354,
+            "sha256": "a3e154c1dbb7d9def2f36e16eee755aa067f3a1b2ded2d00fa044b60d0db5d59"
+          },
+          "wall_s": 16.299984532999986
+        },
+        "NACET_red_O5": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 19
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2067.0697134027064,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7779399499990916,
+              "sha256": "563b87698e87e9d8275bdff0588d604b7874a21987e829fae6bee41ef1d17d65"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2066.8304292253783,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7750785733434347,
+              "sha256": "17f4c05f13d3ced82edf912257752b24c98dcecd5186e847e55c22479fde3d05"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2067.0761093030987,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7750121980088376,
+              "sha256": "042c96e03142af40dfbc6b7a23ccad374d72c671fefeef5b89c74b6972ab3e59"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2067.0761093030987,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7750121980088376,
+            "sha256": "042c96e03142af40dfbc6b7a23ccad374d72c671fefeef5b89c74b6972ab3e59"
+          },
+          "wall_s": 10.658169238000028
+        },
+        "NACET_red_O6": {
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 19
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "candidates": [
+            {
+              "seed": 0,
+              "archived_authentic_start": false,
+              "energy_eV": -2066.7975214933454,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.785135637459361,
+              "sha256": "c352dc871d462e2d7e6bc9fe9f1b8a849e0f61c7b427bd2879a2b316d3528bfa"
+            },
+            {
+              "seed": 1,
+              "archived_authentic_start": false,
+              "energy_eV": -2066.895202873726,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7826979002601906,
+              "sha256": "23bed81134aec81a2b667fa5c4a1e99ea06ebf9bb3d6f44a8c1de340e22b450b"
+            },
+            {
+              "seed": 2,
+              "archived_authentic_start": false,
+              "energy_eV": -2066.9061885376555,
+              "accepted": true,
+              "converged": true,
+              "hydrogen_owner": true,
+              "mapped_heavy_graph": true,
+              "chirality": true,
+              "SC_A": 1.7828912868605788,
+              "sha256": "b225104d4235336326e38d8c3dce493541080fc9ed01445da244c572f53d11a9"
+            }
+          ],
+          "best": {
+            "seed": 2,
+            "archived_authentic_start": false,
+            "energy_eV": -2066.9061885376555,
+            "accepted": true,
+            "converged": true,
+            "hydrogen_owner": true,
+            "mapped_heavy_graph": true,
+            "chirality": true,
+            "SC_A": 1.7828912868605788,
+            "sha256": "b225104d4235336326e38d8c3dce493541080fc9ed01445da244c572f53d11a9"
+          },
+          "wall_s": 14.072226451999995
+        }
+      },
+      "reactions": {
+        "GSH_SH_C4": {
+          "reactants": [
+            "GSH",
+            "AC"
+          ],
+          "products": [
+            "GSH_red"
+          ],
+          "deltaE_kcal_mol": -44.84672823864729
+        },
+        "GSH_red_AC_exchange": {
+          "reactants": [
+            "GSH_red",
+            "AC"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": 4.0718403434862225
+        },
+        "GSH_red_O2_to_peroxide": {
+          "reactants": [
+            "GSH_red",
+            "O2"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -58.85971635656349
+        },
+        "GSH_Sminus_C4_O5": {
+          "reactants": [
+            "GSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSH_red_O5"
+          ],
+          "blocked_species": [
+            "GSH_Sminus"
+          ]
+        },
+        "GSH_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "GSH_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -3.4480867480325816
+        },
+        "GSH_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "GSH_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -66.37964344809278
+        },
+        "GSH_Sminus_C4_O6": {
+          "reactants": [
+            "GSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSH_red_O6"
+          ],
+          "blocked_species": [
+            "GSH_Sminus"
+          ]
+        },
+        "GSH_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "GSH_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -6.298785854378831
+        },
+        "GSH_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "GSH_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -69.23034255443903
+        },
+        "GSSH_SH_C4": {
+          "reactants": [
+            "GSSH",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red"
+          ],
+          "deltaE_kcal_mol": -38.45823697513077
+        },
+        "GSSH_red_AC_exchange": {
+          "reactants": [
+            "GSSH_red",
+            "AC"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -4.7410449543620405
+        },
+        "GSSH_red_O2_to_peroxide": {
+          "reactants": [
+            "GSSH_red",
+            "O2"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -67.67260165441175
+        },
+        "GSSH_Sminus_C4_O5": {
+          "reactants": [
+            "GSSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red_O5"
+          ],
+          "deltaE_kcal_mol": -81.19218245463084
+        },
+        "GSSH_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "GSSH_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -8.878484351306472
+        },
+        "GSSH_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "GSSH_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -71.81004105136667
+        },
+        "GSSH_Sminus_C4_O6": {
+          "reactants": [
+            "GSSH_Sminus",
+            "AC"
+          ],
+          "products": [
+            "GSSH_red_O6"
+          ],
+          "deltaE_kcal_mol": -82.15102748769712
+        },
+        "GSSH_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "GSSH_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -7.919639318250683
+        },
+        "GSSH_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "GSSH_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "GSSH_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -70.8511960183004
+        },
+        "NAC_SH_C4": {
+          "reactants": [
+            "NAC",
+            "AC"
+          ],
+          "products": [
+            "NAC_red"
+          ],
+          "deltaE_kcal_mol": -45.27441476514031
+        },
+        "NAC_red_AC_exchange": {
+          "reactants": [
+            "NAC_red",
+            "AC"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -6.311045331469746
+        },
+        "NAC_red_O2_to_peroxide": {
+          "reactants": [
+            "NAC_red",
+            "O2"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -69.24260203151945
+        },
+        "NAC_Sminus_C4_O5": {
+          "reactants": [
+            "NAC_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NAC_red_O5"
+          ],
+          "blocked_species": [
+            "NAC_Sminus"
+          ]
+        },
+        "NAC_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "NAC_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -22.43823398970185
+        },
+        "NAC_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "NAC_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -85.36979068974108
+        },
+        "NAC_Sminus_C4_O6": {
+          "reactants": [
+            "NAC_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NAC_red_O6"
+          ],
+          "blocked_species": [
+            "NAC_Sminus"
+          ]
+        },
+        "NAC_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "NAC_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -17.908024023166405
+        },
+        "NAC_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "NAC_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NAC_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -80.83958072320563
+        },
+        "NACET_SH_C4": {
+          "reactants": [
+            "NACET",
+            "AC"
+          ],
+          "products": [
+            "NACET_red"
+          ],
+          "deltaE_kcal_mol": -41.821459762239556
+        },
+        "NACET_red_AC_exchange": {
+          "reactants": [
+            "NACET_red",
+            "AC"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC"
+          ],
+          "deltaE_kcal_mol": -5.680295360045884
+        },
+        "NACET_red_O2_to_peroxide": {
+          "reactants": [
+            "NACET_red",
+            "O2"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide"
+          ],
+          "deltaE_kcal_mol": -68.6118520600956
+        },
+        "NACET_Sminus_C4_O5": {
+          "reactants": [
+            "NACET_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NACET_red_O5"
+          ],
+          "deltaE_kcal_mol": -79.3270629171317
+        },
+        "NACET_phenolate_AC_exchange_O5": {
+          "reactants": [
+            "NACET_red_O5",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -8.808737558820496
+        },
+        "NACET_phenolate_O2_to_peroxide_O5": {
+          "reactants": [
+            "NACET_red_O5",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -71.7402942588807
+        },
+        "NACET_Sminus_C4_O6": {
+          "reactants": [
+            "NACET_Sminus",
+            "AC"
+          ],
+          "products": [
+            "NACET_red_O6"
+          ],
+          "deltaE_kcal_mol": -75.40859698341404
+        },
+        "NACET_phenolate_AC_exchange_O6": {
+          "reactants": [
+            "NACET_red_O6",
+            "AC",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "LAC",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -12.72720349254865
+        },
+        "NACET_phenolate_O2_to_peroxide_O6": {
+          "reactants": [
+            "NACET_red_O6",
+            "O2",
+            "formic"
+          ],
+          "products": [
+            "NACET_ox",
+            "peroxide",
+            "formate"
+          ],
+          "deltaE_kcal_mol": -75.65876019259836
+        }
+      },
+      "provenance": "Bounded run ended without final aggregate. Recovered completed per-state atomic records and exact independently replayed small-control splits. Full-panel wall time/peak RAM unavailable."
+    }
+  ],
+  "small_molecule_pbe": {
+    "points": {
+      "AC": {
+        "key": "AC",
+        "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+        "energy_Eh": -513.6694061773617,
+        "converged": true,
+        "S2": 0.0,
+        "charge": 0,
+        "multiplicity": 1,
+        "threads": 1,
+        "configured_ram_MB": 650,
+        "grid_points": 16264,
+        "geometry_sha256": "e2596a69e1523cfcc1a2f3fa2775ced565989fda5b7664b284421c6cf2c354d5",
+        "wall_s": 55.496792829999976,
+        "peak_rss_MiB": 409.57421875,
+        "accepted": true
+      },
+      "LAC": {
+        "key": "LAC",
+        "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+        "energy_Eh": -514.8683199997105,
+        "converged": true,
+        "S2": 0.0,
+        "charge": 0,
+        "multiplicity": 1,
+        "threads": 1,
+        "configured_ram_MB": 650,
+        "grid_points": 17504,
+        "geometry_sha256": "14ca721fd5cd5cfcfdeec8c69c86f06ebd1c698661f9d37cdad720589d09d886",
+        "wall_s": 46.09570395,
+        "peak_rss_MiB": 410.05078125,
+        "accepted": true
+      },
+      "NAC": {
+        "key": "NAC",
+        "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+        "energy_Eh": -873.4106934714433,
+        "converged": true,
+        "S2": 0.0,
+        "charge": -1,
+        "multiplicity": 1,
+        "threads": 1,
+        "configured_ram_MB": 650,
+        "grid_points": 16336,
+        "geometry_sha256": "23ab4bd8e92509d3b5855b69a15eeaa69c7685ae5d9484818a7bb2c6f74b4c11",
+        "wall_s": 49.54356157699999,
+        "peak_rss_MiB": 399.125,
+        "accepted": true
+      },
+      "NACET": {
+        "key": "NACET",
+        "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+        "energy_Eh": -952.3667628756697,
+        "converged": true,
+        "S2": 0.0,
+        "charge": 0,
+        "multiplicity": 1,
+        "threads": 1,
+        "configured_ram_MB": 650,
+        "grid_points": 21608,
+        "geometry_sha256": "efb6697be04a19a2aa5025e22c73a6d3878938a698a7bda6b04b5db85e7f1451",
+        "wall_s": 96.21232428600001,
+        "peak_rss_MiB": 478.3125,
+        "accepted": true
+      }
+    },
+    "electronic_delta_kcal_mol": {},
+    "exit_codes": {
+      "AC": "0",
+      "NACET": "1",
+      "NAC": "1",
+      "LAC": "0"
+    },
+    "finished": false
+  }
+}
