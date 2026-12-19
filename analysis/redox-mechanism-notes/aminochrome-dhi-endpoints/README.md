@@ -97,3 +97,14 @@ PySCF 2.14.0 PBE/def2-SVPD, DF-J/ddCOSMO water, XC grid 1 (94,472 points), two t
 ### Second accepted PBE relaxation step
 
 A second grid-responsive gradient calculation and a **0.012 Å** maximum-displacement trial lowered the electronic energy by a further **1.29 kcal/mol**. After the two accepted steps, C3–H15 has shortened **1.714 → 1.683 Å**, and first-water–H15 has lengthened **1.026 → 1.068 Å**; this is continued motion toward C3 but **the proton is still closer to water**. Maximum force at the first accepted trial was 0.830 eV/Å; no stopping geometry is claimed. Model: PySCF 2.14.0 PBE/def2-SVPD DF-J/ddCOSMO water, grid 1 (94,472 points), 1 thread, 950 MB configured and 956 MiB process peak on the continuation; restarted SCF wall time 252 s, separate from earlier force evaluation. [Accepted point and saved force](waterbound-pbe-second-step.json).
+
+## Matched Rowan hybrid pilot: both runs reached the credit cap
+
+The two archived neutral singlet, 24-atom aminochrome + 2 H₂O starts were sent as optimizations only. Rowan logged **GPU4PySCF, ωB97M-V/def2-SVPD/CPCM water, Rapid**, with a 20-credit limit on each workflow; XC grid, compute load and per-run billed total were not exposed in the checked result. No frequencies were requested.
+
+| Start | Rowan stop | Last displayed step | Last step energy (Eh) | RMS / max gradient (Eh/Å) |
+|---|---|---:|---:|---:|
+| C3-bound | Credit limit exceeded | 17 / 17 | −666.4676970 | 0.001241 / 0.005024 |
+| Water-bound | Credit limit exceeded | 15 / 15 | −666.4308610 | 0.004397 / 0.026021 |
+
+Neither workflow returned a converged optimization. The last saved energies are not relative energies of minima, and the result does not decide whether the two starts relax to the same basin. Do not launch a connecting saddle or frequency jobs on these incomplete outputs. Resume both from saved geometries if those can be exported, at one common level and under an explicit credit budget, or continue local optimization with its different model clearly labeled. No additional runs were submitted on this check.
