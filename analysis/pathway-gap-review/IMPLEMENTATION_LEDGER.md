@@ -1,6 +1,6 @@
 # Follow-up implementation ledger
 
-**Post-handoff follow-up:** [Full-glutathiolate hybrid check and GSTM2 product-fate comparison](radical-handoff-or-termination/README.md). The comparator and inputs are public; the hybrid gate is not yet a result.
+**Post-handoff follow-up:** [Full-glutathiolate hybrid check and GSTM2 product-fate comparison](radical-handoff-or-termination/README.md). The comparator and inputs are public. The bounded hybrid retry left no recoverable output, so the 16 Å gate remains unevaluated and no 2.75 Å contact energy is accepted.
 
 [Current P0–P8 and diversion/MD execution tracker](SWARM_EXECUTION_TRACKER.md).
 
