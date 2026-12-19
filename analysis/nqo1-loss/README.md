@@ -36,6 +36,8 @@ Other removal and return rates are effective bookkeeping terms, not identified e
 
 That makes **NQO1 the two-electron bypass** and **GSTM2 the trapping route**. NQO1 returns aminochrome to the unconjugated catechol; GSTM2 makes the distinct product 4-S-glutathionyl-5,6-dihydroxyindoline, which resisted reoxidation under the published test conditions. Avoiding the radical on one turnover and trapping the quinone in a more oxidation-resistant product are different wins. [GSTM2 product study](https://pubmed.ncbi.nlm.nih.gov/9038184/)
 
+**Reaction energies:** [Labeled flavin–aminochrome exchange and both semiquinones](FAD_AMINOCHROME_ENERGETICS.md). See the donor midpoint, cyclic voltammetry proxy, and the still-unresolved one-electron steps.
+
 ### 2. Computation and results
 
 One unit of DOQ enters a linear, mass-conserving network. Rate constants and time are dimensionless for interpretation (per arbitrary model time unit). AUC is the modeled concentration-fraction integral, not exposure in a person. Lifetime AUC and finite follow-up at model time 12 are reported separately. WT denotes the model reference rate of 0.8; near-null uses 0.04. No rate was fit to biological data.
