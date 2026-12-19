@@ -1,0 +1,17 @@
+# Modafinil benzhydryl H-transfer: restarted without a wall-clock cap
+
+The first short attempts in the parent directory were stopped by an explicitly configured 220-second timeout. This campaign has **no elapsed-time cutoff**. It retains RAM and disk guards and finite SCF/geometry/IRC iteration limits. Runs checkpoint orbitals and log SCF residuals. A converged level-shifted solution is not reported as a final result: each accepted endpoint is re-solved at zero level shift.
+
+- **Separated endpoints:** PySCF 2.14.0 PBE/6-31+G, DF-J / def2-universal-jfit, ddCOSMO water, XC grid level 0; two CPU threads per point, 1,300 MB configured (not a measured resident-set limit). The new solver uses level shift during initial SCF, then removes it and runs a second SCF. Geometry files are inherited from the parent modafinil screen.
+- **Saddle search:** Sella order-one optimization with the spin-polarized tblite 0.8.0 GFN2-xTB/ALPB-water model, default quadrature, one CPU thread requested. The modeled target is the archived neutral dopamine semiquinone. Several approach alignments connect benzhydryl C–H to the open phenolic oxygen. An optimized candidate must have an appreciable imaginary H-transfer mode and opposite verified donor-/acceptor-H bond endpoints. A guarded DFT-gradient and order-one refinement is conditional on that gate. Even a force-converged DFT candidate will not be called a verified DFT saddle without its own curvature and connectivity checks.
+- This is a molecular test, not evidence of neuroprotection. Endpoint electronic differences, local saddle heights, solution rate constants and cellular behavior are different results.
+
+## Snapshot
+
+- Mod_benz_rad_cycles: SCF iteration 9, orbital gradient norm 0.00142. A running iterate is not an energy result.
+- Mod_cycles: SCF iteration 9, orbital gradient norm 0.00152. A running iterate is not an energy result.
+- Search DA_SQ_00: stationary search step cap; no saddle.
+- Search DA_SQ_01: started.
+- Search DA_SQ_04: started.
+
+[Reproduction inputs, scripts and checkpoint logs](evidence.json).
