@@ -34,3 +34,17 @@ Both charge-matched O₂·(H₂O)₃ states passed internal orbital stability. T
 | Anion evaluated on the neutral geometry, relative to anion reference | +53.67 kcal/mol |
 
 PySCF 2.14.0 **PBE/def2-SVPD**, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1 (40,736 XC points for each state), one CPU thread and 800 MB configured. The charge-matched anion stability calculation took 379.2 s and peaked at 443 MiB process RSS. Geometry: GFN2-xTB/ALPB water, a single three-water arrangement started and relaxed independently by charge. These electronic distortion costs include local water-shell motion and equilibrium continuum response. They are not a bulk solvent reorganization energy, a Marcus barrier, a redox potential, or a rate. Bare superoxide still fails the earlier gate. Do not equate the cluster result with free oxygen in solution or use unequal water counts in any subsequent energy cycle. [All four records, geometry hashes, and population code](hydrated-oxygen-evidence.json).
+
+## Water-balanced electronic endpoint cycles
+
+All four quinone points now pass convergence, spin and geometry-hash checks. For each quinone Q, the standardized comparison here is **Q·⁻ + O₂·(H₂O)₃ → Q + [O₂·(H₂O)₃]·⁻**, on separated fragment geometries. Both sides contain three waters, net charge −1, the same atom counts, and one doublet fragment. There is no explicit donor–acceptor pair geometry, counterion, or protonation equilibrium. Water is modeled explicitly only on oxygen; this isolated arrangement is not a solvent ensemble.
+
+| Q | Attachment gain on charge-matched xTB geometries, eV | Neutral / anion solute distortion, kcal/mol | Electronic exchange ΔE, kcal/mol |
+|---|---:|---:|---:|
+| Dopamine-o-quinone | 4.227 | 4.35 / 4.70 | −10.20 |
+| Aminochrome | 3.507 | 6.48 / 5.39 | −26.80 |
+| 1,4-Benzoquinone | 4.172 | 3.51 / 6.16 | −11.48 |
+
+**The ordering is the better-controlled result:** within these specified charge states, aminochrome radical anion gives up the electron 16.60 kcal/mol more favorably than the DAQ radical anion; the oxygen-cluster term cancels in that contrast. This result still depends on the quinone geometries, electronic states, functional, and equilibrium continuum. Do not equate it with H donation to a neutral cyclic semiquinone or take it as a rate or as proof of redox cycling in cells. Absolute endpoint signs are conditional on this hydrated reference and are not interchangeable with bare O₂. The 53.67 kcal/mol cluster distortion is not a bulk reorganization energy; no solvent dynamical ensemble or electronic coupling was computed.
+
+PySCF 2.14.0, PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1, GFN2-xTB/ALPB-water geometries, one CPU thread per point and 800 MB configured. DAQ/AC/BQ use 79,168/74,224/51,328 points; O₂-water cluster 40,736. Across the quinone points, measured process peaks 611–824 MiB and wall times 44–229 s per point; some restarted from same-geometry orbital guesses (not total elapsed campaign time). Internal orbital stability was checked for the charge-matched hydrated oxygen pair, not all quinone wavefunctions. [Scripts and the complete matched data](matched-cluster-cycles.json).
