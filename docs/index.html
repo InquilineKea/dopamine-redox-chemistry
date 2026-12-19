@@ -133,21 +133,51 @@ footer p{max-width:70ch}
 @media (max-width:680px){.modes{grid-template-columns:1fr}}
 .hold{color:var(--good);font-weight:600}
 
+.front-nav{display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin:1.15rem 0 0;font-family:var(--mono);font-size:.85rem}
+.front-nav a{padding:.22rem 0}
+.front-cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.front-cases article{background:var(--panel);border:1px solid var(--line);padding:.85rem 1.05rem;scroll-margin-top:20px}
+.front-cases article h3{margin-top:.45rem}
+.front-method{font-size:.85rem;color:var(--muted)}
+.front-audit{margin-bottom:1.35rem}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<header>
-  <p class="eyebrow">Working research record &middot; xTB, DFT and DLPNO-CCSD(T0) &middot; December 2026</p>
-  <h1>Does the conclusion survive a change of model?</h1>
+<header id="masthead">
+  <p class="eyebrow">Working research record &middot; experiments, xTB, DFT and DLPNO-CCSD(T0) &middot; December 2026</p>
+  <h1>Downhill overall, uphill first</h1>
+  <p class="lede">A favorable endpoint can hide an unfavorable first step. And making a radical disappear is not enough: you need to know what it leaves behind. This project uses dopamine redox chemistry to test both ideas, keeping experimental results, calculated endpoints and checked reaction paths separate.</p>
   <p class="callout"><b>Joining for ScienceClaw?</b> <a href="start-here.html">Start with the visual teammate guide</a>: two research rings, archived animations, and three ways to contribute.</p>
-  <p class="callout"><b>Explore the pathways:</b> <a href="evidence-map.html">Open the interactive evidence map</a> · <a href="redox-ladder.html">Open the redox ladder</a> to see what disappears, what forms, and what was actually tested. Toggle experiments, computed endpoints, and verified paths independently. Then <a href="#motion-gallery">watch the archived normal modes</a>.</p>
-  <p class="lede">Two benchmarks show why it matters what you hold fixed. On diallyl tetrasulfide, the apparent branch preference changed after broadening the conformer search. On catechol and phenol, a semilocal calculation gave much lower hydrogen-transfer barriers than the correlated comparison on the same geometries. The first exposes a geometry problem; the second exposes sensitivity to the electronic method. Neither is a measured reaction rate.</p>
-  <div class="meta">
-    <span>7 analysis trees</span><span>8 electronic-structure methods</span><span>2 correlated benchmarks</span><span>raw outputs deposited</span>
-  </div>
+  <nav class="front-nav" aria-label="Research shortcuts">
+    <a href="evidence-map.html">Interactive evidence map</a>
+    <a href="redox-ladder.html">Redox ladder</a>
+    <a href="#motion-gallery">Normal-mode animations</a>
+    <a href="#negative-and-retracted">Negative &amp; retracted results</a>
+  </nav>
 </header>
+
+<section id="case-leads" aria-labelledby="case-leads-heading">
+  <p class="resnum">Two lead cases</p>
+  <h2 id="case-leads-heading">Follow the reaction, not just the endpoint</h2>
+  <div class="front-cases">
+    <article id="case-dhla">
+      <p class="resnum">Computed endpoints &middot; path not validated</p>
+      <h3>DHLA: a favorable total hides a costly first H</h3>
+      <p>On the same archived model, the formal first hydrogen transfer to aminochrome costs <b>+20.95</b> kcal/mol. The formal second transfer is <b>&minus;26.19</b>, for a net <b>&minus;5.24</b>. That is an energy split between separated species, not evidence that the transfers occur sequentially.</p>
+      <p class="front-method">Electronic &Delta;E; PySCF PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0, solvent Lebedev 7/lmax 3. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md">Methods and point records</a>.</p>
+      <p><a href="evidence-map.html#dhla_ac_reduction">Inspect the DHLA branch <span aria-hidden="true">&rarr;</span></a></p>
+    </article>
+    <article id="case-gstm2">
+      <p class="resnum">Experimental controls &middot; separate computed exchange</p>
+      <h3>GSTM2: the product’s fate depends on the oxidant</h3>
+      <p>The C4 glutathione conjugate remained stable when tested with oxygen, superoxide or hydrogen peroxide, but a manganese(III)&ndash;pyrophosphate oxidant converted it to a quinone. Our model instead asks about formal hydrogen exchange with <em>aminochrome</em>. That is a different reaction, not a replication of the oxidant tests.</p>
+      <p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary GSTM2 experiment</a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/redox-mechanism-notes/mapped-pathway-pilots/README.md">Enzyme-free exchange pilot</a></p>
+      <p><a href="evidence-map.html#gstm2_c4_conjugate">Inspect the GSTM2 branch <span aria-hidden="true">&rarr;</span></a></p>
+    </article>
+  </div>
+</section>
 
 <section id="motion-gallery">
   <p class="resnum">Watch it move</p>
@@ -167,7 +197,7 @@ footer p{max-width:70ch}
       <p>H38 carries <b>76.7%</b> of the mode. The donor O&middot;&middot;&middot;H distance lengthens by <b>0.377 &Aring;</b> as the acceptor H&middot;&middot;&middot;O shortens by <b>0.371 &Aring;</b>, while the two oxygens move apart by only <b>+0.007 &Aring;</b>. The heavy-atom frame barely moves while the hydrogen nucleus shifts. The animation does not visualize the electronic spin density.</p>
     </div>
   </div>
-  <p class="callout"><b>Why keep both on the front page.</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark above measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
+  <p class="callout"><b>Why keep both on the front page.</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark below measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
   <p>The ring-closure saddle is a <b>GFN2-xTB/ALPB water</b> Hessian, not a hybrid one, and the full proton-transfer route onward to leukoaminochrome was never validated. Matched &omega;B97M-V single points put the rise at 13.07 kcal/mol against xTB&rsquo;s 2.11; neither is a solution free-energy barrier.</p>
   <div class="mode" style="margin-top:1.2rem">
     <h3>Normal modes in motion: watch the 28-second reel</h3>
@@ -182,8 +212,14 @@ footer p{max-width:70ch}
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/primary-mode-atlas/README.md">The full mode atlas and movies <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/pathways-and-hessians/README.md">Pathways and Hessian transfer <span class="arrow">&rarr;</span></a></p>
 </section>
 
-<section>
-  <p class="resnum">Result 1 &middot; retracted sign</p>
+<section id="negative-and-retracted" aria-labelledby="audit-heading">
+  <p class="resnum">Checks that changed the story</p>
+  <h2 id="audit-heading">Negative, retracted and incomplete evidence</h2>
+  <p class="front-audit"><a href="#s4-retraction">S&#8324; conformer retraction</a> &middot; <a href="#hat-method-benchmark">Matched H-transfer benchmark</a> &middot; <a href="evidence-map.html#failed_2w_neb">Failed two-water path</a> &middot; <a href="evidence-map.html#oxygen_superoxide">Rejected bare-superoxide calculation</a></p>
+</section>
+
+<section id="s4-retraction">
+  <p class="resnum">Archived benchmark 1 &middot; retracted sign</p>
   <h2>The sign at S&#8324; was one torsion, not a result</h2>
   <p>Diallyl polysulfides react with a thiolate at either a carbon or a terminal sulfur. The number below is the carbon-channel product sum minus the terminal-sulfur product sum, so <b>negative means the carbon channel sits lower</b>. The shared reactants cancel.</p>
   <p class="callout" style="border-left-color:var(--bad)"><b>Retraction, 19 December.</b> This page claimed that five DFT methods, later six, reverse xTB&rsquo;s sign at S&#8324;. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/README.md">A 400-seed conformer search shows that was an artifact.</a> One species, <code>AA_Me1</code>, was sitting <span class="num">1.39</span> kcal/mol above its minimum in the archived geometry &mdash; the C=C&ndash;C&ndash;S torsion at <span class="num">&minus;131.6&deg;</span> where the minimum is at <span class="num">+69.7&deg;</span>, the gauche conformer an allyl sulfide prefers. Handling the conformer properly &mdash; <span class="num">112</span> single points over every conformer within <span class="num">2.0</span> kcal/mol of the xTB minimum &mdash; moves the correlated number from <span class="num">+2.21</span> to <span class="num">&minus;0.56</span> kcal/mol. <b>The sign flips, and the contrast lands near zero on this restricted model and conformer set; it is not evidence of a robust preference.</b> The table below is kept as published, so the correction can be checked against it.</p>
@@ -221,8 +257,8 @@ footer p{max-width:70ch}
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md">Five-model table, figure and reproduction bundle <span class="arrow">&rarr;</span></a></p>
 </section>
 
-<section>
-  <p class="resnum">Result 2 &middot; wrong size</p>
+<section id="hat-method-benchmark">
+  <p class="resnum">Archived benchmark 2 &middot; method sensitivity</p>
   <h2>A cheap H-transfer barrier failed both matched benchmarks</h2>
   <p>Hydrogen-atom transfer between a phenolic donor and a semiquinone radical, screened with r&sup2;SCAN-3c and then re-run against a correlated reference on the same geometries.</p>
   <div class="tbl">
