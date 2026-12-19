@@ -141,7 +141,7 @@ footer p{max-width:70ch}
 <header>
   <p class="eyebrow">Working research record &middot; xTB, DFT and DLPNO-CCSD(T0) &middot; December 2026</p>
   <h1>Does the conclusion survive a change of model?</h1>
-  <p class="lede">Most of the chemistry here was first screened with a cheap method, then re-checked with an expensive one. Twice the answer changed, and the two failures are different in kind: in one the cheap model got the <b>sign</b> wrong, in the other it got the <b>size</b> wrong by six to eight orders of magnitude in rate. This page is the index; each result links to its own write-up, its raw numbers and what it does not show.</p>
+  <p class="lede">Most of the chemistry here was first screened with a cheap method, then re-checked with an expensive one. Twice the answer moved, and the two cases are different in kind: in one the cheap model points the <b>opposite way</b> from five independent functionals, though a conformer audit shows that particular crossing is not yet secure; in the other it got the <b>size</b> wrong by six to eight orders of magnitude in rate, on two matched pairs. This page is the index; each result links to its own write-up, its raw numbers and what it does not show.</p>
   <div class="meta">
     <span>7 analysis trees</span><span>8 electronic-structure methods</span><span>2 correlated benchmarks</span><span>raw outputs deposited</span>
   </div>
@@ -149,7 +149,7 @@ footer p{max-width:70ch}
 
 <section>
   <p class="resnum">Result 1 &middot; wrong sign</p>
-  <h2>Five DFT methods reverse xTB&rsquo;s product ranking for diallyl tetrasulfide</h2>
+  <h2>Five DFT methods disagree with xTB about the sign for diallyl tetrasulfide</h2>
   <p>Diallyl polysulfides react with a thiolate at either a carbon or a terminal sulfur. The number below is the carbon-channel product sum minus the terminal-sulfur product sum, so <b>negative means the carbon channel sits lower</b>. The shared reactants cancel.</p>
   <div class="tbl">
   <table>
@@ -162,7 +162,9 @@ footer p{max-width:70ch}
     </tbody>
   </table>
   </div>
-  <p class="callout"><b>At S&#8324; the sign flips.</b> xTB still favours the carbon channel; all five DFT methods put it <em>above</em> the terminal-sulfur channel, and they span only 1.24 kcal/mol among themselves while disagreeing with xTB about direction. A screen reading only the xTB column would rank the two channels backwards for this one compound. The saturated di-n-propyl control does <em>not</em> behave the same way, so this is not a blanket statement about xTB.</p>
+  <p class="callout"><b>What is solid here is the trend, not the sign.</b> Both ladders move the same way as the chain grows &mdash; xTB goes &minus;11.58, &minus;5.13, &minus;2.02 and every DFT method tracks it &mdash; and at S&#8324; the DFT column crosses zero while xTB has not yet. The saturated di-n-propyl control does <em>not</em> behave the same way, so this is not a blanket statement about xTB.</p>
+  <p class="callout" style="border-left-color:var(--warn)"><b>And here is the reason not to lean on that crossing.</b> The repository&rsquo;s own conformer audit pairs every retained product conformer with every other. For diallyl S&#8324; + methylthiolate that is 256 pairings spanning <span class="num">&minus;7.03</span> to <span class="num">+1.62</span> kcal/mol &mdash; a width of <b>8.66 kcal/mol</b>, and the only one of the three chains whose range <b>crosses zero</b>. S&#8322; and S&#8323; stay negative throughout. The single number in the table above sits inside that range, not outside it.</p>
+  <p><b>Five DFT methods are not five tests of this.</b> All of them are single points on the same archived GFN2-xTB geometry, so they share its conformer choice completely. Their 1.24 kcal/mol agreement measures how little the choice of functional matters; it says nothing about whether the structure was the right one. No DFT conformer range has been computed, so the width of that column is simply unknown. The honest reading is that the S&#8322;&rarr;S&#8324; <em>trend</em> survives the conformer audit and the <em>sign at S&#8324;</em> has not been shown to.</p>
   <p>These are product pairs at fixed geometries, not transition states. They say nothing about which channel is faster, what happens in solution or in a cell, or which compound to eat.</p>
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md">Five-model table, figure and reproduction bundle <span class="arrow">&rarr;</span></a></p>
 </section>
