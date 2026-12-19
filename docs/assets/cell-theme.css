@@ -1,0 +1,21 @@
+/* Decorative schematic, not microscopy. No layout or data dependencies. */
+html { min-height: 100%; }
+body {
+  min-height: 100vh;
+  background-image: url("cell-field.svg");
+  background-size: max(1120px, 100vw) auto, auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+html.cell-onboarding body {
+  background-image: url("cell-field.svg"), radial-gradient(ellipse at 90% 4%, #20413b, transparent 43rem);
+}
+@media (min-width: 900px) {
+  body { background-attachment: fixed, scroll; }
+}
+@media (max-width: 700px) {
+  body { background-size: 790px auto, auto; }
+}
+@media (forced-colors: active), print {
+  body, html.cell-onboarding body { background-image: none; }
+}

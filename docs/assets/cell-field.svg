@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 1440 1040" fill="none">
+  <defs>
+    <radialGradient id="cyto"><stop stop-color="#43ae9b" stop-opacity=".32"/><stop offset="1" stop-color="#349983" stop-opacity="0"/></radialGradient>
+    <radialGradient id="nucleus"><stop stop-color="#9b83bb" stop-opacity=".11"/><stop offset=".75" stop-color="#b097c9" stop-opacity=".21"/><stop offset="1" stop-color="#72519e" stop-opacity=".07"/></radialGradient>
+    <pattern id="grain" width="38" height="44" patternUnits="userSpaceOnUse"><circle cx="3" cy="7" r="1" fill="#5da79c" opacity=".55"/><circle cx="21" cy="31" r=".75" fill="#8975ad" opacity=".48"/><circle cx="32" cy="13" r=".8" fill="#bda880" opacity=".40"/></pattern>
+    <radialGradient id="visible"><stop stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+    <mask id="left"><ellipse cx="-45" cy="192" rx="462" ry="580" fill="url(#visible)"/></mask>
+    <mask id="right"><ellipse cx="1515" cy="485" rx="494" ry="660" fill="url(#visible)"/></mask>
+  </defs>
+  <ellipse cx="-145" cy="225" rx="585" ry="680" fill="url(#cyto)"/>
+  <ellipse cx="1490" cy="570" rx="485" ry="620" fill="url(#cyto)"/>
+  <g mask="url(#left)">
+    <rect width="1440" height="1040" fill="url(#grain)"/>
+    <g stroke="#54a594" stroke-width="1.5">
+      <path d="M-72 526C46 517 103 443 145 366c34-63 124-104 131-190 8-110-129-203-276-203"/>
+      <path d="M-72 512C42 503 90 434 132 357c36-64 123-103 130-182 9-102-123-191-262-191"/>
+      <path d="M-47 451c88-24 110-65 148-133 25-46 96-77 104-120"/>
+      <path d="M-56 423c72-19 105-58 137-118 22-40 88-66 95-108"/>
+    </g>
+    <g stroke="#9480b9" stroke-width="1.25">
+      <path d="M-70 114c50-69 170-70 211 1 31 54 15 108-43 131-54 22-122 5-156-33-25-28-34-57-12-99Z" fill="url(#nucleus)"/>
+      <path d="M-60 119c48-62 155-63 192 1 28 48 14 97-38 117-50 20-112 5-144-30-24-26-30-50-10-88Z"/>
+      <path d="M25 154c12-17 41-17 50-1 13 24-11 45-32 35-14-6-26-21-18-34Z" fill="#9480b9" fill-opacity=".21"/>
+    </g>
+    <g stroke="#d1a46c" stroke-width="1.4">
+      <path d="M157 282c17-28 44-47 59-40 17 8 9 29-7 51-10 15-28 30-44 27-16-4-16-23-8-38Z" fill="#d1a46c" fill-opacity=".10"/>
+      <path d="M162 303c14 6 6-17 17-20 9-2 16 11 19 3 3-7-10-13-6-18 5-6 17 5 22-6"/>
+    </g>
+    <g stroke="#73baa9" stroke-width="1.2"><circle cx="110" cy="263" r="5"/><circle cx="77" cy="310" r="8"/><circle cx="197" cy="371" r="12"/><circle cx="226" cy="319" r="4"/></g>
+  </g>
+  <g mask="url(#right)">
+    <rect width="1440" height="1040" fill="url(#grain)"/>
+    <g stroke="#54a594" stroke-width="1.45">
+      <path d="M1511 138c-130 14-120 85-213 147s-139 132-112 242 82 227 311 265"/>
+      <path d="M1514 151c-125 12-113 81-206 145s-137 128-109 229 82 218 300 254"/>
+      <path d="M1520 173c-101 0-113 104-186 150-48 31-82 68-84 103"/>
+      <path d="M1520 201c-99 1-93 101-168 145-46 28-67 56-67 83"/>
+    </g>
+    <g stroke="#b39ac9" stroke-width="1.45">
+      <path d="M1503 449c-30-36-84-39-122-18-53 31-57 100-27 138 32 41 95 38 131 15 45-28 55-92 18-135Z" fill="url(#nucleus)"/>
+      <path d="M1497 455c-27-32-76-36-111-16-46 28-51 89-24 124 28 36 85 34 118 13 40-25 50-84 17-121Z"/>
+      <path d="M1428 488c-18-4-34 12-31 26 4 18 26 21 40 10 18-15 7-32-9-36Z" fill="#9480b9" fill-opacity=".19"/>
+    </g>
+    <g stroke="#d1a46c" stroke-width="1.4">
+      <path d="M1339 608c24 0 45 15 56 32 13 22 6 39-13 34-22-5-30-25-51-38-13-8-8-28 8-28Z" fill="#d1a46c" fill-opacity=".11"/>
+      <path d="M1338 620c4 12 23 2 27 13 3 7-8 8-2 15 5 5 18-3 23 8"/>
+    </g>
+    <g stroke="#73baa9" stroke-width="1.2"><circle cx="1320" cy="383" r="9"/><circle cx="1284" cy="461" r="4"/><circle cx="1305" cy="569" r="11"/><circle cx="1398" cy="608" r="5"/><circle cx="1289" cy="654" r="6"/></g>
+  </g>
+</svg>
