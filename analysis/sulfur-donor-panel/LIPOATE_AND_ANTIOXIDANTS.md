@@ -46,3 +46,19 @@ Model: GFN2-xTB/tblite 0.8.0, ALPB water, spin-polarized doublets, default quadr
 **The net favorable endpoint masks an uphill first transfer.** For the sampled intact xTB donor the net aminochrome two-H endpoint is −41.33 kcal/mol, with formal first-H +14.86–15.06 and formal second-H −56.39 to −56.19 kcal/mol. Using the original archived distal DHLA/radical pair and exact matched archived PBE energies instead, the balanced split is **+20.95** first-H and **−26.19** formal second-H, summing to **−5.24**. This splits separated species for a chosen radical microstate; it is not evidence for sequential mechanistic feasibility, a kinetic barrier, or an isolated disulfide-ring contribution. A concerted or differently coupled route is not excluded. The new seven donor/control PBE single points are pending; the matched C6/C8 cap contrasts are not DFT results yet.
 
 [Reproducible inputs, model settings, point data and analysis code](lipoate-thiol-controls-evidence.json).
+
+## Next test started: intact DHLA and aminochrome do form aligned encounter geometries in this model
+
+The archived aminochrome geometry and newly sampled intact DHLA geometry were assembled as a −1 singlet in three starts: terminal DHLA S–H pointed toward either quinone oxygen vs a side-on start at the first oxygen (file indices 6 and 8, zero based). **All three** converged without applied restraints at max force ≤0.030 eV/Å and with the initial distance-based bond graph intact, including S–H. After relaxation:
+
+| Start | H···O (Å) | S–H···O (°) | Relative electronic energy (kcal/mol) |
+|---|---:|---:|---:|
+| O6-aligned | 1.913 | 164.8 | 0.00 |
+| O8-aligned | 1.995 | 160.3 | +0.55 |
+| O6-side-on | 3.514 | 67.1 | +8.53 |
+
+GFN2-xTB/tblite 0.8.0, default grid, ALPB water, closed-shell singlet, one thread per relaxation, no explicit RAM cap, peak 85.1 MiB, 0.68–9.03 s per start. These are relative energies of three sampled encounter structures at one model, not binding free energies, populations, barriers or evidence of a spin transfer. The 0.55 kcal/mol difference is not a reliable oxygen-site ranking. The aligned pair gives useful starting geometries, but the data do not show that a handoff occurs.
+
+One new matched PBE cap endpoint has passed the numerical and identity checks: **C8-capped DHLA donating at C6 is +17.70 kcal/mol** for the separated first H endpoint, vs +7.83 at xTB. Both are uphill. PySCF 2.14.0 PBE/6-31+G, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 0 (25,736/25,120 points), one thread and 580 MB configured per point, observed peaks 503/534 MiB, recorded wall 140/141 s. An attempted intact C6 radical score missed the final convergence check and was not substituted as a completed contrast. The intact and other cap rows require their own accepted comparisons; parent energies alone do not complete the matrix.
+
+[Encounter geometries, raw numbers and script](dhla-aminochrome-encounters.json) · [Broader interception map and Rowan MD boundaries](../redox-mechanism-notes/INTERCEPTION_MAP.md).
