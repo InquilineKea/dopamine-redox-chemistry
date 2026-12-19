@@ -23,6 +23,14 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 - **Allyl methyl sulfide** was uphill for both tested C–H donation sites and for separated electron transfer to both targets. **Allyl tetrasulfanide** has smaller but still uphill separated-electron-transfer differences. Its C–H-loss trial changed connectivity, so no clean C–H endpoint is claimed.
 - **No detoxification or rate is inferred.** Bond-forming stationary points need the correct imaginary mode and both connected endpoints; the new saddle pilot and the separation between handoff and termination are documented with the [full data and computational load](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md).
 
+## Elemental sulfur and longer polysulfides
+
+[Full results and model settings](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/README.md) · [Reaction table](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/reactions.csv) · [Per-species energies, grid and compute load](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/species.csv) · [Raw inputs, output records and scripts](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/evidence.json)
+
+- **Hydrogen tetrasulfide (H₂S₄)** gave net H-transfer electronic energies of **−12.3 and −3.1 kcal/mol** against neutral dopamine and leukoaminochrome semiquinones, respectively. The reaction moves the unpaired electron onto sulfur. It does not establish that the radical chain terminates.
+- **Allyl trisulfanide** and **allyl tetrasulfanide** remained uphill for the tested separated, fixed-geometry electron-transfer route. The electronic energies were **+13.2 / +26.5** and **+14.8 / +28.1 kcal/mol**, respectively. These values use PySCF 2.14.0 PBE/6-31+G, DF-J, ddCOSMO water, XC grid 0, one CPU thread and 420 MB configured per job. The linked ledger reports actual quadrature points and measured peak RSS.
+- **Elemental S₈** cannot donate H. In the preliminary spin-polarized GFN2-xTB/ALPB-water calculation, neutral S₈ accepting an electron was uphill for both semiquinones. If sulfur was already reduced, electron transfer from S₈•⁻ to dopamine semiquinone was **+0.5 kcal/mol** with separately optimized sulfur geometries, versus **+19.4** on the same elongated sulfur geometry for both charges. These are different electronic comparisons, not an activation barrier or evidence of quenching. See the linked table for the status of the S₈ DFT cross-check.
+
 ## Follow the reaction, not just the energy number
 
 | Question | Start here |
