@@ -36,7 +36,7 @@ From the unpacked root, use Python with numpy, ase, tblite, matplotlib, and (for
 - PYTHONPATH=. python data_branches/exchange_hybrid.py <name> data_branches/<name>.xyz --no-grad for DA, DOQ, LEUCO and AC. The script logs an extra display distance using indices 0,10; do not interpret it as the N–C coordinate in species whose atom order differs. Only the energies are used here.
 - Failed climb logs are included. The rerun deliberately saves the plain band without repeating the failed climb.
 
-Existing public mode gallery: https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/main/analysis/dopamine-cyclization/mode-gallery/follow-up-visuals
+Existing public mode gallery: https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/analysis/dopamine-cyclization/mode-gallery/follow-up-visuals
 Primary literature on the coupled exchange channel in a dopamine oxidation model: https://pmc.ncbi.nlm.nih.gov/articles/PMC6275323/
 
 ## 5. What the Frobenius norm does and does not say

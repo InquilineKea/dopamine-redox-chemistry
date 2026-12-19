@@ -81,4 +81,4 @@ python plot.py
 
 Requires Python with NumPy and Matplotlib plus xTB. [Full JSON](results/results.json) · [Common-window summary](results/finite_window_summary.csv) · [Saved CGA path](results/CGA_irc.csv) · [CGA distance slices](results/CGA_quadratic_distance.csv) · [SQA distance slices](results/SQA_quadratic_distance.csv).
 
-Sources: [CGA archive](https://github.com/InquilineKea/cga-dopamine-semiquinone-hat/tree/a8898fb019d16f168f7512422622244997860ef9), [ascorbate reference and LACA audit](https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/663b1e25835c867295c9aed49dd865cc153e40f0/record), and [temperature-dependent KIE and gated-tunneling context](https://pmc.ncbi.nlm.nih.gov/articles/PMC2746013/).
+Sources: [CGA archive](https://github.com/InquilineKea/cga-dopamine-semiquinone-hat/tree/a8898fb019d16f168f7512422622244997860ef9), [ascorbate reference and LACA audit](https://github.com/InquilineKea/dopamine-redox-chemistry/tree/663b1e25835c867295c9aed49dd865cc153e40f0/record), and [temperature-dependent KIE and gated-tunneling context](https://pmc.ncbi.nlm.nih.gov/articles/PMC2746013/).

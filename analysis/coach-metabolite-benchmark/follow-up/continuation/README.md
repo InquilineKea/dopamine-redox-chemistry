@@ -1,6 +1,6 @@
 # COACH continuation: full-peptide C4 products and CGA curvature
 
-Resumed from five integrity-checked SCF checkpoints from [the preceding COACH follow-up](https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/a21df918fe8a41336f820bb3c571e4ba86f21992/analysis/coach-metabolite-benchmark/follow-up). No finished HAT, affinity or ascorbate jobs were repeated. These are electronic endpoint or local curvature quantities, not kinetics or biological outcomes.
+Resumed from five integrity-checked SCF checkpoints from [the preceding COACH follow-up](https://github.com/InquilineKea/dopamine-redox-chemistry/tree/a21df918fe8a41336f820bb3c571e4ba86f21992/analysis/coach-metabolite-benchmark/follow-up). No finished HAT, affinity or ascorbate jobs were repeated. These are electronic endpoint or local curvature quantities, not kinetics or biological outcomes.
 
 | Resumed comparison | Result | Units | Incomplete legs |
 |---|---:|---|---|

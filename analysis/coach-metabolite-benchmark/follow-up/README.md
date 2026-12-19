@@ -2,7 +2,7 @@
 
 **[Continuation: full GSH/GSSH C4 endpoints, matched xTB control, and CGA restart status](continuation/README.md)**
 
-This extends the [original COACH checkpoint](https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/a443191a1c6f56649d5f3357774bedb1967005ce/analysis/coach-metabolite-benchmark) without replacing its data. Computations used the pinned COACH evaluator, not xTB energies presented as DFT. Fixed geometries were reused where possible; new rows do not imply new COACH optimizations or dynamics. This is computational chemistry, not evidence of protection or clinical benefit.
+This extends the [original COACH checkpoint](https://github.com/InquilineKea/dopamine-redox-chemistry/tree/a443191a1c6f56649d5f3357774bedb1967005ce/analysis/coach-metabolite-benchmark) without replacing its data. Computations used the pinned COACH evaluator, not xTB energies presented as DFT. Fixed geometries were reused where possible; new rows do not imply new COACH optimizations or dynamics. This is computational chemistry, not evidence of protection or clinical benefit.
 
 [Compared endpoints and status](COACH_followup.csv) · [Accepted/rejected state summary](state_summary.json) · [Projected curvature metadata](CGA_direction.json) · [Raw reproducibility archive](reproduction.zip)
 

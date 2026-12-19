@@ -2,7 +2,7 @@
 set -euo pipefail
 mkdir -p cga sqa
 c=https://raw.githubusercontent.com/InquilineKea/cga-dopamine-semiquinone-hat/a8898fb019d16f168f7512422622244997860ef9
-s=https://raw.githubusercontent.com/InquilineKea/leukoaminochrome-hat-panel/663b1e25835c867295c9aed49dd865cc153e40f0
+s=https://raw.githubusercontent.com/InquilineKea/dopamine-redox-chemistry/663b1e25835c867295c9aed49dd865cc153e40f0
 curl -fsSL "$c/data/dft_endpoint_restart/reactant_freq.hess" -o cga/reactant_freq.hess
 curl -fsSL "$c/data/dft_saddle_final_freq.hess" -o cga/dft_saddle_final_freq.hess
 for i in forward_F backward_B; do

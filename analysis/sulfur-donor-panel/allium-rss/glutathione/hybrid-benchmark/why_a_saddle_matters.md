@@ -16,4 +16,4 @@ The next discriminating calculation is to resolve both S–S bond changes and, f
 
 ![The two archived sulfur-transfer path attempts](sulfur_paths_not_saddles.png)
 
-**Sources:** [Archived calculations and inputs](https://github.com/InquilineKea/leukoaminochrome-hat-panel/tree/1d357cd50df6dc0fbbf3b79f569ddc5deac542c4/analysis/sulfur-donor-panel/allium-rss/glutathione) · [Allicin–glutathione product experiment](https://pubmed.ncbi.nlm.nih.gov/11118647/) · [Climbing-image NEB](https://doi.org/10.1063/1.1329672)
+**Sources:** [Archived calculations and inputs](https://github.com/InquilineKea/dopamine-redox-chemistry/tree/1d357cd50df6dc0fbbf3b79f569ddc5deac542c4/analysis/sulfur-donor-panel/allium-rss/glutathione) · [Allicin–glutathione product experiment](https://pubmed.ncbi.nlm.nih.gov/11118647/) · [Climbing-image NEB](https://doi.org/10.1063/1.1329672)
