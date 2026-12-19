@@ -31,6 +31,12 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 - **Allyl trisulfanide** and **allyl tetrasulfanide** remained uphill for the tested separated, fixed-geometry electron-transfer route. The electronic energies were **+13.2 / +26.5** and **+14.8 / +28.1 kcal/mol**, respectively. These values use PySCF 2.14.0 PBE/6-31+G, DF-J, ddCOSMO water, XC grid 0, one CPU thread and 420 MB configured per job. The linked ledger reports actual quadrature points and measured peak RSS.
 - **Elemental S₈** cannot donate H. In the preliminary spin-polarized GFN2-xTB/ALPB-water calculation, neutral S₈ accepting an electron was uphill for both semiquinones. If sulfur was already reduced, electron transfer from S₈•⁻ to dopamine semiquinone was **+0.5 kcal/mol** with separately optimized sulfur geometries, versus **+19.4** on the same elongated sulfur geometry for both charges. These are different electronic comparisons, not an activation barrier or evidence of quenching. See the linked table for the status of the S₈ DFT cross-check.
 
+## DATS, glutathione, ergothioneine, and sulfoxide comparators
+
+[Reaction map](analysis/sulfur-donor-panel/cell-delivery-chemistry/ROUTE_MAP.md) · [All electronic screens and raw records](analysis/sulfur-donor-panel/cell-delivery-chemistry/README.md) · [Measured speed and timeouts](analysis/sulfur-donor-panel/cell-delivery-chemistry/PERFORMANCE.md)
+
+These screens distinguish DATS activation, glutathione quinone trapping, radical handoff, DMSO/DMS/MSM and modafinil/sulfone oxidation, and formal aminochrome reduction. The deliberately coarse single-point profile, polarized-basis DFT cross-checks, and GFN2-xTB results are separate. Model disagreement and incomplete SCF jobs are retained. None of these endpoint comparisons gives a rate or demonstrates cellular protection.
+
 ## Follow the reaction, not just the energy number
 
 | Question | Start here |
