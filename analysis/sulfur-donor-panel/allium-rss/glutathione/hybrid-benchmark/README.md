@@ -8,10 +8,17 @@ The oxidized-minus-unoxidized sulfur-attack contrast depends on whether the depa
 | PBE / 6-31+G / ddCOSMO water | +27.33 | +29.10 |
 | COACH (VV10 + D4-ATM) / 6-31+G / ddCOSMO water | +28.89 | +30.67 |
 | ωB97M-V / 6-31+G / ddCOSMO water | +28.78 | +30.42 |
+| Skala 1.1 rev1 (+ D3) / 6-31+G / ddCOSMO water, compact XC grid | +29.11 | +30.47 |
 
 The twelve new restricted, density-fitted hybrid single points converged in PySCF 2.15.1. DFT geometries were fixed at the original GFN2-xTB/ALPB-water fragment minima. COACH and ωB97M-V agree within 0.25 kcal/mol for both cycles. That agreement checks functional sensitivity at fixed geometry and solvation; it does not validate the continuum, proton populations, rates, or a glutathione product ranking. The magnitude (roughly 30 vs 4 kcal/mol) is not a correction to add blindly to the full xTB route.
 
-![Model-labeled comparison](onion_exchange_DFT_comparison.png)
+![Model-labeled comparison](onion_exchange_with_skala.png)
+
+## Skala CPU replication
+
+All six aqueous fragment single points converged with **Skala 1.1 rev1 / 6-31+G / ddCOSMO water**, using the same geometries and an unpruned compact (30,110) XC grid. The D3 correction shipped with the model was enabled. A denser parallel trial exceeded VM memory and was excluded. The compact result checks agreement in this calculation, not grid convergence or general model validity. The published H₂ smoke test reproduced to ~4×10⁻⁹ Eh on CPU (gas, def2-TZVP, 1.4 Å).
+
+[Skala numerical comparison](exchange_with_skala.csv) · [Skala method and checkpoint checksum](skala-method.txt) · [CPU inputs and numerical logs](skala_cpu_reproducibility.zip) · [Skala integration documentation](https://microsoft.github.io/skala/pyscf/singlepoint.html)
 
 ## Why a saddle matters
 
