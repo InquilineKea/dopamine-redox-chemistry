@@ -21,6 +21,7 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 
 - **Cysteine persulfide and ascorbate** are plausible net hydrogen donors in the matched preliminary endpoints for both neutral semiquinones. The modeled donor difference is small and does not rank rates.
 - **Allyl methyl sulfide** was uphill for both tested C–H donation sites and for separated electron transfer to both targets. **Allyl tetrasulfanide** has smaller but still uphill separated-electron-transfer differences. Its C–H-loss trial changed connectivity, so no clean C–H endpoint is claimed.
+- **[Latest matched repair audit](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/REPAIR_2X2.md):** the same four separated PBE endpoints resolve one donor contrast and one acceptor contrast, not donor-specific selectivity. A cysteine perthiyl recombination product is downhill at xTB; the hybrid endpoint and mechanistic checks remain open. See the [next-run decisions](analysis/redox-mechanism-notes/GAP_MAP.md#next-repair-decision-finish-the-22-before-adding-donors).
 - **No detoxification or rate is inferred.** Bond-forming stationary points need the correct imaginary mode and both connected endpoints; the new saddle pilot and the separation between handoff and termination are documented with the [full data and computational load](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md).
 
 ## Elemental sulfur and longer polysulfides
