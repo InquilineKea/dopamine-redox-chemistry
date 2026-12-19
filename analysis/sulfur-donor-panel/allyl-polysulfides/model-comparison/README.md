@@ -6,25 +6,27 @@ Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel prod
 
 | Scaffold | S atoms | Thiolate | xTB | PBE | Skala | COACH | ωB97M-V |
 |---|---:|---|---:|---:|---:|---:|---:|
-| Diallyl | 2 | Me | -11.58 | -1.33 | — | — | — |
+| Diallyl | 2 | Me | -11.58 | -1.33 | -3.37 | — | — |
 | Diallyl | 2 | Cys | -12.55 | -2.03 | — | — | — |
-| Diallyl | 3 | Me | -5.13 | -1.11 | -1.36 | — | — |
+| Diallyl | 3 | Me | -5.13 | -1.11 | -1.36 | -0.96 | -1.08 |
 | Diallyl | 3 | Cys | -6.10 | -1.81 | — | — | — |
-| Diallyl | 4 | Me | -2.02 | +1.07 | — | — | — |
+| Diallyl | 4 | Me | -2.02 | +1.07 | +1.54 | — | — |
 | Diallyl | 4 | Cys | -2.99 | +0.38 | — | — | — |
-| Di-n-propyl | 2 | Me | -12.27 | -5.27 | — | — | — |
-| Di-n-propyl | 2 | Cys | -5.93 | — | — | — | — |
+| Di-n-propyl | 2 | Me | -12.27 | -5.27 | -6.03 | — | — |
+| Di-n-propyl | 2 | Cys | -5.93 | -4.72 | — | — | — |
 | Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | — | — |
-| Di-n-propyl | 3 | Cys | +0.14 | — | — | — | — |
-| Di-n-propyl | 4 | Me | -1.87 | -3.07 | — | — | — |
-| Di-n-propyl | 4 | Cys | +4.47 | — | — | — | — |
+| Di-n-propyl | 3 | Cys | +0.14 | -5.16 | — | — | — |
+| Di-n-propyl | 4 | Me | -1.87 | -3.07 | -0.47 | — | — |
+| Di-n-propyl | 4 | Cys | +4.47 | -2.52 | — | — | — |
 
 ![Comparison by sulfur count, scaffold, and thiolate](branch_comparison.png)
 
 ## Where the models disagree
 
-- **Diallyl S4, Me:** GFN2-xTB -2.02, PBE +1.07 kcal/mol.
+- **Diallyl S4, Me:** GFN2-xTB -2.02, PBE +1.07, Skala +1.54 kcal/mol.
 - **Diallyl S4, Cys:** GFN2-xTB -2.99, PBE +0.38 kcal/mol.
+- **Di-n-propyl S3, Cys:** GFN2-xTB +0.14, PBE -5.16 kcal/mol.
+- **Di-n-propyl S4, Cys:** GFN2-xTB +4.47, PBE -2.52 kcal/mol.
 
 The earlier conformer audit found that all six xTB allyl-minus-propyl ranges included zero. Single-minimum model agreement does not remove that structural uncertainty. A difference around 1 kcal/mol is not a robust mechanism assignment.
 
@@ -35,10 +37,10 @@ A blank is unavailable or rejected, never a zero. The [full reaction coverage ma
 | Model | Accepted species | Full endpoint reactions | Other product or S₈ contrasts |
 |---|---:|---:|---:|
 | GFN2-xTB | 44 | 46/46 | 20/24 |
-| PBE | 20 | 0/46 | 13/24 |
-| Skala | 8 | 0/46 | 2/24 |
-| COACH | 2 | 0/46 | 0/24 |
-| ωB97M-V | 2 | 0/46 | 0/24 |
+| PBE | 24 | 0/46 | 20/24 |
+| Skala | 12 | 0/46 | 6/24 |
+| COACH | 5 | 0/46 | 1/24 |
+| ωB97M-V | 5 | 0/46 | 1/24 |
 
 - **GFN2-xTB / ALPB water:** archived graph-preserving optimized minima. The original archive gives the alternate-conformer sensitivity.
 - **PBE / 6-31+G:** fixed archived xTB geometries, DF-J, ddCOSMO water (ε 78.3553, angular order 7/lmax 3), PySCF level-0 XC, same preset as archived polysulfide PBE. Numerical settings differ from the more expensive models.
