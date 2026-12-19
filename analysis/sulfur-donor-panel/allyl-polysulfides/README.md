@@ -1,5 +1,7 @@
 # Allyl versus saturated polysulfides
 
+> **Start with the [five-model comparison](model-comparison/README.md).** All four DFT methods reverse xTB's diallyl S₄ methylthiolate endpoint ranking; propyl S₄ is model-sensitive. The tables below preserve the original xTB/PBE screen and its conformer audit. The new comparison is a matched fixed-geometry rescore, not a replacement for that audit.
+
 I separately varied the terminal carbon scaffold (allyl versus n-propyl), the sulfur chain length, and the incoming thiolate. Allyl means the double bond is one carbon away from sulfur: S–CH₂–CH=CH₂. This is not directly S-bound vinyl. There are 46 atom/charge-balanced, graph-preserving GFN2-xTB/ALPB-water endpoint comparisons and 0 complete PBE reaction comparisons. A blank denotes an incomplete or rejected calculation, never a zero.
 
 [Liang et al.](https://pubmed.ncbi.nlm.nih.gov/26301500/) found different reaction routes for diallyl trisulfide and disulfide with GSH. That is experimental mechanistic context. The present computation compares potential endpoint products and selected contacts, not release rates, preparation, exposures, antioxidant activity, or the behavior of mixtures.

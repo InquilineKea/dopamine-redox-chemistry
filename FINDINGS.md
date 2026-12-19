@@ -4,6 +4,8 @@
 
 [Overview](README.md) · [Validation record](record/requirements_status.md) · [Raw benchmark outputs](record/raw_benchmark/) · [Review brief](REVIEW_BRIEF.md)
 
+> **Independent polysulfide result:** In the matched methylthiolate study, every DFT model (PBE, Skala 1.1 rev1 + D3, COACH and ωB97M-V) favors terminal-sulfur products for diallyl S₄, reversing GFN2-xTB. For the saturated propyl S₄ control, the signs split. These are electronic product-pair differences, not H-transfer barriers. [See the full five-model matrix](analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md).
+
 > **Separate mechanical comparison:** See the [six-Hessian dopamine/DOQ/leukoaminochrome/aminochrome pilot](analysis/dopamine-curvature/README.md). It uses GFN2-xTB on monomers and does not validate the radical-transfer barriers or the proposed cycle.
 
 > **Downstream study design:** The [NQO1-loss model](analysis/nqo1-loss/README.md) and [synthetic held-out benchmark](analysis/nqo1-loss/DESIGN_BENCHMARK.md) distinguish the two-electron return, the ring-closed radical and the two GST products. The benchmark compares measurement panels on generated data; it does not establish live-cell flux.

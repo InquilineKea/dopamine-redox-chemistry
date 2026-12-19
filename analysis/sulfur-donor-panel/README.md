@@ -1,5 +1,7 @@
 # Sulfur donors in the dopamine oxidation pathway: computed endpoint screen
 
+**[Allyl polysulfides: five models compared across S₂, S₃, and S₄](allyl-polysulfides/model-comparison/README.md).** The diallyl tetrasulfide methylthiolate ranking reverses at all four DFT levels; this is a product-pair result, separate from the aminochrome donor screen below.
+
 **[Follow-up: selenium vs sulfur and the superoxide overtone benchmark](selenium-followup/README.md)**
 
 This is a computational chemistry screen, not a biochemical or clinical recommendation. Experimental positive control: [human GSTM2-2-catalyzed aminochrome–glutathione conjugation](https://pubmed.ncbi.nlm.nih.gov/9038184/); the endpoint used here is the reported **C4-S glutathionyl dihydroxyindoline scaffold**, without the enzyme.
