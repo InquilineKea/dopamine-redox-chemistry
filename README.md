@@ -8,6 +8,8 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 
 [Five-model table, visual comparison, and reproducibility bundle](analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md)
 
+[Matched ORCA speed-test kit](analysis/sulfur-donor-panel/allyl-polysulfides/orca-speed-test/README.md) · Same frozen lead and same ORCA input on both hosts; timings not yet collected.
+
 **2. A cheap H-transfer barrier missed the correlated reference by 9.41 kcal/mol on one geometry pair.** In the catechol self-exchange benchmark, self-consistent r²SCAN-3c gave 5.47 kcal/mol versus 14.88 at DLPNO-CCSD(T)/def2-TZVP. ωB97M-V/def2-TZVP gave 14.33; r²SCAN-3c evaluated on ROHF orbitals gave 14.15. This is an electronic barrier relative to the encounter complex, not a general correction and not a leukoaminochrome barrier.
 
 [Corrected findings](FINDINGS.md) · [Raw correlated outputs](record/raw_benchmark/) · [Validation record](record/requirements_status.md) · [Review brief](REVIEW_BRIEF.md)

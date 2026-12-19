@@ -41,6 +41,9 @@ Define the alkene effect as the diallyl carbon-minus-terminal-S product contrast
 **The three chain lengths are not three independent confirmations of the cysteine-specific effect.** They share the exact same neutral product geometries for each scaffold and thiolate. The cysteine-specific correction changes from **−7.32 kcal/mol (GFN2-xTB)** to **−1.25 (PBE)**, a **+6.07 kcal/mol** model change common to the three lengths. A separate model-dependent shift in the methylthiolate baseline then brings the PBE cysteine alkene effect positive at all three lengths. This tells us what to check next: alternative conformers and solvation of the neutral cysteine product pairs, not just more sulfur-chain lengths.
 
 
+Both range-separated hybrids now validate the diallyl cysteine product pairs: at S₄, the terminal-sulfur products are lower by **1.98 kcal/mol (COACH)** and **1.95 kcal/mol (ωB97M-V)**. Both still favor carbon-channel products at S₂ and S₃. The saturated propyl comparisons require both matched cysteine products, and a PBE0 branch requires the PBE0 leaving-group energies as well. A converged isolated product is not a branch comparison. See the species ledger for which points have been accepted.
+
+
 The earlier conformer audit found that all six xTB allyl-minus-propyl ranges included zero. Single-minimum model agreement does not remove that structural uncertainty. A difference around 1 kcal/mol is not a robust mechanism assignment.
 
 ## Coverage, provenance, and controls
