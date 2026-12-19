@@ -11,6 +11,8 @@ These routes start at different points in the pathway. Do not compare percentage
 
 **Decision from current evidence:** use GSTM2 interception as the evidence anchor. Keep the cysteine-persulfide route a hypothesis until the handoff products and propagation are distinguished. A stable electronic contact, even if found, cannot by itself move this to demonstrated termination. DOPAL–carnosine stays behind its product-identity gate. No expanded donor or NQO1 dynamics work and no Rowan spend.
 
+**Parallel two-electron route:** [How bound FAD lets NQO1 reduce aminochrome](../../nqo1-loss/README.md#how-bound-fad-lets-nqo1-reduce-aminochrome). The return to leukoaminochrome bypasses release of the semiquinone for that turnover; it is not the covalent GSTM2 trap.
+
 ## Bounded hybrid check
 
 Run the two full-pair 16 Å states plus matched isolated fragment references. The entrance is CysSS• (neutral doublet) plus glutathiolate (dianion singlet); the alternate seed moves charge and spin between the fragments without changing total charge or spin. Only advance to 2.75 Å if both far starts recover the entrance-state charges/spin and match the separated energy within 2 kcal/mol. This strict acceptance rule prevents subtracting energies of different electronic states. It is a necessary screen, not a proof of internal stability. In particular there is no rate, free-energy or BSSE correction in this check.
