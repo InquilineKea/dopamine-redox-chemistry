@@ -1,5 +1,7 @@
 # Ascorbate → leukoaminochrome semiquinone: matched frozen transfer cut
 
+> **Follow-up:** The [diffuse-basis check](../basis-check/DIFFUSE_RESULTS.md) changes the energetic result: both midpoint cuts are about +4.1 kcal/mol. Treat the compact-basis downhill result as model-sensitive, not evidence of an energetic advantage.
+
 This pilot tests whether proton position switches the **fragment spin** differently for the two chemical microstates. It is not optimized reaction-path theory. Neither the absolute energies across charge states nor the two-point energy changes are barriers.
 
 - Dot VM: 9 visible vCPUs, 9.7 GiB RAM, no swap; existing open-source software only, no paid compute. PySCF 2.15.1, DF-UKS/PBE0, quadrature level 0, C-PCM water (78.3553, surface Lebedev order 11). Numerical gates: SCF solver convergence, |⟨S²⟩−0.75| ≤0.10, and integrated spin 1. No SCF stability optimization was done.
