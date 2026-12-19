@@ -1,0 +1,403 @@
+{
+  "method": "Static Shrake-Rupley-style Fibonacci shell, Bondi-like radii, 60000 points per atom; no energy model, fixed archived geometry",
+  "wall_s": 2.889697060000003,
+  "peak_rss_MiB": 78.6171875,
+  "system": {
+    "LAC": {
+      "geometry_sha256": "b1c88bbb2c8afd5eb60f886dc8dc677eab7c4cf5c86678026d178cab8b560587",
+      "rows": [
+        {
+          "radius_A": 1,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 21.32295544248676,
+              "peptide_omitted": 21.32295544248676
+            },
+            "H": {
+              "entire_molecule": 18.4876276926844,
+              "peptide_omitted": 18.4876276926844
+            }
+          }
+        },
+        {
+          "radius_A": 1,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 26.98487044489857,
+              "peptide_omitted": 26.98487044489857
+            },
+            "H": {
+              "entire_molecule": 14.120663107747212,
+              "peptide_omitted": 14.120663107747212
+            }
+          }
+        },
+        {
+          "radius_A": 1.2,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 23.393062263756512,
+              "peptide_omitted": 23.393062263756512
+            },
+            "H": {
+              "entire_molecule": 20.85092637106406,
+              "peptide_omitted": 20.85092637106406
+            }
+          }
+        },
+        {
+          "radius_A": 1.2,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 30.02499619029013,
+              "peptide_omitted": 30.02499619029013
+            },
+            "H": {
+              "entire_molecule": 15.737117247774279,
+              "peptide_omitted": 15.737117247774279
+            }
+          }
+        },
+        {
+          "radius_A": 1.4,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 25.504296302772957,
+              "peptide_omitted": 25.504296302772957
+            },
+            "H": {
+              "entire_molecule": 23.37079364971822,
+              "peptide_omitted": 23.37079364971822
+            }
+          }
+        },
+        {
+          "radius_A": 1.4,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 33.202729390663606,
+              "peptide_omitted": 33.202729390663606
+            },
+            "H": {
+              "entire_molecule": 17.427218697181896,
+              "peptide_omitted": 17.427218697181896
+            }
+          }
+        },
+        {
+          "radius_A": 1.6,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 27.737438211083767,
+              "peptide_omitted": 27.737438211083767
+            },
+            "H": {
+              "entire_molecule": 26.01758127157742,
+              "peptide_omitted": 26.01758127157742
+            }
+          }
+        },
+        {
+          "radius_A": 1.6,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 36.48986909974108,
+              "peptide_omitted": 36.48986909974108
+            },
+            "H": {
+              "entire_molecule": 19.19504733762954,
+              "peptide_omitted": 19.19504733762954
+            }
+          }
+        },
+        {
+          "radius_A": 1.8,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 30.047775166526982,
+              "peptide_omitted": 30.047775166526982
+            },
+            "H": {
+              "entire_molecule": 28.788926758966145,
+              "peptide_omitted": 28.788926758966145
+            }
+          }
+        },
+        {
+          "radius_A": 1.8,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 40.004448053222646,
+              "peptide_omitted": 40.004448053222646
+            },
+            "H": {
+              "entire_molecule": 21.060608831135255,
+              "peptide_omitted": 21.060608831135255
+            }
+          }
+        },
+        {
+          "radius_A": 2,
+          "site": "near",
+          "O_atom_zero_based": 7,
+          "H_atom_zero_based": 14,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 32.40166079555844,
+              "peptide_omitted": 32.40166079555844
+            },
+            "H": {
+              "entire_molecule": 31.695938783507497,
+              "peptide_omitted": 31.695938783507497
+            }
+          }
+        },
+        {
+          "radius_A": 2,
+          "site": "far",
+          "O_atom_zero_based": 0,
+          "H_atom_zero_based": 11,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 43.55773477922861,
+              "peptide_omitted": 43.55773477922861
+            },
+            "H": {
+              "entire_molecule": 22.984327487844226,
+              "peptide_omitted": 22.984327487844226
+            }
+          }
+        }
+      ]
+    },
+    "GSH_C4_red": {
+      "geometry_sha256": "fa623e2d29ce09d2c5f78786d70a34d2656bd1ecfe3290aec79080f9df2327a2",
+      "rows": [
+        {
+          "radius_A": 1,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 9.574847569265355,
+              "peptide_omitted": 28.143321928831078
+            },
+            "H": {
+              "entire_molecule": 12.663994558871927,
+              "peptide_omitted": 14.126745231124563
+            }
+          }
+        },
+        {
+          "radius_A": 1,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 15.60517940411035,
+              "peptide_omitted": 20.913307845413037
+            },
+            "H": {
+              "entire_molecule": 17.337092687135723,
+              "peptide_omitted": 18.61839334529742
+            }
+          }
+        },
+        {
+          "radius_A": 1.2,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 9.22272680624487,
+              "peptide_omitted": 31.478443391946325
+            },
+            "H": {
+              "entire_molecule": 13.838288382462151,
+              "peptide_omitted": 15.76607016566976
+            }
+          }
+        },
+        {
+          "radius_A": 1.2,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 16.52870074633972,
+              "peptide_omitted": 22.891018667448833
+            },
+            "H": {
+              "entire_molecule": 19.154767931020313,
+              "peptide_omitted": 21.017405648963088
+            }
+          }
+        },
+        {
+          "radius_A": 1.4,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 8.712747630670021,
+              "peptide_omitted": 34.97777984052752
+            },
+            "H": {
+              "entire_molecule": 15.052903500563646,
+              "peptide_omitted": 17.46969302985843
+            }
+          }
+        },
+        {
+          "radius_A": 1.4,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 17.543355753986944,
+              "peptide_omitted": 24.95963796554107
+            },
+            "H": {
+              "entire_molecule": 21.08142711845304,
+              "peptide_omitted": 23.55768071349497
+            }
+          }
+        },
+        {
+          "radius_A": 1.6,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 8.153033105926056,
+              "peptide_omitted": 38.685622201787176
+            },
+            "H": {
+              "entire_molecule": 16.303475193783033,
+              "peptide_omitted": 19.252517539239207
+            }
+          }
+        },
+        {
+          "radius_A": 1.6,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 18.62006785606968,
+              "peptide_omitted": 27.08910999710915
+            },
+            "H": {
+              "entire_molecule": 23.12929313925147,
+              "peptide_omitted": 26.262240129858583
+            }
+          }
+        },
+        {
+          "radius_A": 1.8,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 7.890542065088292,
+              "peptide_omitted": 42.53459261242007
+            },
+            "H": {
+              "entire_molecule": 17.26430826853735,
+              "peptide_omitted": 21.12092741008418
+            }
+          }
+        },
+        {
+          "radius_A": 1.8,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 19.756366001470333,
+              "peptide_omitted": 29.332132088651797
+            },
+            "H": {
+              "entire_molecule": 25.245210245716862,
+              "peptide_omitted": 29.060360364236303
+            }
+          }
+        },
+        {
+          "radius_A": 2,
+          "site": "near",
+          "O_atom_zero_based": 20,
+          "H_atom_zero_based": 46,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 7.803283198161478,
+              "peptide_omitted": 46.52645974720225
+            },
+            "H": {
+              "entire_molecule": 18.055897463857473,
+              "peptide_omitted": 23.09584983825646
+            }
+          }
+        },
+        {
+          "radius_A": 2,
+          "site": "far",
+          "O_atom_zero_based": 23,
+          "H_atom_zero_based": 47,
+          "areas_A2": {
+            "O": {
+              "entire_molecule": 20.897851544660593,
+              "peptide_omitted": 31.57384325641195
+            },
+            "H": {
+              "entire_molecule": 27.453800146672947,
+              "peptide_omitted": 32.01549321065024
+            }
+          }
+        }
+      ]
+    }
+  },
+  "driver": "\"\"\"Probe radius sensitivity on two archived frozen systems; not MD.\"\"\"\nimport hashlib,json,resource,time\nfrom pathlib import Path\nfrom ase.io import read\nfrom static_shield import sat\nt=time.monotonic();out={}\nfor key,sites,cut in [('LAC',(7,0),0),('GSH_C4_red',(20,23),20)]:\n p=Path('../pathways')/(key+'.xyz')\n a=read(p); heavy=[k for k,s in enumerate(a.symbols) if s!='H']\n ring=[k for k,s in enumerate(a.symbols) if (k if s!='H' else min(heavy,key=lambda j:a.get_distance(k,j)))>=cut]\n assert all(a[o].symbol=='O' for o in sites)\n item=dict(geometry_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),rows=[])\n for radius in (1.0,1.2,1.4,1.6,1.8,2.0):\n  for name,o in zip(('near','far'),sites):\n   h=min((k for k,s in enumerate(a.symbols) if s=='H'),key=lambda k:a.get_distance(o,k))\n   assert a.get_distance(o,h)<1.1\n   x={field:{'entire_molecule':sat(a,i,range(len(a)),p=radius,N=60000),'peptide_omitted':sat(a,i,ring,p=radius,N=60000)} for field,i in [('O',o),('H',h)]}\n   item['rows'].append(dict(radius_A=radius,site=name,O_atom_zero_based=o,H_atom_zero_based=h,areas_A2=x))\n out[key]=item\nj=dict(method='Static Shrake-Rupley-style Fibonacci shell, Bondi-like radii, 60000 points per atom; no energy model, fixed archived geometry',wall_s=time.monotonic()-t,peak_rss_MiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,system=out)\nPath('probe-sensitivity.json').write_text(json.dumps(j,indent=2)+'\\n')\nfor d in j['system']['GSH_C4_red']['rows']:\n print(d['radius_A'],d['site'],{k:round(v['peptide_omitted']-v['entire_molecule'],2) for k,v in d['areas_A2'].items()})\n",
+  "baseline_driver": "\"\"\"One-geometry solvent exposure baseline, explicitly not an MD result.\"\"\"\nimport json,numpy as np,hashlib\nfrom pathlib import Path\nfrom ase.io import read\nR={'H':1.20,'C':1.70,'N':1.55,'O':1.52,'S':1.80}\ndef sat(a,k,l,p=1.4,N=12000):\n k0=a.positions[k];r=R[a[k].symbol]+p\n u=np.arange(N)+.5; z=1-2*u/N; p0=np.pi*(3-np.sqrt(5))*u\n xyz=k0+r*np.column_stack([np.sqrt(1-z*z)*np.cos(p0),np.sqrt(1-z*z)*np.sin(p0),z])\n s=np.ones(N,dtype=bool)\n for i in l:\n  if k==i:continue\n  rad=R[a[i].symbol]+p\n  if np.linalg.norm(a.positions[i]-k0)>=r+rad:continue\n  s&=np.sum((xyz-a.positions[i])**2,axis=1)>rad*rad\n return float(s.mean()*4*np.pi*r*r)\nout={}\nfor p,idx,cut in [('../pathways/LAC.xyz',[0,7],0),('../pathways/GSH_C4_red.xyz',[23,20],20)]:\n p=Path(p);a=read(p)\n res={'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'formula':a.get_chemical_formula(),'site_records':[]}\n for i in idx:\n  h=min((j for j,s in enumerate(a.symbols) if s=='H'),key=lambda j:a.get_distance(i,j));assert a[i].symbol=='O' and a.get_distance(i,h)<1.1\n  # Peptide atom group = heavy indices 0–19 + associated hydrogens; isolate the same ring geometry as an obstruction-only control.\n  nonpeptide=[j for j,elem in enumerate(a.symbols) if (elem!='H' and j>=cut) or (elem=='H' and min((r for r,q in enumerate(a.symbols) if q!='H'),key=lambda r:a.get_distance(j,r))>=cut)]\n  res['site_records'].append(dict(O_idx=i,H_idx=h,solvent_accessible_O_A2=sat(a,i,list(range(len(a)))),solvent_accessible_H_A2=sat(a,h,list(range(len(a)))),O_A2_without_peptide_occluders=sat(a,i,nonpeptide),H_A2_without_peptide_occluders=sat(a,h,nonpeptide)))\n out[p.name]=res\nPath('out.json').write_text(json.dumps(dict(method='static Shrake–Rupley-style per atom, Fibonacci 12000 points, Bondi-like radii, 1.4 Å probe, single archived conformer per species, not electrostatic, not dynamics',points=out),indent=2)+'\\n')\n"
+}
