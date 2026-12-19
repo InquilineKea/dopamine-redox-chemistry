@@ -6,15 +6,15 @@ Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel prod
 
 | Scaffold | S atoms | Thiolate | xTB | PBE | Skala | COACH | ωB97M-V |
 |---|---:|---|---:|---:|---:|---:|---:|
-| Diallyl | 2 | Me | -11.58 | -1.33 | -3.37 | — | -3.51 |
+| Diallyl | 2 | Me | -11.58 | -1.33 | -3.37 | -3.81 | -3.51 |
 | Diallyl | 2 | Cys | -12.55 | -2.03 | — | — | — |
 | Diallyl | 3 | Me | -5.13 | -1.11 | -1.36 | -0.96 | -1.08 |
 | Diallyl | 3 | Cys | -6.10 | -1.81 | — | — | — |
 | Diallyl | 4 | Me | -2.02 | +1.07 | +1.54 | +1.97 | +2.31 |
 | Diallyl | 4 | Cys | -2.99 | +0.38 | — | — | — |
-| Di-n-propyl | 2 | Me | -12.27 | -5.27 | -6.03 | — | — |
+| Di-n-propyl | 2 | Me | -12.27 | -5.27 | -6.03 | — | -6.05 |
 | Di-n-propyl | 2 | Cys | -5.93 | -4.72 | — | — | — |
-| Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | — | -3.57 |
+| Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | -4.24 | -3.57 |
 | Di-n-propyl | 3 | Cys | +0.14 | -5.16 | — | — | — |
 | Di-n-propyl | 4 | Me | -1.87 | -3.07 | -0.47 | — | — |
 | Di-n-propyl | 4 | Cys | +4.47 | -2.52 | — | — | — |
@@ -38,9 +38,9 @@ A blank is unavailable or rejected, never a zero. The [full reaction coverage ma
 |---|---:|---:|---:|
 | GFN2-xTB | 44 | 46/46 | 20/24 |
 | PBE | 26 | 0/46 | 24/24 |
-| Skala | 13 | 0/46 | 6/24 |
-| COACH | 8 | 0/46 | 2/24 |
-| ωB97M-V | 10 | 0/46 | 4/24 |
+| Skala | 14 | 0/46 | 7/24 |
+| COACH | 10 | 0/46 | 4/24 |
+| ωB97M-V | 11 | 0/46 | 5/24 |
 
 - **GFN2-xTB / ALPB water:** archived graph-preserving optimized minima. The original archive gives the alternate-conformer sensitivity.
 - **PBE / 6-31+G:** fixed archived xTB geometries, DF-J, ddCOSMO water (ε 78.3553, angular order 7/lmax 3), PySCF level-0 XC, same preset as archived polysulfide PBE. Numerical settings differ from the more expensive models.
