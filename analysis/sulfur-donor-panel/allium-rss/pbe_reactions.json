@@ -1,0 +1,198 @@
+[
+  {
+    "family": "mixed_S2O",
+    "substituent": "allyl",
+    "path": "methyl_end",
+    "left": [
+      "C[S-]",
+      "C=CCSS(C)=O"
+    ],
+    "right": [
+      "CSS(C)=O",
+      "C=CC[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": 0.16989151036467445
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "allyl",
+    "path": "R_end",
+    "left": [
+      "C[S-]",
+      "C=CCSS(C)=O"
+    ],
+    "right": [
+      "C=CCSSC",
+      "CS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -14.075870546927344
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "propyl",
+    "path": "methyl_end",
+    "left": [
+      "C[S-]",
+      "CCCSS(C)=O"
+    ],
+    "right": [
+      "CSS(C)=O",
+      "CCC[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": 2.098934172293156
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "propyl",
+    "path": "R_end",
+    "left": [
+      "C[S-]",
+      "CCCSS(C)=O"
+    ],
+    "right": [
+      "CCCSSC",
+      "CS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -14.442765691901577
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_propenyl",
+    "path": "methyl_end",
+    "left": [
+      "C[S-]",
+      "C/C=C/SS(C)=O"
+    ],
+    "right": [
+      "CSS(C)=O",
+      "C/C=C/[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -1.1501437524890057
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_propenyl",
+    "path": "R_end",
+    "left": [
+      "C[S-]",
+      "C/C=C/SS(C)=O"
+    ],
+    "right": [
+      "C/C=C/SSC",
+      "CS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -12.219876569148282
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_butenyl",
+    "path": "methyl_end",
+    "left": [
+      "C[S-]",
+      "CC/C=C/SS(C)=O"
+    ],
+    "right": [
+      "CSS(C)=O",
+      "CC/C=C/[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -4.249105929327808
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_butenyl",
+    "path": "R_end",
+    "left": [
+      "C[S-]",
+      "CC/C=C/SS(C)=O"
+    ],
+    "right": [
+      "CC/C=C/SSC",
+      "CS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -15.840209288492975
+  },
+  {
+    "family": "garlic_S2O",
+    "substituent": "diallyl",
+    "path": "oxidized_end",
+    "left": [
+      "C[S-]",
+      "C=CCSS(=O)CC=C"
+    ],
+    "right": [
+      "C=CCSS(C)=O",
+      "C=CC[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -3.228879408719495
+  },
+  {
+    "family": "garlic_S2O",
+    "substituent": "diallyl",
+    "path": "unoxidized_end",
+    "left": [
+      "C[S-]",
+      "C=CCSS(=O)CC=C"
+    ],
+    "right": [
+      "C=CCSSC",
+      "C=CCS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -17.856346572057475
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "path": "oxidized_end",
+    "left": [
+      "C[S-]",
+      "C=CCSSS(=O)CC=C"
+    ],
+    "right": [
+      "C=CCSS(C)=O",
+      "C=CCS[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -5.057349465941889
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "path": "unoxidized_end",
+    "left": [
+      "C[S-]",
+      "C=CCSSS(=O)CC=C"
+    ],
+    "right": [
+      "C=CCSSC",
+      "C=CCS(=O)[S-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -10.369525159095144
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "path": "central_S",
+    "left": [
+      "C[S-]",
+      "C=CCSSS(=O)CC=C"
+    ],
+    "right": [
+      "C=CCSSSC",
+      "C=CCS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -17.588635387627583
+  },
+  {
+    "family": "dimethyl_S2O",
+    "substituent": "methyl",
+    "path": "unoxidized_end",
+    "left": [
+      "C[S-]",
+      "CSS(C)=O"
+    ],
+    "right": [
+      "CSSC",
+      "CS[O-]"
+    ],
+    "pbe_reaction_delta_kcal_mol": -16.32577037873746
+  }
+]

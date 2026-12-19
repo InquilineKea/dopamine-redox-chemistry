@@ -1,0 +1,48 @@
+scaffold,n_sulfur,nucleophile,branch,reactants,products,xtb_kcalmol,PBE_kcalmol,valid_xtb_endpoint,valid_DFT_endpoint
+AA,2,Me,terminal sulfur substitution,MeS_anion + AA_pair2,AA_Me2 + AA_tail1,1.171509729116044,,True,False
+AA,2,Me,carbon substitution,MeS_anion + AA_pair2,AA_Me1 + AA_tail2,-10.405200642023127,,True,False
+AA,2,Cys,terminal sulfur substitution,CysS_anion + AA_pair2,AA_Cys2 + AA_tail1,7.399608676456639,,True,False
+AA,2,Cys,carbon substitution,CysS_anion + AA_pair2,AA_Cys1 + AA_tail2,-5.148003031680298,,True,False
+AA,3,Me,terminal sulfur substitution,MeS_anion + AA_pair3,AA_Me2 + AA_tail2,-14.760970725607216,,True,False
+AA,3,Me,carbon substitution,MeS_anion + AA_pair3,AA_Me1 + AA_tail3,-19.888461672599227,,True,False
+AA,3,Me,one inward sulfur substitution,MeS_anion + AA_pair3,AA_Me3 + AA_tail1,-1.8738564399296267,,True,False
+AA,3,Cys,terminal sulfur substitution,CysS_anion + AA_pair3,AA_Cys2 + AA_tail2,-8.532871778274487,,True,False
+AA,3,Cys,carbon substitution,CysS_anion + AA_pair3,AA_Cys1 + AA_tail3,-14.631264062259019,,True,False
+AA,3,Cys,one inward sulfur substitution,CysS_anion + AA_pair3,AA_Cys3 + AA_tail1,3.6244004237543295,,True,False
+AA,4,Me,terminal sulfur substitution,MeS_anion + AA_pair4,AA_Me2 + AA_tail3,-20.280800000424726,,True,False
+AA,4,Me,carbon substitution,MeS_anion + AA_pair4,AA_Me1 + AA_tail4,-22.29852883582724,,True,False
+AA,4,Me,one inward sulfur substitution,MeS_anion + AA_pair4,AA_Me3 + AA_tail2,-13.84290513889692,,True,False
+AA,4,Cys,terminal sulfur substitution,CysS_anion + AA_pair4,AA_Cys2 + AA_tail3,-14.052701053086754,,True,False
+AA,4,Cys,carbon substitution,CysS_anion + AA_pair4,AA_Cys1 + AA_tail4,-17.04133122548179,,True,False
+AA,4,Cys,one inward sulfur substitution,CysS_anion + AA_pair4,AA_Cys3 + AA_tail2,-8.344648275210343,,True,False
+PP,2,Me,terminal sulfur substitution,MeS_anion + PP_pair2,PP_Me2 + PP_tail1,1.1264636153163703,,True,False
+PP,2,Me,carbon substitution,MeS_anion + PP_pair2,PP_Me1 + PP_tail2,-11.144493647030737,,True,False
+PP,2,Cys,terminal sulfur substitution,CysS_anion + PP_pair2,PP_Cys2 + PP_tail1,5.7768503427411835,,True,False
+PP,2,Cys,carbon substitution,CysS_anion + PP_pair2,PP_Cys1 + PP_tail2,-0.14826438333457434,,True,False
+PP,3,Me,terminal sulfur substitution,MeS_anion + PP_pair3,PP_Me2 + PP_tail2,-11.226200944772803,,True,False
+PP,3,Me,carbon substitution,MeS_anion + PP_pair3,PP_Me1 + PP_tail3,-17.42724962502918,,True,False
+PP,3,Me,one inward sulfur substitution,MeS_anion + PP_pair3,PP_Me3 + PP_tail1,3.1742980432563055,,True,False
+PP,3,Cys,terminal sulfur substitution,CysS_anion + PP_pair3,PP_Cys2 + PP_tail2,-6.575814217345369,,True,False
+PP,3,Cys,carbon substitution,CysS_anion + PP_pair3,PP_Cys1 + PP_tail3,-6.431020361338259,,True,False
+PP,3,Cys,one inward sulfur substitution,CysS_anion + PP_pair3,PP_Cys3 + PP_tail1,11.996859906509048,,True,False
+PP,4,Me,terminal sulfur substitution,MeS_anion + PP_pair4,PP_Me2 + PP_tail3,-20.00414599307955,,True,False
+PP,4,Me,carbon substitution,MeS_anion + PP_pair4,PP_Me1 + PP_tail4,-21.877605090879044,,True,False
+PP,4,Me,one inward sulfur substitution,MeS_anion + PP_pair4,PP_Me3 + PP_tail2,-11.673555587138551,,True,False
+PP,4,Cys,terminal sulfur substitution,CysS_anion + PP_pair4,PP_Cys2 + PP_tail3,-15.353759265657358,,True,False
+PP,4,Cys,carbon substitution,CysS_anion + PP_pair4,PP_Cys1 + PP_tail4,-10.8813758271855,,True,False
+PP,4,Cys,one inward sulfur substitution,CysS_anion + PP_pair4,PP_Cys3 + PP_tail2,-2.8509937238858085,,True,False
+S8,8,Me,formal thiolate ring-opening addition,MeS_anion + S8,MeS9_anion,-47.931029016138844,,True,False
+S8,8,Cys,formal thiolate ring-opening addition,CysS_anion + S8,CysS9_anion,,,False,False
+S8,8,GSH,formal thiolate ring-opening addition,GSHS_anion + S8,GSHS9_anion,-56.86395368303843,,True,False
+AA,1,aminochrome,C4 phenolate O5 endpoint,AA_tail1 + AC,AA_AC1_O5,-36.426845322229106,,True,False
+AA,1,aminochrome,C4 phenolate O6 endpoint,AA_tail1 + AC,AA_AC1_O6,-35.812313128443776,,True,False
+AA,2,aminochrome,C4 phenolate O5 endpoint,AA_tail2 + AC,AA_AC2_O5,-23.94952163478076,,True,False
+AA,2,aminochrome,C4 phenolate O6 endpoint,AA_tail2 + AC,AA_AC2_O6,-23.763816316612516,,True,False
+AA,3,aminochrome,C4 phenolate O5 endpoint,AA_tail3 + AC,AA_AC3_O5,-21.042614772732644,,True,False
+AA,3,aminochrome,C4 phenolate O6 endpoint,AA_tail3 + AC,AA_AC3_O6,-17.652441612468735,,True,False
+PP,1,aminochrome,C4 phenolate O5 endpoint,PP_tail1 + AC,PP_AC1_O5,-30.064058444824987,,True,False
+PP,1,aminochrome,C4 phenolate O6 endpoint,PP_tail1 + AC,PP_AC1_O6,-36.23492038284085,,True,False
+PP,2,aminochrome,C4 phenolate O5 endpoint,PP_tail2 + AC,PP_AC2_O5,-25.947841294063338,,True,False
+PP,2,aminochrome,C4 phenolate O6 endpoint,PP_tail2 + AC,PP_AC2_O6,-24.729421638531637,,True,False
+PP,3,aminochrome,C4 phenolate O5 endpoint,PP_tail3 + AC,PP_AC3_O5,-23.500899549101064,,True,False
+PP,3,aminochrome,C4 phenolate O6 endpoint,PP_tail3 + AC,PP_AC3_O6,-18.746647015191453,,True,False

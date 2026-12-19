@@ -1,0 +1,58 @@
+[
+  {
+    "family": "mixed_S2O",
+    "substituent": "allyl",
+    "branch_a": "methyl_end",
+    "branch_b": "R_end",
+    "kcal_mol": 14.24576205729202
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "propyl",
+    "branch_a": "methyl_end",
+    "branch_b": "R_end",
+    "kcal_mol": 16.541699864194733
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_propenyl",
+    "branch_a": "methyl_end",
+    "branch_b": "R_end",
+    "kcal_mol": 11.069732816659277
+  },
+  {
+    "family": "mixed_S2O",
+    "substituent": "E_butenyl",
+    "branch_a": "methyl_end",
+    "branch_b": "R_end",
+    "kcal_mol": 11.591103359165167
+  },
+  {
+    "family": "garlic_S2O",
+    "substituent": "diallyl",
+    "branch_a": "oxidized_end",
+    "branch_b": "unoxidized_end",
+    "kcal_mol": 14.62746716333798
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "branch_a": "oxidized_end",
+    "branch_b": "unoxidized_end",
+    "kcal_mol": 5.312175693153255
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "branch_a": "oxidized_end",
+    "branch_b": "central_S",
+    "kcal_mol": 12.531285921685692
+  },
+  {
+    "family": "garlic_S3O",
+    "substituent": "diallyl",
+    "branch_a": "unoxidized_end",
+    "branch_b": "central_S",
+    "kcal_mol": 7.219110228532438
+  }
+]
