@@ -1,5 +1,7 @@
 # Independent Verification Report: Site Presentation, Pathway Diversion & Small-Scale MD Pipeline (`06_`–`08_`)
 
+**Scope and supersessions:** The original PASS applies to the dated review payload at the named commit, not to later calculations or a new deployment. See the [implementation ledger](IMPLEMENTATION_LEDGER.md) for the corrected simultaneous-sink crossover and current scientific results. The current [WordPress manifest](../../data/external_nqo1_wp_manifest.json) supersedes the draft template; its entries stay out of experimental evidence.
+
 **Audit Role:** Independent Verification
 **Date:** 2026-12-19
 **Repository Baseline Audited:** `dopamine-redox-chemistry` at commit `952e8cb`
