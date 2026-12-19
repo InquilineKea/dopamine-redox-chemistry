@@ -1,5 +1,7 @@
 # Primary normal modes: dopamine and its oxidation products
 
+[Watch seven movies of vibrations, rotation, and straight-line translation](movies/).
+
 [Compare the nine vibrational spectral gaps and the hybrid DFT curvature check](spectral-gaps/).
 
 These 40 panels use saved molecule geometries and their GFN2-xTB / ALPB-water Hessians, not generated structures. For each state: the five largest **mass-weighted** curvatures, the two remaining modes with greatest summed squared C–O bond-length projection, and the softest mode at each minimum or the imaginary mode at the xTB saddle. Mode displacement arrows show one of the two equivalent signs and are rescaled per panel for visibility. Axes are oblique projections, not a bond-distance scale. Zero-based atom labels refer to the archived XYZ. These are calculated frequencies, not observed spectra or simulated Raman intensities.

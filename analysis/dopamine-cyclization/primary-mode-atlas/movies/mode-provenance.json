@@ -1,0 +1,202 @@
+[
+  {
+    "name": "01-soft-side-chain",
+    "type": "vibration",
+    "source_xyz": "data_branches/DA.xyz",
+    "source_hessian": "data_branches/DA_raw_hessian.npy",
+    "mode_index_1based_lowest_first": 1,
+    "freq_cm": 39.88994178888135,
+    "example_distances_A": [
+      [
+        6.018964684162303
+      ],
+      [
+        6.317349258693921
+      ],
+      [
+        5.723638147199732
+      ],
+      [
+        6.018964684162303
+      ],
+      [
+        6.018964684162303
+      ]
+    ]
+  },
+  {
+    "name": "02-carbonyl-stretch",
+    "type": "vibration",
+    "source_xyz": "data_branches/DOQ.xyz",
+    "source_hessian": "data_branches/DOQ_raw_hessian.npy",
+    "mode_index_1based_lowest_first": 45,
+    "freq_cm": 1646.2266831032543,
+    "example_distances_A": [
+      [
+        1.2221726569307314
+      ],
+      [
+        1.0251016883237418
+      ],
+      [
+        1.4192762921882007
+      ],
+      [
+        1.2221726569307314
+      ],
+      [
+        1.2221726569307314
+      ]
+    ]
+  },
+  {
+    "name": "03-oh-stretch",
+    "type": "vibration",
+    "source_xyz": "data_branches/LEUCO.xyz",
+    "source_hessian": "data_branches/LEUCO_raw_hessian.npy",
+    "mode_index_1based_lowest_first": 54,
+    "freq_cm": 3498.147238405701,
+    "example_distances_A": [
+      [
+        0.9663137550926251
+      ],
+      [
+        1.0881960382004865
+      ],
+      [
+        0.8444326945745328
+      ],
+      [
+        0.9663137550926251
+      ],
+      [
+        0.9663137550926251
+      ]
+    ]
+  },
+  {
+    "name": "04-nh-stretch",
+    "type": "vibration",
+    "source_xyz": "cyclization/closure_ts.xyz",
+    "source_hessian": "cyclization/closure_ts_Hessian_eV_A2.npy",
+    "mode_index_1based_lowest_first": 54,
+    "freq_cm": 3468.804672434143,
+    "example_distances_A": [
+      [
+        1.009905763358318
+      ],
+      [
+        1.134265775081498
+      ],
+      [
+        0.8855735524866303
+      ],
+      [
+        1.009905763358318
+      ],
+      [
+        1.009905763358318
+      ]
+    ]
+  },
+  {
+    "name": "05-ring-closing",
+    "type": "saddle",
+    "source_xyz": "cyclization/closure_ts.xyz",
+    "source_hessian": "cyclization/closure_ts_Hessian_eV_A2.npy",
+    "mode_index_1based_lowest_first": 1,
+    "freq_cm": -89.48128741351537,
+    "example_distances_A": [
+      [
+        2.0956866559548177,
+        2.0956866559548177
+      ],
+      [
+        2.125719419485427,
+        2.0656758568707345
+      ],
+      [
+        2.309191373950678,
+        1.883298739472533
+      ],
+      [
+        2.5233460545920603,
+        1.6726324414052862
+      ],
+      [
+        2.523529446398879,
+        1.672453152702178
+      ]
+    ]
+  },
+  {
+    "name": "06-rigid-rotation",
+    "type": "rotation",
+    "source_xyz": "data_branches/DA.xyz",
+    "source_hessian": "data_branches/DA_raw_hessian.npy",
+    "mode_index_1based_lowest_first": null,
+    "freq_cm": null,
+    "example_distances_A": [
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ]
+    ]
+  },
+  {
+    "name": "07-linear-translation",
+    "type": "translation",
+    "source_xyz": "data_branches/DA.xyz",
+    "source_hessian": "data_branches/DA_raw_hessian.npy",
+    "mode_index_1based_lowest_first": null,
+    "freq_cm": null,
+    "example_distances_A": [
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ],
+      [
+        6.018964684162303,
+        6.018964684162303,
+        6.018964684162303
+      ]
+    ]
+  }
+]
