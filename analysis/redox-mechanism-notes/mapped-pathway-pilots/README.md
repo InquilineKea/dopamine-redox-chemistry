@@ -1,0 +1,15 @@
+# Parallel pilots from the gap map
+
+These are constrained **GFN2-xTB/ALPB water** geometry searches (tblite 0.8.0, default quadrature, one thread per point, 40 eV/Å² harmonic restraints, peak ≤87 MiB observed per point), not DFT saddles. The listed energies recompute the xTB potential without the bias term at biased geometries. A frame was eligible only if relaxed at the constrained force tolerance, retained off-path covalent connectivity, and no H had its nearest heavy atom beyond 1.48 Å. Passing this filter is not a proof of a continuous elementary path or the correct electronic state.
+
+| Scan | Eligible frames | Important finding |
+|---|---:|---|
+| Original-water placement, two proton labels exchanged | 3/7 | Rejected due to off-path topology or convergence. Those waters were spectators relative to the intended relay. |
+| Repositioned bridging water, first orientation | 7/7 | Maximum nearest H–heavy distance 1.275 Å across frames. Unbiased sampled interior rise +12.74 kcal/mol relative to its constrained first image; **not a barrier**. |
+| Repositioned bridging water, opposite orientation | 0/7 | Off-path connectivity or force gate failed despite no fully detached H; not a candidate. |
+| Ascorbate + neutral cyclic semiquinone, approach A | 7/7 | Charge −1 doublet, sampled interior rise +16.59 kcal/mol. |
+| Same radical pair, approach B | 7/7 | Sampled interior rise +15.11 kcal/mol. Neither rise is a saddle, barrier, or rate. |
+
+The water-relay scan starts **after** C–N closure; it does not validate the preceding closure saddle. Its swapped labels test a water molecule replacing one H by handing off another, not the same H teleporting between endpoints. The ascorbate test uses the neutral cyclic radical and AscH⁻, not the historical dianion. The neutral radical geometry is the archived 0/2 microstate; this is not a population weighting.
+
+Matched PBE/def2-SVPD DF-J/ddCOSMO water grid-1 rescoring of representative frames is in progress. A separate enzyme-free branch compares the authentic full-length C4 glutathionyl diol and quinone conjugates by balanced oxidation exchange with aminochrome, on archived geometries. It is not an active-site GST reaction. No new DFT result is asserted in this checkpoint. [Scripts, atom-mapped coordinates and per-frame diagnostics](evidence.json).
