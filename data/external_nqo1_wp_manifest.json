@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "source_site": "https://nqo1.wordpress.com",
+  "snapshot_date_utc": "2026-12-19",
+  "scope": "Nine curated WordPress sources from review 08, verified against their published canonical records. Notebook entries are context, not primary experimental evidence.",
+  "allowed_evidence_tiers": [
+    "literature",
+    "md_pilot",
+    "xtb_screen",
+    "dft_endpoint",
+    "casscf_check"
+  ],
+  "toggle_policy": {
+    "experimental_evidence_toggle_requires": [
+      "evidence_tier == 'literature'",
+      "verified_primary_citation == true",
+      "experimental_evidence_toggle_eligible == true"
+    ],
+    "never_promote_computational_tiers": true,
+    "never_subtract_energies_across_methods": true
+  },
+  "entries": [
+    {
+      "id": "nqo1_wp_01_skin_ps129",
+      "wordpress_id": 255,
+      "date_utc": "2026-12-19",
+      "title": "Skin as a Window into Synucleinopathy: From NQO1 P187S and Aminochrome Chemistry to Peripheral Biomarkers",
+      "url": "https://nqo1.wordpress.com/2026/12/18/skin-alpha-synuclein-nqo1-p187s-aminochrome-biomarkers/",
+      "evidence_tier": "literature",
+      "method_tag": "Literature synthesis + biomarker proposal (mixed primary papers + company press release)",
+      "linked_repo_paths": [
+        "analysis/nqo1-loss/README.md"
+      ],
+      "relationship": "complementary",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_03_gstm2_xtb",
+      "wordpress_id": 253,
+      "date_utc": "2026-12-15",
+      "title": "GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT",
+      "url": "https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/",
+      "evidence_tier": "xtb_screen",
+      "method_tag": "GFN2-xTB/ALPB (GFN1 SP cross-check) + 2x20 fs xTB MD + rigid approach grid + O2 EA DFT control",
+      "linked_repo_paths": [
+        "analysis/redox-mechanism-notes/mapped-pathway-pilots/README.md",
+        "analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/GST_GSH_NAC_NACET.md",
+        "analysis/nqo1-loss/one-electron-pilot/README.md"
+      ],
+      "relationship": "complementary_exploratory",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_06_p187s_chaperone_provenance",
+      "wordpress_id": 243,
+      "date_utc": "2026-12-14",
+      "title": "NQO1 P187S chaperone campaign: exact provenance, a strain gate inside its own noise, and why no ligand is validated yet",
+      "url": "https://nqo1.wordpress.com/2026/12/14/nqo1-p187s-chaperone-campaign-exact-provenance-a-strain-gate-inside-its-own-noise-and-why-no-ligand-is-validated-yet/",
+      "evidence_tier": "md_pilot",
+      "method_tag": "MOE/MMFF94s audit + CGenFF 5.0 penalties + partial MP2/6-31G* torsion scans + OpenMM T4 control MD",
+      "linked_repo_paths": [
+        "analysis/redox-mechanism-notes/GAP_MAP.md"
+      ],
+      "relationship": "complementary_infrastructure",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_07_melatonin_bucillamine_dft",
+      "wordpress_id": 241,
+      "date_utc": "2026-12-14",
+      "title": "Can melatonin metabolites (or anything else) chemically replace NQO1? A DFT screen against dopamine quinones",
+      "url": "https://nqo1.wordpress.com/2026/12/14/can-melatonin-metabolites-or-anything-else-chemically-replace-nqo1-a-dft-screen-against-dopamine-quinones/",
+      "evidence_tier": "dft_endpoint",
+      "method_tag": "M06-2X/def2-SVPD SMD(water) // GFN2-xTB/ALPB + xTB RRHO (310.15 K, 1 M)",
+      "linked_repo_paths": [
+        "analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md",
+        "analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/README.md"
+      ],
+      "relationship": "complementary_with_quantitative_divergence",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_08_cga_casscf_recheck",
+      "wordpress_id": 228,
+      "date_utc": "2026-12-14",
+      "title": "What the Barrier Re-check Taught Us: r²SCAN-3c, Density Errors and a Two-State Transition State in Chlorogenic Acid → Dopamine Semiquinone Hydrogen Transfer",
+      "url": "https://nqo1.wordpress.com/2026/12/14/what-the-barrier-re-check-taught-us-r%c2%b2scan-3c-density-errors-and-a-two-state-transition-state-in-chlorogenic-acid-%e2%86%92-dopamine-semiquinone-hydrogen-transfer/",
+      "evidence_tier": "casscf_check",
+      "method_tag": "ORCA 6.1.1 HFX ladder + DC-DFT + wB97M-V/def2-TZVPPD (CPCM/SMD) + SA-CASSCF(3,2)/QD-NEVPT2",
+      "linked_repo_paths": [
+        "analysis/nqo1-loss/vibrational-gating/README.md",
+        "analysis/dopamine-cyclization/pathways-and-hessians/README.md",
+        "analysis/orca-run-ledger/matched-correlated-reference/README.md"
+      ],
+      "relationship": "supersedes_wp_11_barrier_and_flags_rowan_solvent_outlier",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_09_flavin_ff_rowan",
+      "wordpress_id": 218,
+      "date_utc": "2026-12-13",
+      "title": "Rowan DFT Updates and Redox-Specific Flavin Force Fields: A Validation Roadmap for NQO1 and FAD Mechanics",
+      "url": "https://nqo1.wordpress.com/2026/12/13/rowan-dft-updates-and-redox-specific-flavin-force-fields-a-validation-roadmap-for-nqo1-and-fad-mechanics/",
+      "evidence_tier": "literature",
+      "method_tag": "Force-field & tool validation roadmap (Aleksandrov 2019 CHARMM36 flavin FF; Rowan 2026 updates)",
+      "linked_repo_paths": [
+        "analysis/redox-mechanism-notes/GAP_MAP.md"
+      ],
+      "relationship": "complementary_protocol_reference",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_10_hessian_transfer",
+      "wordpress_id": 216,
+      "date_utc": "2026-12-13",
+      "title": "Hessian Transfer Learning Across Molecules and Basis Sets: Curvature-Informed Multifidelity Quantum Chemistry for NQO1",
+      "url": "https://nqo1.wordpress.com/2026/12/13/hessian-transfer-learning-across-molecules-and-basis-sets-curvature-informed-multifidelity-quantum-chemistry-for-nqo1/",
+      "evidence_tier": "literature",
+      "method_tag": "Conceptual multifidelity curvature-transfer proposal",
+      "linked_repo_paths": [
+        "analysis/dopamine-cyclization/pathways-and-hessians/README.md"
+      ],
+      "relationship": "superseded_by_repo_benchmark_for_daq_numbers",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_39_flavin_validation",
+      "wordpress_id": 114,
+      "date_utc": "2026-12-01",
+      "title": "Reduced and oxidized flavin: what the parameter work closed, and what is still blocked",
+      "url": "https://nqo1.wordpress.com/2026/12/01/redox-md-campaign-parameter-validation-engine-blocker/",
+      "evidence_tier": "md_pilot",
+      "method_tag": "CHARMM36/CGenFF NBFIX & LJ audit + OpenMM 200 ps exploratory production",
+      "linked_repo_paths": [
+        "analysis/redox-mechanism-notes/GAP_MAP.md"
+      ],
+      "relationship": "complementary_infrastructure",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    },
+    {
+      "id": "nqo1_wp_51_fad_valence_audit",
+      "wordpress_id": 64,
+      "date_utc": "2026-11-29",
+      "title": "When Molecular Models Have the Wrong Chemistry: FAD Valence, AN8 Identity Collisions and Chemical-State Validation",
+      "url": "https://nqo1.wordpress.com/2026/11/29/nqo1-wrong-chemistry-fad-valence-an8-identity/",
+      "evidence_tier": "md_pilot",
+      "method_tag": "Chemical-graph & valence audit (FAD sp3-C7 repair, AN8 collision)",
+      "linked_repo_paths": [
+        "analysis/redox-mechanism-notes/GAP_MAP.md"
+      ],
+      "relationship": "mandatory_preflight_lesson",
+      "verified_primary_citation": false,
+      "experimental_evidence_toggle_eligible": false
+    }
+  ]
+}
