@@ -19,6 +19,10 @@ Electronic kcal/mol. **GFN2-xTB/tblite 0.8.0, ALPB water, default numerical quad
 
 **The notable signal is the carboxylate model, not the neutral acid.** Across all sampled conformer combinations, the DOPAC carboxylate two-H contrast stays negative (range −12.90 to −3.52 kcal/mol); that is a sample envelope, not a confidence interval. Both one-H envelopes cross zero. The neutral acid and both dopamine charge forms also give two-H envelopes that cross zero. The hydrate changes the two one-H channels differently but its sampled contrasts are unresolved. Thus do not infer that the ALDH product is inherently more oxidizable in cells, nor that the aldehyde route is safer. The comparison says that **aldehyde removal need not remove ring redox chemistry**, and the charge state and solvent model matter.
 
-Six matched PBE/6-31+G DF-J/ddCOSMO-water grid-0 single points on the archived optimized geometries are the first method check for aldehyde vs DOPAC acid/carboxylate at the two-H endpoint. No PBE exchange is reported until both constituent pairs pass. The DOPAL hydrate, enzyme mechanism, physiological deprotonation equilibria, DOPAL adduct chemistry, and direct ranks for oxygen/biological oxidants are outside the current PBE comparison.
+## Completed PBE method check
+
+All six same-geometry single points passed the convergence, identity, charge and elemental-balance checks. Two-H ring exchange relative to the DOPAL aldehyde is **−5.185 kcal/mol** for DOPAC carboxylate and **+0.019** for neutral DOPAC acid. Thus the charged-vs-neutral distinction survives the change from xTB to PBE; the anion effect is smaller, and the neutral effect is effectively zero. This is still a continuum-solvent electronic endpoint, not a physiological oxidation risk or a rate.
+
+Model: **PySCF 2.14.0 PBE/6-31+G**, DF-J/def2-universal-jfit, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0 (15,672–17,992 actual points), one CPU thread and 560 MB configured per point, peak measured 403–444 MiB, wall 53–74 s per point. [Exact point records](dopal-pbe-endpoints.json). DOPAL hydrate and dopamine charge controls were only assessed at xTB.
 
 [Inputs, selected coordinates, full conformer ledger and scripts](dopal-branch-evidence.json) · [Interception diagram](INTERCEPTION_MAP.md).
