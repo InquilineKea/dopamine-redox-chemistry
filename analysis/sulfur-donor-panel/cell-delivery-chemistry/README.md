@@ -43,6 +43,11 @@ The models distinguish delivery of a parent sulfur compound from chemistry of it
 | ModSul benz C-H donation to LAC_SQ | +4.64 | — |
 | ModSul alpha C-H donation to DA_SQ | +14.52 | — |
 | ModSul alpha C-H donation to LAC_SQ | +21.15 | — |
+| allyl radical captures oxygen (doublet covalent endpoint) | -56.21 | +25.76 |
+| allyl radical transfers an electron to O2 at fixed separated geometries | +25.29 | — |
+| mod radical captures oxygen (doublet covalent endpoint) | -71.92 | — |
+| mod radical transfers an electron to O2 at fixed separated geometries | +5.57 | — |
+| Two allyl perthiyl radicals recombine to diallyl tetrasulfide | -36.55 | — |
 
 A dash is missing or not accepted. See the CSV for missing terms. Never mix electronic energies from different models within a contrast.
 
@@ -62,7 +67,7 @@ A dash is missing or not accepted. See the CSV for missing terms. Never mix elec
 - [Contrasts](contrasts.csv) · [Accepted and attempted PBE points](species.csv) · Scripts, structures and raw records: [part 1](evidence-1.json), [part 2](evidence-2.json), [part 3](evidence-3.json), [part 4](evidence-4.json), [part 5](evidence-5.json), [part 6](evidence-6.json), [part 7](evidence-7.json).
 
 [Route map: all proposed and measured branches](ROUTE_MAP.md).
-[Why the screen was fast: numerical profiles, measured runtimes, and timeouts](PERFORMANCE.md).
+[Allyl-perthiol Hessians and radical-fate screen](RADICAL_FATE.md) · [Measured runtimes and timeouts](PERFORMANCE.md).
 
 ## PBE0/def2-SVPD cross-check
 
@@ -84,7 +89,9 @@ PySCF PBE/def2-SVPD, DF-J/ddCOSMO water, XC grid level 1, one CPU thread, 420 MB
 
 - DMSO → MSM via peroxide: -61.75 kcal/mol.
 
-No complete aminochrome-coupled contrast at this profile yet.
+- DMS → DMSO coupled to net aminochrome reduction: +17.90 kcal/mol.
+
+- DMSO → MSM coupled to net aminochrome reduction: -0.45 kcal/mol.
 
 These are fixed-geometry electronic differences, not a peroxide-scavenging rate or biological effect.
 
