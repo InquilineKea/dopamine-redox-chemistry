@@ -1,0 +1,17 @@
+{
+  "start": {
+    "available_mib": 7642,
+    "free_disk_mib": 1321
+  },
+  "wall_seconds": 2.003271496000025,
+  "lowest_observed_headroom": {
+    "available_mib": 7418,
+    "free_disk_mib": 1312
+  },
+  "exit_code": 0,
+  "peak_process_rss_mib": 150.44,
+  "peak_job_scratch_mib": 8.75,
+  "cpu_seconds": 1.8,
+  "resource_sampling_notes": "1-second samples; peak_process_rss_mib is the sampled sum of this job process group's RSS and can count shared pages more than once; peak_job_scratch_mib measures allocated output-directory scratch blocks",
+  "status": "terminated_normally"
+}

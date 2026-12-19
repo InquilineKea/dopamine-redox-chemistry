@@ -2,6 +2,8 @@
 
 Computational studies of dopamine oxidation, ring closure, semiquinone reactions, and sulfur-donor chemistry. The goal is to find which conclusions survive a change of model, not to infer a treatment, a reaction rate, or a cellular mechanism from an electronic energy alone.
 
+[ORCA run ledger: methods, grids, and compute load](analysis/orca-run-ledger/README.md)
+
 ## Two findings that changed a decision
 
 **1. Four DFT methods reverse xTB's product ranking for diallyl tetrasulfide.** Across both diallyl and di-n-propyl methylthiolate series, all five methods favor carbon-channel products for S₂ and S₃. For diallyl S₄, GFN2-xTB/ALPB water instead differs from every DFT method: carbon minus terminal-sulfur products is −2.02 kcal/mol at xTB, +1.07 at PBE, +1.54 at Skala 1.1 rev1 + D3, +1.97 at COACH, and +2.31 at ωB97M-V. The same DFT methods split for the saturated di-n-propyl S₄ control. These are products compared at fixed archived geometries for the DFT calculations, not transition states or evidence of selectivity in solution.

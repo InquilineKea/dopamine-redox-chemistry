@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-19T07:59:09.490097+00:00",
+  "groups": {
+    "RSS triple-zeta": {
+      "entries": 23,
+      "normal": 1
+    },
+    "RSS compact": {
+      "entries": 23,
+      "normal": 0
+    },
+    "allyl capture": {
+      "entries": 26,
+      "normal": 2
+    },
+    "S4 validation": {
+      "entries": 44,
+      "normal": 1
+    },
+    "S4 compact": {
+      "entries": 16,
+      "normal": 0
+    },
+    "coupled-cluster feasibility": {
+      "entries": 4,
+      "normal": 0
+    },
+    "installer smoke test": {
+      "entries": 1,
+      "normal": 1
+    },
+    "instrumentation smoke test": {
+      "entries": 1,
+      "normal": 1
+    },
+    "archived ORCA": {
+      "entries": 8,
+      "normal": 8
+    },
+    "archived ORCA input only": {
+      "entries": 1,
+      "normal": 0
+    }
+  }
+}
