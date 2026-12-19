@@ -1,5 +1,7 @@
 # Review of `dopamine-redox-chemistry` & Uninvestigated DFT Pathway Roadmap
 
+**Start here for current decisions:** [Scientific gap tracker](SWARM_EXECUTION_TRACKER.md) · [Active/frozen/pruned queues](QUEUE_POLICY.json) · [Results and implementation status](IMPLEMENTATION_LEDGER.md). Reports 01–09 below remain readable as dated audits, not a claim that later calculations are already complete.
+
 **Repository Audited:** `InquilineKea/dopamine-redox-chemistry` (`01`–`05` at `4c14a15`, 212 commits, 766 non-`.git` files; follow-up synthesis `06`–`09` anchored at **`952e8cb`**)  
 **Verification Verdict:** **PASS** — `01`–`05` verified in [`05_verification_report.md`](05_verification_report.md) (78/78 species electron parity, 49/49 equations atom/charge/spin verified, 11/11 landmark citations + 3 NQO1 PDB IDs verified); `06`–`09` verified in [`09_followup_pipeline_verification.md`](09_followup_pipeline_verification.md) (32/32 species parity, 14/14 reaction equations exact, 14/14 inline JSON checks + 9-entry manifest verified).
 
