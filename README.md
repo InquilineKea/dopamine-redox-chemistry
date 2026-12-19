@@ -1,5 +1,7 @@
 # Dopamine redox chemistry: barriers, curvature, and what the models can resolve
 
+**[Watch two imaginary modes atom by atom](analysis/dopamine-cyclization/mode-gallery/README.md).** Hessian-derived arrows, animations and displacement tables contrast dopaminequinone N–C ring closure with the archived CGA hydrogen-transfer saddle.
+
 **On one matched catechol H-transfer geometry pair, r²SCAN-3c gave 5.47 kcal/mol and DLPNO-CCSD(T) gave 14.88.** The 9.41 kcal/mol gap is for an electronic barrier relative to an encounter complex, not a rate measurement or a general correction. In a different ascorbate/leukoaminochrome model, hybrid re-scoring reversed the slope of the last sampled scan segment. It reopened a screening decision; it did not identify a saddle.
 
 **New: [What changes when dopamine oxidizes and cyclizes?](analysis/dopamine-curvature/README.md)** Six matched GFN2-xTB Hessians compare dopamine, dopamine-o-quinone, leukoaminochrome, aminochrome, and two protonation controls. Carbonyl motion shifts upward on oxidation; ring closure changes how easily the N–C distance can move. Aminochrome still has soft modes. This is an exploratory monomer study, separate from the ORCA H-transfer benchmark.

@@ -1,0 +1,139 @@
+[
+  {
+    "name": "ring-closure",
+    "imaginary_cm": 89.48128741351394,
+    "number_negative_below_minus35": 1,
+    "max_display_shift_A": 0.36,
+    "zero_based_labels": true,
+    "phase_convention": "N0\u2013C10 shortens",
+    "coordinates": [
+      {
+        "label": "N0\u00b7\u00b7\u00b7C10 forming contact",
+        "at_saddle_A": 2.0956866559548186,
+        "plus_derivative_A": -0.3651480982254251,
+        "minus_phase_A": 2.462217635079004,
+        "plus_phase_A": 1.7325044573971036
+      },
+      {
+        "label": "N0\u2013H11 retained bond",
+        "at_saddle_A": 1.0112960147551229,
+        "plus_derivative_A": 0.004241955543569994,
+        "minus_phase_A": 1.015576250273868,
+        "plus_phase_A": 1.0239895561304584
+      },
+      {
+        "label": "C10\u2013H19 retained bond",
+        "at_saddle_A": 1.079121791695845,
+        "plus_derivative_A": 0.006483533358091447,
+        "minus_phase_A": 1.1022485942807405,
+        "plus_phase_A": 1.1148713163991089
+      }
+    ],
+    "top_mass_weighted": [
+      [
+        "N0",
+        0.3063390931300278
+      ],
+      [
+        "C10",
+        0.16488412021433985
+      ],
+      [
+        "C9",
+        0.11640371566645849
+      ],
+      [
+        "C1",
+        0.0672428883650662
+      ],
+      [
+        "H12",
+        0.06378344445546559
+      ],
+      [
+        "H13",
+        0.040736827146364826
+      ],
+      [
+        "H11",
+        0.03403617014978401
+      ],
+      [
+        "C4",
+        0.03105737901737124
+      ]
+    ],
+    "inputs": {
+      "raw/closure.xyz": "e8aec1120e335668c6d183f84d959a59bcf12c77b59b4eea10403dc7fdb1e49d",
+      "raw/closure_hessian.npy": "cba024ee79a4e4b3e11e556b7433872bb343dacd89ecbea873deab4610a2917a"
+    }
+  },
+  {
+    "name": "cga-hat",
+    "imaginary_cm": 1391.485275548801,
+    "number_negative_below_minus35": 1,
+    "max_display_shift_A": 0.36,
+    "zero_based_labels": true,
+    "phase_convention": "H38\u2013O51 shortens",
+    "coordinates": [
+      {
+        "label": "O21\u00b7\u00b7\u00b7H38 donor side",
+        "at_saddle_A": 1.2263573453470695,
+        "plus_derivative_A": 0.37725627548157464,
+        "minus_phase_A": 0.8494878927726915,
+        "plus_phase_A": 1.6038184741509292
+      },
+      {
+        "label": "H38\u00b7\u00b7\u00b7O51 acceptor side",
+        "at_saddle_A": 1.1722588859220653,
+        "plus_derivative_A": -0.37082501651087774,
+        "minus_phase_A": 1.5431377278066698,
+        "plus_phase_A": 0.8015375001034197
+      },
+      {
+        "label": "O21\u00b7\u00b7\u00b7O51 separation",
+        "at_saddle_A": 2.3981433570269575,
+        "plus_derivative_A": 0.006933126960176787,
+        "minus_phase_A": 2.391404431971343,
+        "plus_phase_A": 2.40526956632808
+      }
+    ],
+    "top_mass_weighted": [
+      [
+        "H38",
+        0.7674042649902626
+      ],
+      [
+        "O21",
+        0.05144520574698458
+      ],
+      [
+        "C50",
+        0.03988528295602452
+      ],
+      [
+        "C18",
+        0.03844490151088618
+      ],
+      [
+        "O51",
+        0.034971429806661826
+      ],
+      [
+        "C48",
+        0.01281871599686506
+      ],
+      [
+        "C17",
+        0.008436749218783617
+      ],
+      [
+        "C45",
+        0.008045340729565656
+      ]
+    ],
+    "inputs": {
+      "raw/cga_saddle.hess": "95429703ed711232dcf6101cd1c458368cdbc4157e6430a690e0cd8b382b187a"
+    }
+  }
+]
