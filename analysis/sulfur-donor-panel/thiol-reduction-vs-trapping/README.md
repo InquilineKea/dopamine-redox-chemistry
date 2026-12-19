@@ -1,5 +1,7 @@
 # Thiol trapping and dithiol reduction are different tests
 
+**New matched comparison:** [Intact aminochrome versus cyclic radical repair](../aminochrome-radical-fork/README.md). Direct C4 trapping is separate from the first H equivalent, electron-only transfer, and a second reduction step.
+
 **Completed:** a local, enzyme-free electronic endpoint panel for cysteine, NAC, GSH, and dihydrolipoate. **Staged:** matching ORCA DFT inputs; no new ORCA energies for this panel. No wet-lab experiments or cell-protection claims.
 
 ## Electronic endpoint contrasts
