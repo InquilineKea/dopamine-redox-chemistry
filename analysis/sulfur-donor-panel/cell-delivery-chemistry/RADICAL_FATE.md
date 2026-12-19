@@ -22,7 +22,7 @@ Model: Sella 2.6.0, spin-polarized tblite 0.8.0 GFN2-xTB/ALPB water, default num
 
 | Candidate endpoint | GFN2-xTB ΔE (kcal/mol) | PBE ΔE (kcal/mol) |
 |---|---:|---:|
-| allyl radical captures oxygen (doublet covalent endpoint) | -56.2109 | pending/rejected |
+| allyl radical captures oxygen (doublet covalent endpoint) | -56.2109 | 25.7576 |
 | allyl radical transfers an electron to O2 at fixed separated geometries | 25.2854 | pending/rejected |
 | mod radical captures oxygen (doublet covalent endpoint) | -71.9156 | pending/rejected |
 | mod radical transfers an electron to O2 at fixed separated geometries | 5.5693 | pending/rejected |
