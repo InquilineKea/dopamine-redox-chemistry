@@ -36,3 +36,5 @@ Lookup exact model, measured resources and incomplete entries in [the species an
 [Reproduction code, seeds and run status](radical-fate-scripts.json).
 
 [Accepted PBE oxygen-adduct and recombination records](fate-dft-final.json). Under this PBE profile the recombination product is electronically downhill, while oxygen addition is uphill. The oxygen-adduct sign disagrees with xTB, and neither calculation supplies a rate.
+
+**Follow-up:** [Matched polarized-basis PBE/PBE0 check](polarized-basis/README.md), using the identical archived geometry files. This page retains the original coarse-basis results for comparison.
