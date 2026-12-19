@@ -8,10 +8,13 @@ A broken-symmetry (BS) singlet guess is built from separately converged localize
 
 | Distance Å | Requested state | E − E(triplet at 5 Å), kcal/mol | ⟨S²⟩ | Fragment spin | Review gate |
 |---|---|---:|---:|---|---|
+| 2.10 | BS | — | 0.000 | -0.00 +0.00 | collapsed/unassigned |
+| 2.10 | RKS | -13.72 | — | — | accepted |
 | 2.60 | BS | — | 0.000 | -0.00 +0.00 | collapsed/unassigned |
 | 2.60 | T | +14.35 | 2.001 | +1.00 +1.00 | accepted |
 | 3.40 | BS | -5.13 | 0.410 | +0.63 -0.63 | accepted |
 | 3.40 | T | +0.85 | 2.002 | +1.00 +1.00 | accepted |
+| 5.00 | BS | -0.09 | 0.992 | +0.99 -0.99 | accepted |
 | 5.00 | T | +0.00 | 2.002 | +1.00 +1.00 | accepted |
 
 No rate, verified transition state, or mechanism is inferred from a rigid distance scan. [Raw points, geometries, and runner](evidence.json).
