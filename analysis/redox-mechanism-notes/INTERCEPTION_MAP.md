@@ -5,6 +5,10 @@ This is a branch diagram, **not** a kinetic network or a treatment map. A branch
 ```mermaid
 flowchart LR
     DA["Dopamine"] --> DOQ["Dopamine-o-quinone"]
+    DA -->|"MAO: side-chain deamination"| DOPAL["DOPAL aldehyde/hydrate"]
+    DOPAL -->|"ALDH: aldehyde oxidation"| DOPAC["DOPAC acid/carboxylate"]
+    DOPAL -. "separate catechol oxidation" .-> DPAQ["DOPAL semiquinone / quinone"]
+    DOPAC -. "separate catechol oxidation" .-> DPCR["DOPAC semiquinone / quinone"]
     DA --- DSQ["Dopamine semiquinone"]
     DOQ --> AC["Aminochrome after cyclization and oxidation"]
     AC -. "two-electron reduction" .-> LAC["Leukoaminochrome"]
@@ -27,6 +31,11 @@ flowchart LR
 | **Two-H quinone reduction** | Intact DHLA, one-thiol S-methyl controls, lipoate product | Can the DHLA encounter adopt a reactive geometry, and can a coupled path avoid an uphill *separated* one-H endpoint? | [Matched controls and reaction bookkeeping](../sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md); not a verified path. |
 | **One-H semiquinone repair and radical disposal** | Ascorbate and cysteine persulfide; Trolox as a reference | Tighten the cyclic CysSSH saddle and verify spin and connected endpoints, then compare recombination with oxygen-linked propagation under matched conditions. | [Matched endpoints and xTB candidate](../sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/REPAIR_2X2.md); no kinetic winner. |
 | **Reporter/shuttle controls, not direct repair leads** | TEMPOL vs TEMPOL-H; DEPMPO; ergothioneine | Ask whether the reporter changes without producing repaired catechol. Keep hydroperoxyl trapping separate from superoxide and dopamine chemistry. | [Nitroxide and Trolox controls](../sulfur-donor-panel/cell-delivery-chemistry/nitroxide-controls/README.md); [ergothioneine](../coach-metabolite-benchmark/README.md). |
+
+
+## Separate side-chain interception branch
+
+Dopamine can also follow MAO-mediated deamination to DOPAL and ALDH-mediated aldehyde oxidation to DOPAC. The catechol ring persists in those two metabolites; the new [DOPAL/DOPAC comparison](DOPAL_BRANCH.md) tests formal ring-oxidation exchanges separately from aldehyde metabolism. See [ALDH/DOPAL experiment](https://pubmed.ncbi.nlm.nih.gov/25045800/) and [primary DOPAL oxidation and hydration study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3143656/).
 
 ## Where MD fits
 
