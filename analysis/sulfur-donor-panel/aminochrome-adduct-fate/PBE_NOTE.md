@@ -1,0 +1,5 @@
+## What is PBE?
+
+**PBE** stands for **Perdew–Burke–Ernzerhof**. It is a semilocal exchange–correlation functional in density functional theory (DFT), specifically a generalized gradient approximation (GGA). It approximates exchange and correlation from the electron density and its local slope. It does not include Hartree–Fock exact exchange; **PBE0**, a distinct hybrid, mixes in 25% exact exchange. [Original PBE paper](https://doi.org/10.1103/PhysRevLett.77.3865) · [PBE0 construction](https://doi.org/10.1063/1.478522).
+
+“PBE/6-31+G, DF-J, ddCOSMO water, grid 0” names five different choices: the functional, the orbital basis, a density-fitting approximation to the Coulomb term, continuum solvent, and the numerical integration grid. PBE is a useful inexpensive electronic-energy check, not a guarantee of quantitative barriers, binding free energies, or redox potentials. Its treatment of localized charges and radicals is a reason to use matched hybrid or experimental controls before trusting small differences or declaring mechanisms.
