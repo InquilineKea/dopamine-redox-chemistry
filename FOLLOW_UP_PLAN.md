@@ -1,5 +1,7 @@
 # Follow-up plan: test an aminochrome bypass, then test method transfer
 
+**Current execution:** [Swarm gap tracker](analysis/pathway-gap-review/SWARM_EXECUTION_TRACKER.md) · [Queue dispositions and reopening gates](analysis/pathway-gap-review/QUEUE_POLICY.json) · [Implementation ledger](analysis/pathway-gap-review/IMPLEMENTATION_LEDGER.md). “Prune” and “freeze” remove work from the default queue; they do not delete evidence or cancel checks already running.
+
 **Implementation status:** [Evidence map, ordered chemistry checks, and explicit blockers](analysis/pathway-gap-review/IMPLEMENTATION_LEDGER.md). The ledger distinguishes checks that actually ran from proposed simulations and wet-lab assays.
 
 **Status: proposed, not run.** The [steric screening pilot](STERICS_SCREEN.md) defines the capture and product comparisons for a bounded Rowan run. The [ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md) records the anchor and pH audit and defines a matched neutral/anion follow-up. See the [corrected findings](FINDINGS.md), [Hessian evidence ledger](HESSIAN_LEDGER.md), and [original validation record](record/requirements_status.md).
