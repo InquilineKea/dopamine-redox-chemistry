@@ -22,3 +22,5 @@ This is a work-in-progress electronic endpoint calculation on the two archived n
 The allyl methyl sulfide and allyl tetrasulfanide branches test vertical separated electron transfer and selected C–H transfer endpoints; **neither starting species has an S–H bond**. The cysteine perthiyl panel separately tests the closed-shell tetrasulfide endpoint from two radicals. Net ΔE does not tell us about radical-pair spin kinetics, oxygen competition, ET reorganization, or transfer barriers. The positive-HOMO screen flags potential electron-binding concerns, not a definitive test. No rate or biological protection claim.
 
 [Species and computational load](species.csv) · [Balanced reaction ledger](matched_endpoints.csv) · [Conformer summary](conformer_summary.csv) · [Reproduction archive](reproduction.zip). Missing energies are not zero.
+
+[Measured results and saddle-search status](OUTCOMES.md).

@@ -4,19 +4,19 @@ CysSSH,dopamine,vertical separated electron transfer,"CysH(q=+0,2S=0) + DA_SQ(q=
 CysSSH,leukoaminochrome,net H transfer,"CysH(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","CysRad(q=+0,2S=1) + LAC(q=+0,2S=0)",pbe,-2.5,accepted electronic endpoint
 CysSSH,leukoaminochrome,vertical separated electron transfer,"CysH(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","CysH(q=+1,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
 AscH-,dopamine,net H transfer,"ascH(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","ascRad(q=-1,2S=1) + DA(q=+0,2S=0)",pbe,-12.962,accepted electronic endpoint
-AscH-,dopamine,vertical separated electron transfer,"ascH(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","ascH(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
+AscH-,dopamine,vertical separated electron transfer,"ascH(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","ascH(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,34.907,accepted electronic endpoint
 AscH-,leukoaminochrome,net H transfer,"ascH(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","ascRad(q=-1,2S=1) + LAC(q=+0,2S=0)",pbe,-3.792,accepted electronic endpoint
-AscH-,leukoaminochrome,vertical separated electron transfer,"ascH(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","ascH(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
-CysSS-,dopamine,vertical separated electron transfer,"CysSminus(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","CysSminus(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
-CysSS-,leukoaminochrome,vertical separated electron transfer,"CysSminus(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","CysSminus(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
+AscH-,leukoaminochrome,vertical separated electron transfer,"ascH(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","ascH(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,48.239,accepted electronic endpoint
+CysSS-,dopamine,vertical separated electron transfer,"CysSminus(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","CysSminus(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,12.485,accepted electronic endpoint
+CysSS-,leukoaminochrome,vertical separated electron transfer,"CysSminus(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","CysSminus(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,25.818,accepted electronic endpoint
 CysSSH versus AscH-,both targets cancel,difference in H-transfer endpoints = Cys minus Asc,"CysH(q=+0,2S=0) + ascRad(q=-1,2S=1)","CysRad(q=+0,2S=1) + ascH(q=-1,2S=0)",pbe,1.292,accepted electronic endpoint
 CysSSH versus AscH-,both targets cancel,difference in H-transfer endpoints = Cys minus Asc,"CysH(q=+0,2S=0) + ascRad(q=-1,2S=1)","CysRad(q=+0,2S=1) + ascH(q=-1,2S=0)",wb97m-v,,incomplete or rejected
-allyl methyl sulfide,dopamine,vertical separated electron transfer,"Me1(q=+0,2S=0) + DA_SQ(q=+0,2S=1)","Me1(q=+1,2S=1) + DA_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
+allyl methyl sulfide,dopamine,vertical separated electron transfer,"Me1(q=+0,2S=0) + DA_SQ(q=+0,2S=1)","Me1(q=+1,2S=1) + DA_SQ(q=-1,2S=0)",pbe,56.268,accepted electronic endpoint
 allyl methyl sulfide,dopamine,"net C-H transfer (donor atom index 0, zero based)","Me1(q=+0,2S=0) + DA_SQ(q=+0,2S=1)","Me1_CH0(q=+0,2S=1) + DA(q=+0,2S=0)",pbe,24.876,accepted electronic endpoint
 allyl methyl sulfide,dopamine,"net C-H transfer (donor atom index 2, zero based)","Me1(q=+0,2S=0) + DA_SQ(q=+0,2S=1)","Me1_CH2(q=+0,2S=1) + DA(q=+0,2S=0)",pbe,10.694,accepted electronic endpoint
-allyl tetrasulfanide,dopamine,vertical separated electron transfer,"tail4(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","tail4(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
-allyl methyl sulfide,leukoaminochrome,vertical separated electron transfer,"Me1(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","Me1(q=+1,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
+allyl tetrasulfanide,dopamine,vertical separated electron transfer,"tail4(q=-1,2S=0) + DA_SQ(q=+0,2S=1)","tail4(q=+0,2S=1) + DA_SQ(q=-1,2S=0)",pbe,14.805,accepted electronic endpoint
+allyl methyl sulfide,leukoaminochrome,vertical separated electron transfer,"Me1(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","Me1(q=+1,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,69.6,accepted electronic endpoint
 allyl methyl sulfide,leukoaminochrome,"net C-H transfer (donor atom index 0, zero based)","Me1(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","Me1_CH0(q=+0,2S=1) + LAC(q=+0,2S=0)",pbe,34.046,accepted electronic endpoint
 allyl methyl sulfide,leukoaminochrome,"net C-H transfer (donor atom index 2, zero based)","Me1(q=+0,2S=0) + LAC_SQ(q=+0,2S=1)","Me1_CH2(q=+0,2S=1) + LAC(q=+0,2S=0)",pbe,19.864,accepted electronic endpoint
-allyl tetrasulfanide,leukoaminochrome,vertical separated electron transfer,"tail4(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","tail4(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,,incomplete or rejected
+allyl tetrasulfanide,leukoaminochrome,vertical separated electron transfer,"tail4(q=-1,2S=0) + LAC_SQ(q=+0,2S=1)","tail4(q=+0,2S=1) + LAC_SQ(q=-1,2S=0)",pbe,28.137,accepted electronic endpoint
 CysSS radical,self,closed-shell tetrasulfide endpoint,"CysRad(q=+0,2S=1) + CysRad(q=+0,2S=1)","Cys_tetrasulfide(q=+0,2S=0)",pbe,,incomplete or rejected

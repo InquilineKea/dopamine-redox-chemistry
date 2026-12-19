@@ -6,7 +6,8 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 
 ## Two findings that changed a decision
 
-**1. Five DFT methods disagree with xTB about the sign for diallyl tetrasulfide.** Across both diallyl and di-n-propyl methylthiolate series, every method favors carbon-channel products for S₂ and S₃. For diallyl S₄, GFN2-xTB/ALPB water differs from all five: carbon minus terminal-sulfur products is −2.02 kcal/mol at xTB, +1.07 at PBE, +1.54 at Skala 1.1 rev1 + D3, +1.97 at COACH, +2.31 at ωB97M-V and +1.42 at PBE0. The same DFT methods split for the saturated di-n-propyl S₄ control. **The crossing at S₄ is not yet secure**: the conformer audit in `conformer_sensitivity.csv` spans −7.03 to +1.62 kcal/mol over 256 pairings for this one case, the only chain whose range crosses zero, and all five DFT numbers are single points on one shared xTB geometry rather than five independent samplings of it. The S₂→S₄ trend survives that audit; the sign at S₄ has not been shown to. These are products compared at fixed archived geometries for the DFT calculations, not transition states or evidence of selectivity in solution.
+**1. A missed conformer can reverse the apparent S₄ branch preference.** At the archived structures, xTB and the DFT methods disagree; the revDSD-PBEP86-D4/2021 check is **+2.21 kcal/mol** with def2-TZVPPD, CPCM water, ORCA 6.1.1 (four processes, MaxCore 2000 MB per process; grid not specified in the input). But at one matched local PBE0 profile, keeping three terms unchanged and substituting a newly found allyl methyl sulfide conformer takes the balanced contrast from **+2.17 to −1.53 kcal/mol**. That is a sign reversal at PBE0, not a new revDSD value. The often-quoted −8.8 to +4.8 kcal/mol range belonged to a separate cysteine-thiolate comparison. [Conformer audit, actual numerical settings, and raw inputs](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md).
+
 
 [Five-model table, visual comparison, and reproducibility bundle](analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md)
 
@@ -15,6 +16,12 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 **2. A cheap H-transfer barrier missed the correlated reference on both geometry pairs tested, by 9.41 and 12.03 kcal/mol.** In the catechol self-exchange benchmark, self-consistent r²SCAN-3c gave 5.47 kcal/mol against 14.88 at DLPNO-CCSD(T)/def2-TZVP; ωB97M-V/def2-TZVP gave 14.33 and r²SCAN-3c on ROHF orbitals gave 14.15. A second donor, phenol, moves the same way and further: 8.11 against 20.14. The two pairs are **not** at matched correlated settings — catechol ran TightPNO, phenol ran NormalPNO after the TightPNO attempt died in the open-shell amplitude code — so they are two data points, not a replicate. The reference is DLPNO-CCSD(T0): a local approximation that optimized under half a percent of the canonical amplitudes, with semicanonical rather than iterative triples and no basis-set extrapolation. It is not canonical CCSD(T), and its own truncation error is not measured here. These are electronic barriers relative to the encounter complex, not a general correction and not a leukoaminochrome barrier.
 
 [Corrected findings](FINDINGS.md) · [Raw correlated outputs](record/raw_benchmark/) · [Validation record](record/requirements_status.md) · [Review brief](REVIEW_BRIEF.md)
+
+## New: radical handoff is not chain termination
+
+- **Cysteine persulfide and ascorbate** are plausible net hydrogen donors in the matched preliminary endpoints for both neutral semiquinones. The modeled donor difference is small and does not rank rates.
+- **Allyl methyl sulfide** was uphill for both tested C–H donation sites and for separated electron transfer to both targets. **Allyl tetrasulfanide** has smaller but still uphill separated-electron-transfer differences. Its C–H-loss trial changed connectivity, so no clean C–H endpoint is claimed.
+- **No detoxification or rate is inferred.** Bond-forming stationary points need the correct imaginary mode and both connected endpoints; the new saddle pilot and the separation between handoff and termination are documented with the [full data and computational load](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md).
 
 ## Follow the reaction, not just the energy number
 
@@ -34,3 +41,4 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 - [NQO1 project video](analysis/nqo1-loss/media/Dopamine_in_Motion_NQO1_and_Radical.mp4) · [NQO1 code and data](analysis/nqo1-loss/NQO1_Dopamine_Project.zip).
 
 The decision rule throughout is the same: **an electronic endpoint ranks specified products; a saddle with verified connections can identify a candidate pathway; neither alone establishes a rate or a biological outcome.** Blank results were not calculated or did not meet acceptance checks.
+
