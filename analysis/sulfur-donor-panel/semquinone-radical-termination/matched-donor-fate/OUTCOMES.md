@@ -30,10 +30,27 @@ Both donors were seeded against both targets. 60 fixed-scaffold positions were s
 
 | Donor | Target | Pass | Result | Measured RSS (MiB) |
 |---|---|---|---|---:|
-| CysH | DA_SQ | saddles_extended | search underway; donor–H 1.34 Å, acceptor–H 1.81 Å | 296.7 |
+| CysH | DA_SQ | saddles_extended | mode verification unsuccessful; donor–H 1.34 Å, acceptor–H 1.81 Å | 296.7 |
+| CysH | LAC_SQ | saddles_extended | H-transfer saddle candidate; endpoint audit below; donor–H 1.47 Å, acceptor–H 1.37 Å; forward converged, reverse converged | 295.9 |
+| ascH | DA_SQ | saddles_extended | search underway; donor–H 1.08 Å, acceptor–H 1.35 Å | 295.3 |
 | CysH | DA_SQ | saddles_retry | optimizer did not converge; donor–H 1.38 Å, acceptor–H 1.59 Å | 295.9 |
 | CysH | LAC_SQ | saddles_retry | optimizer did not converge; donor–H 1.48 Å, acceptor–H 1.33 Å | 293.7 |
 | ascH | DA_SQ | saddles_retry | optimizer did not converge; donor–H 1.14 Å, acceptor–H 1.27 Å | 295.1 |
 | ascH | LAC_SQ | saddles_retry | optimizer did not converge; donor–H 1.19 Å, acceptor–H 1.25 Å | 293.8 |
 
 No validated DFT saddle or rate is claimed in this checkpoint. Remaining runs are documented separately.
+
+## Completed continuation: saddle identity and downhill checks
+
+All four Sella 2.6.0 stationary-point searches on spin-polarized tblite 0.8.0 GFN2-xTB/ALPB water (default quadrature) reached a maximum force below 0.035 eV/Å on the extended pass. These are semiempirical calculations, not DFT. Finite-difference Hessians (±0.01 Å displacement) and mapped hydrogen attachment distinguish three candidates from a fourth result without an appreciable imaginary mode. Smaller imaginary frequencies remain, so the >80 cm⁻¹ gate below is not a strict one-negative-eigenvalue certificate. One BLAS thread requested; peak RSS 296–297 MiB per extended search, 29–35 s wall. Tighter retraces used 208 MiB per process and took 9–14 s.
+
+| Donor → neutral target | Dominant imaginary mode | What the downhill evidence actually shows |
+|---|---:|---|
+| Cysteine persulfide → dopamine semiquinone | none >80i cm⁻¹ | Stationary candidate did not pass the H-transfer mode gate. |
+| Cysteine persulfide → leukoaminochrome semiquinone | 568.8i cm⁻¹ | Correct H motion in the mode, but **both** traces ended with H on the acceptor, even when restarted in opposite directions from the numerical Hessian (acceptor O–H ≈0.977 Å). Not a verified connection. |
+| Ascorbate monoanion → dopamine semiquinone | 351.2i cm⁻¹ | The first donor-side IRC stopped near the trial geometry. Using the explicit ± Hessian mode and tighter force criteria, traces reached opposite H attachment states at the step cap; endpoint relaxation independently accepted both as local basins at 0.014 eV/Å. Only the mapped bond to H changed (O30–H39 → O7–H39, zero-based). |
+| Ascorbate monoanion → leukoaminochrome semiquinone | 1342.9i cm⁻¹ | The forward and reverse jobs converged to opposite H attachment states (donor O–H 1.002 Å in the reactant; acceptor O–H 0.988 Å in the product). Only the mapped bond to H changed (O28–H37 → O0–H37, zero-based). |
+
+Electronic rise above the corresponding **local encounter complex** is approximately 0.60 and 2.63 kcal/mol, respectively, for the two ascorbate candidates. These small numbers are **exploratory xTB local rises**, not post-optimized DFT barriers, aqueous activation free energies, separated-reactant barriers, or rate predictions. A bounded PySCF PBE electronic-energy and gradient check on the dopamine/ascorbate candidate and its encounter structure was started; surviving converged output and spin/force checks are required before drawing any DFT conclusion.
+
+[Machine-readable numerical Hessian and endpoint records](saddle-evidence.json).
