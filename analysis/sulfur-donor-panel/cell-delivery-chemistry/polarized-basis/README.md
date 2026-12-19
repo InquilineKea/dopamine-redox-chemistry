@@ -22,3 +22,5 @@ Electronic differences, kcal/mol relative to separated reactants. For reproducib
 | cell_allyl_O2_adduct | PBE0 | True | 0.7553585282054343 | 50896 | 498.3 | 160.7 |
 
 [Inputs, raw energy/state records, and complete runner](evidence.json).
+
+**Outcome:** Both polarized-basis functionals put covalent oxygen addition uphill. PBE additionally puts recombination downhill. The PBE0 dimer job hit the 190 s wall cap, so no hybrid dimer energy is reported. The signed oxygen-addition result is therefore reproduced at the two tested DFT functionals; the thermochemistry of the dimer is corroborated by the two PBE profiles, not independently by the hybrid. Competition between these pathways remains unresolved kinetically.
