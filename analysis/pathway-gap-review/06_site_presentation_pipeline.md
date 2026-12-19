@@ -1,5 +1,7 @@
 # Site Presentation Pipeline: Reframing `dopamine-redox-chemistry` Around an Interactive Branch Map
 
+**Implemented version:** The [project home](https://inquilinekea.github.io/dopamine-redox-chemistry/) carries the two lead cases and links to negative/retracted evidence. The interactive payload lives in [evidence-map.html](../../docs/evidence-map.html), not in the project home; [redox-ladder.html](../../docs/redox-ladder.html) is separate. The inline data and hero draft below are historical specifications, not second live copies. Keep the current site and sources synchronized rather than pasting this template over them.
+
 **Target repository:** `dopamine-redox-chemistry` (published from `docs/` via GitHub Pages)
 **Constraint:** Single-file, zero-build-step, no-framework HTML/CSS/SVG/vanilla-JS preserving the IBM Plex instrument-paper aesthetic and `:root` light/dark tokens documented in `docs/README.md` and `docs/index.html`.
 **Editorial brief:** Do **not** expand the site into a longer molecule catalog. Organize the front page around one sharp result:
