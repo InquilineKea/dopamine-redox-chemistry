@@ -93,6 +93,14 @@ def verify(root):
             source(path)
             counts['notebook_repo_links'] += 1
 
+    by_id = {e['id']:e for e in entries}
+    for b in branches.values():
+        for q in b.get('notebook_context', []):
+            e = by_id.get(q['manifest_id'])
+            check(e is not None and e['url'] == q['url']
+                  and e['evidence_tier'] == q['badge']
+                  and e['experimental_evidence_toggle_eligible'] is False,
+                  f"{b['id']}: notebook context missing or mismatched in manifest")
     queue = obj(prefix+'QUEUE_POLICY.json')
     check(len({q['id'] for q in queue['queues']}) == len(queue['queues']), 'Duplicate queue id')
     check([q['id'] for q in queue['md_queue']] == ['MD-3', 'MD-1', 'MD-2'], 'MD sequence changed without policy update')
@@ -146,6 +154,15 @@ def verify(root):
     dp = obj('analysis/redox-mechanism-notes/dopal-pbe-endpoints.json')['data']
     near(metric('dopal_dopac_branch', 'DOPAC carboxylate 2-H')[1], dp['DOPAC_carboxylate']['DE'], 'DOPAC carboxylate PBE')
     near(metric('dopal_dopac_branch', 'DOPAC neutral acid 2-H')[1], dp['DOPAC_acid']['DE'], 'DOPAC acid PBE')
+    hydrate=obj('analysis/redox-mechanism-notes/dopal-covalent-hydrate-pbe.json')
+    near(metric('dopal_dopac_branch', 'Covalent DOPAL hydrate')[0],
+         hydrate['delta_e_kcal_per_mol']['DOPAL_hydrate'], 'DOPAL covalent-hydrate PBE')
+    index=source('docs/index.html').read_text(encoding='utf-8')
+    for anchor in ('masthead','case-leads','branch-map','case-dhla','case-gstm2',
+                   'negative-and-retracted','motion-gallery','external-notebook-notes'):
+        check(anchor in pages['index.html'].ids, f'Homepage missing section {anchor}')
+    check('evidence-map.html?embed=1' in index,'Homepage does not embed the shared branch map')
+    check(len(pages['evidence-map.html'].edges) <= 13, 'SVG contains more than 13 interactive arrows')
     return errors, counts
 
 def main():

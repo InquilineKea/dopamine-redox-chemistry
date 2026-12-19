@@ -1,5 +1,9 @@
 # Site Presentation Pipeline: Reframing `dopamine-redox-chemistry` Around an Interactive Branch Map
 
+## Implemented overhaul
+
+The [homepage](../../docs/index.html#branch-map) embeds the same [interactive evidence map](../../docs/evidence-map.html) that can open on its own. Full DHLA and GSTM2 cases, a consolidated failure index, and a mobile branch-card view are implemented. Notebook citations are explicitly badged and separated from experimental evidence. The archive and local motion animations remain available; the optional full movie still requires an internet connection. Verify locally with `python3 scripts/check_site_data.py` and `node tests/evidence-map-behavior.cjs`. The historical specifications below are retained for provenance.
+
 **Implemented version:** The [project home](https://inquilinekea.github.io/dopamine-redox-chemistry/) carries the two lead cases and links to negative/retracted evidence. The interactive payload lives in [evidence-map.html](../../docs/evidence-map.html), not in the project home; [redox-ladder.html](../../docs/redox-ladder.html) is separate. The inline data and hero draft below are historical specifications, not second live copies. Keep the current site and sources synchronized rather than pasting this template over them.
 
 **Target repository:** `dopamine-redox-chemistry` (published from `docs/` via GitHub Pages)
