@@ -270,6 +270,54 @@
       "highest_occupied_Eh": -0.184240114766865,
       "numerically_accepted": true,
       "internal_stability_tested": false
+    },
+    "results/O2_contact_quartet.minao.json": {
+      "key": "O2_contact_quartet",
+      "seed": "minao",
+      "q": 0,
+      "spin_2S": 3,
+      "formula": "C3H6NO4S2",
+      "sha256": "5e4c3f00c8855770e7b8c04ea48bdcb25104d97e20f2345df2302d4c15fc283b",
+      "parent_tags": [
+        "CysSS",
+        "O2_triplet"
+      ],
+      "tag": "S–O 2.85 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14,
+      "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+      "energy_Eh": -1268.508460889714,
+      "converged": true,
+      "S2": 3.764844279193653,
+      "threads": 1,
+      "configured_MB": 680,
+      "XC_points": 68848,
+      "wall_s": 460.05750743400006,
+      "peak_RSS_MiB": 698.85546875,
+      "highest_occupied_Eh": -0.25561223339018113,
+      "atomic_mulliken_spin": [
+        -0.002264322482765213,
+        0.005552432772074069,
+        -0.03270653174439458,
+        0.40112132819522084,
+        0.6253690749617391,
+        0.007987314837476712,
+        0.0011135393988597874,
+        -0.0009187677375963524,
+        0.0020032497701241297,
+        -0.007286557926988893,
+        -0.0007543389363296174,
+        -0.0044758217349975945,
+        0.008164353526523921,
+        0.004090607342215678,
+        0.9811727216529974,
+        1.0118317181058358
+      ],
+      "fragment_spin": [
+        1.006995560241162,
+        1.9930044397588333
+      ],
+      "numerically_accepted": true,
+      "internal_stability_tested": false
     }
   },
   "summary": {
@@ -288,6 +336,20 @@
         "highest_occupied_Eh": -0.19467257255394405,
         "interpretation": "rigid trial energy; no internal stability/Hessian, BSSE, relaxation or rate inferred",
         "deltaE_kcal_mol": -2.216513584842683
+      },
+      {
+        "key": "O2_contact_quartet",
+        "seed": "minao",
+        "converged": true,
+        "numerically_accepted": true,
+        "S2": 3.764844279193653,
+        "fragment_spin": [
+          1.006995560241162,
+          1.9930044397588333
+        ],
+        "highest_occupied_Eh": -0.25561223339018113,
+        "interpretation": "rigid trial energy; no internal stability/Hessian, BSSE, relaxation or rate inferred",
+        "deltaE_kcal_mol": 0.3291260072001068
       }
     ],
     "points": [
@@ -421,6 +483,61 @@
           "S": 3,
           "O": 2,
           "H": 9
+        }
+      },
+      {
+        "key": "O2_contact_quartet",
+        "seed": "minao",
+        "q": 0,
+        "spin_2S": 3,
+        "formula": "C3H6NO4S2",
+        "sha256": "5e4c3f00c8855770e7b8c04ea48bdcb25104d97e20f2345df2302d4c15fc283b",
+        "parent_tags": [
+          "CysSS",
+          "O2_triplet"
+        ],
+        "tag": "S–O 2.85 Å / rigid, no stationary-point claim",
+        "terminal_atom": 14,
+        "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+        "energy_Eh": -1268.508460889714,
+        "converged": true,
+        "S2": 3.764844279193653,
+        "threads": 1,
+        "configured_MB": 680,
+        "XC_points": 68848,
+        "wall_s": 460.05750743400006,
+        "peak_RSS_MiB": 698.85546875,
+        "highest_occupied_Eh": -0.25561223339018113,
+        "atomic_mulliken_spin": [
+          -0.002264322482765213,
+          0.005552432772074069,
+          -0.03270653174439458,
+          0.40112132819522084,
+          0.6253690749617391,
+          0.007987314837476712,
+          0.0011135393988597874,
+          -0.0009187677375963524,
+          0.0020032497701241297,
+          -0.007286557926988893,
+          -0.0007543389363296174,
+          -0.0044758217349975945,
+          0.008164353526523921,
+          0.004090607342215678,
+          0.9811727216529974,
+          1.0118317181058358
+        ],
+        "fragment_spin": [
+          1.006995560241162,
+          1.9930044397588333
+        ],
+        "numerically_accepted": true,
+        "internal_stability_tested": false,
+        "elements": {
+          "N": 1,
+          "C": 3,
+          "S": 2,
+          "O": 4,
+          "H": 6
         }
       },
       {
