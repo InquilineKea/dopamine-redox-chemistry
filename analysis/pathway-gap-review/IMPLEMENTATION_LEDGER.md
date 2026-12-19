@@ -1,5 +1,7 @@
 # Follow-up implementation ledger
 
+**Post-handoff follow-up:** [Full-glutathiolate hybrid check and GSTM2 product-fate comparison](radical-handoff-or-termination/README.md). The comparator and inputs are public; the hybrid gate is not yet a result.
+
 [Current P0–P8 and diversion/MD execution tracker](SWARM_EXECUTION_TRACKER.md).
 
 ## Public evidence and presentation
