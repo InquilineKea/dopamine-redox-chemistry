@@ -1,0 +1,13 @@
+comparison,left,right,unit,value,status,pending_or_rejected,profile
+Dopaminequinone vertical gas electron affinity,DOQ_neutral,DOQ_anion,eV,1.6524593931366387,accepted,,"('6-31+g', 'gas', (35, 110), (20, 50), True, False)"
+Ascorbate–semiquinone archived saddle minus bound reactant,asc_RE,asc_TS,kcal/mol,7.036993930817194,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSH HAT to DA_SQ,GSH + DA_SQ,GSH_rad + DA,kcal/mol,-12.376757822547743,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSH HAT to LEUCO_SQ,GSH + LEUCO_SQ,GSH_rad + LEUCO,kcal/mol,-7.378018511853883,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSSH HAT to DA_SQ,GSSH + DA_SQ,GSSH_rad + DA,kcal/mol,-13.62485539381362,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSSH HAT to LEUCO_SQ,GSSH + LEUCO_SQ,GSSH_rad + LEUCO,kcal/mol,-8.62611608297708,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+MeSH C4 covalent reductive trapping,MeSH_addref + AC_addref,MeSH_C4_adduct,kcal/mol,-26.717259329241035,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+MeSSH C4 covalent reductive trapping,MeSSH_addref + AC_addref,MeSSH_C4_adduct,kcal/mol,-30.08268071312737,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSH C4 covalent reductive trapping,GSH + AC_addref,GSH_C4_adduct,kcal/mol,7.7318098958048616,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+GSSH C4 covalent reductive trapping,GSSH + AC_addref,GSSH_C4_adduct,kcal/mol,-2.533437836314967,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+Methylthiol reduced adduct: C7 minus C4,MeSH_C4_adduct,MeSH_C7_adduct,kcal/mol,-0.42994441224416147,accepted,,"('3-21g', 'water', (20, 50), (12, 38), True, True)"
+CGA total directional curvature along the archived mode,CGA_m04_probe;CGA_zero_probe;CGA_p04_probe,,kcal/mol/A^2,,incomplete_or_rejected,CGA_zero_probe;CGA_p04_probe,

@@ -1,0 +1,178 @@
+{
+  "MeSH_addref": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 7,
+    "energy_Eh": -436.44356243799234,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 1.5322552049999558,
+    "geometry_sha256": "5a6ccfa584aab464bd87f6d5c03dc6a207b7cf3d46c469a064298f96e013e72b"
+  },
+  "AC_addref": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 12,
+    "energy_Eh": -511.2407383789291,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 21.387883184999964,
+    "geometry_sha256": "8158c212f54dc952eb5908cbd65bfbaaf13f5f62d97479121876136f1486b79d"
+  },
+  "MeSH_C7_adduct": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 9,
+    "energy_Eh": -947.7275626398362,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 64.27702760300008,
+    "geometry_sha256": "3a4ef403cc2e98b57bfee124597e40f3207ae6a2e6875aa5af5e48666c61f820"
+  },
+  "GSSH_C4_adduct": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 10,
+    "energy_Eh": -2304.221405559431,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 698.6348827959998,
+    "geometry_sha256": "bb7266f6d5d53937ff27d4d498ff49f1b67714c4563b75c517bee2aab4905af7"
+  },
+  "MeSSH_C4_adduct": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 9,
+    "energy_Eh": -1343.9071437147943,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 203.94613641699993,
+    "geometry_sha256": "566c1dfadb78b6fd7db5e8791b04ac8db81d215216a7023b2e211f0ecb77b317"
+  },
+  "MeSSH_addref": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 7,
+    "energy_Eh": -832.6184655326279,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 2.1112591050000447,
+    "geometry_sha256": "8d346e5be10b8486afe3da3b0d749ddf29c419f1896548aa65837ec3c280b635"
+  },
+  "GSSH_rad": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 6,
+    "energy_Eh": -1792.3647562753445,
+    "S2": 0.7512741188245116,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 377.70137159599994,
+    "geometry_sha256": "275019cc4f351ee7b6bb617c83c52bfe5213f43972d35c7f0a12fbb1faa1e1ce"
+  },
+  "DOQ_neutral": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 11,
+    "energy_Eh": -515.0786011133082,
+    "S2": 0.0,
+    "basis": "6-31+g",
+    "medium": "gas",
+    "wall_s": 219.72582329600004,
+    "geometry_sha256": "ac732f66416dbbad484b546c951ae7ab9936c4fb58442ef159832f30d928d631"
+  },
+  "GSH_rad": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 7,
+    "energy_Eh": -1396.1989254675311,
+    "S2": 0.7520610087724009,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 300.98184941700015,
+    "geometry_sha256": "95eac2d93a3c0fa5891ba0424a92d65f148fc01ddf5a6414ce77772264667b14"
+  },
+  "DOQ_anion": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 5,
+    "energy_Eh": -515.1393278759288,
+    "S2": 0.7677157190361683,
+    "basis": "6-31+g",
+    "medium": "gas",
+    "wall_s": 205.59804121699995,
+    "geometry_sha256": "ac732f66416dbbad484b546c951ae7ab9936c4fb58442ef159832f30d928d631"
+  },
+  "GSH_C4_adduct": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 10,
+    "energy_Eh": -1908.041205008156,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 612.173860929,
+    "geometry_sha256": "f6042d198766d18500257cc6b29c4f3f97e329ad89ca981215c15d0a6ae9870c"
+  },
+  "asc_TS": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 8,
+    "energy_Eh": -1059.5856925488074,
+    "S2": 0.7657170242982971,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 308.6478950659998,
+    "geometry_sha256": "37c13bd1b761f4e0ee4bb1233e385f1e42ca300a8b5beb803aec79f909de042e"
+  },
+  "CGA_m04_probe": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 17,
+    "energy_Eh": -1790.0989089350412,
+    "S2": 0.775050557160057,
+    "basis": "sto-3g",
+    "medium": "gas",
+    "wall_s": 838.2425518279999,
+    "geometry_sha256": "081e83b9dde2317d1e51e76a25ed7deaa6a12f6583bdee2869b77e395a2baa1d"
+  },
+  "GSSH": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 10,
+    "energy_Eh": -1792.9766298903232,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 306.585854487,
+    "geometry_sha256": "5139e4bae02c1cbc4e2597d081eca0f44478054c8de8ac157224d73fa40024ec"
+  },
+  "asc_RE": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 8,
+    "energy_Eh": -1059.5969067124533,
+    "S2": 0.7740276121803333,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 332.75636645300006,
+    "geometry_sha256": "c390fe789740fe919779bfceaf307c653af5ebbe149920876cbcbf379fcdf2bc"
+  },
+  "MeSH_C4_adduct": {
+    "accepted": true,
+    "converged": true,
+    "cycles": 9,
+    "energy_Eh": -947.7268774798026,
+    "S2": 0.0,
+    "basis": "3-21g",
+    "medium": "water",
+    "wall_s": 50.97431497100001,
+    "geometry_sha256": "57b46b25ee03384989fc54161dde3e881fc67176146848c022beb57b23bd7b46"
+  }
+}
