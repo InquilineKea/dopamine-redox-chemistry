@@ -1,0 +1,31 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib.colors import TwoSlopeNorm
+x=np.linspace(-1.55,1.55,360)
+y=np.linspace(-1.15,1.15,280)
+X,Y=np.meshgrid(x,y)
+F=(X*X-1)**2+Y*Y
+fig,(ax,sec)=plt.subplots(1,2,figsize=(10,4.6),gridspec_kw={"width_ratios":[1.17,1]})
+lv=[0,.08,.18,.31,.49,.7,.88,1,1.1,1.25,1.5,1.8,2.2,3.0]
+ax.contourf(X,Y,F,levels=lv,cmap="PuBuGn",extend="max")
+ax.contour(X,Y,F,levels=lv[1:],colors="#2c526f",linewidths=.4,alpha=.6)
+ax.axhline(0,lw=1.4,color="#b34123",ls="--")
+ax.axvline(0,lw=1.4,color="#4e308b",ls=":")
+ax.scatter([-1,1],[0,0],c="#114c66",s=50,edgecolors="white",zorder=3)
+ax.scatter([0],[0],c="#c34227",marker="D",s=85,edgecolors="white",zorder=4)
+ax.text(-1,.15,"Reactant",ha="center",color="#173f56",fontsize=10)
+ax.text(1,.15,"Product",ha="center",color="#173f56",fontsize=10)
+ax.text(0,.14,"Saddle",ha="center",color="#1c2630",fontsize=10,fontweight="bold")
+ax.set(xlabel="Concerted reaction coordinate",ylabel="Motion transverse to the reaction",title="A pass between two valleys",xlim=(-1.55,1.55),ylim=(-1.15,1.15))
+ax.set_xticks([]);ax.set_yticks([])
+u=np.linspace(-1.40,1.40,280)
+sec.plot(u,(u*u-1)**2,color="#b34123",lw=2.5,ls="--",label="Along reaction: negative curvature")
+sec.plot(u,1+u*u,color="#4e308b",lw=2.5,ls=":",label="Sideways: positive curvature")
+sec.scatter([0],[1],c="#c34227",marker="D",s=70,edgecolors="white",zorder=4)
+sec.set(xlabel="Displacement from the saddle",ylabel="Illustrative energy",title="One downhill mode, one uphill mode",ylim=(-.05,2.3),xlim=(-1.42,1.42))
+sec.legend(fontsize=8,loc="upper center",frameon=False)
+sec.set_xticks([]);sec.set_yticks([])
+fig.suptitle("Why a saddle is not just the highest dot on a scan",fontsize=16,fontweight="bold")
+fig.text(.5,.018,"Illustrative model  E(x,y) = (x² − 1)² + y²   •   At the saddle: curvature −4 along x, +2 along y   •   Not molecular DFT",ha="center",fontsize=9)
+fig.tight_layout(rect=[0,.055,1,.91])
+fig.savefig("pub/saddle_energy_landscape.png",dpi=175)

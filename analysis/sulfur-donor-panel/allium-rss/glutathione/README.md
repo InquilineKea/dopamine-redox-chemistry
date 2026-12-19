@@ -1,6 +1,6 @@
 # Full-glutathione follow-up: allicin and onion E/Z thiosulfinates
 
-[Parent Allium screen](../README.md) · [Reproducibility archive](Allium_glutathione_reproducibility.zip) · [Model-labelled protonation plot](protonation_model_sensitivity.png)
+[Parent Allium screen](../README.md) · [Hybrid benchmarks and saddle figures](hybrid-benchmark/README.md) · [Reproducibility archive](Allium_glutathione_reproducibility.zip) · [Model-labelled protonation plot](protonation_model_sensitivity.png)
 
 ![Glutathione paths and endpoints](glutathione_allium.png)
 
