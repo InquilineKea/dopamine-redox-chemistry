@@ -36,3 +36,8 @@ ModSul benz C-H donation to DA_SQ,ModSul + DA_SQ,ModSul_benz_rad + DA,-1.9788,,,
 ModSul benz C-H donation to LAC_SQ,ModSul + LAC_SQ,ModSul_benz_rad + LAC,4.6429,,,ModSul; ModSul_benz_rad
 ModSul alpha C-H donation to DA_SQ,ModSul + DA_SQ,ModSul_alpha_rad + DA,14.5249,,,ModSul; ModSul_alpha_rad
 ModSul alpha C-H donation to LAC_SQ,ModSul + LAC_SQ,ModSul_alpha_rad + LAC,21.1466,,,ModSul; ModSul_alpha_rad
+allyl radical captures oxygen (doublet covalent endpoint),allylSS_rad + O2,allyl_O2_adduct,-56.2109,,25.7576,
+allyl radical transfers an electron to O2 at fixed separated geometries,allylSS_rad + O2,allyl_rad_cation + O2red,25.2854,,,allyl_rad_cation
+mod radical captures oxygen (doublet covalent endpoint),Mod_benz_rad + O2,mod_O2_adduct,-71.9156,,,Mod_benz_rad; mod_O2_adduct
+mod radical transfers an electron to O2 at fixed separated geometries,Mod_benz_rad + O2,mod_rad_cation + O2red,5.5693,,,Mod_benz_rad; mod_rad_cation
+Two allyl perthiyl radicals recombine to diallyl tetrasulfide,allylSS_rad + allylSS_rad,allylS4allyl,-36.5469,,,allylS4allyl
