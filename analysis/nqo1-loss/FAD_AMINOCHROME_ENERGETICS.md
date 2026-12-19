@@ -2,6 +2,8 @@
 
 **Best available estimate for the human two-electron exchange: close to thermoneutral, about −0.35 kcal/mol in a cross-study model.** This is not a measurement of the reaction in the NQO1 active site. We have a measured donor-side midpoint and a voltammetric proxy on the acceptor side. The uncertainty in the proxy and its pH correction is enough that even the sign is not established for the enzyme-bound pair. A matched pH 7 comparison to *rat* NQO1 gives about −3.0 kcal/mol, not the human value.
 
+**New:** [individual-step calculations on a free lumiflavin proxy](flavin-one-electron/README.md) split electron-only and proton-coupled endpoints. They do not resolve the human enzyme-bound one-electron potentials.
+
 ## Reaction labels
 
 For the formal proton bookkeeping below, Q is aminochrome, QH₂ is leukoaminochrome, and Q•⁻ is one formal microstate of the cyclic leukoaminochrome-o-semiquinone. Flavin labels specify the redox core; they omit its spectator phosphate charges. Protonated and anionic radical states may require separate treatment at a given pH.
