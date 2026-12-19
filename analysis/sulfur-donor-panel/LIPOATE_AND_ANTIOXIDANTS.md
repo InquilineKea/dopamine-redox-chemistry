@@ -62,3 +62,12 @@ GFN2-xTB/tblite 0.8.0, default grid, ALPB water, closed-shell singlet, one threa
 One new matched PBE cap endpoint has passed the numerical and identity checks: **C8-capped DHLA donating at C6 is +17.70 kcal/mol** for the separated first H endpoint, vs +7.83 at xTB. Both are uphill. PySCF 2.14.0 PBE/6-31+G, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 0 (25,736/25,120 points), one thread and 580 MB configured per point, observed peaks 503/534 MiB, recorded wall 140/141 s. An attempted intact C6 radical score missed the final convergence check and was not substituted as a completed contrast. The intact and other cap rows require their own accepted comparisons; parent energies alone do not complete the matrix.
 
 [Encounter geometries, raw numbers and script](dhla-aminochrome-encounters.json) · [Broader interception map and Rowan MD boundaries](../redox-mechanism-notes/INTERCEPTION_MAP.md).
+
+
+## Final bounded PBE checkpoint: donor-conformer sensitivity
+
+Keeping the aminochrome, leukoaminochrome and lipoate references fixed, changing the **intact DHLA donor geometry** moves the balanced formal net two-H electronic endpoint from **−5.24 to −1.09 kcal/mol**. Both are downhill in this particular electronic comparison, but the small newer value is not evidence of robust aqueous favorability, a concerted mechanism, or a rate.
+
+**Model:** PySCF PBE/6-31+G, DF-J, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0. The new intact donor point used **23,408 XC points**, one CPU thread, **580 MB configured**, **469 MiB measured peak RSS**, and **104 s** wall time. Resource measurements for the other archived endpoints are not recorded in the final local summary.
+
+The bounded, zero-shift convergence gate still did not yield accepted intact C6/C8 radicals or the C6-capped C8 radical. The **C8-capped, C6 first-H endpoint remains +17.70 kcal/mol**; the other matched first-H terms and cap-minus-intact contrasts remain undefined at this level. No further restart was launched. Net two-H accounting does not require either radical point and does not establish a two-step path.
