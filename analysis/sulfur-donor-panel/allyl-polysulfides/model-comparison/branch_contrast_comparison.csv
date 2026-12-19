@@ -2,21 +2,21 @@ scaffold,n_sulfur,nucleophile,contrast,left,right,GFN2-xTB,PBE,Skala,COACH,ωB97
 AA,2,Me,carbon substitution minus terminal sulfur substitution,AA_Me2 + AA_tail1,AA_Me1 + AA_tail2,-11.57671,-1.32935,-3.37445,-3.80792,-3.50972
 AA,2,Cys,carbon substitution minus terminal sulfur substitution,AA_Cys2 + AA_tail1,AA_Cys1 + AA_tail2,-12.54761,-2.02644,,,
 AA,3,Me,carbon substitution minus terminal sulfur substitution,AA_Me2 + AA_tail2,AA_Me1 + AA_tail3,-5.12749,-1.11277,-1.36107,-0.95645,-1.08325
-AA,3,Me,one inward sulfur substitution minus terminal sulfur substitution,AA_Me2 + AA_tail2,AA_Me3 + AA_tail1,12.88711,4.15853,,,
+AA,3,Me,one inward sulfur substitution minus terminal sulfur substitution,AA_Me2 + AA_tail2,AA_Me3 + AA_tail1,12.88711,4.15853,5.63679,,
 AA,3,Cys,carbon substitution minus terminal sulfur substitution,AA_Cys2 + AA_tail2,AA_Cys1 + AA_tail3,-6.09839,-1.80986,,,
 AA,3,Cys,one inward sulfur substitution minus terminal sulfur substitution,AA_Cys2 + AA_tail2,AA_Cys3 + AA_tail1,12.15727,9.63282,,,
 AA,4,Me,carbon substitution minus terminal sulfur substitution,AA_Me2 + AA_tail3,AA_Me1 + AA_tail4,-2.01773,1.0734,1.54037,1.97066,2.31476
-AA,4,Me,one inward sulfur substitution minus terminal sulfur substitution,AA_Me2 + AA_tail3,AA_Me3 + AA_tail2,6.43789,3.94195,,,
+AA,4,Me,one inward sulfur substitution minus terminal sulfur substitution,AA_Me2 + AA_tail3,AA_Me3 + AA_tail2,6.43789,3.94195,3.62342,,
 AA,4,Cys,carbon substitution minus terminal sulfur substitution,AA_Cys2 + AA_tail3,AA_Cys1 + AA_tail4,-2.98863,0.37631,,,
 AA,4,Cys,one inward sulfur substitution minus terminal sulfur substitution,AA_Cys2 + AA_tail3,AA_Cys3 + AA_tail2,5.70805,9.41624,,,
-PP,2,Me,carbon substitution minus terminal sulfur substitution,PP_Me2 + PP_tail1,PP_Me1 + PP_tail2,-12.27096,-5.2662,-6.02752,,-6.04995
+PP,2,Me,carbon substitution minus terminal sulfur substitution,PP_Me2 + PP_tail1,PP_Me1 + PP_tail2,-12.27096,-5.2662,-6.02752,-6.60012,-6.04995
 PP,2,Cys,carbon substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail1,PP_Cys1 + PP_tail2,-5.92511,-4.71747,,,
 PP,3,Me,carbon substitution minus terminal sulfur substitution,PP_Me2 + PP_tail2,PP_Me1 + PP_tail3,-6.20105,-5.70869,-3.90646,-4.24405,-3.56622
-PP,3,Me,one inward sulfur substitution minus terminal sulfur substitution,PP_Me2 + PP_tail2,PP_Me3 + PP_tail1,14.4005,3.53921,,,
+PP,3,Me,one inward sulfur substitution minus terminal sulfur substitution,PP_Me2 + PP_tail2,PP_Me3 + PP_tail1,14.4005,3.53921,5.50202,,
 PP,3,Cys,carbon substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail2,PP_Cys1 + PP_tail3,0.14479,-5.15996,,,
 PP,3,Cys,one inward sulfur substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail2,PP_Cys3 + PP_tail1,18.57267,5.23593,,,
-PP,4,Me,carbon substitution minus terminal sulfur substitution,PP_Me2 + PP_tail3,PP_Me1 + PP_tail4,-1.87346,-3.07227,-0.46748,,
-PP,4,Me,one inward sulfur substitution minus terminal sulfur substitution,PP_Me2 + PP_tail3,PP_Me3 + PP_tail2,8.33059,3.98171,,,
+PP,4,Me,carbon substitution minus terminal sulfur substitution,PP_Me2 + PP_tail3,PP_Me1 + PP_tail4,-1.87346,-3.07227,-0.46748,0.38257,0.52729
+PP,4,Me,one inward sulfur substitution minus terminal sulfur substitution,PP_Me2 + PP_tail3,PP_Me3 + PP_tail2,8.33059,3.98171,3.38096,,
 PP,4,Cys,carbon substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail3,PP_Cys1 + PP_tail4,4.47238,-2.52354,,,
 PP,4,Cys,one inward sulfur substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail3,PP_Cys3 + PP_tail2,12.50277,5.67842,,,
 S8,8,,S8 first vertical electron attachment,S8_intact_0,S8_intact_m1,,-70.50318,-69.97057,,
