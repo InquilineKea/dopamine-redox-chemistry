@@ -85,3 +85,11 @@ quoted in either direction.
 
 Reproduce: `conf_search.py <outdir> 400`, then `run_band.sh`, then
 `analyse_band.py`.
+
+`conf_search.py` deletes nothing. Each xtb optimization keeps its own directory
+under `<outdir>/scratch/<species>/<tag>/`, so a run stays inspectable
+afterwards; clear that tree yourself when you are done with it. An earlier
+version of this script used `tempfile.mkdtemp` plus `shutil.rmtree`, which
+deleted a concurrently running job's in-flight temp file and killed it. The
+numbers above are unaffected - the embedding seed is fixed and only scratch
+handling changed.

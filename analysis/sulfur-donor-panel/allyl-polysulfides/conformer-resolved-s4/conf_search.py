@@ -9,7 +9,7 @@ ones instead of being compared across xtb versions.
 
 Usage: python conf_search.py <outdir> <n_confs>
 """
-import sys, os, re, json, math, shutil, subprocess, tempfile
+import sys, os, re, json, math, subprocess
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
@@ -56,24 +56,31 @@ def heavy_rmsd(a, b, sym):
                              for k in range(3)) for i in idx) / len(idx))
 
 def run_xtb(args):
-    sym, xyz, chrg, tag = args
-    d = tempfile.mkdtemp(prefix="xtbopt_")
+    """One xtb optimization in its own named directory under <outdir>/scratch.
+
+    This script deletes nothing.  Each job keeps its directory so a run can be
+    inspected or re-checked afterwards; clear <outdir>/scratch yourself when
+    you are done with it (to the Recycle Bin).  An earlier version used
+    tempfile.mkdtemp plus shutil.rmtree, which also deleted a concurrent job's
+    in-flight temp file and killed it."""
+    sym, xyz, chrg, tag, scratch = args
+    d = Path(scratch) / tag
+    d.mkdir(parents=True, exist_ok=True)
     try:
-        write_xyz(Path(d) / "in.xyz", sym, xyz)
+        write_xyz(d / "in.xyz", sym, xyz)
         r = subprocess.run([XTB, "in.xyz", "--gfn", "2", "--alpb", "water",
                             "--opt", "tight", "--chrg", str(chrg), "--uhf", "0"],
                            cwd=d, capture_output=True, timeout=600,
                            encoding="utf-8", errors="replace")
+        (d / "xtb.stdout").write_text(r.stdout or "", encoding="utf-8")
         m = re.findall(r"TOTAL ENERGY\s+(-?\d+\.\d+)\s*Eh", r.stdout)
-        opt = Path(d) / "xtbopt.xyz"
+        opt = d / "xtbopt.xyz"
         if not m or not opt.is_file():
             return tag, None, None, None, "no convergence"
         s2, x2 = read_xyz(opt)
         return tag, float(m[-1]), s2, x2, None
     except Exception as e:
         return tag, None, None, None, f"{type(e).__name__}: {e}"
-    finally:
-        shutil.rmtree(d, ignore_errors=True)
 
 def search(name, smiles, chrg, n_confs, outdir):
     from rdkit import Chem
@@ -85,11 +92,13 @@ def search(name, smiles, chrg, n_confs, outdir):
     ps.useSmallRingTorsions = True
     ids = AllChem.EmbedMultipleConfs(m, numConfs=n_confs, params=ps)
     sym = [a.GetSymbol() for a in m.GetAtoms()]
+    scratch = Path(outdir) / "scratch" / name
     jobs = [(sym, [tuple(m.GetConformer(i).GetAtomPosition(j))
-                   for j in range(m.GetNumAtoms())], chrg, f"etkdg{i}") for i in ids]
+                   for j in range(m.GetNumAtoms())], chrg, f"etkdg{i}", scratch)
+            for i in ids]
     # the archived geometry, same protocol, ranked alongside
     asym, axyz = read_xyz(ARCHIVED / f"{name}.xyz")
-    jobs.append((asym, axyz, chrg, "ARCHIVED"))
+    jobs.append((asym, axyz, chrg, "ARCHIVED", scratch))
     ref = connectivity(asym, axyz)
     with ThreadPoolExecutor(max_workers=6) as ex:
         res = list(ex.map(run_xtb, jobs))
@@ -125,7 +134,8 @@ def search(name, smiles, chrg, n_confs, outdir):
               f"{name} lowest of {len(uniq)} distinct, GFN2-xTB/ALPB(water)")
     # top N as well: xTB's ranking is not reliable enough to pick one for a
     # correlated single point, so the low-lying band gets re-ranked there.
-    for r in range(min(6, len(uniq))):
+    nband = sum(1 for r in uniq if r["rel"] <= 2.0)
+    for r in range(min(max(nband, 6), len(uniq), 50)):
         write_xyz(Path(outdir) / f"{name}_c{r}.xyz", uniq[r]["sym"], uniq[r]["xyz"],
                   f"{name} xTB rank {r+1} of {len(uniq)}, +{uniq[r]['rel']:.2f} kcal/mol, "
                   f"tag {uniq[r]['tag']}")
@@ -153,6 +163,9 @@ def main(outdir, n_confs):
     print(f"  minimum-energy contrast  {summary['min_energy_contrast_kcal']:+.2f} kcal/mol")
     print(f"  ensemble free energy     {summary['ensemble_contrast_kcal']:+.2f} kcal/mol")
     print(f"  archived published value {-2.02:+.2f} kcal/mol")
+    print()
+    print(f"  per-job xtb scratch kept in {Path(outdir) / 'scratch'}")
+    print("  nothing is deleted by this script; clear that tree yourself.")
 
 if __name__ == "__main__":
     main(sys.argv[1], int(sys.argv[2]))
