@@ -1,0 +1,31 @@
+# Lipoate, dihydrolipoate, and antioxidant controls in the dopamine redox panel
+
+## What was tested
+
+**ALA here means alpha-lipoic acid.** The modeled carboxylate lipoate is the oxidized cyclic disulfide; dihydrolipoate (DHLA) is its reduced dithiol. The two-electron/two-proton stoichiometric endpoint uses DHLA as donor and lipoate as product, not oxidized ALA as a direct radical quencher. Comparisons below are fixed-microstate electronic reaction energies (kcal/mol), not free energies, rates or cellular protection.
+
+| Reaction | PBE | GFN2-xTB (original screen) | GFN2-xTB (separately optimized follow-up) |
+|---|---:|---:|---:|
+| DHLA + dopamine-o-quinone → lipoate + dopamine | −29.53 | −62.76 | −64.19 |
+| DHLA + aminochrome → lipoate + leukoaminochrome | −5.24 | −43.43 | −44.86 |
+
+The sign agrees, but the magnitude does not. Especially for aminochrome, these numbers cannot establish a mechanistic reaction channel. PBE: PySCF/6-31+G, DF-J/ddCOSMO water, solvent Lebedev order 7/lmax 3, XC grid 0. xTB: GFN2-xTB/ALPB water/default numerical quadrature; follow-up xTB 6.8.0, one thread, peak RAM not recorded. See the [original settings and archive](README.md), [reaction matrix](reaction_matrix.csv), and [reoptimized follow-up](thiol-reduction-vs-trapping/README.md).
+
+**Single-H donation to pre-existing semiquinones is a different reaction.** Original PBE distal S–H endpoints were −2.22 (dopamine) and +6.95 (cyclic). COACH/6-31+G on its own matched geometries gave −5.32/+0.93 (site 1) and −2.61/+3.64 (site 2). See the [COACH runs and exact reduced grids](../coach-metabolite-benchmark/README.md): unpruned 20×50 semilocal and 12×38 VV10, DF/def2-universal-jkfit, D4 ATM, ddCOSMO water with 20×50 solvent grid. Do not subtract across those levels or infer significance from near-zero numbers. These endpoints do not test the first step DHLA + **aminochrome** → donor radical + protonated aminochrome semiquinone.
+
+## Other tested comparators
+
+| Control | Result and boundary |
+|---|---|
+| Ascorbate | Both neutral semiquinone net H-transfer endpoints were downhill in the matched PBE/PBE0 screen. The donor order relative to CysSSH changed with the functional. [Methods, basis, grid, load, and data](semquinone-radical-termination/matched-donor-fate/REPAIR_2X2.md). |
+| Trolox | H donation −9.06 to the dopamine semiquinone and +0.11 to cyclic semiquinone; the latter is effectively unresolved at this screen. |
+| TEMPOL / TEMPOL-H | Reduced TEMPOL-H → TEMPOL with dopamine repair was −14.73; tested TEMPOL-radical reactions were +14.95 and +5.17, but the latter yields dopaminequinone, not repaired dopamine. Keep the species and channels separate. |
+| DEPMPO | HO₂• trapping electronic endpoints −23.62/−21.29. Not a test of superoxide or dopamine-radical trapping; radicals in spin adducts persist. |
+| Ergothioneine | Direct H transfer uphill at both tested donor sites toward both semiquinones in the exploratory COACH screen. Separate upstream ET tests do not establish cellular activity. |
+| Glutathione | Track quinone trapping and adduct fate separately from radical handoff. The monoethyl ester is primarily a delivery control, not assumed to be the intracellular donor. |
+
+Trolox, TEMPOL and DEPMPO share the archived [PBE/6-31+G, DF-J/ddCOSMO water grid-0 protocol](cell-delivery-chemistry/nitroxide-controls/README.md), one CPU thread and 760 MB configured (up to 682 MiB observed). Ergothioneine: [COACH reduced-grid protocol](../coach-metabolite-benchmark/README.md). GSH: [trapping versus reduction](thiol-reduction-vs-trapping/README.md).
+
+## Focused next calculation
+
+Match intact DHLA to two explicitly modeled monothiol controls, one at each now S-methyl-blocked site. Compare surviving S–H groups to the corresponding S–H of intact DHLA, with the same aminochrome → cyclic semiquinone target and matched solvation/charge. The resulting two doublets are separated electronic endpoints; an encounter pair would require its own spin and coupling treatment. S-methyl substitution changes local electronics as well as preventing closure, and the blocked controls cannot make lipoate. To locate the energetic contribution of closure, separately factor intact DHLA's formal two-H series into the first and second H-equivalent endpoint differences at one matched model. A favorable net endpoint alone neither proves concerted transfer nor determines whether the first step, second step, or a coupled route is accessible.
