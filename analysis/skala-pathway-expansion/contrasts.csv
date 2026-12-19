@@ -1,0 +1,2 @@
+group,contrast,initial,final,delta,units,note
+Polysulfide branch contrasts,allyl S3: carbon minus terminal-S products,AA_Me2 + AA_tail2,AA_Me1 + AA_tail3,-1.36107,kcal/mol,Balanced endpoint contrast; common starting reactants cancel

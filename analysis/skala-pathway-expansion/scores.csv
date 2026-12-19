@@ -1,0 +1,5 @@
+tag,charge,multiplicity,source,electronic_Eh,S2,converged,accepted,time_s,source_sha256
+AA_Me1,0,1,Allyl polysulfides archived minimum,-555.2326312369503,0.0,True,True,82.88490736900008,ed0c9c5bc5a1c4cbea3d3326dcfca33d0d0f71f7ed03cd99a5d6904ee61c8264
+AA_Me2,0,1,Allyl polysulfides archived minimum,-953.3781990616351,0.0,True,True,131.69908396200003,4fcf55390214bfdd201510858a41d0c718a26bc27526e7fef81d29d6ed47e10d
+AA_tail2,-1,1,Allyl polysulfides archived minimum,-913.6496096682358,0.0,True,True,77.16558197100017,f47c7360319ef5ef8d664b61b4edc1cf1b0014b09d9f651ae3c1c089d4fe7479
+AA_tail3,-1,1,Allyl polysulfides archived minimum,-1311.7973464966444,0.0,True,True,82.08066640600009,08e2fd8dcfc1a912fcdabdbc8c2727c9ed43741feb281d95e1da4df286dd58f8
