@@ -4,6 +4,16 @@
 
 Computational studies of dopamine oxidation, ring closure, semiquinone reactions, and sulfur-donor chemistry. The goal is to find which conclusions survive a change of model, not to infer a treatment, a reaction rate, or a cellular mechanism from an electronic energy alone.
 
+## From screening prototype to a drug lead
+
+**We’re building a screen to find compounds that intercept a reactive dopamine byproduct without blunting dopamine signaling.** The next milestone is a stable, identified product and a protective effect in human dopamine-producing neurons. Start with preformed aminochrome and the known GSTM2 product; check whether a candidate lowers downstream oxidation or protein adducts, and track DOPAL so a shift to a different harmful pathway does not look like success. Compare normal and low NQO1 activity to distinguish enzyme dependence from bypass. No validated candidate, human efficacy, or disease-prevention claim yet.
+
+**Why start with Parkinson’s?** [Human-neuron research](https://pubmed.ncbi.nlm.nih.gov/28882997/) links oxidized dopamine with cellular dysfunction; it does not establish aminochrome as the decisive species. **What extends beyond it:** [related catecholamine quinones](https://pubmed.ncbi.nlm.nih.gov/9164836/) and reactive-metabolite screening in drug discovery. Norepinephrine’s [DOPEGAL–tau chemistry](https://pubmed.ncbi.nlm.nih.gov/35332321/) is a separate, preclinical example, not an indication for this approach.
+
+**What a partner could buy:** a blinded, research-use comparison to make a better lead decision. A validated compound series, an assay, and a dataset are distinct assets. Negotiate pilot ownership, data access and any license option separately; this repository does not assert exclusive drug rights or freedom to operate.
+
+[Open the plain-language judge guide](https://inquilinekea.github.io/dopamine-redox-chemistry/judges.html) · [Open the experimental decision demo](docs/reactive-metabolite-screen/product-fate.html)
+
 ## Reactive-metabolite screening: three findings
 
 1. **NAC traps dopamine quinone. The adducts can still oxidize.** An experimental study identified NAC adducts of **dopamine-o-quinone**, not aminochrome, and found those adducts oxidized more readily than dopamine under its electrochemical conditions. NAC is a control for distinguishing capture from durable detoxification. [Adduct case](docs/reactive-metabolite-screen/adduct-case.html) · [Primary study](https://doi.org/10.1006/bioo.1996.0011).
