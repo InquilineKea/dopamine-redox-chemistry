@@ -43,6 +43,15 @@ We compared GSH vs. GSSH and NAC vs. NACET, each as S–H and deprotonated at te
 
 **Numerics:** ASE 3.30.0, tblite 0.8.0, GFN2-xTB / GFN1-xTB ALPB water with default quadrature (accuracy 0.18), triplet O₂ spin-polarized, one thread per model job and no explicit RAM cap. ETKDG starts, force threshold 0.065 eV/Å; matched heavy-atom connectivity, H ownership, stereocenter and C4–S bond checks. Lowest accepted sampled geometry is not a global minimum. No thermal or standard-state corrections, pH populations, reaction path or kinetic rates. GFN2-xTB: 30/30 accepted states, 401.4 s, peak 139.3 MiB; GFN1-xTB: 28/30 accepted states, recovered bounded-run state records; full-panel wall time and peak RAM not recorded.
 
-**PBE cross-check:** small-molecule NAC/NACET checks are running; no PBE values are included above.
+**PBE cross-check, finalized for this attempt.** On the selected GFN2-xTB/ALPB-water geometries, NAC C4 trapping is **−8.85 kcal/mol** and formal reoxidation of the reduced NAC adduct by a second aminochrome is **+3.64 kcal/mol**. The matched PBE trapping step is less downhill than at xTB, and reoxidation changes sign (GFN2-xTB −7.16; GFN1-xTB −6.31 kcal/mol). Thus even the sign of NAC adduct exchange depends on the model. This is an aminochrome exchange calculation, not oxygen oxidation, a rate, or a free energy.
+
+| NAC reaction | Matched PBE electronic ΔE (kcal/mol) |
+|---|---:|
+| NAC + aminochrome → reduced C4–NAC adduct | −8.85 |
+| Reduced C4–NAC adduct + aminochrome → oxidized C4–NAC adduct + leukoaminochrome | +3.64 |
+
+**No matched NACET PBE reaction energy.** Its parent converged, but the reduced adduct timed out at 420 s and the oxidized adduct run ended without an exit marker or accepted energy. The PBE result cannot rank NAC versus NACET. No estimate is substituted for a missing point.
+
+[Validated component results](pbe-results.json): PySCF 2.14.0 PBE/6-31+G, DF-J/def2-universal-jfit, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0, one thread, LOAD 650 MB configured per point. Across six accepted points: 16,264–32,600 actual XC points, 399–673 MiB peak RSS, 46–359 s wall time per point. Reused references and checkpoint restarts are kept distinct from the original xTB endpoints.
 
 [Computed energies and per-conformer gates](adduct-results.json) · [Scripts, archived authentic product and accepted structures](reproducibility.json) · [What PBE means](PBE_NOTE.md).
