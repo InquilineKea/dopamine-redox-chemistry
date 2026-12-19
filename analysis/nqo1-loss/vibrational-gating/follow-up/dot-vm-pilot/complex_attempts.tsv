@@ -1,0 +1,6 @@
+basis	solvent	complex_charge	OO_A	transfer_H_fraction	terminal_state	last_reported_SCF_cycle	last_reported_orbital_gradient
+6-31+G*	ddCOSMO(H2O)	-1	2.395	0.41	stopped_during_setup_scratch_growth	NA	NA
+6-31+G	C-PCM(H2O)	-1	2.395	0.41	stopped_to_bound_compute	1	1.18
+3-21G	C-PCM(H2O)	-1	2.395	0.41	105_second_timeout	9	0.00141
+3-21G	C-PCM(H2O)	-2	2.395	0.41	stopped_to_prioritize_fragment_retry	5	0.0344
+STO-3G	C-PCM(H2O)	-1	2.395	0.41	stopped_unstable_iterations	3	5.78
