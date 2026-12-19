@@ -1,5 +1,7 @@
 # 08 — External `nqo1.wordpress.com` Audit & VM-Bounded Small-Scale MD Pipeline
 
+**Implementation status:** The [curated WordPress manifest](../../data/external_nqo1_wp_manifest.json) is now in the repository. The nine canonical post records were checked against WordPress and are excluded from the experimental toggle. The MD order remains **MD-3 → MD-1 → MD-2** ([machine-readable gates](QUEUE_POLICY.json)); only static shielding controls have been demonstrated for MD-3 in this follow-up. The illustrative budgets and decks below are not launches or results.
+
 **Scope:** Independent audit of the 64-post `nqo1.wordpress.com` Research Notebook (64-post nqo1.wordpress.com RSS snapshot through 2026-12-19) against this repository (including `analysis/nqo1-loss/`, `analysis/dopamine-cyclization/first-closure-hydration/`, `analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/`, `analysis/redox-mechanism-notes/GAP_MAP.md`, `analysis/redox-mechanism-notes/mapped-pathway-pilots/`, `analysis/redox-mechanism-notes/oxygen-repair-benchmark/`, `analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md`, `analysis/sulfur-donor-panel/cell-delivery-chemistry/PERFORMANCE.md`, and `analysis/orca-run-ledger/`), followed by a VM-budgeted small-scale MD pipeline design for a low-memory CPU VM (~420–760 MB RAM, <1.2 GiB disk guard).
 
 **Path convention:** All repository references below use repo-relative paths rooted at the repository root (two levels up from `analysis/pathway-gap-review/`).
@@ -72,7 +74,7 @@ To prevent any unvalidated WordPress claim from contaminating the interactive si
 
 ### 1.4 Cross-Link & Provenance Ingestion Template (`data/external_nqo1_wp_manifest.json`)
 
-Save this schema in `data/external_nqo1_wp_manifest.json` (template only — not yet written by this review):
+The original review template below is retained for provenance. Use the [maintained manifest](../../data/external_nqo1_wp_manifest.json) for current canonical links and eligibility:
 
 ```json
 {
