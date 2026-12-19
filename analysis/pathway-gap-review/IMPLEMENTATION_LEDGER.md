@@ -1,5 +1,7 @@
 # Follow-up implementation ledger
 
+[Current P0–P8 and diversion/MD execution tracker](SWARM_EXECUTION_TRACKER.md).
+
 ## Public evidence and presentation
 
 - [Interactive evidence map](https://inquilinekea.github.io/dopamine-redox-chemistry/evidence-map.html): filters for experiment, calculated endpoint, verified path, and negative/retracted evidence; each branch separates reactant disappearance, products and what was actually tested.
