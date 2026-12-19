@@ -1,0 +1,55 @@
+donor,donor_display,reaction,target,status,delta_E_kcalmol,xtb_delta_E_kcalmol,missing_or_failed,left,right,mass_charge_verified
+GSSH,Glutathione persulfide,HAT endpoint,DA_SQ,pending_or_failed,,-24.632762522458407,GSSH;GSSH_rad,GSSH + DA_SQ,GSSH_rad + DA,True
+GSSH,Glutathione persulfide,HAT endpoint,LEUCO_SQ,pending_or_failed,,-18.011058387289225,GSSH;GSSH_rad,GSSH + LEUCO_SQ,GSSH_rad + LEUCO,True
+GSSH,Glutathione persulfide,ET from deprotonated S,AC,pending_or_failed,,20.070818480490328,GSSH_anion;GSSH_rad,GSSH_anion + AC,GSSH_rad + AC@-1@1,True
+GSSH,Glutathione persulfide,ET from deprotonated S,DOQ,pending_or_failed,,7.902638202374083,GSSH_anion;GSSH_rad,GSSH_anion + DOQ,GSSH_rad + DOQ@-1@1,True
+GSSH,Glutathione persulfide,S-addition endpoint,AC,pending_or_failed,,-33.02894116779933,GSSH;GSSH_adduct,GSSH + AC,GSSH_adduct,True
+GSSH,Glutathione persulfide,S-anion addition endpoint,AC,pending_or_failed,,-19.619451313043967,GSSH_anion;GSSH_adduct_phenolate,GSSH_anion + AC,GSSH_adduct_phenolate,True
+CysSSH,Cysteine persulfide,HAT endpoint,DA_SQ,accepted,-8.944085764450097,-23.58849370368778,,CysSSH + DA_SQ,CysSSH_rad + DA,True
+CysSSH,Cysteine persulfide,HAT endpoint,LEUCO_SQ,accepted,0.22649892082101097,-16.966789568523847,,CysSSH + LEUCO_SQ,CysSSH_rad + LEUCO,True
+CysSSH,Cysteine persulfide,ET from deprotonated S,AC,accepted,32.25347554325897,21.04994858836388,,CysSSH_anion + AC,CysSSH_rad + AC@-1@1,True
+CysSSH,Cysteine persulfide,ET from deprotonated S,DOQ,accepted,17.73920747352658,8.881768310237147,,CysSSH_anion + DOQ,CysSSH_rad + DOQ@-1@1,True
+CysSSH,Cysteine persulfide,S-addition endpoint,AC,accepted,-3.7936415525931904,-35.32512792256801,,CysSSH + AC,CysSSH_adduct,True
+CysSSH,Cysteine persulfide,S-anion addition endpoint,AC,pending_or_failed,,-26.99862026190669,CysSSH_adduct_phenolate,CysSSH_anion + AC,CysSSH_adduct_phenolate,True
+GSH,Glutathione,HAT endpoint,DA_SQ,pending_or_failed,,-11.44674930575033,GSH;GSH_rad,GSH + DA_SQ,GSH_rad + DA,True
+GSH,Glutathione,HAT endpoint,LEUCO_SQ,pending_or_failed,,-4.825045170570663,GSH;GSH_rad,GSH + LEUCO_SQ,GSH_rad + LEUCO,True
+GSH,Glutathione,ET from deprotonated S,AC,pending_or_failed,,18.065618743838034,GSH_anion;GSH_rad,GSH_anion + AC,GSH_rad + AC@-1@1,True
+GSH,Glutathione,ET from deprotonated S,DOQ,pending_or_failed,,5.897438465721788,GSH_anion;GSH_rad,GSH_anion + DOQ,GSH_rad + DOQ@-1@1,True
+GSH,Glutathione,S-addition endpoint,AC,pending_or_failed,,-37.46428532589434,GSH;GSH_adduct,GSH + AC,GSH_adduct,True
+GSH,Glutathione,S-anion addition endpoint,AC,pending_or_failed,,-39.10425626225668,GSH_anion;GSH_adduct_phenolate,GSH_anion + AC,GSH_adduct_phenolate,True
+EGT,Ergothioneine (thione),HAT endpoint,DA_SQ,pending_or_failed,,-1.51869295277503,EGT;EGT_N1_minusH,EGT + DA_SQ,EGT_N1_minusH + DA,True
+EGT,Ergothioneine (thione),HAT endpoint,LEUCO_SQ,pending_or_failed,,5.103011182383664,EGT;EGT_N1_minusH,EGT + LEUCO_SQ,EGT_N1_minusH + LEUCO,True
+EGT,Ergothioneine (thione),ET (prior thione study),AC,pending_or_failed,,44.484560261158244,EGT;EGT@1@1,EGT + AC,EGT@1@1 + AC@-1@1,True
+EGT,Ergothioneine (thione),ET (prior thione study),DOQ,pending_or_failed,,32.31637998303152,EGT;EGT@1@1,EGT + DOQ,EGT@1@1 + DOQ@-1@1,True
+EGT,Ergothioneine (thione),S-addition endpoint,AC,pending_or_failed,,-17.750032781812205,EGT;EGT_adduct,EGT + AC,EGT_adduct,True
+H2S,Hydrogen sulfide,HAT endpoint,DA_SQ,accepted,5.0402696018153526,-6.639182676985074,,H2S + DA_SQ,H2S_rad + DA,True
+H2S,Hydrogen sulfide,HAT endpoint,LEUCO_SQ,accepted,14.210854286872442,-0.017478541821136995,,H2S + LEUCO_SQ,H2S_rad + LEUCO,True
+H2S,Hydrogen sulfide,ET from deprotonated S,AC,accepted,45.30152792931284,24.13465802533023,,H2S_anion + AC,H2S_rad + AC@-1@1,True
+H2S,Hydrogen sulfide,ET from deprotonated S,DOQ,accepted,30.787259859580445,11.966477747208742,,H2S_anion + DOQ,H2S_rad + DOQ@-1@1,True
+H2S,Hydrogen sulfide,S-addition endpoint,AC,accepted,-7.358955147140749,-35.27558090693034,,H2S + AC,H2S_adduct,True
+H2S,Hydrogen sulfide,S-anion addition endpoint,AC,accepted,6.494121428076563,-29.404519660045118,,H2S_anion + AC,H2S_adduct_phenolate,True
+H2S2,Hydrogen disulfide,HAT endpoint,DA_SQ,accepted,-9.942147151845266,-21.45464306247514,,H2S2 + DA_SQ,H2S2_rad + DA,True
+H2S2,Hydrogen disulfide,HAT endpoint,LEUCO_SQ,accepted,-0.7715624667168371,-14.832938927311202,,H2S2 + LEUCO_SQ,H2S2_rad + LEUCO,True
+H2S2,Hydrogen disulfide,ET from deprotonated S,AC,accepted,30.00758426792026,22.853539081079553,,H2S2_anion + AC,H2S2_rad + AC@-1@1,True
+H2S2,Hydrogen disulfide,ET from deprotonated S,DOQ,accepted,15.493316198187868,10.685358802958067,,H2S2_anion + DOQ,H2S2_rad + DOQ@-1@1,True
+H2S2,Hydrogen disulfide,S-addition endpoint,AC,accepted,-10.618638523281438,-39.07370352922416,,H2S2 + AC,H2S2_adduct,True
+H2S2,Hydrogen disulfide,S-anion addition endpoint,AC,pending_or_failed,,-22.2953672529993,H2S2_adduct_phenolate,H2S2_anion + AC,H2S2_adduct_phenolate,True
+H2S3,Hydrogen trisulfide,HAT endpoint,DA_SQ,accepted,-10.493746267923015,-23.894574582786785,,H2S3 + DA_SQ,H2S3_rad + DA,True
+H2S3,Hydrogen trisulfide,HAT endpoint,LEUCO_SQ,accepted,-1.3231615827945877,-17.27287044762285,,H2S3 + LEUCO_SQ,H2S3_rad + LEUCO,True
+H2S3,Hydrogen trisulfide,ET from deprotonated S,AC,accepted,32.61572065528614,26.869685706330092,,H2S3_anion + AC,H2S3_rad + AC@-1@1,True
+H2S3,Hydrogen trisulfide,ET from deprotonated S,DOQ,accepted,18.101452585553744,14.701505428208604,,H2S3_anion + DOQ,H2S3_rad + DOQ@-1@1,True
+H2S3,Hydrogen trisulfide,S-addition endpoint,AC,pending_or_failed,,-40.11292926388451,H2S3_adduct,H2S3 + AC,H2S3_adduct,True
+H2S3,Hydrogen trisulfide,S-anion addition endpoint,AC,pending_or_failed,,-18.28511215577052,H2S3_adduct_phenolate,H2S3_anion + AC,H2S3_adduct_phenolate,True
+DHLA,Dihydrolipoate,HAT endpoint,DA_SQ,accepted,-2.2199747983254645,-14.989900415681452,,DHLA + DA_SQ,DHLA_rad + DA,True
+DHLA,Dihydrolipoate,HAT endpoint,LEUCO_SQ,accepted,6.950609886945643,-8.368196280522758,,DHLA + LEUCO_SQ,DHLA_rad + LEUCO,True
+DHLA,Dihydrolipoate,ET from deprotonated S,AC,accepted,27.011927044677762,14.448743147873873,,DHLA_anion + AC,DHLA_rad + AC@-1@1,True
+DHLA,Dihydrolipoate,ET from deprotonated S,DOQ,accepted,12.49765897494537,2.2805628697523868,,DHLA_anion + DOQ,DHLA_rad + DOQ@-1@1,True
+DHLA,Dihydrolipoate,S-addition endpoint,AC,pending_or_failed,,-34.03613359654288,DHLA_adduct,DHLA + AC,DHLA_adduct,True
+DHLA,Dihydrolipoate,S-anion addition endpoint,AC,pending_or_failed,,-31.34438522128026,DHLA_adduct_phenolate,DHLA_anion + AC,DHLA_adduct_phenolate,True
+H2S,Hydrogen sulfide,Adduct oxidation exchange,AC,pending_or_failed,,-2.7098549761147415,H2S_oxadduct,H2S_adduct + AC,H2S_oxadduct + LEUCO,True
+H2S2,Hydrogen disulfide,Adduct oxidation exchange,AC,pending_or_failed,,-0.19469605577161356,H2S2_oxadduct,H2S2_adduct + AC,H2S2_oxadduct + LEUCO,True
+CysSSH,Cysteine persulfide,Adduct oxidation exchange,AC,pending_or_failed,,-4.864260944374977,CysSSH_oxadduct,CysSSH_adduct + AC,CysSSH_oxadduct + LEUCO,True
+GSH,Glutathione,Adduct oxidation exchange,AC,pending_or_failed,,-7.297308808759347,GSH_adduct;GSH_oxadduct,GSH_adduct + AC,GSH_oxadduct + LEUCO,True
+GSSH,Glutathione persulfide,Adduct oxidation exchange,AC,pending_or_failed,,-2.1905775838362755,GSSH_adduct;GSSH_oxadduct,GSSH_adduct + AC,GSSH_oxadduct + LEUCO,True
+DHLA,Dihydrolipoate,2H reduction + disulfide,AC,accepted,-5.241934637403438,-43.42508355489163,,DHLA + AC,lipoate + LEUCO,True
+DHLA,Dihydrolipoate,2H reduction + disulfide,DOQ,accepted,-29.529906599555243,-62.755410378128836,,DHLA + DOQ,lipoate + DA,True

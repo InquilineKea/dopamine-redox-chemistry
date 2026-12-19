@@ -1,5 +1,7 @@
 # Dopamine redox chemistry: barriers, curvature, and what the models can resolve
 
+**[Sulfur donor endpoint screen: 26 DFT comparisons](analysis/sulfur-donor-panel/README.md).** Includes the full reaction matrix, negative results, and reproducibility archive.
+
 **[New research note: overtones, vibrational gating, and sulfur/selenium alternatives](analysis/redox-mechanism-notes/README.md).** Explains the local 1D overtone estimates, electronic softness and Fukui indices; distinguishes existing gating / IRC evidence from proposed persulfide, garlic-derived sulfur and selenoneine reactions; describes DPPH limitations and a potential comparative longevity experiment.
 
 **[Watch two imaginary modes atom by atom](analysis/dopamine-cyclization/mode-gallery/README.md).** Hessian-derived arrows, animations and displacement tables contrast dopaminequinone N–C ring closure with the archived CGA hydrogen-transfer saddle.
