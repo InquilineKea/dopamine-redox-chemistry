@@ -29,3 +29,20 @@ Trolox, TEMPOL and DEPMPO share the archived [PBE/6-31+G, DF-J/ddCOSMO water gri
 ## Focused next calculation
 
 Match intact DHLA to two explicitly modeled monothiol controls, one at each now S-methyl-blocked site. Compare surviving S–H groups to the corresponding S–H of intact DHLA, with the same aminochrome → cyclic semiquinone target and matched solvation/charge. The resulting two doublets are separated electronic endpoints; an encounter pair would require its own spin and coupling treatment. S-methyl substitution changes local electronics as well as preventing closure, and the blocked controls cannot make lipoate. To locate the energetic contribution of closure, separately factor intact DHLA's formal two-H series into the first and second H-equivalent endpoint differences at one matched model. A favorable net endpoint alone neither proves concerted transfer nor determines whether the first step, second step, or a coupled route is accessible.
+
+## Executed focused calculation: all four first-H endpoints uphill at xTB
+
+**Target is aminochrome, not an existing semiquinone.** For one archived neutral cyclic semiquinone product microstate, compare donor–H + aminochrome → donor radical + cyclic semiquinone. All donors carry a −1 carboxylate charge with the relevant S–H still protonated. Controls are mono-S-methyl DHLA models at either position, with the same scaffold stereochemistry (RDKit CIP S for these open-chain SMILES as in the archival model). C6 is the secondary thiol; C8 is the terminal thiol.
+
+| Donor model | Surviving site sampled | ΔE first H (kcal/mol) |
+|---|---:|---:|
+| Intact DHLA | C6 | +15.06 |
+| Intact DHLA | C8 | +14.86 |
+| C8 S-methyl cap | C6 | +7.83 |
+| C6 S-methyl cap | C8 | +14.35 |
+
+Model: GFN2-xTB/tblite 0.8.0, ALPB water, spin-polarized doublets, default quadrature, one thread per trajectory, no explicit memory cap, observed peak 124 MiB. Four deterministic ETKDGv3 starts per parent; each radical was initialized from a corresponding relaxed parent and relaxed with unchanged distance-based connectivity. Table uses independently selected lowest sampled parent and radical; archived aminochrome and cyclic semiquinone coordinates were held fixed and rescored at this model. C8 capping improves the sampled C6 transfer endpoint by 7.23 kcal/mol, but individual cap-C8 starts give first-H differences spanning +6.28 to +13.91 kcal/mol, so the size of that apparent improvement is conformer-sensitive. C6 capping changes the C8 comparison by only −0.51 kcal/mol. Neither cap makes the selected first-H endpoint downhill. Caps alter local electronics and cannot reach the same cyclic disulfide product.
+
+**The net favorable endpoint masks an uphill first transfer.** For the sampled intact xTB donor the net aminochrome two-H endpoint is −41.33 kcal/mol, with formal first-H +14.86–15.06 and formal second-H −56.39 to −56.19 kcal/mol. Using the original archived distal DHLA/radical pair and exact matched archived PBE energies instead, the balanced split is **+20.95** first-H and **−26.19** formal second-H, summing to **−5.24**. This splits separated species for a chosen radical microstate; it is not evidence for sequential mechanistic feasibility, a kinetic barrier, or an isolated disulfide-ring contribution. A concerted or differently coupled route is not excluded. The new seven donor/control PBE single points are pending; the matched C6/C8 cap contrasts are not DFT results yet.
+
+[Reproducible inputs, model settings, point data and analysis code](lipoate-thiol-controls-evidence.json).
