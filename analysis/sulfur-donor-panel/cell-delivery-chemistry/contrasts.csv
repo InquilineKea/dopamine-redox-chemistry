@@ -1,0 +1,27 @@
+channel,left,right,xTB_delta_E_kcal_mol,xTB_missing,PBE_delta_E_kcal_mol,PBE_missing
+DATS/GSH sulfur exchange; neutral leaving group,DATS + GSH,GSSA + allylSSH,-5.4191,,,GSH; GSSA
+DATS/thiolate sulfur exchange; ionized leaving group,DATS + GSminus,GSSA + allylSSminus,-9.1219,,,GSminus; GSSA
+DATS/GSH carbon substitution control,DATS + GSH,GSallyl + allylSSSH,4.7241,,,GSH; GSallyl; allylSSSH
+DATS/thiolate carbon substitution control,DATS + GSminus,GSallyl + allylSSSminus,-6.4736,,,GSminus; GSallyl; allylSSSminus
+Allyl perthiol to H2S via GSH,allylSSH + GSH,GSSA + H2S,-13.3984,,,GSH; GSSA
+Allyl perthiol transfers sulfur to GSH,allylSSH + GSH,allylSH + GSSH,-3.6021,,,GSH; GSSH
+Allyl perthiol net H transfer to DA_SQ,allylSSH + DA_SQ,allylSS_rad + DA,-24.0601,,-12.8498,
+GSH net H transfer to DA_SQ,GSH + DA_SQ,GS_rad + DA,-16.7913,,,GSH; GS_rad
+Allyl perthiol net H transfer to LAC_SQ,allylSSH + LAC_SQ,allylSS_rad + LAC,-17.4384,,-3.6792,
+GSH net H transfer to LAC_SQ,GSH + LAC_SQ,GS_rad + LAC,-10.1696,,,GSH; GS_rad
+"GSH covalent trapping, dopamine-o-quinone 5-S endpoint",GSH + DOQ,GS_DA5,-57.0641,,,GSH; DOQ; GS_DA5
+Ergothioneine separated vertical one-electron donation to oxygen,EGT + O2,EGT_ox + O2red,11.8514,,,EGT; EGT_ox
+Dopamine separated vertical one-electron donation to oxygen,DA + O2,DA_ox + O2red,17.6258,,,DA_ox
+Ergothioneine separated vertical one-electron donation to dopaminequinone,EGT + DOQ,EGT_ox + DOQ_red,32.2725,,,EGT; DOQ; EGT_ox; DOQ_red
+Dimethyl sulfide peroxide oxygen transfer,DMS + H2O2,DMSO + H2O,-46.556,,-2.3875,
+DMSO peroxide oxygen transfer,DMSO + H2O2,MSM + H2O,-57.5653,,4.1555,
+DMS methyl C-H donation to DA_SQ,DMS + DA_SQ,DMS_Crad + DA,8.6473,,21.9344,
+DMS methyl C-H donation to LAC_SQ,DMS + LAC_SQ,DMS_Crad + LAC,15.269,,31.105,
+DMSO methyl C-H donation to DA_SQ,DMSO + DA_SQ,DMSO_Crad + DA,15.1373,,29.1736,
+DMSO methyl C-H donation to LAC_SQ,DMSO + LAC_SQ,DMSO_Crad + LAC,21.759,,38.3442,
+MSM methyl C-H donation to DA_SQ,MSM + DA_SQ,MSM_Crad + DA,22.6675,,31.431,
+MSM methyl C-H donation to LAC_SQ,MSM + LAC_SQ,MSM_Crad + LAC,29.2893,,40.6016,
+DMS oxidation coupled to net two-H reduction of AC,DMS + H2O + AC,DMSO + LAC,-24.6951,,,AC
+DMSO oxidation coupled to net two-H reduction of AC,DMSO + H2O + AC,MSM + LAC,-35.7044,,,AC
+DMS oxidation coupled to net two-H reduction of DOQ,DMS + H2O + DOQ,DMSO + DA,-44.0158,,,DOQ
+DMSO oxidation coupled to net two-H reduction of DOQ,DMSO + H2O + DOQ,MSM + DA,-55.0251,,,DOQ
