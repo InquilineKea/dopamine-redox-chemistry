@@ -156,6 +156,7 @@ footer p{max-width:70ch}
     <a href="redox-ladder.html">Redox ladder</a>
     <a href="radical-walkthrough.html">Did we stop the radical?</a>
     <a href="what-changed-our-minds.html">What changed our minds?</a>
+    <a href="#nacet-results">NAC/NACET results</a>
     <a href="#motion-gallery">Normal-mode animations</a>
     <a href="#negative-and-retracted">Negative &amp; retracted results</a>
   </nav>
@@ -190,6 +191,8 @@ footer p{max-width:70ch}
   <h2 id="audit-heading">Negative, retracted and incomplete evidence</h2>
   <p class="front-audit"><a href="#s4-retraction">S&#8324; conformer retraction</a> &middot; <a href="#hat-method-benchmark">Matched H-transfer benchmark</a> &middot; <a href="evidence-map.html#failed_2w_neb">Failed two-water path</a> &middot; <a href="evidence-map.html#oxygen_superoxide">Rejected bare-superoxide calculation</a> · <a href="evidence-map.html#rejected_hydrated_closure">Rejected one-water saddles</a> · <a href="evidence-map.html#rowan_credit_cap">Credit-capped aminochrome pair</a></p>
 </section>
+<section id="nacet-results" aria-labelledby="nacet-results-title"><p class="resnum">Completed matched comparison</p><h2 id="nacet-results-title">NAC and NACET: trapping is not product stability</h2><div class="tbl" style="overflow-x:auto"><table><caption>Fixed-geometry PBE electronic ΔE (kcal/mol). Positive is uphill.</caption><thead><tr><th scope="col">Reaction</th><th scope="col">NAC</th><th scope="col">NACET</th><th scope="col">NACET − NAC</th></tr></thead><tbody><tr><th scope="row">C4 trapping of aminochrome</th><td>−8.85</td><td>−2.36</td><td>+6.49</td></tr><tr><th scope="row">Formal reoxidation by a second aminochrome</th><td>+3.64</td><td>−0.71</td><td>−4.35</td></tr></tbody></table></div><p>NACET trapping is less favorable in PBE and both xTB models. Reoxidation is less clear: the NACET–NAC contrast changes sign across the tested models, and the NACET PBE endpoint is close to zero. This is exchange with aminochrome, not oxygen stability or a reaction rate.</p><p class="amend">PySCF 2.14.0 PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0 on GFN2-xTB geometries. NAC uses the carboxylate and NACET the neutral ester, both with intact S–H. New NACET adduct points: 36,632–37,872 XC points, 3 threads, 1,000 MB configured per point, 104–168 s and 747–750 MiB peak RSS. NAC reference and adduct settings are in the point records. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/aminochrome-adduct-fate/pbe-results.json">Point records</a> · <a href="what-changed-our-minds.html#nacet-pbe">Model comparison and interpretation</a>.</p></section>
+
 <section id="motion-gallery">
   <p class="resnum">Watch it move</p>
   <h2>Two imaginary modes, two completely different motions</h2>
