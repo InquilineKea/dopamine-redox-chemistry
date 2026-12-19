@@ -1,0 +1,216 @@
+{
+  "status": [
+    {
+      "profile": "tz_grid3",
+      "tag": "AA_Cys1",
+      "accepted": false,
+      "version": "6.1.1"
+    },
+    {
+      "profile": "tz_grid3",
+      "tag": "AA_tail3",
+      "accepted": true,
+      "version": "6.1.1"
+    },
+    {
+      "profile": "tz_grid3",
+      "tag": "AA_tail4",
+      "accepted": true,
+      "version": "6.1.1"
+    }
+  ],
+  "reactions": [
+    {
+      "profile": "tz_grid2",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid2",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "tz_grid3",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "AA",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "AA",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "PP",
+      "nucleophile": "Me",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "terminal sulfur substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    },
+    {
+      "profile": "qz_grid3_products",
+      "scaffold": "PP",
+      "nucleophile": "Cys",
+      "branch": "carbon substitution",
+      "full_reaction_kcalmol": null,
+      "vs_terminal_sulfur_products_kcalmol": null
+    }
+  ]
+}

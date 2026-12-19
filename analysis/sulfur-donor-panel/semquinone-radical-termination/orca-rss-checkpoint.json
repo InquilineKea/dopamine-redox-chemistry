@@ -1,5 +1,12 @@
 {
   "calculations": {
+    "DA_SQ": {
+      "accepted": false,
+      "energy_Eh": null,
+      "s2": null,
+      "cycles": null,
+      "version": "6.1.1"
+    },
     "LEUCO_SQ": {
       "accepted": false,
       "energy_Eh": null,
@@ -12,6 +19,13 @@
       "energy_Eh": -1195.143776564117,
       "s2": 0.754709,
       "cycles": 14,
+      "version": "6.1.1"
+    },
+    "H2S3_adduct": {
+      "accepted": false,
+      "energy_Eh": null,
+      "s2": 0.0,
+      "cycles": null,
       "version": "6.1.1"
     }
   },

@@ -43,9 +43,16 @@
       "version": "6.1.1"
     },
     "AA_tail3_vertical_radical": {
+      "accepted": true,
+      "energy_Eh": -1311.281939554548,
+      "s2": 0.752245,
+      "cycles": 16,
+      "version": "6.1.1"
+    },
+    "AA_AC3_O5": {
       "accepted": false,
       "energy_Eh": null,
-      "s2": null,
+      "s2": 0.0,
       "cycles": null,
       "version": "6.1.1"
     }
