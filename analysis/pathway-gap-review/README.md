@@ -1,7 +1,26 @@
 # Review of `dopamine-redox-chemistry` & Uninvestigated DFT Pathway Roadmap
 
-**Repository Audited:** `InquilineKea/dopamine-redox-chemistry` (`HEAD = 4c14a15`, single `main` branch, 212 commits, 766 non-`.git` files)  
-**Verification Verdict:** **PASS** (0 blocking errors, 0 false gaps; 78/78 species electron parity, 49/49 equations atom/charge/spin verified, 11/11 landmark citations + 3 NQO1 PDB IDs verified — see [`05_verification_report.md`](05_verification_report.md))
+**Repository Audited:** `InquilineKea/dopamine-redox-chemistry` (`01`–`05` at `4c14a15`, 212 commits, 766 non-`.git` files; follow-up synthesis `06`–`09` anchored at **`952e8cb`**)  
+**Verification Verdict:** **PASS** — `01`–`05` verified in [`05_verification_report.md`](05_verification_report.md) (78/78 species electron parity, 49/49 equations atom/charge/spin verified, 11/11 landmark citations + 3 NQO1 PDB IDs verified); `06`–`09` verified in [`09_followup_pipeline_verification.md`](09_followup_pipeline_verification.md) (32/32 species parity, 14/14 reaction equations exact, 14/14 inline JSON checks + 9-entry manifest verified).
+
+---
+
+## Why This Chemistry Matters: The `NQO1 P187S` (`*2/*2`) Human Null-Firewall Puzzle
+
+Textbook biochemistry presents `NQO1` (DT-diaphorase) as the canonical obligate `2e⁻` hydride reductase converting dopamine-derived quinones (e.g., **aminochrome**) back to hydroquinones (`leukoaminochrome`), bypassing `1e⁻` semiquinone radicals and superoxide redox cycling. Yet human genetics presents a striking natural test: the common **`NQO1*2` variant (`rs1800566`, `C609T`, `Pro187Ser` / `P187S`)** destabilizes `FAD` binding and drives rapid proteasomal degradation, leaving **`*2/*2` (`T/T`) homozygotes with near-null (~0–4%) NQO1 protein and activity** in tissues ([Siegel et al. 1999, PMID:10208650](https://pubmed.ncbi.nlm.nih.gov/10208650/)).
+
+In **East Asian populations**, `P187S` reaches **~42–48% allele frequency** (gnomAD / 1000 Genomes), meaning roughly **18–22% (~1 in 5) of East Asian individuals are homozygous `*2/*2` near-null for NQO1** (compared with ~4% European, ~4–5% African, and ~15–16% Indigenous/Latino American). Despite that ~1-in-5 near-null prevalence, meta-analyses find **no simple baseline surge in sporadic Parkinson's disease risk from `C609T` alone** ([Dai et al. 2014, PMC4106539](https://pmc.ncbi.nlm.nih.gov/articles/PMC4106539/)).
+
+That turns catecholamine detoxification into a sharp chemical question rather than a clinical or supplement slogan: **which backup pathways actually carry the load when NQO1 is absent** (`VMAT2` vesicular pH ~5.5 protonation, `GSTM2-2` glutathione conjugation, `DOPAL` side-chain routing, ascorbate/persulfide repair), **and why do intuitive "antioxidant replacement" ideas fail under closer inspection?** Across this repository, four mechanistic surprises recur:
+
+1. **Downhill overall, uphill first:** `DHLA + AC → lipoate + LAC` is `−5.24 kcal/mol` net at PBE, yet tested first-H transfers are strongly uphill (`+17.70` PBE C8-cap; `+20.95` archived distal PBE).
+2. **Oxidant identity matters:** Authentic `GSTM2-2` `4-S-GS-LEUCO` resists `O₂`, `O₂•⁻`, and `H₂O₂` experimentally ([Segura-Aguilar et al. 1997, PMID:9038184](https://pubmed.ncbi.nlm.nih.gov/9038184/)), yet oxidizes with `Mn(III)` and is `−7.30 kcal/mol` downhill in formal `AC` exchange (`GFN2-xTB`).
+3. **Clearing the starting radical leaves a reactive product behind:** `CysSSH` leaves `CysSS•`, whose fast recombination dominates at `µM` flash-photolysis levels yet faces `~92 µM` cytosolic `GS⁻` below `2.7–30 nM`, risking `[CysSS∴SG]•⁻ + ³O₂ → O₂•⁻`.
+4. **Aldehyde clearance can sensitize the ring:** Deaminating dopamine to `DOPAL` and oxidizing it to `DOPAC⁻` shifts 2H ring oxidation `−5.185 kcal/mol` more favorable at PBE (vs. `+0.019` for neutral `DOPAC`).
+
+*(Note: commits between `4c14a15` and `952e8cb` advanced the `DOPAL`/`DOPAC` branch, `DHLA` first-H controls and encounters, `GSTM2` formal exchange probe, `O₂•⁻·(H₂O)₃` internal-stability gate, `CysSS•` continuation saddle, and `AC → 5,6-DHI` first-hop PBE diagnostics; the baseline `01`–`05` table below is retained as the historical `4c14a15` audit snapshot.)*
+
+---
 
 ---
 
@@ -104,10 +123,23 @@ All 8 elite pathways (`P1`–`P8`) and 2 stepping stones (`S1`–`S2`) span thre
 
 ---
 
-## 5. Complete Review Reports
+## 5. Mechanistic Synthesis, Non-H-Donor Diversions (`D1`–`D3`), `CysSS•` Post-Handoff Fate & Small-Scale MD Pipeline (`06`–`09`)
 
-- [`01_repo_full_audit.md`](01_repo_full_audit.md) — File-by-file audit, DFT methodology review, species inventory, and 17-item bug/discrepancy ledger.
+Updated at commit **`952e8cb`** for low-memory CPU VMs (`~420–760 MB` RAM, `<1.2 GiB` disk guard) and site presentation:
+
+- **Interactive site presentation (`06_`):** Reframed `docs/index.html` blueprint leading with the `NQO1 P187S` puzzle, **DHLA**, and **GSTM2 `4-S-GS-LEUCO`**, clickable SVG/mobile branch map with 3-slot inspector, 3-layer toggle + negative/retracted lane + reserved `md_ensemble` flag, inline verified `<script id="branch-data" type="application/json">` (11 branches, 14/14 checks), and `scripts/check_site_data.py` spec.
+- **Pruning, `CysSS•` fate & non-H-donor diversions (`07_`):** Freeze/prune matrix eliminating sprawling repeats; `CysSS•` cytosolic kinetic inequality (`~92 µM GS⁻`, `2.7–30 nM` crossover) + `PBE0/def2-SVPD` 2-point check + pH 7.4/5.5 bench test; three orthogonal non-H-donor diversions (**`D1`** pH/thiolate routing gate, **`D2`** `DOPAL`–carnosine non-redox carbonyl capture, **`D3`** `Zn²⁺` vs. `Fe²⁺`/`Fe³⁺` competition with Lewis-acid kill criterion).
+- **External notebook audit & small-scale MD pipeline (`08_`):** Audits the 64-post `nqo1.wordpress.com` RSS snapshot through 2026-12-19 with a strict `data/external_nqo1_wp_manifest.json` anti-leakage template (`0/9` eligible for `[Experimental Evidence]`), and ranks VM-budgeted MD (**`MD-3` → `MD-1` on low-memory CPU VM; `MD-2` full NQO1 `WT`/`P187S` dimer on Colab/T4 GPU**).
+- **Independent verification (`09_`):** Full programmatic stoichiometry/spin-parity (32/32 species, 14/14 equations), numeric/JSON cross-check, RCSB PDB check (`1D4A`/`1DXO`/`2F1O`), and strict zero-identifier hygiene sweep — **Verdict: PASS** after 6 factual/formula fixes and 1 provenance note.
+
+## 6. Complete Review Reports
+
+- [`01_repo_full_audit.md`](01_repo_full_audit.md) — File-by-file audit, DFT methodology review, species inventory, and 17-item bug/discrepancy ledger (`4c14a15`).
 - [`02_aminochrome_mechanistic_map.md`](02_aminochrome_mechanistic_map.md) — Citation-backed dopamine → aminochrome → 5,6-DHI cascade & DFT benchmark table.
 - [`03_semiquinone_detox_map.md`](03_semiquinone_detox_map.md) — Citation-backed semiquinone redox-cycling, non-enzymatic repair (incl. 2026 ergothioneine), NQO1, GSTM2-2, COMT, SOD & VMAT2 map.
 - [`04_uninvestigated_dft_pathways_roadmap.md`](04_uninvestigated_dft_pathways_roadmap.md) — Full balanced equations, charge/spin notations, DFT protocols, pitfalls, and P0→P3 execution matrix.
-- [`05_verification_report.md`](05_verification_report.md) — Independent audit of repo facts, literature citations, zero-false-gap sweep, stoichiometry/spin-parity Python verification, and precision notes.
+- [`05_verification_report.md`](05_verification_report.md) — Independent verification of `01`–`04` (stoichiometry/spin-parity Python checks, citations, precision constants).
+- [`06_site_presentation_pipeline.md`](06_site_presentation_pipeline.md) — Interactive branch-map spec, hero/lead-case reframe (DHLA & GSTM2), inline JSON, and `scripts/check_site_data.py` blueprint.
+- [`07_pathway_diversion_and_persulfide_fate.md`](07_pathway_diversion_and_persulfide_fate.md) — `DOPAL` audit, freeze/prune table, `CysSS•` cytosolic fate inequality, and non-H-donor diversions `D1`–`D3`.
+- [`08_small_scale_md_and_nqo1_pipeline.md`](08_small_scale_md_and_nqo1_pipeline.md) — `nqo1.wordpress.com` provenance audit, manifest template, and VM-budgeted `MD-1`/`MD-2`/`MD-3` pipeline.
+- [`09_followup_pipeline_verification.md`](09_followup_pipeline_verification.md) — Independent verification report for `06`–`08` at `952e8cb` (**PASS**).
