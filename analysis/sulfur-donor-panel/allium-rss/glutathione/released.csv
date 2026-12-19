@@ -1,0 +1,18 @@
+label,from_state,from_step,energy_eV,force,converged,reaction_product,encounter,incoming_A,leaving_A,xyz,chemical_method,starting_pose
+allicin_oxidized,encounter,0,-2576.2671208526094,0.05909756597137447,True,False,False,2.421162957492441,2.2109953064095467,released/allicin_oxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+allicin_oxidized,product_seed,6,-2576.2879415369307,0.055516873351818756,True,False,False,2.413501298276938,2.212359234275206,released/allicin_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+allicin_unoxidized,encounter,0,-2575.9775397540875,0.05830145361919285,True,False,False,2.376877464732018,2.281780297366235,released/allicin_unoxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+allicin_unoxidized,product_seed,5,-2576.0106762965947,0.05884002757327374,True,False,False,2.373994954317833,2.2772062219672495,released/allicin_unoxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+onion_E_oxidized,encounter,0,-2432.9615015986706,0.05184224822810967,True,False,False,2.3299215454981193,2.3093971870520744,released/onion_E_oxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+onion_E_oxidized,product_seed,6,-2433.056863856066,0.059817189161756545,True,False,False,2.325263338639929,2.301621911140176,released/onion_E_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+onion_E_unoxidized,encounter,0,-2432.405819670854,0.058944105137474966,True,False,False,2.5408789960069837,2.292804571142275,released/onion_E_unoxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+onion_E_unoxidized,product_seed,6,-2432.4006789951773,0.057431689636001045,True,False,False,2.529055904240256,2.3150612819106375,released/onion_E_unoxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+onion_Z_oxidized,encounter,0,-2432.8450498611865,0.05998869392138129,True,False,False,2.3522802754151195,2.2951315636211254,released/onion_Z_oxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+onion_Z_oxidized,product_seed,6,-2432.898096480941,0.05787451634422016,True,False,False,2.339295239219206,2.2977313860127375,released/onion_Z_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+onion_Z_unoxidized,encounter,0,-2432.4873970637586,0.05839537385947865,True,False,False,2.4337012689441546,2.2777313098636642,released/onion_Z_unoxidized_encounter.xyz,GFN2-xTB / ALPB(water),forward
+onion_Z_unoxidized,product_seed,6,-2431.994888449691,0.0483681698267494,True,True,False,2.0418257523396135,4.237823722890861,released/onion_Z_unoxidized_product_seed.xyz,GFN2-xTB / ALPB(water),forward
+allicin_oxidized,product_seed,6,-2576.56061568272,0.04257650448626075,True,False,False,2.35869204418693,2.2137109583614585,released/allicin_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),second_pose
+allicin_unoxidized,product_seed,6,-2575.3238294954394,0.05185289291892888,True,True,False,2.0318129688631474,3.7397137338897517,released/allicin_unoxidized_product_seed.xyz,GFN2-xTB / ALPB(water),second_pose
+onion_E_oxidized,product_seed,6,-2432.8278210846006,0.054743531808812224,True,False,False,2.388686339435739,2.3188961394410406,released/onion_E_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),second_pose
+onion_E_unoxidized,product_seed,6,-2432.5980790217104,0.05835448021796522,True,False,False,2.392286158264966,2.331622225185828,released/onion_E_unoxidized_product_seed.xyz,GFN2-xTB / ALPB(water),second_pose
+onion_Z_oxidized,product_seed,6,-2432.9305580074483,0.05850879773911646,True,False,False,2.4200099455978146,2.2682729142422304,released/onion_Z_oxidized_product_seed.xyz,GFN2-xTB / ALPB(water),second_pose

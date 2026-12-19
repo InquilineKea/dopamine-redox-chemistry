@@ -2,6 +2,12 @@
 
 Accepted GFN2-xTB/ALPB-water geometries: 252/262 across 56/56 species; 52 atom/charge-balanced reactions. Completed fixed-geometry PBE reaction energies: 14/14 selected rows and 8 isolated product contrasts. End-to-end contrasts can be evaluated even when a common-reactant calculation is absent.
 
+**Methods shown in the figure:** GFN2-xTB/ALPB water (relaxed structures and conformer ranges); PBE/6-31+G/ddCOSMO water (single points on GFN2-xTB structures).
+
+![Allium endpoint comparison](Allium_endpoint_comparison.png)
+
+**Follow-up:** [Full-glutathione: allicin and the onion E/Z pair](glutathione/) includes product connectivity, restrained scans, path validation attempts and protonation model sensitivity.
+
 ## Experimental anchors
 
 - Eric Block, [Garlic and Other Alliums](https://doi.org/10.1039/BK9780854041909-00100), chemistry chapter 4. The chapter was paywalled, so the compound choices used the publisher contents and Block's primary papers.

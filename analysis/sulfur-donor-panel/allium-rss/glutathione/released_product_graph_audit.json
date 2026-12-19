@@ -1,0 +1,20 @@
+[
+  {
+    "compound": "onion_Z",
+    "model": "GFN2-xTB/ALPB water",
+    "input_pose": ".",
+    "substitution_product_graph_ok": true,
+    "flags": [],
+    "forming_A": 2.0418257523396135,
+    "breaking_A": 4.237823722890861
+  },
+  {
+    "compound": "allicin",
+    "model": "GFN2-xTB/ALPB water",
+    "input_pose": "second_pose",
+    "substitution_product_graph_ok": true,
+    "flags": [],
+    "forming_A": 2.0318129688631474,
+    "breaking_A": 3.7397137338897517
+  }
+]

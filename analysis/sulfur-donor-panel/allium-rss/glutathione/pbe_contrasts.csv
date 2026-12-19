@@ -1,0 +1,11 @@
+contrast,bookkeeping,oxidized_product_face,kcal_mol,chemical_method
+allicin oxidized minus unoxidized,thiolate,a,,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+allicin oxidized minus unoxidized,thiolate,b,,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+allicin oxidized minus unoxidized,neutral,a,,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+allicin oxidized minus unoxidized,neutral,b,,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+"onion_E protonation effect, charge-proton swap",balanced exchange,n/a,28.038676253111536,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+"onion_Z protonation effect, charge-proton swap",balanced exchange,n/a,29.686410187132935,"PBE/6-31+G / ddCOSMO(water), fixed GFN2-xTB geometries"
+"onion_E protonation effect, charge-proton swap",balanced exchange,n/a,31.273586865264054,"PBE/6-31+G / gas phase, integration grid 1, fixed GFN2-xTB geometries"
+"onion_E protonation effect, charge-proton swap",balanced exchange,n/a,27.33316261025628,"PBE/6-31+G / ddCOSMO(water), integration grid 1, fixed GFN2-xTB geometries"
+"onion_Z protonation effect, charge-proton swap",balanced exchange,n/a,34.55884100409048,"PBE/6-31+G / gas phase, integration grid 1, fixed GFN2-xTB geometries"
+"onion_Z protonation effect, charge-proton swap",balanced exchange,n/a,29.100322795342827,"PBE/6-31+G / ddCOSMO(water), integration grid 1, fixed GFN2-xTB geometries"

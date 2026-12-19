@@ -1,0 +1,13 @@
+substrate,charge_bookkeeping,oxidized_product_face,products_O,products_U,kcal_mol,lo,hi,chemical_method
+allicin,thiolate,a,"['allicin_GSSOR_a', 'allicin_RS_']","['allicin_GSSR', 'allylSO_']",-2.732475538503575,-8.387717243005786,7.166957012160766,GFN2-xTB / ALPB(water)
+allicin,thiolate,b,"['allicin_GSSOR_b', 'allicin_RS_']","['allicin_GSSR', 'allylSO_']",-2.9229442787892346,-8.578185983291448,11.079103281605443,GFN2-xTB / ALPB(water)
+allicin,neutral,a,"['allicin_GSSOR_a', 'allicin_RSH']","['allicin_GSSR', 'allylSOH']",-7.20695157123678,-13.59213675319798,4.197234010453636,GFN2-xTB / ALPB(water)
+allicin,neutral,b,"['allicin_GSSOR_b', 'allicin_RSH']","['allicin_GSSR', 'allylSOH']",-7.397420311501466,-13.782605493462667,8.109380279898314,GFN2-xTB / ALPB(water)
+onion_E,thiolate,a,"['GSSOMe_a', 'onion_E_RS_']","['onion_E_GSSR', 'MeSO_']",0.19388609633575038,-7.039254336579332,6.627637841217358,GFN2-xTB / ALPB(water)
+onion_E,thiolate,b,"['GSSOMe_b', 'onion_E_RS_']","['onion_E_GSSR', 'MeSO_']",3.708421487420887,-3.524718945494195,6.887234048691777,GFN2-xTB / ALPB(water)
+onion_E,neutral,a,"['GSSOMe_a', 'onion_E_RSH']","['onion_E_GSSR', 'MeSOH']",4.743886954008433,-2.489253478906649,11.177638698890041,GFN2-xTB / ALPB(water)
+onion_E,neutral,b,"['GSSOMe_b', 'onion_E_RSH']","['onion_E_GSSR', 'MeSOH']",8.258422345093571,1.025281912178488,11.437234906374947,GFN2-xTB / ALPB(water)
+onion_Z,thiolate,a,"['GSSOMe_a', 'onion_Z_RS_']","['onion_Z_GSSR', 'MeSO_']",-0.9779015724507896,-9.183818041537746,5.455850172430819,GFN2-xTB / ALPB(water)
+onion_Z,thiolate,b,"['GSSOMe_b', 'onion_Z_RS_']","['onion_Z_GSSR', 'MeSO_']",2.5366338186343476,-5.66928265045261,5.715446379905237,GFN2-xTB / ALPB(water)
+onion_Z,neutral,a,"['GSSOMe_a', 'onion_Z_RSH']","['onion_Z_GSSR', 'MeSOH']",3.3037046395197454,-4.902211829567212,9.737456384401353,GFN2-xTB / ALPB(water)
+onion_Z,neutral,b,"['GSSOMe_b', 'onion_Z_RSH']","['onion_Z_GSSR', 'MeSOH']",6.8182400306048825,-1.3876764384820748,9.997052591875772,GFN2-xTB / ALPB(water)
