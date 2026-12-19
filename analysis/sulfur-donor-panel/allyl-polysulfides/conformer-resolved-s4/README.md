@@ -1,0 +1,87 @@
+# The S4 contrast, with the conformer actually handled
+
+**This directory retracts the sign of Result 1.** The published diallyl S4 +
+methylthiolate contrast, and the double hybrid in `../revdsd-double-hybrid/`
+that appeared to confirm it, both rest on a conformer that is not the minimum.
+Fixing that moves the number by 3.3 kcal/mol and changes its sign.
+
+## What was wrong
+
+The archived panel sampled four ETKDG seeds per species. A 400-seed search at
+the same level (GFN2-xTB/ALPB water, this time seeding each search with the
+archived geometry so it is ranked on identical footing) finds:
+
+| species | distinct conformers | archived rank | archived above minimum |
+|---|---:|---:|---:|
+| AA_Me1 | 16 | **6** | **+1.39 kcal/mol** |
+| AA_Me2 | 30 | 3 | +0.01 |
+| AA_tail3 | 33 | 10 | +0.03 |
+| AA_tail4 | 69 | 4 | +0.17 |
+
+Three of four were effectively at their minima. `AA_Me1` was not, and it is one
+of the two species on the left-hand side of the contrast. The error is one
+dihedral: the C=C-C-S torsion sits at **-131.6 deg** in the archived structure
+and **+69.7 deg** in the true minimum. The archived search missed the gauche
+conformer, which is the arrangement an allyl sulfide is expected to prefer -
+from there the sulfur lone pair can hyperconjugate into the alkene.
+
+ETKDG saturated well before 400 seeds (15 to 69 distinct structures survived
+pruning), so this is the global minimum region, not another finite scout.
+
+## Why xTB could not be used to pick the conformer
+
+Moving `AA_Me1` to gauche lowers it by 1.39 kcal/mol at GFN2-xTB but **3.22 at
+revDSD-PBEP86-D4/2021** - the correlated method rewards the gauche arrangement
+more than tight binding does, consistent with a hyperconjugative origin.
+
+Worse, for `AA_tail3` the two methods disagree about which conformer wins at
+all. xTB's top five are a near-degenerate family (spread 0.01 kcal/mol); at
+revDSD every one of them sits about **1.55 kcal/mol above** the structure xTB
+ranked **sixth**. A whole conformer family is mis-ranked. So choosing on xTB
+energies and scoring at revDSD is not a valid protocol here, and the first
+attempt at this (-2.41 kcal/mol, in `../revdsd_s4_newgeom` terms) is reported
+below only to show why it was discarded.
+
+## Result
+
+Six lowest xTB conformers per species, all 24 re-scored at
+revDSD-PBEP86-D4/2021 / def2-TZVPPD / CPCM(Water), conformer then chosen and
+Boltzmann-weighted on the **correlated** energies at 310.15 K:
+
+| protocol | contrast, kcal/mol |
+|---|---:|
+| published: five DFT methods, 4-seed xTB geometry | +1.07 to +2.31 |
+| revDSD on that same archived geometry | +2.21 |
+| revDSD on xTB's 400-seed pick *(invalid, see above)* | −2.41 |
+| GFN2-xTB, 400 seeds, its own minimum | −3.77 |
+| **revDSD, conformer chosen at revDSD** | **−0.85** |
+| **revDSD, ensemble free energy over the band** | **−1.12** |
+
+## What to conclude
+
+**The S4 contrast is not resolved at this level of theory.** Handled properly
+it sits about one kcal/mol from zero, and the entire 3.3 kcal/mol swing from
++2.21 to −1.12 came from conformer selection, not from the method. The claim
+that DFT reverses xTB's sign at S4 was an artifact of one torsion in one
+species.
+
+What survives is the **trend**: the contrast becomes less negative as the chain
+grows from S2 to S4, in every method tried. The *sign at S4* should not be
+quoted in either direction.
+
+## Limits of this directory
+
+- The band is the six lowest xTB conformers. For `AA_tail3`, the revDSD winner
+  is xTB rank 6 - the **edge of the window** - so a lower structure may sit at
+  rank 7 or beyond. That species deserves a wider window before −1.12 is
+  treated as converged. The sign is not safe either way; the point of this
+  directory is that it never was.
+- Every number is a single point on a GFN2-xTB geometry. Nothing here is
+  optimized at DFT, and no Hessian or free-energy correction is applied.
+- The duplicate filter is a translation-only heavy-atom RMSD at 0.25 A, used
+  to drop near-identical structures. It is not a Kabsch fit and no geometric
+  claim rests on it.
+- Not a barrier, not a rate, and not a claim about protection in a cell.
+
+Reproduce: `conf_search.py <outdir> 400`, then `run_band.sh`, then
+`analyse_band.py`.

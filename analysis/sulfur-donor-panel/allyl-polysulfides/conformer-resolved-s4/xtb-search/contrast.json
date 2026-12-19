@@ -1,0 +1,55 @@
+{
+ "min_energy_contrast_kcal": -3.7657507653131606,
+ "ensemble_contrast_kcal": -3.136889523253164,
+ "archived_published_value_kcal": -2.02,
+ "per_species": {
+  "AA_Me1": {
+   "embedded": 15,
+   "accepted": 16,
+   "distinct": 16,
+   "archived_rank": 6,
+   "archived_rel_kcal": 1.394810652949316,
+   "spread_kcal": 2.6228882811305074,
+   "rejected": {
+    "no convergence": 0,
+    "connectivity changed": 0
+   }
+  },
+  "AA_Me2": {
+   "embedded": 29,
+   "accepted": 30,
+   "distinct": 30,
+   "archived_rank": 3,
+   "archived_rel_kcal": 0.01095848848087494,
+   "spread_kcal": 3.130152640225935,
+   "rejected": {
+    "no convergence": 0,
+    "connectivity changed": 0
+   }
+  },
+  "AA_tail3": {
+   "embedded": 32,
+   "accepted": 33,
+   "distinct": 33,
+   "archived_rank": 10,
+   "archived_rel_kcal": 0.034749514329611667,
+   "spread_kcal": 2.4652461153781635,
+   "rejected": {
+    "no convergence": 0,
+    "connectivity changed": 0
+   }
+  },
+  "AA_tail4": {
+   "embedded": 68,
+   "accepted": 69,
+   "distinct": 69,
+   "archived_rank": 4,
+   "archived_rel_kcal": 0.16672742738538307,
+   "spread_kcal": 2.920801892237665,
+   "rejected": {
+    "no convergence": 0,
+    "connectivity changed": 0
+   }
+  }
+ }
+}
