@@ -1,0 +1,50 @@
+{
+  "points": {
+    "catechol_ts": {
+      "atoms": 27,
+      "archive_path": "record/raw_benchmark/ts_dlpno.out",
+      "git_blob_sha": "8d3b5faa9fc53e6f9c6e1405ff911e1c0be45b57",
+      "historical_UHF_S2": 1.452663,
+      "historical_TCutPairs": 0.00001,
+      "historical_E_Eh": -763.485249843514
+    },
+    "catechol_re": {
+      "atoms": 27,
+      "archive_path": "record/raw_benchmark/re_dlpno.out",
+      "git_blob_sha": "ba259c8cfb02d37c568ef08bb8653cfc62419ac5",
+      "historical_UHF_S2": 1.566383,
+      "historical_TCutPairs": 0.00001,
+      "historical_E_Eh": -763.508958661555
+    },
+    "phenol_re": {
+      "atoms": 26,
+      "archive_path": "record/raw_benchmark/phenol_pair/re_dlpno_npno.out",
+      "git_blob_sha": "fac44b429680a9631b640bf8a399aa1515208e58",
+      "historical_UHF_S2": 1.579842,
+      "historical_TCutPairs": 0.0001,
+      "historical_E_Eh": -688.371546254093
+    },
+    "phenol_ts": {
+      "atoms": 26,
+      "archive_path": "record/raw_benchmark/phenol_pair/ts_dlpno_npno.out",
+      "git_blob_sha": "2ab6e0ba1b06a93f86f76b1c92c6de5733fc08e5",
+      "historical_UHF_S2": 1.34526,
+      "historical_TCutPairs": 0.0001,
+      "historical_E_Eh": -688.339446090941
+    }
+  },
+  "files": {
+    "catechol_ts.xyz": "27\ncatechol_ts; Cartesian coordinates printed by ORCA in angstrom; 0 2\nO -0.749001 -0.100704 -0.800108\nC -1.823059 0.502161 -0.347452\nC -3.093101 -0.101296 -0.230887\nC -4.161463 0.627426 0.258544\nC -3.999745 1.973761 0.632961\nC -2.762847 2.597735 0.521903\nC -1.678782 1.874971 0.039264\nO -0.466896 2.455053 -0.069005\nH -0.806225 -1.295795 -0.741356\nH -3.211836 -1.136893 -0.536782\nH -5.137832 0.160010 0.344598\nH -4.849908 2.534416 1.009182\nH -2.625505 3.636392 0.808167\nH 0.148102 1.781136 -0.411312\nO -0.759397 -2.481783 -0.577309\nC -0.254294 -3.137646 -1.595339\nC -0.189762 -2.644227 -2.915681\nC 0.363148 -3.421135 -3.916970\nC 0.854397 -4.709165 -3.636595\nC 0.797250 -5.225518 -2.347536\nC 0.251517 -4.452528 -1.330083\nO 0.193277 -4.927926 -0.070125\nH -0.585597 -1.654702 -3.125974\nH 0.408635 -3.038625 -4.932258\nH 1.279436 -5.309557 -4.435038\nH 1.173670 -6.218270 -2.118676\nH -0.207739 -4.234204 0.484370\n",
+    "catechol_ts_rohf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! ROHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 catechol_ts.xyz\n",
+    "catechol_ts_uhf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! UHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 catechol_ts.xyz\n",
+    "catechol_re.xyz": "27\ncatechol_re; Cartesian coordinates printed by ORCA in angstrom; 0 2\nO -0.128720 0.124639 0.314795\nC -1.423867 0.475348 0.074959\nC -2.477137 -0.428294 -0.040881\nC -3.771702 0.034495 -0.285859\nC -4.013786 1.399306 -0.409425\nC -2.962221 2.309563 -0.291034\nC -1.672386 1.852913 -0.053523\nO -0.647261 2.751383 0.055212\nH -0.006195 -0.853785 0.208905\nH -2.281756 -1.492302 0.065531\nH -4.585865 -0.678660 -0.374974\nH -5.019284 1.764026 -0.597137\nH -3.131168 3.378758 -0.387145\nH 0.173464 2.254084 0.192248\nO 0.254189 -2.521810 -0.028960\nC 0.103059 -3.007764 -1.188404\nC -0.180159 -2.239963 -2.365840\nC -0.330457 -2.869184 -3.570651\nC -0.208648 -4.282022 -3.678521\nC 0.066917 -5.072407 -2.574296\nC 0.223105 -4.458696 -1.337770\nO 0.486388 -5.172268 -0.244637\nH -0.267117 -1.161394 -2.270177\nH -0.544697 -2.290265 -4.463886\nH -0.333518 -4.749467 -4.650279\nH 0.160975 -6.150711 -2.657879\nH 0.551200 -4.544180 0.503027\n",
+    "catechol_re_rohf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! ROHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 catechol_re.xyz\n",
+    "catechol_re_uhf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! UHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 catechol_re.xyz\n",
+    "phenol_re.xyz": "26\nphenol_re; Cartesian coordinates printed by ORCA in angstrom; 0 2\nO -0.112551 -0.023090 1.348147\nC -1.236417 -0.296244 0.622930\nC -2.449008 -0.375894 1.311281\nC -3.616401 -0.664638 0.613618\nC -3.587742 -0.881467 -0.764842\nC -2.376234 -0.784979 -1.445846\nC -1.200895 -0.485359 -0.762582\nH 0.668667 -0.343735 0.862960\nH -2.459972 -0.223760 2.386887\nH -4.556521 -0.731039 1.154719\nH -4.501615 -1.116644 -1.301866\nH -2.339752 -0.941467 -2.520701\nH -0.258270 -0.395052 -1.296716\nO 1.650827 -1.981460 0.140589\nC 0.770767 -2.853151 -0.107835\nC -0.114414 -3.420429 0.870514\nC -1.060702 -4.333991 0.492258\nC -1.181692 -4.740408 -0.863170\nC -0.348027 -4.234044 -1.850549\nC 0.617238 -3.303751 -1.492639\nO 1.434513 -2.767316 -2.400347\nH -0.012418 -3.091015 1.900426\nH -1.735985 -4.756328 1.230531\nH -1.945114 -5.464247 -1.131390\nH -0.444483 -4.544386 -2.886616\nH 2.008542 -2.136698 -1.917550\n",
+    "phenol_re_rohf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! ROHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 phenol_re.xyz\n",
+    "phenol_re_uhf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! UHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 phenol_re.xyz\n",
+    "phenol_ts.xyz": "26\nphenol_ts; Cartesian coordinates printed by ORCA in angstrom; 0 2\nO 0.092304 0.076698 0.927747\nC -1.070192 -0.258046 0.440593\nC -2.209499 -0.359016 1.291108\nC -3.417297 -0.784559 0.783279\nC -3.539604 -1.131450 -0.573834\nC -2.442529 -1.008631 -1.431058\nC -1.225089 -0.568020 -0.945774\nH 0.914494 -0.889625 0.687687\nH -2.090202 -0.112028 2.342290\nH -4.280411 -0.869819 1.437901\nH -4.492746 -1.482311 -0.957796\nH -2.545396 -1.262757 -2.482325\nH -0.365716 -0.452220 -1.600695\nO 1.452810 -1.835095 0.413986\nC 0.569097 -2.742406 0.011624\nC -0.442423 -3.268169 0.838358\nC -1.346617 -4.179900 0.326856\nC -1.245653 -4.603013 -1.009296\nC -0.239035 -4.124626 -1.839839\nC 0.664138 -3.194322 -1.341125\nO 1.635412 -2.695367 -2.129044\nH -0.500048 -2.927439 1.868193\nH -2.136135 -4.574126 0.959264\nH -1.960014 -5.321514 -1.400087\nH -0.156578 -4.449620 -2.872723\nH 2.133996 -2.048591 -1.595956\n",
+    "phenol_ts_rohf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! ROHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 phenol_ts.xyz\n",
+    "phenol_ts_uhf.inp": "# Unrun matched comparison deck; 0 2; isolated per-job scratch required.\n! UHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C CPCM(Water) TightSCF TightPNO NoAutoStart\n%pal nprocs 2 end\n%maxcore 6400\n%scf MaxIter 500 end\n* xyzfile 0 2 phenol_ts.xyz\n"
+  }
+}
