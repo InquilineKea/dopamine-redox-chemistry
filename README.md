@@ -4,6 +4,8 @@
 
 Computational studies of dopamine oxidation, ring closure, semiquinone reactions, and sulfur-donor chemistry. The goal is to find which conclusions survive a change of model, not to infer a treatment, a reaction rate, or a cellular mechanism from an electronic energy alone.
 
+**Start here:** [the two product-fate controls](docs/index.html#product-fate-panel) · [interactive decision demo](docs/judges.html#decision-demo) · [model and run provenance](docs/methods-and-runs.html)
+
 ## From screening prototype to a drug lead
 
 **We’re building a screen to find compounds that intercept a reactive dopamine byproduct without blunting dopamine signaling.** The next milestone is a stable, identified product and a protective effect in human dopamine-producing neurons. Start with preformed aminochrome and the known GSTM2 product; check whether a candidate lowers downstream oxidation or protein adducts, and track DOPAL so a shift to a different harmful pathway does not look like success. Compare normal and low NQO1 activity to distinguish enzyme dependence from bypass. No validated candidate, human efficacy, or disease-prevention claim yet.

@@ -12,6 +12,8 @@
 
 ## 1. What the benchmark establishes
 
+This is methodological foundation, not a validated lead or a transferability guarantee. See [the model-and-run record](docs/methods-and-runs.html) for geometry, solvent, settings, resource use and provenance.
+
 The comparison below uses fixed catechol reactant-complex and saddle geometries with CPCM water. These are **electronic energies relative to the associated reactant complex**, not activation free energies from separated reactants. The deposited reference totals are −763.508958661555 and −763.485249843514 hartree. Subtracting and multiplying by 627.509474 gives **14.8775 kcal/mol**. Both reference jobs terminated normally; the saddle output reports a T₁ diagnostic of 0.01892.
 
 | Method | Electronic barrier (kcal/mol) | Difference from reference |
