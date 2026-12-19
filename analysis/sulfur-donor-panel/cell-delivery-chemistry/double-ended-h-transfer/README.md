@@ -9,11 +9,13 @@ For a qualifying pair, we align on dopamine heavy atoms, interpolate a seven-ima
 | Donor | Start tilt | Reactant H distances: donor / oxygen (Å) | Product H distances: donor / oxygen (Å) | Outcome |
 |---|---:|---|---|---|
 | allylSSH | 0 | 4.201 / 0.971; not converged | 3.527 / 0.968; converged | endpoint gate failed; no NEB launched |
+| allylSSH | 0 (wide start) | 4.112 / 0.971; not converged | 3.527 / 0.968; converged | endpoint gate failed; no NEB launched |
 | allylSSH | 1 | 3.420 / 0.970; not converged | 2.533 / 0.971; converged | endpoint gate failed; no NEB launched |
-| ascH | 0 | 1.005 / 1.633; converged | 1.807 / 0.982; converged | climbing-band candidate; independent saddle refinement running |
+| allylSSH | 1 (wide start) | 2.539 / 0.973; not converged | 2.533 / 0.971; converged | endpoint gate failed; no NEB launched |
+| ascH | 0 | 1.005 / 1.633; converged | 1.807 / 0.982; converged | failed appreciable H-transfer mode gate |
+| ascH | 1 | 0.999 / 1.597; converged | 1.928 / 0.976; converged | failed appreciable H-transfer mode gate |
 
 Converged band, ascH tilt 0: highest image +0.02 kcal/mol above the associated reactant. This is a band result, not a verified transition-state energy.
-| ascH | 1 | 0.999 / 1.597; converged | 1.928 / 0.976; converged | climbing-band candidate; independent saddle refinement running |
 
 Converged band, ascH tilt 1: highest image +0.07 kcal/mol above the associated reactant. This is a band result, not a verified transition-state energy.
 
@@ -26,3 +28,7 @@ Converged band, ascH tilt 1: highest image +0.07 kcal/mol above the associated r
 No wet-lab experiment, uptake inference, medicine recommendation, or rate measurement was performed. The [underlying sulfur-radical-fate calculations](../RADICAL_FATE.md) only motivate which products to distinguish.
 
 [Inputs, scripts, and numerical output](evidence.json).
+
+## What changed after releasing the constraints
+
+Four allyl-perthiol reactant seeds (two original and two wider approaches) moved the mapped H to oxygen during unconstrained optimization, rather than retaining an accepted donor-bound minimum; their endpoint checks failed. This does **not** establish a barrierless reaction: optimization steps are not dynamical trajectories, and a donor-bound basin may exist outside the sampled orientations or may be missed by this electronic model. Neither ascorbate climbing-band maximum survived unconstrained refinement with the required appreciable H-transfer imaginary mode. Do not quote the small band rises as barriers.
