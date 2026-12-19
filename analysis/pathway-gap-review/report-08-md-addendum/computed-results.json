@@ -1,0 +1,2579 @@
+{
+  "summary": {
+    "notebook_records": 9,
+    "notebook_experimental": 0,
+    "pdb_preflight": {
+      "method": "PDB fixed columns; first model; blank/A altlocs; DBREF linear segment mapped to canonical UniProt P15559; deposited asymmetric-unit coordinates, not symmetry-generated biological assemblies, prepared topologies, or MD.",
+      "structures": [
+        {
+          "PDB": "1D4A",
+          "sha256": "f093cbf9b1e40bacf10e8a50d35e4946b09b628ee75d87f0d356bf18c2192ff5",
+          "title": "CRYSTAL STRUCTURE OF HUMAN NAD[P]H-QUINONE OXIDOREDUCTASE AT 1.7 A RESOLUTION",
+          "source": "MOL_ID: 1; ORGANISM_SCIENTIFIC: HOMO SAPIENS; ORGANISM_COMMON: HUMAN; ORGANISM_TAXID: 9606; EXPRESSION_SYSTEM: ESCHERICHIA COLI; EXPRESSION_SYSTEM_TAXID: 562",
+          "chain_summary": {
+            "A": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "B": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "C": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "D": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            }
+          },
+          "FAD_N5": [
+            {
+              "chain": "A",
+              "FAD_resseq": 601,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 17.82239910898642,
+                "B": 79.28384449558435,
+                "C": 22.474859621363603,
+                "D": 80.3095575071859
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 16.67786038435386,
+                "B": 77.89686649025107,
+                "C": 21.524892032249543,
+                "D": 79.4679195965265
+              }
+            },
+            {
+              "chain": "B",
+              "FAD_resseq": 602,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 51.90112647139752,
+                "B": 17.758919195716835,
+                "C": 81.08069894864006,
+                "D": 22.685520095426508
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 51.300431138539174,
+                "B": 16.589918806311253,
+                "C": 79.29403701414124,
+                "D": 21.719325265762745
+              }
+            },
+            {
+              "chain": "C",
+              "FAD_resseq": 603,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 22.578248847065176,
+                "B": 76.25356595596038,
+                "C": 17.662041331624156,
+                "D": 85.49062121659897
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 21.659160925576042,
+                "B": 74.45754474866868,
+                "C": 16.48297818963551,
+                "D": 84.39266476418433
+              }
+            },
+            {
+              "chain": "D",
+              "FAD_resseq": 604,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 73.74719681452305,
+                "B": 22.425548688939585,
+                "C": 103.17874259264842,
+                "D": 17.69582083431
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 72.98807769766238,
+                "B": 21.514358623951583,
+                "C": 101.37467232499446,
+                "D": 16.49146376159496
+              }
+            }
+          ],
+          "nonwater_ligands": {
+            "FAD": 4
+          },
+          "crystal_water_count": 592
+        },
+        {
+          "PDB": "1DXO",
+          "sha256": "d1a051cd78862d9c98d9ab488cfefa7d519fdaa60fdf2c3d03cd856f0d3d81cb",
+          "title": "CRYSTAL STRUCTURE OF HUMAN NAD[P]H-QUINONE OXIDOREDUCTASE CO WITH 2,3, 5,6,TETRAMETHYL-P-BENZOQUINONE (DUROQUINONE) AT 2.5 ANGSTROM RESOLUTION",
+          "source": "MOL_ID: 1; ORGANISM_SCIENTIFIC: HOMO SAPIENS; ORGANISM_COMMON: HUMAN; ORGANISM_TAXID: 9606; EXPRESSION_SYSTEM: ESCHERICHIA COLI; EXPRESSION_SYSTEM_TAXID: 562",
+          "chain_summary": {
+            "A": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "B": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "C": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "D": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            }
+          },
+          "FAD_N5": [
+            {
+              "chain": "A",
+              "FAD_resseq": 301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 17.360260625923793,
+                "B": 78.98060340362056,
+                "C": 22.59700258883908,
+                "D": 80.49697846503308
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 16.27000359557428,
+                "B": 77.40534633990085,
+                "C": 21.719630452657338,
+                "D": 79.6338365520587
+              }
+            },
+            {
+              "chain": "B",
+              "FAD_resseq": 301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 52.45777480030963,
+                "B": 17.337778808140328,
+                "C": 81.10352254988682,
+                "D": 22.692045875151937
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 51.8721975821345,
+                "B": 16.240101631455392,
+                "C": 79.37641335434601,
+                "D": 21.85665374662828
+              }
+            },
+            {
+              "chain": "C",
+              "FAD_resseq": 301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 22.712388227573076,
+                "B": 76.5459084340894,
+                "C": 17.37603009896104,
+                "D": 86.09358577733884
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 21.87276116543131,
+                "B": 74.61609894654102,
+                "C": 16.242542565743825,
+                "D": 85.02232216306491
+              }
+            },
+            {
+              "chain": "D",
+              "FAD_resseq": 301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 74.37125794956005,
+                "B": 22.539756387325923,
+                "C": 103.30042643668031,
+                "D": 17.346427586105445
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 73.61880253033188,
+                "B": 21.63647228639641,
+                "C": 101.55293286262096,
+                "D": 16.23806494013372
+              }
+            }
+          ],
+          "nonwater_ligands": {
+            "FAD": 4,
+            "DQN": 4
+          },
+          "crystal_water_count": 105
+        },
+        {
+          "PDB": "2F1O",
+          "sha256": "c3e3553c59e4016b7ac7f8f24277c6ffa63400abd45cc7380de0b9a48a339a8a",
+          "title": "CRYSTAL STRUCTURE OF NQO1 WITH DICOUMAROL",
+          "source": "MOL_ID: 1; ORGANISM_SCIENTIFIC: HOMO SAPIENS; ORGANISM_COMMON: HUMAN; ORGANISM_TAXID: 9606; GENE: NQO1, DIA4, NMOR1; EXPRESSION_SYSTEM: ESCHERICHIA COLI; EXPRESSION_SYSTEM_TAXID: 562",
+          "chain_summary": {
+            "A": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "B": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "C": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "D": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "E": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "F": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "G": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            },
+            "H": {
+              "residue_count": 273,
+              "first": 1,
+              "last": 273,
+              "pdb_to_uniprot_offset": 1,
+              "canonical_187": "PRO",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            }
+          },
+          "FAD_N5": [
+            {
+              "chain": "A",
+              "FAD_resseq": 301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 17.16128214907033,
+                "B": 50.37801506609802,
+                "C": 22.552377280455378,
+                "D": 54.26775871546566,
+                "E": 57.45377817863679,
+                "F": 69.62610804145237,
+                "G": 39.677852940903946,
+                "H": 61.42916611024441
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 16.09306449996395,
+                "B": 50.251116425408895,
+                "C": 21.677028647856698,
+                "D": 54.00748689765152,
+                "E": 56.593243139088614,
+                "F": 68.1437122998153,
+                "G": 37.281693429885934,
+                "H": 59.784082237665906
+              }
+            },
+            {
+              "chain": "B",
+              "FAD_resseq": 1301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 50.063691773579784,
+                "B": 17.52668174527055,
+                "C": 53.72313460698287,
+                "D": 22.576403455820856,
+                "E": 62.35737305243062,
+                "F": 71.30583220186129,
+                "G": 43.69397698768104,
+                "H": 59.449298347415336
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 49.988786202507455,
+                "B": 16.409937873130414,
+                "C": 53.41051628658911,
+                "D": 21.762148928816746,
+                "E": 60.485981797438,
+                "F": 69.26594950623287,
+                "G": 42.48806931363203,
+                "H": 58.666677807764096
+              }
+            },
+            {
+              "chain": "C",
+              "FAD_resseq": 2301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 22.62727387468495,
+                "B": 56.912161916412906,
+                "C": 17.40495277212782,
+                "D": 48.17569459800242,
+                "E": 51.12934848988397,
+                "F": 53.60389382311699,
+                "G": 58.088636754532295,
+                "H": 74.94601056093647
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 21.69516639714939,
+                "B": 56.220183653204124,
+                "C": 16.33757671749394,
+                "D": 48.17569459800242,
+                "E": 50.36997799284808,
+                "F": 52.18757436401887,
+                "G": 55.838643366399936,
+                "H": 73.34335867002547
+              }
+            },
+            {
+              "chain": "D",
+              "FAD_resseq": 3301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 57.096646153692774,
+                "B": 22.668746657016573,
+                "C": 47.998112400385075,
+                "D": 17.164012846650984,
+                "E": 77.03751980690967,
+                "F": 79.62093578952712,
+                "G": 58.860156447294635,
+                "H": 79.81109154747853
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 56.44812918069118,
+                "B": 21.73721645013455,
+                "C": 47.998112400385075,
+                "D": 16.14223454172315,
+                "E": 75.23225567534182,
+                "F": 77.77655124136065,
+                "G": 57.33393196005311,
+                "H": 78.85775115358034
+              }
+            },
+            {
+              "chain": "E",
+              "FAD_resseq": 4301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 56.49377654219976,
+                "B": 94.13583352262836,
+                "C": 76.91536773623332,
+                "D": 82.34417233174429,
+                "E": 17.38527106489859,
+                "F": 22.572616374713856,
+                "G": 82.97421345815819,
+                "H": 75.6592173895554
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 55.76803658907134,
+                "B": 93.16345515812517,
+                "C": 75.53929500597687,
+                "D": 82.34417233174429,
+                "E": 16.300601798706698,
+                "F": 21.522068139470246,
+                "G": 81.41603460007126,
+                "H": 74.2433658046293
+              }
+            },
+            {
+              "chain": "F",
+              "FAD_resseq": 5301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 41.650033769494115,
+                "B": 82.26283440290639,
+                "C": 56.494761252703775,
+                "D": 68.31560637218995,
+                "E": 22.694408760749862,
+                "F": 17.53684837706023,
+                "G": 76.1854907840069,
+                "H": 77.33568393051166
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 40.87404951800103,
+                "B": 81.25629285169241,
+                "C": 55.208533190078505,
+                "D": 68.31560637218995,
+                "E": 21.75581149945917,
+                "F": 16.378827857939044,
+                "G": 74.67085649033363,
+                "H": 75.71930470494299
+              }
+            },
+            {
+              "chain": "G",
+              "FAD_resseq": 6301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 46.66010170370399,
+                "B": 43.79167886710899,
+                "C": 66.34547837645005,
+                "D": 59.14047326493085,
+                "E": 55.34125319325539,
+                "F": 78.24297972981346,
+                "G": 17.507965044516165,
+                "H": 22.871045341216917
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 45.76387324079989,
+                "B": 42.56938002837251,
+                "C": 65.46404241260998,
+                "D": 58.51916972240806,
+                "E": 54.10070952399793,
+                "F": 76.01476493418893,
+                "G": 16.373460477247928,
+                "H": 21.91037813457358
+              }
+            },
+            {
+              "chain": "H",
+              "FAD_resseq": 7301,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 63.19943394524986,
+                "B": 58.72853120928532,
+                "C": 83.53758795296882,
+                "D": 79.37016753163623,
+                "E": 72.62033757150954,
+                "F": 98.38118286034175,
+                "G": 22.485424790294715,
+                "H": 17.47138675091362
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 61.99298568386588,
+                "B": 57.20860470243965,
+                "C": 82.71168882933053,
+                "D": 78.55836689366703,
+                "E": 71.5669908477365,
+                "F": 96.18203977874457,
+                "G": 21.618967782944686,
+                "H": 16.42045851978562
+              }
+            }
+          ],
+          "nonwater_ligands": {
+            "DTC": 8,
+            "FAD": 8
+          },
+          "crystal_water_count": 122
+        },
+        {
+          "PDB": "4CF6",
+          "sha256": "342e58f1b6bb405ecce2b5498ef5487d94c7f225eb9e883fa51f9927a96d0bd3",
+          "title": "CRYSTAL STRUCTURE OF THE COMPLEX OF THE P187S VARIANT OF HUMAN NAD(P) H:QUINONE OXIDOREDUCTASE WITH CIBACRON BLUE AT 2.7 A RESOLUTION",
+          "source": "MOL_ID: 1; ORGANISM_SCIENTIFIC: HOMO SAPIENS; ORGANISM_COMMON: HUMAN; ORGANISM_TAXID: 9606; EXPRESSION_SYSTEM: ESCHERICHIA COLI; EXPRESSION_SYSTEM_TAXID: 511693; EXPRESSION_SYSTEM_STRAIN: BL21; EXPRESSION_SYSTEM_VARIANT: STAR; EXPRESSION_SYSTEM_VECTOR_TYPE: PLASMID; EXPRESSION_SYSTEM_VECTOR: PET28A",
+          "chain_summary": {
+            "A": {
+              "residue_count": 270,
+              "first": 4,
+              "last": 273,
+              "pdb_to_uniprot_offset": 0,
+              "canonical_187": "SER",
+              "canonical_273": "ARG",
+              "canonical_274": null
+            },
+            "B": {
+              "residue_count": 271,
+              "first": 4,
+              "last": 274,
+              "pdb_to_uniprot_offset": 0,
+              "canonical_187": "SER",
+              "canonical_273": "ARG",
+              "canonical_274": "LYS"
+            }
+          },
+          "FAD_N5": [
+            {
+              "chain": "A",
+              "FAD_resseq": 1274,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 17.594955555499425,
+                "B": 22.630588193858326
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 16.399278307291457,
+                "B": 21.712533776600097
+              }
+            },
+            {
+              "chain": "B",
+              "FAD_resseq": 1275,
+              "atom_count": 53,
+              "explicit_hydrogens": 0,
+              "canonical187_CA_distances_A": {
+                "A": 22.805460069904314,
+                "B": 17.29653924922555
+              },
+              "canonical187_min_heavy_distances_A": {
+                "A": 21.8377750011305,
+                "B": 16.079226256259968
+              }
+            }
+          ],
+          "nonwater_ligands": {
+            "FAD": 2,
+            "CBD": 2
+          },
+          "crystal_water_count": 7
+        }
+      ]
+    },
+    "trajectories": [
+      {
+        "name": "ac_wire",
+        "seed": 104729,
+        "source_sha256": "2d4ffe8eb45e58567c8f138d3b771609d9a996cfdb8720d68a1334656774af2a",
+        "formula": "C8H11NO4",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 24,
+        "n_waters": 2,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 9.082033793000392,
+        "peak_RSS_MiB": 82.6953125,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 305.1436223495949,
+        "max_H_distance_A": 1.2255381282264284,
+        "g1_thermal_15K": true,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": 0.0,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.5742718531536593,
+          "water_count_0_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "ac_wire",
+        "seed": 130363,
+        "source_sha256": "50ed573d7b0ce94b37b67a55f91eb5e8ec0850447b80d6c486a2dc53adce6e48",
+        "formula": "C8H11NO4",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 24,
+        "n_waters": 2,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 9.245142502999897,
+        "peak_RSS_MiB": 82.94140625,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 273.69188136255286,
+        "max_H_distance_A": 1.173712565069297,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": 0.0,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.2237392893728094,
+          "water_count_0_shell": 1.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "cys",
+        "seed": 104729,
+        "source_sha256": "ee2072c23fdbb4f3f987bd7bad7928281123619208b1fb930cd460b66dabd5f0",
+        "formula": "C3H12NO5S2",
+        "charge": 0,
+        "spin_multiplicity": 2,
+        "n_atoms": 23,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 12.375963706999755,
+        "peak_RSS_MiB": 82.921875,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 341.02677850561247,
+        "max_H_distance_A": 1.1635488885938827,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 2.928810933398732,
+          "water_count_0_shell": 3.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 62.731322106880995
+        }
+      },
+      {
+        "name": "cys",
+        "seed": 130363,
+        "source_sha256": "ee2072c23fdbb4f3f987bd7bad7928281123619208b1fb930cd460b66dabd5f0",
+        "formula": "C3H12NO5S2",
+        "charge": 0,
+        "spin_multiplicity": 2,
+        "n_atoms": 23,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 10.348755684000025,
+        "peak_RSS_MiB": 82.8515625,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 289.27606954684455,
+        "max_H_distance_A": 1.1859743268077352,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.1040132644067304,
+          "water_count_0_shell": 2.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 61.551758785213146
+        }
+      },
+      {
+        "name": "doq_water",
+        "seed": 104729,
+        "source_sha256": "743c0c6d7cd9b6f7f305e859e8fcf0bdfaa72d7ba037b059983f661ac0e4de1e",
+        "formula": "C8H11NO3",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 23,
+        "n_waters": 1,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 9.77159534600014,
+        "peak_RSS_MiB": 82.828125,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 271.70825464278136,
+        "max_H_distance_A": 1.1654849914612522,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.4031111187499934,
+          "water_count_0_shell": 1.0,
+          "nearest_water_O_1_A": 8.600151231721282,
+          "water_count_1_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "doq_water",
+        "seed": 130363,
+        "source_sha256": "f7382e002ca2cf67870ce036ad96606e491ed9946aa91f4d5eb122c7daf59ee3",
+        "formula": "C8H11NO3",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 23,
+        "n_waters": 1,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 7.596811003999846,
+        "peak_RSS_MiB": 82.7890625,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 344.7842961842258,
+        "max_H_distance_A": 1.1829419954947078,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 6.67075166194074,
+          "water_count_0_shell": 0.0,
+          "nearest_water_O_1_A": 2.769935762729065,
+          "water_count_1_shell": 1.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "gst",
+        "seed": 104729,
+        "source_sha256": "fa623e2d29ce09d2c5f78786d70a34d2656bd1ecfe3290aec79080f9df2327a2",
+        "formula": "C18H29N4O11S",
+        "charge": -1,
+        "spin_multiplicity": 1,
+        "n_atoms": 63,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 101.04766638899991,
+        "peak_RSS_MiB": 89.62109375,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 284.93843998018434,
+        "max_H_distance_A": 1.2198119664434128,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.017068889773355,
+          "water_count_0_shell": 3.0,
+          "nearest_water_O_1_A": 3.2847071293575647,
+          "water_count_1_shell": 1.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 10.000284224585391,
+          "solute_only_sasa_1_A2": 18.92910942510806
+        }
+      },
+      {
+        "name": "gst",
+        "seed": 130363,
+        "source_sha256": "fa623e2d29ce09d2c5f78786d70a34d2656bd1ecfe3290aec79080f9df2327a2",
+        "formula": "C18H29N4O11S",
+        "charge": -1,
+        "spin_multiplicity": 1,
+        "n_atoms": 63,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 104.33408169099994,
+        "peak_RSS_MiB": 89.765625,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 304.7876910457898,
+        "max_H_distance_A": 1.2137606390406344,
+        "g1_thermal_15K": true,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.2001991690447427,
+          "water_count_0_shell": 1.0,
+          "nearest_water_O_1_A": 3.5242913290950066,
+          "water_count_1_shell": 0.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 11.071743248648112,
+          "solute_only_sasa_1_A2": 18.482668165081925
+        }
+      },
+      {
+        "name": "lac",
+        "seed": 104729,
+        "source_sha256": "b1c88bbb2c8afd5eb60f886dc8dc677eab7c4cf5c86678026d178cab8b560587",
+        "formula": "C8H15NO5",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 29,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 10.689031969999633,
+        "peak_RSS_MiB": 83.08984375,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 251.49702389370665,
+        "max_H_distance_A": 1.1750103034782269,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 2.8332323026298405,
+          "water_count_0_shell": 2.0,
+          "nearest_water_O_1_A": 3.5587405184716756,
+          "water_count_1_shell": 0.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 26.25074608953665,
+          "solute_only_sasa_1_A2": 33.036653241933884
+        }
+      },
+      {
+        "name": "lac",
+        "seed": 130363,
+        "source_sha256": "b1c88bbb2c8afd5eb60f886dc8dc677eab7c4cf5c86678026d178cab8b560587",
+        "formula": "C8H15NO5",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 29,
+        "n_waters": 3,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.5 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 11.11272671300003,
+        "peak_RSS_MiB": 83.0703125,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.5,
+        "simulation_fs": 200.0,
+        "burn_in_excluded_fs": 50,
+        "frames": 31,
+        "late_mean_T_K": 262.0991458099656,
+        "max_H_distance_A": 1.1856808884036347,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 2.813840629575494,
+          "water_count_0_shell": 2.0,
+          "nearest_water_O_1_A": 3.319330269658029,
+          "water_count_1_shell": 1.0
+        },
+        "solute_only_sasa_A2": {
+          "solute_only_sasa_0_A2": 25.625728325500063,
+          "solute_only_sasa_1_A2": 32.679500233912975
+        }
+      },
+      {
+        "name": "ac_wire",
+        "seed": 104729,
+        "source_sha256": "2d4ffe8eb45e58567c8f138d3b771609d9a996cfdb8720d68a1334656774af2a",
+        "formula": "C8H11NO4",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 24,
+        "n_waters": 2,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.25 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 98.9587204479999,
+        "peak_RSS_MiB": 82.953125,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.25,
+        "simulation_fs": 1000.0,
+        "burn_in_excluded_fs": 250,
+        "frames": 151,
+        "late_mean_T_K": 328.9891819417344,
+        "max_H_distance_A": 1.186045923057678,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": 0.0,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 3.5906114427095157,
+          "water_count_0_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "ac_wire",
+        "seed": 130363,
+        "source_sha256": "50ed573d7b0ce94b37b67a55f91eb5e8ec0850447b80d6c486a2dc53adce6e48",
+        "formula": "C8H11NO4",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 24,
+        "n_waters": 2,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.25 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 107.1514125120002,
+        "peak_RSS_MiB": 83.1328125,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.25,
+        "simulation_fs": 1000.0,
+        "burn_in_excluded_fs": 250,
+        "frames": 151,
+        "late_mean_T_K": 334.3519006678056,
+        "max_H_distance_A": 1.1854541469496305,
+        "g1_thermal_15K": false,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": 0.0,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 4.61667038150833,
+          "water_count_0_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "doq_water",
+        "seed": 104729,
+        "source_sha256": "743c0c6d7cd9b6f7f305e859e8fcf0bdfaa72d7ba037b059983f661ac0e4de1e",
+        "formula": "C8H11NO3",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 23,
+        "n_waters": 1,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.25 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 84.65309138800012,
+        "peak_RSS_MiB": 82.60546875,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.25,
+        "simulation_fs": 1000.0,
+        "burn_in_excluded_fs": 250,
+        "frames": 151,
+        "late_mean_T_K": 305.3247826288052,
+        "max_H_distance_A": 1.207024307206676,
+        "g1_thermal_15K": true,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 4.006049422326032,
+          "water_count_0_shell": 0.0,
+          "nearest_water_O_1_A": 7.947938395289865,
+          "water_count_1_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      },
+      {
+        "name": "doq_water",
+        "seed": 130363,
+        "source_sha256": "f7382e002ca2cf67870ce036ad96606e491ed9946aa91f4d5eb122c7daf59ee3",
+        "formula": "C8H11NO3",
+        "charge": 0,
+        "spin_multiplicity": 1,
+        "n_atoms": 23,
+        "n_waters": 1,
+        "engine": "ASE Langevin + tblite 0.8.0 GFN2-xTB with spin polarization for doublets, ALPB water; default numerical quadrature; 0.25 fs time step, 310.15 K thermostat, 6 Å water-oxygen wall (2 eV/A²); nonperiodic without explicit counterion",
+        "configured_ram_MB": "no memory cap set",
+        "threads": 1,
+        "wall_s": 65.53324968100014,
+        "peak_RSS_MiB": 83.0234375,
+        "completed_no_chemistry_changes": true,
+        "chemical_rejection": null,
+        "dt_fs": 0.25,
+        "simulation_fs": 1000.0,
+        "burn_in_excluded_fs": 250,
+        "frames": 151,
+        "late_mean_T_K": 308.4228393676511,
+        "max_H_distance_A": 1.191085721984605,
+        "g1_thermal_15K": true,
+        "g2_connectivity": true,
+        "strict_ac_two_water_fraction": null,
+        "nearest_hydration_distances_A": {
+          "nearest_water_O_0_A": 5.7028821227181,
+          "water_count_0_shell": 0.0,
+          "nearest_water_O_1_A": 3.570415337689511,
+          "water_count_1_shell": 0.0
+        },
+        "solute_only_sasa_A2": {}
+      }
+    ],
+    "scope": "Preflight only; no validated bulk MD, ensemble/no standard errors inferred, and no spectra, barriers, catalytic or biological claims.",
+    "no_frames_promoted": true
+  },
+  "shield_metrics": {
+    "method": "solute-only Shrake–Rupley 9600 points/atom, 1.4 A probe; explicit water present during MD but omitted as SASA occluder; peptide deletion on same coordinates; no independent-frame inference",
+    "cases": {
+      "gst-104729": {
+        "frames": 31,
+        "medians": {
+          "0_O_solute_A2": 10.056089382088658,
+          "0_O_without_peptide_A2": 35.48091914057696,
+          "0_H_solute_A2": 12.565323416807972,
+          "0_H_without_peptide_A2": 17.290592927072378,
+          "0_phenol_to_peptide_Hbond": 0.0,
+          "1_O_solute_A2": 18.81749911010153,
+          "1_O_without_peptide_A2": 24.866778183455637,
+          "1_H_solute_A2": 22.175141184873787,
+          "1_H_without_peptide_A2": 23.431673526554583,
+          "1_phenol_to_peptide_Hbond": 0.0,
+          "peptide_heavy_Rg_A": 4.051624181191387
+        },
+        "frames_data": [
+          {
+            "0_O_solute_A2": 10.056089382088658,
+            "0_O_without_peptide_A2": 35.89387730610114,
+            "0_H_solute_A2": 12.972369104958089,
+            "0_H_without_peptide_A2": 16.86584960030704,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 20.112178764177315,
+            "1_O_without_peptide_A2": 26.496288782551023,
+            "1_H_solute_A2": 19.724018236665472,
+            "1_H_without_peptide_A2": 22.219385281411842,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.039884322599519
+          },
+          {
+            "0_O_solute_A2": 11.540506571675552,
+            "0_O_without_peptide_A2": 36.89837014115994,
+            "0_H_solute_A2": 11.078721773129281,
+            "0_H_without_peptide_A2": 16.02521176608397,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.877797102663592,
+            "1_O_without_peptide_A2": 26.061008554025545,
+            "1_H_solute_A2": 21.520328556110556,
+            "1_H_without_peptide_A2": 24.157276709778706,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.033922937463925
+          },
+          {
+            "0_O_solute_A2": 11.864176485194498,
+            "0_O_without_peptide_A2": 36.41844578663184,
+            "0_H_solute_A2": 10.715920181517223,
+            "0_H_without_peptide_A2": 17.290592927072378,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.810830913659675,
+            "1_O_without_peptide_A2": 26.027525459523584,
+            "1_H_solute_A2": 20.007180454509033,
+            "1_H_without_peptide_A2": 22.387512848256456,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.030688028160821
+          },
+          {
+            "0_O_solute_A2": 11.384252130666404,
+            "0_O_without_peptide_A2": 34.90054550254299,
+            "0_H_solute_A2": 11.326488713742398,
+            "0_H_without_peptide_A2": 18.6444622811369,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.482668165081925,
+            "1_O_without_peptide_A2": 24.464981049432115,
+            "1_H_solute_A2": 22.66182624679241,
+            "1_H_without_peptide_A2": 25.015612182616998,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.028830314043638
+          },
+          {
+            "0_O_solute_A2": 10.33511516960499,
+            "0_O_without_peptide_A2": 32.902720863926035,
+            "0_H_solute_A2": 12.379498211348135,
+            "0_H_without_peptide_A2": 20.723934818425544,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.51615125958389,
+            "1_O_without_peptide_A2": 24.50962517543473,
+            "1_H_solute_A2": 21.254863976882216,
+            "1_H_without_peptide_A2": 23.00693019978924,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.027984688068809
+          },
+          {
+            "0_O_solute_A2": 9.977962161584085,
+            "0_O_without_peptide_A2": 32.52324579290382,
+            "0_H_solute_A2": 12.565323416807972,
+            "0_H_without_peptide_A2": 20.608900167426597,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.81749911010153,
+            "1_O_without_peptide_A2": 24.866778183455637,
+            "1_H_solute_A2": 22.272478197257513,
+            "1_H_without_peptide_A2": 23.564405816168755,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.029274032620925
+          },
+          {
+            "0_O_solute_A2": 10.312793106603685,
+            "0_O_without_peptide_A2": 33.72863719497439,
+            "0_H_solute_A2": 11.857417872199072,
+            "0_H_without_peptide_A2": 18.467485894984677,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.688059567152486,
+            "1_O_without_peptide_A2": 25.94939823901901,
+            "1_H_solute_A2": 20.732783637733153,
+            "1_H_without_peptide_A2": 21.644212026417115,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.031997914291947
+          },
+          {
+            "0_O_solute_A2": 12.020430926203645,
+            "0_O_without_peptide_A2": 35.492080172077614,
+            "0_H_solute_A2": 9.93722408244743,
+            "0_H_without_peptide_A2": 15.919025934392636,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.52731229108454,
+            "1_O_without_peptide_A2": 24.453820017931463,
+            "1_H_solute_A2": 22.82995381363702,
+            "1_H_without_peptide_A2": 23.93605622708843,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.036270518582097
+          },
+          {
+            "0_O_solute_A2": 13.393237800784005,
+            "0_O_without_peptide_A2": 36.262191345622696,
+            "0_H_solute_A2": 8.309041329846961,
+            "0_H_without_peptide_A2": 14.556307761020504,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.371057850075392,
+            "1_O_without_peptide_A2": 23.795319159392914,
+            "1_H_solute_A2": 22.175141184873787,
+            "1_H_without_peptide_A2": 23.431673526554583,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.0426768288828265
+          },
+          {
+            "0_O_solute_A2": 14.062899690823206,
+            "0_O_without_peptide_A2": 35.7822669910946,
+            "0_H_solute_A2": 7.760414532775065,
+            "0_H_without_peptide_A2": 14.972202268478231,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.82416730654338,
+            "1_O_without_peptide_A2": 22.980563859845223,
+            "1_H_solute_A2": 23.918358588473204,
+            "1_H_without_peptide_A2": 25.493448425228006,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.051142108100352
+          },
+          {
+            "0_O_solute_A2": 13.661102556799685,
+            "0_O_without_peptide_A2": 35.000994786048864,
+            "0_H_solute_A2": 8.955005139302584,
+            "0_H_without_peptide_A2": 17.033977167151654,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.382218881576048,
+            "1_O_without_peptide_A2": 23.360038930867436,
+            "1_H_solute_A2": 21.927374244260672,
+            "1_H_without_peptide_A2": 23.458219984477417,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.056919602500628
+          },
+          {
+            "0_O_solute_A2": 13.638780493798379,
+            "0_O_without_peptide_A2": 34.353654959010974,
+            "0_H_solute_A2": 9.751398876987595,
+            "0_H_without_peptide_A2": 18.22856777367917,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.712556991536847,
+            "1_O_without_peptide_A2": 22.60108878882301,
+            "1_H_solute_A2": 23.803323937474257,
+            "1_H_without_peptide_A2": 25.351867316306226,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.061245460453551
+          },
+          {
+            "0_O_solute_A2": 14.040577627821898,
+            "0_O_without_peptide_A2": 35.48091914057696,
+            "0_H_solute_A2": 9.087737428916752,
+            "0_H_without_peptide_A2": 17.343685842918045,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.35989681857474,
+            "1_O_without_peptide_A2": 23.37119996236809,
+            "1_H_solute_A2": 21.661909665032336,
+            "1_H_without_peptide_A2": 22.998081380481636,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.065782573199008
+          },
+          {
+            "0_O_solute_A2": 14.866493958870247,
+            "0_O_without_peptide_A2": 37.63499822020306,
+            "0_H_solute_A2": 7.689623978314174,
+            "0_H_without_peptide_A2": 14.768679424403173,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.549634354085846,
+            "1_O_without_peptide_A2": 23.43816615137201,
+            "1_H_solute_A2": 22.511396318563015,
+            "1_H_without_peptide_A2": 23.5998010933992,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.069035926783177
+          },
+          {
+            "0_O_solute_A2": 13.8731621553121,
+            "0_O_without_peptide_A2": 37.14391283417431,
+            "0_H_solute_A2": 8.132064943694738,
+            "0_H_without_peptide_A2": 14.494366025867224,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.44918507057997,
+            "1_O_without_peptide_A2": 23.549776466378542,
+            "1_H_solute_A2": 21.812339593261726,
+            "1_H_without_peptide_A2": 22.652977427484796,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.073813383161403
+          },
+          {
+            "0_O_solute_A2": 11.350769036164445,
+            "0_O_without_peptide_A2": 34.498748368519465,
+            "0_H_solute_A2": 11.91051078804474,
+            "0_H_without_peptide_A2": 18.095835484065002,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.868811432545996,
+            "1_O_without_peptide_A2": 23.00288592284653,
+            "1_H_solute_A2": 22.847651452252244,
+            "1_H_without_peptide_A2": 23.582103454783976,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.076346322647051
+          },
+          {
+            "0_O_solute_A2": 9.553842964559257,
+            "0_O_without_peptide_A2": 33.4384503759574,
+            "0_H_solute_A2": 13.848402216411603,
+            "0_H_without_peptide_A2": 18.936473318288073,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.025065873555143,
+            "1_O_without_peptide_A2": 24.07434494690925,
+            "1_H_solute_A2": 22.936139645328357,
+            "1_H_without_peptide_A2": 23.5998010933992,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.078858053728357
+          },
+          {
+            "0_O_solute_A2": 9.107401704533125,
+            "0_O_without_peptide_A2": 34.777774156035804,
+            "0_H_solute_A2": 14.299692001099777,
+            "0_H_without_peptide_A2": 17.79497562760622,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.8911334955473,
+            "1_O_without_peptide_A2": 24.30872660842297,
+            "1_H_solute_A2": 23.166208947326247,
+            "1_H_without_peptide_A2": 23.81217275678187,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.077354909095133
+          },
+          {
+            "0_O_solute_A2": 10.33511516960499,
+            "0_O_without_peptide_A2": 36.99881942466582,
+            "0_H_solute_A2": 12.476835223731861,
+            "0_H_without_peptide_A2": 14.600551857558559,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.873304267604794,
+            "1_O_without_peptide_A2": 25.67037245150268,
+            "1_H_solute_A2": 22.520245137870624,
+            "1_H_without_peptide_A2": 23.086569573557746,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.071905694412263
+          },
+          {
+            "0_O_solute_A2": 9.352944397547498,
+            "0_O_without_peptide_A2": 36.32915753462661,
+            "0_H_solute_A2": 13.742216384720269,
+            "0_H_without_peptide_A2": 15.972118850238303,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.36438965363354,
+            "1_O_without_peptide_A2": 26.239585058036,
+            "1_H_solute_A2": 20.865515927347325,
+            "1_H_without_peptide_A2": 21.49378209818772,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.0650091840849285
+          },
+          {
+            "0_O_solute_A2": 8.15871402697759,
+            "0_O_without_peptide_A2": 35.346986762569124,
+            "0_H_solute_A2": 14.919109352632564,
+            "0_H_without_peptide_A2": 17.17555827607343,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.074202834616553,
+            "1_O_without_peptide_A2": 25.871271018514438,
+            "1_H_solute_A2": 21.307956892727887,
+            "1_H_without_peptide_A2": 22.086652991797674,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.061463095926717
+          },
+          {
+            "0_O_solute_A2": 7.388602853432509,
+            "0_O_without_peptide_A2": 34.40946011651424,
+            "0_H_solute_A2": 16.281827526004697,
+            "0_H_without_peptide_A2": 19.405460741591465,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.025065873555143,
+            "1_O_without_peptide_A2": 24.230599387918396,
+            "1_H_solute_A2": 23.378580610708916,
+            "1_H_without_peptide_A2": 24.290008999392878,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.0575653784603904
+          },
+          {
+            "0_O_solute_A2": 8.783731791014178,
+            "0_O_without_peptide_A2": 34.85590137654037,
+            "0_H_solute_A2": 14.998748726401066,
+            "0_H_without_peptide_A2": 18.591369365291232,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.69922059865314,
+            "1_O_without_peptide_A2": 25.569923167996798,
+            "1_H_solute_A2": 22.13089708833573,
+            "1_H_without_peptide_A2": 23.166208947326247,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.055891168455209
+          },
+          {
+            "0_O_solute_A2": 9.609648122062524,
+            "0_O_without_peptide_A2": 35.525563266579574,
+            "0_H_solute_A2": 13.910343951564883,
+            "0_H_without_peptide_A2": 17.246348830534323,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.384536355251797,
+            "1_O_without_peptide_A2": 26.953891074077813,
+            "1_H_solute_A2": 20.8478182887321,
+            "1_H_without_peptide_A2": 21.90967660564545,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.052245623429267
+          },
+          {
+            "0_O_solute_A2": 9.49803780705599,
+            "0_O_without_peptide_A2": 36.49657300713642,
+            "0_H_solute_A2": 12.954671466342866,
+            "0_H_without_peptide_A2": 15.750898367548022,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.99839308778773,
+            "1_O_without_peptide_A2": 27.578908838114398,
+            "1_H_solute_A2": 20.546958432273318,
+            "1_H_without_peptide_A2": 21.20177106103655,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.05047814344884
+          },
+          {
+            "0_O_solute_A2": 8.638638381505684,
+            "0_O_without_peptide_A2": 35.86039421159918,
+            "0_H_solute_A2": 13.981134506025771,
+            "0_H_without_peptide_A2": 16.93664015476793,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 20.647908276208675,
+            "1_O_without_peptide_A2": 26.51861084555233,
+            "1_H_solute_A2": 22.2636293779499,
+            "1_H_without_peptide_A2": 22.582186873023904,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.051476396942418
+          },
+          {
+            "0_O_solute_A2": 8.147552995476936,
+            "0_O_without_peptide_A2": 35.31350366806716,
+            "0_H_solute_A2": 14.32623845902261,
+            "0_H_without_peptide_A2": 17.458720493916992,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.69922059865314,
+            "1_O_without_peptide_A2": 25.44715182148961,
+            "1_H_solute_A2": 24.688205868235382,
+            "1_H_without_peptide_A2": 24.944821628156106,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.05181001686916
+          },
+          {
+            "0_O_solute_A2": 8.114069900974977,
+            "0_O_without_peptide_A2": 35.36930882557043,
+            "0_H_solute_A2": 15.096085738784788,
+            "0_H_without_peptide_A2": 18.202021315756337,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.76169395259826,
+            "1_O_without_peptide_A2": 24.40917589192885,
+            "1_H_solute_A2": 24.440438927622267,
+            "1_H_without_peptide_A2": 24.80324051923433,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.051624181191387
+          },
+          {
+            "0_O_solute_A2": 8.002459585968444,
+            "0_O_without_peptide_A2": 35.91619936910244,
+            "0_H_solute_A2": 14.485517206559614,
+            "0_H_without_peptide_A2": 16.910093696845095,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.38671171663485,
+            "1_O_without_peptide_A2": 25.257414285978502,
+            "1_H_solute_A2": 22.971534922558803,
+            "1_H_without_peptide_A2": 23.573254635476367,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.050179896575323
+          },
+          {
+            "0_O_solute_A2": 7.444408010935776,
+            "0_O_without_peptide_A2": 35.79342802259525,
+            "0_H_solute_A2": 15.627014897241464,
+            "0_H_without_peptide_A2": 17.81267326622144,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.565288220645304,
+            "1_O_without_peptide_A2": 25.759660703507905,
+            "1_H_solute_A2": 20.254947395122148,
+            "1_H_without_peptide_A2": 20.856667108039712,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.048978519114908
+          },
+          {
+            "0_O_solute_A2": 7.120738097416829,
+            "0_O_without_peptide_A2": 35.458597077575654,
+            "0_H_solute_A2": 15.31730622147507,
+            "0_H_without_peptide_A2": 17.37023230084088,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.118846960619166,
+            "1_O_without_peptide_A2": 25.68153348300333,
+            "1_H_solute_A2": 20.538109612965705,
+            "1_H_without_peptide_A2": 21.228317518959386,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.047199426704395
+          }
+        ]
+      },
+      "gst-130363": {
+        "frames": 31,
+        "medians": {
+          "0_O_solute_A2": 11.060582217147457,
+          "0_O_without_peptide_A2": 34.632680746527306,
+          "0_H_solute_A2": 14.228901446638888,
+          "0_H_without_peptide_A2": 17.73303389245294,
+          "0_phenol_to_peptide_Hbond": 0.0,
+          "1_O_solute_A2": 18.616600543089767,
+          "1_O_without_peptide_A2": 24.85561715195498,
+          "1_H_solute_A2": 20.042575731739475,
+          "1_H_without_peptide_A2": 24.4669853855451,
+          "1_phenol_to_peptide_Hbond": 0.0,
+          "peptide_heavy_Rg_A": 4.010343356280612
+        },
+        "frames_data": [
+          {
+            "0_O_solute_A2": 10.078411445089964,
+            "0_O_without_peptide_A2": 33.23755180894564,
+            "0_H_solute_A2": 11.423825726126122,
+            "0_H_without_peptide_A2": 19.34351900643819,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.373375323751144,
+            "1_O_without_peptide_A2": 28.215087633651635,
+            "1_H_solute_A2": 17.17555827607343,
+            "1_H_without_peptide_A2": 20.608900167426597,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.058349656622455
+          },
+          {
+            "0_O_solute_A2": 8.817214885516137,
+            "0_O_without_peptide_A2": 31.987516280872466,
+            "0_H_solute_A2": 14.299692001099777,
+            "0_H_without_peptide_A2": 21.75924667741606,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.404540944577356,
+            "1_O_without_peptide_A2": 25.748499672007252,
+            "1_H_solute_A2": 20.27264503373737,
+            "1_H_without_peptide_A2": 23.086569573557746,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.0581286867576125
+          },
+          {
+            "0_O_solute_A2": 8.281485373484776,
+            "0_O_without_peptide_A2": 33.04781427343453,
+            "0_H_solute_A2": 14.989899907093454,
+            "0_H_without_peptide_A2": 20.19300565996887,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 16.306267022454527,
+            "1_O_without_peptide_A2": 24.85561715195498,
+            "1_H_solute_A2": 22.723767981945684,
+            "1_H_without_peptide_A2": 24.829786977157163,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.054887102775588
+          },
+          {
+            "0_O_solute_A2": 8.05826474347171,
+            "0_O_without_peptide_A2": 33.750959257975694,
+            "0_H_solute_A2": 16.94548897407554,
+            "0_H_without_peptide_A2": 20.29034267235259,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 15.424545533902911,
+            "1_O_without_peptide_A2": 24.197116293416435,
+            "1_H_solute_A2": 22.812256175021798,
+            "1_H_without_peptide_A2": 24.4669853855451,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.0503415026890774
+          },
+          {
+            "0_O_solute_A2": 9.710097405568403,
+            "0_O_without_peptide_A2": 34.643841778027955,
+            "0_H_solute_A2": 15.326155040782682,
+            "0_H_without_peptide_A2": 18.00734729098889,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.076378195999606,
+            "1_O_without_peptide_A2": 26.36235640454318,
+            "1_H_solute_A2": 21.49378209818772,
+            "1_H_without_peptide_A2": 23.033476657712075,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.044723360941126
+          },
+          {
+            "0_O_solute_A2": 10.000284224585391,
+            "0_O_without_peptide_A2": 34.353654959010974,
+            "0_H_solute_A2": 16.59153620177109,
+            "0_H_without_peptide_A2": 19.405460741591465,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.237125472067554,
+            "1_O_without_peptide_A2": 27.62355296411701,
+            "1_H_solute_A2": 20.042575731739475,
+            "1_H_without_peptide_A2": 21.219468699651774,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.043180797996014
+          },
+          {
+            "0_O_solute_A2": 10.692268177625898,
+            "0_O_without_peptide_A2": 34.73313003003319,
+            "0_H_solute_A2": 15.158027473938068,
+            "0_H_without_peptide_A2": 18.49403235290751,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 17.935777621549914,
+            "1_O_without_peptide_A2": 27.634713995617666,
+            "1_H_solute_A2": 21.237166338266995,
+            "1_H_without_peptide_A2": 22.316722293795568,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.043928665099924
+          },
+          {
+            "0_O_solute_A2": 10.993616028143537,
+            "0_O_without_peptide_A2": 35.07912200655344,
+            "0_H_solute_A2": 14.892562894709732,
+            "0_H_without_peptide_A2": 18.5648229073684,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 15.44686759690422,
+            "1_O_without_peptide_A2": 24.94490540396021,
+            "1_H_solute_A2": 23.670591647860086,
+            "1_H_without_peptide_A2": 24.74129878408105,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.045322510760813
+          },
+          {
+            "0_O_solute_A2": 11.674438949683392,
+            "0_O_without_peptide_A2": 35.458597077575654,
+            "0_H_solute_A2": 13.97228568671816,
+            "0_H_without_peptide_A2": 17.910010278605167,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 14.431213730344764,
+            "1_O_without_peptide_A2": 24.163633198914475,
+            "1_H_solute_A2": 24.33425309593093,
+            "1_H_without_peptide_A2": 25.121798014308332,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.043443434673264
+          },
+          {
+            "0_O_solute_A2": 12.27713465071867,
+            "0_O_without_peptide_A2": 36.27335237712335,
+            "0_H_solute_A2": 13.388263612415818,
+            "0_H_without_peptide_A2": 17.44987167460938,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 14.888816021871552,
+            "1_O_without_peptide_A2": 24.621235490441265,
+            "1_H_solute_A2": 22.856500271559852,
+            "1_H_without_peptide_A2": 23.644045189937252,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.036729451578721
+          },
+          {
+            "0_O_solute_A2": 11.618633792180125,
+            "0_O_without_peptide_A2": 36.36264062912857,
+            "0_H_solute_A2": 13.998832144640994,
+            "0_H_without_peptide_A2": 17.547208686993105,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 15.670088226917285,
+            "1_O_without_peptide_A2": 25.79314379800986,
+            "1_H_solute_A2": 21.184073422421328,
+            "1_H_without_peptide_A2": 21.96276952149112,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.030193986504853
+          },
+          {
+            "0_O_solute_A2": 10.736912303628511,
+            "0_O_without_peptide_A2": 36.35147959762792,
+            "0_H_solute_A2": 14.317389639715,
+            "0_H_without_peptide_A2": 17.17555827607343,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 14.955782210875473,
+            "1_O_without_peptide_A2": 25.324380474982423,
+            "1_H_solute_A2": 21.661909665032336,
+            "1_H_without_peptide_A2": 22.732616801253293,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.02560838926329
+          },
+          {
+            "0_O_solute_A2": 9.955640098582776,
+            "0_O_without_peptide_A2": 35.48091914057696,
+            "0_H_solute_A2": 14.936806991247787,
+            "0_H_without_peptide_A2": 17.414476397378934,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 13.013762729761792,
+            "1_O_without_peptide_A2": 23.259589647361555,
+            "1_H_solute_A2": 23.838719214704703,
+            "1_H_without_peptide_A2": 25.22798384599967,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.023200504465037
+          },
+          {
+            "0_O_solute_A2": 10.223504854598458,
+            "0_O_without_peptide_A2": 34.532231463021425,
+            "0_H_solute_A2": 14.52976130309767,
+            "0_H_without_peptide_A2": 17.17555827607343,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 11.986947831701684,
+            "1_O_without_peptide_A2": 22.043037213790342,
+            "1_H_solute_A2": 24.69705468754299,
+            "1_H_without_peptide_A2": 26.4314232718348,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.019392683756847
+          },
+          {
+            "0_O_solute_A2": 10.580657862619365,
+            "0_O_without_peptide_A2": 34.09695123449595,
+            "0_H_solute_A2": 14.423575471406334,
+            "0_H_without_peptide_A2": 17.264046469149545,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 13.203500265272899,
+            "1_O_without_peptide_A2": 22.377868158809942,
+            "1_H_solute_A2": 23.803323937474257,
+            "1_H_without_peptide_A2": 26.130563415376017,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.013927881791877
+          },
+          {
+            "0_O_solute_A2": 11.172192532153991,
+            "0_O_without_peptide_A2": 34.420621148014895,
+            "0_H_solute_A2": 13.007764382188535,
+            "0_H_without_peptide_A2": 15.963270030930692,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 15.670088226917285,
+            "1_O_without_peptide_A2": 24.230599387918396,
+            "1_H_solute_A2": 21.175224603113715,
+            "1_H_without_peptide_A2": 24.254613722162432,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.010343356280612
+          },
+          {
+            "0_O_solute_A2": 11.975786800201032,
+            "0_O_without_peptide_A2": 35.30234263656651,
+            "0_H_solute_A2": 11.698139124662069,
+            "0_H_without_peptide_A2": 14.644795954096615,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.96259251961002,
+            "1_O_without_peptide_A2": 26.161457837531426,
+            "1_H_solute_A2": 18.679857558367345,
+            "1_H_without_peptide_A2": 22.98038374186641,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.006392813033927
+          },
+          {
+            "0_O_solute_A2": 12.243651556216712,
+            "0_O_without_peptide_A2": 35.514402235078926,
+            "0_H_solute_A2": 10.92829184489989,
+            "0_H_without_peptide_A2": 13.733367565412655,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.810830913659675,
+            "1_O_without_peptide_A2": 26.273068152537956,
+            "1_H_solute_A2": 18.671008739059733,
+            "1_H_without_peptide_A2": 24.27231136077765,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.002880942455437
+          },
+          {
+            "0_O_solute_A2": 11.350769036164445,
+            "0_O_without_peptide_A2": 34.15275639199921,
+            "0_H_solute_A2": 13.12279903318748,
+            "0_H_without_peptide_A2": 16.414559815618865,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.09652489761786,
+            "1_O_without_peptide_A2": 24.43149795493016,
+            "1_H_solute_A2": 19.175391439593575,
+            "1_H_without_peptide_A2": 26.068621680222737,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 4.00038624116984
+          },
+          {
+            "0_O_solute_A2": 11.30612491016183,
+            "0_O_without_peptide_A2": 33.62818791146851,
+            "0_H_solute_A2": 13.361717154492984,
+            "0_H_without_peptide_A2": 17.069372444382097,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.99607561411198,
+            "1_O_without_peptide_A2": 22.735021166830848,
+            "1_H_solute_A2": 18.918775679672848,
+            "1_H_without_peptide_A2": 28.183489494741824,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9984128412074935
+          },
+          {
+            "0_O_solute_A2": 11.395413162167058,
+            "0_O_without_peptide_A2": 33.427289344456746,
+            "0_H_solute_A2": 14.17580853079322,
+            "0_H_without_peptide_A2": 18.989566234133736,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.420194811136806,
+            "1_O_without_peptide_A2": 22.411351253311903,
+            "1_H_solute_A2": 16.423408634926474,
+            "1_H_without_peptide_A2": 26.688039031755523,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9960941299052646
+          },
+          {
+            "0_O_solute_A2": 12.098558146708218,
+            "0_O_without_peptide_A2": 34.80009621903711,
+            "0_H_solute_A2": 12.928125008420034,
+            "0_H_without_peptide_A2": 17.688789795914882,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 20.82648478021913,
+            "1_O_without_peptide_A2": 23.795319159392914,
+            "1_H_solute_A2": 14.724435327865118,
+            "1_H_without_peptide_A2": 25.81200592030201,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9945765002722586
+          },
+          {
+            "0_O_solute_A2": 12.411067028726512,
+            "0_O_without_peptide_A2": 35.25769851056389,
+            "0_H_solute_A2": 13.140496671802703,
+            "0_H_without_peptide_A2": 17.73303389245294,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.39569738675245,
+            "1_O_without_peptide_A2": 24.386853828927542,
+            "1_H_solute_A2": 13.476751805491931,
+            "1_H_without_peptide_A2": 24.52892712069838,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.990301503527404
+          },
+          {
+            "0_O_solute_A2": 12.511516312232391,
+            "0_O_without_peptide_A2": 34.498748368519465,
+            "0_H_solute_A2": 13.344019515877761,
+            "0_H_without_peptide_A2": 17.51181340976266,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 22.31090196980602,
+            "1_O_without_peptide_A2": 25.201609128475237,
+            "1_H_solute_A2": 13.848402216411603,
+            "1_H_without_peptide_A2": 25.37841377422906,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9838192791983458
+          },
+          {
+            "0_O_solute_A2": 12.210168461714751,
+            "0_O_without_peptide_A2": 34.15275639199921,
+            "0_H_solute_A2": 14.228901446638888,
+            "0_H_without_peptide_A2": 17.989649652373668,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.953748961785116,
+            "1_O_without_peptide_A2": 24.97838849846217,
+            "1_H_solute_A2": 13.432507708953873,
+            "1_H_without_peptide_A2": 24.201520806316765,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9763664030249593
+          },
+          {
+            "0_O_solute_A2": 10.736912303628511,
+            "0_O_without_peptide_A2": 33.59470481696655,
+            "0_H_solute_A2": 16.405710996311253,
+            "0_H_without_peptide_A2": 19.600134766358916,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 19.92244122866621,
+            "1_O_without_peptide_A2": 23.114496237853064,
+            "1_H_solute_A2": 17.2286511919191,
+            "1_H_without_peptide_A2": 27.13047999713609,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.972240569832945
+          },
+          {
+            "0_O_solute_A2": 9.821707720574937,
+            "0_O_without_peptide_A2": 34.19740051800183,
+            "0_H_solute_A2": 16.768512587923315,
+            "0_H_without_peptide_A2": 19.927541080740532,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.683566732093688,
+            "1_O_without_peptide_A2": 22.645732914825622,
+            "1_H_solute_A2": 18.609067003906453,
+            "1_H_without_peptide_A2": 26.564155561448963,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9698107639074465
+          },
+          {
+            "0_O_solute_A2": 11.060582217147457,
+            "0_O_without_peptide_A2": 36.094775873112894,
+            "0_H_solute_A2": 15.096085738784788,
+            "0_H_without_peptide_A2": 17.918859097912776,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 18.616600543089767,
+            "1_O_without_peptide_A2": 23.44932718287266,
+            "1_H_solute_A2": 20.520411974350484,
+            "1_H_without_peptide_A2": 27.077387081290418,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9681963232828807
+          },
+          {
+            "0_O_solute_A2": 12.377583934224551,
+            "0_O_without_peptide_A2": 37.233201086179534,
+            "0_H_solute_A2": 12.9015785504972,
+            "0_H_without_peptide_A2": 15.653561355164298,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 20.301916299688422,
+            "1_O_without_peptide_A2": 26.01636442802293,
+            "1_H_solute_A2": 18.334753605370505,
+            "1_H_without_peptide_A2": 23.449371165169808,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9682826128151687
+          },
+          {
+            "0_O_solute_A2": 11.618633792180125,
+            "0_O_without_peptide_A2": 36.094775873112894,
+            "0_H_solute_A2": 13.706821107489823,
+            "0_H_without_peptide_A2": 16.547292105233034,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 21.953748961785116,
+            "1_O_without_peptide_A2": 28.181604539149674,
+            "1_H_solute_A2": 17.131314179535376,
+            "1_H_without_peptide_A2": 21.511479736802944,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.9701241919641594
+          },
+          {
+            "0_O_solute_A2": 10.33511516960499,
+            "0_O_without_peptide_A2": 34.632680746527306,
+            "0_H_solute_A2": 15.122632196707622,
+            "0_H_without_peptide_A2": 18.43209061775423,
+            "0_phenol_to_peptide_Hbond": 0,
+            "1_O_solute_A2": 22.377868158809942,
+            "1_O_without_peptide_A2": 29.15261427970652,
+            "1_H_solute_A2": 16.175641694313363,
+            "1_H_without_peptide_A2": 19.5116465732828,
+            "1_phenol_to_peptide_Hbond": 0,
+            "peptide_heavy_Rg_A": 3.96950951393906
+          }
+        ]
+      },
+      "lac-104729": {
+        "frames": 31,
+        "medians": {
+          "0_O_solute_A2": 26.15029680603077,
+          "0_O_without_peptide_A2": 26.15029680603077,
+          "0_H_solute_A2": 23.042325477019688,
+          "0_H_without_peptide_A2": 23.042325477019688,
+          "1_O_solute_A2": 32.891559832425386,
+          "1_O_without_peptide_A2": 32.891559832425386,
+          "1_H_solute_A2": 18.538276449445565,
+          "1_H_without_peptide_A2": 18.538276449445565
+        },
+        "frames_data": [
+          {
+            "0_O_solute_A2": 26.239585058036,
+            "0_O_without_peptide_A2": 26.239585058036,
+            "0_H_solute_A2": 25.051007459847444,
+            "0_H_without_peptide_A2": 25.051007459847444,
+            "1_O_solute_A2": 31.94287215486985,
+            "1_O_without_peptide_A2": 31.94287215486985,
+            "1_H_solute_A2": 20.927457662500604,
+            "1_H_without_peptide_A2": 20.927457662500604
+          },
+          {
+            "0_O_solute_A2": 28.67268992517842,
+            "0_O_without_peptide_A2": 28.67268992517842,
+            "0_H_solute_A2": 21.591119110571444,
+            "0_H_without_peptide_A2": 21.591119110571444,
+            "1_O_solute_A2": 31.686168430354826,
+            "1_O_without_peptide_A2": 31.686168430354826,
+            "1_H_solute_A2": 21.555723833341,
+            "1_H_without_peptide_A2": 21.555723833341
+          },
+          {
+            "0_O_solute_A2": 29.041003964699986,
+            "0_O_without_peptide_A2": 29.041003964699986,
+            "0_H_solute_A2": 22.652977427484796,
+            "0_H_without_peptide_A2": 22.652977427484796,
+            "1_O_solute_A2": 32.05448246987639,
+            "1_O_without_peptide_A2": 32.05448246987639,
+            "1_H_solute_A2": 20.77702773427121,
+            "1_H_without_peptide_A2": 20.77702773427121
+          },
+          {
+            "0_O_solute_A2": 28.538757547170587,
+            "0_O_without_peptide_A2": 28.538757547170587,
+            "0_H_solute_A2": 22.157443546258563,
+            "0_H_without_peptide_A2": 22.157443546258563,
+            "1_O_solute_A2": 32.188414847884225,
+            "1_O_without_peptide_A2": 32.188414847884225,
+            "1_H_solute_A2": 20.254947395122148,
+            "1_H_without_peptide_A2": 20.254947395122148
+          },
+          {
+            "0_O_solute_A2": 28.817783334686922,
+            "0_O_without_peptide_A2": 28.817783334686922,
+            "0_H_solute_A2": 22.821104994329406,
+            "0_H_without_peptide_A2": 22.821104994329406,
+            "1_O_solute_A2": 31.139277886822814,
+            "1_O_without_peptide_A2": 31.139277886822814,
+            "1_H_solute_A2": 21.0070970362691,
+            "1_H_without_peptide_A2": 21.0070970362691
+          },
+          {
+            "0_O_solute_A2": 31.250888201829348,
+            "0_O_without_peptide_A2": 31.250888201829348,
+            "0_H_solute_A2": 19.64437886289697,
+            "0_H_without_peptide_A2": 19.64437886289697,
+            "1_O_solute_A2": 30.134785051764013,
+            "1_O_without_peptide_A2": 30.134785051764013,
+            "1_H_solute_A2": 21.77694431603128,
+            "1_H_without_peptide_A2": 21.77694431603128
+          },
+          {
+            "0_O_solute_A2": 31.49643089484372,
+            "0_O_without_peptide_A2": 31.49643089484372,
+            "0_H_solute_A2": 18.812589847981513,
+            "0_H_without_peptide_A2": 18.812589847981513,
+            "1_O_solute_A2": 30.703997658297332,
+            "1_O_without_peptide_A2": 30.703997658297332,
+            "1_H_solute_A2": 22.03356007595201,
+            "1_H_without_peptide_A2": 22.03356007595201
+          },
+          {
+            "0_O_solute_A2": 29.68834379173788,
+            "0_O_without_peptide_A2": 29.68834379173788,
+            "0_H_solute_A2": 20.617748986734206,
+            "0_H_without_peptide_A2": 20.617748986734206,
+            "1_O_solute_A2": 31.39598161133784,
+            "1_O_without_peptide_A2": 31.39598161133784,
+            "1_H_solute_A2": 21.219468699651774,
+            "1_H_without_peptide_A2": 21.219468699651774
+          },
+          {
+            "0_O_solute_A2": 27.02085726308173,
+            "0_O_without_peptide_A2": 27.02085726308173,
+            "0_H_solute_A2": 23.458219984477417,
+            "0_H_without_peptide_A2": 23.458219984477417,
+            "1_O_solute_A2": 33.52773862796263,
+            "1_O_without_peptide_A2": 33.52773862796263,
+            "1_H_solute_A2": 19.768262333203527,
+            "1_H_without_peptide_A2": 19.768262333203527
+          },
+          {
+            "0_O_solute_A2": 25.737338640506596,
+            "0_O_without_peptide_A2": 25.737338640506596,
+            "0_H_solute_A2": 24.599717675159273,
+            "0_H_without_peptide_A2": 24.599717675159273,
+            "1_O_solute_A2": 34.29784980150771,
+            "1_O_without_peptide_A2": 34.29784980150771,
+            "1_H_solute_A2": 18.122381941987836,
+            "1_H_without_peptide_A2": 18.122381941987836
+          },
+          {
+            "0_O_solute_A2": 26.55209394005429,
+            "0_O_without_peptide_A2": 26.55209394005429,
+            "0_H_solute_A2": 22.635279788869575,
+            "0_H_without_peptide_A2": 22.635279788869575,
+            "1_O_solute_A2": 33.17058561994172,
+            "1_O_without_peptide_A2": 33.17058561994172,
+            "1_H_solute_A2": 18.821438667289122,
+            "1_H_without_peptide_A2": 18.821438667289122
+          },
+          {
+            "0_O_solute_A2": 27.489620586109172,
+            "0_O_without_peptide_A2": 27.489620586109172,
+            "0_H_solute_A2": 20.591202528811376,
+            "0_H_without_peptide_A2": 20.591202528811376,
+            "1_O_solute_A2": 30.815607973303866,
+            "1_O_without_peptide_A2": 30.815607973303866,
+            "1_H_solute_A2": 20.440772600581983,
+            "1_H_without_peptide_A2": 20.440772600581983
+          },
+          {
+            "0_O_solute_A2": 27.422654397105248,
+            "0_O_without_peptide_A2": 27.422654397105248,
+            "0_H_solute_A2": 19.58243712774369,
+            "0_H_without_peptide_A2": 19.58243712774369,
+            "1_O_solute_A2": 31.46294780034176,
+            "1_O_without_peptide_A2": 31.46294780034176,
+            "1_H_solute_A2": 19.91869226143292,
+            "1_H_without_peptide_A2": 19.91869226143292
+          },
+          {
+            "0_O_solute_A2": 25.36902460098504,
+            "0_O_without_peptide_A2": 25.36902460098504,
+            "0_H_solute_A2": 23.98030032362648,
+            "0_H_without_peptide_A2": 23.98030032362648,
+            "1_O_solute_A2": 33.49425553346067,
+            "1_O_without_peptide_A2": 33.49425553346067,
+            "1_H_solute_A2": 16.24643224877425,
+            "1_H_without_peptide_A2": 16.24643224877425
+          },
+          {
+            "0_O_solute_A2": 24.230599387918396,
+            "0_O_without_peptide_A2": 24.230599387918396,
+            "0_H_solute_A2": 24.80324051923433,
+            "0_H_without_peptide_A2": 24.80324051923433,
+            "1_O_solute_A2": 35.2800205735652,
+            "1_O_without_peptide_A2": 35.2800205735652,
+            "1_H_solute_A2": 14.122715614947552,
+            "1_H_without_peptide_A2": 14.122715614947552
+          },
+          {
+            "0_O_solute_A2": 23.73951400188965,
+            "0_O_without_peptide_A2": 23.73951400188965,
+            "0_H_solute_A2": 27.06853826198281,
+            "0_H_without_peptide_A2": 27.06853826198281,
+            "1_O_solute_A2": 34.45410424251685,
+            "1_O_without_peptide_A2": 34.45410424251685,
+            "1_H_solute_A2": 14.96335344917062,
+            "1_H_without_peptide_A2": 14.96335344917062
+          },
+          {
+            "0_O_solute_A2": 24.61007445894061,
+            "0_O_without_peptide_A2": 24.61007445894061,
+            "0_H_solute_A2": 24.493531843467935,
+            "0_H_without_peptide_A2": 24.493531843467935,
+            "1_O_solute_A2": 32.433957540898604,
+            "1_O_without_peptide_A2": 32.433957540898604,
+            "1_H_solute_A2": 17.892312639989942,
+            "1_H_without_peptide_A2": 17.892312639989942
+          },
+          {
+            "0_O_solute_A2": 24.487303112433423,
+            "0_O_without_peptide_A2": 24.487303112433423,
+            "0_H_solute_A2": 25.537692521766058,
+            "0_H_without_peptide_A2": 25.537692521766058,
+            "1_O_solute_A2": 32.37815238339533,
+            "1_O_without_peptide_A2": 32.37815238339533,
+            "1_H_solute_A2": 18.095835484065002,
+            "1_H_without_peptide_A2": 18.095835484065002
+          },
+          {
+            "0_O_solute_A2": 24.264082482420356,
+            "0_O_without_peptide_A2": 24.264082482420356,
+            "0_H_solute_A2": 24.75899642269627,
+            "0_H_without_peptide_A2": 24.75899642269627,
+            "1_O_solute_A2": 34.09695123449595,
+            "1_O_without_peptide_A2": 34.09695123449595,
+            "1_H_solute_A2": 16.326071622542752,
+            "1_H_without_peptide_A2": 16.326071622542752
+          },
+          {
+            "0_O_solute_A2": 23.728352970388997,
+            "0_O_without_peptide_A2": 23.728352970388997,
+            "0_H_solute_A2": 26.80307368275447,
+            "0_H_without_peptide_A2": 26.80307368275447,
+            "1_O_solute_A2": 35.46975810907631,
+            "1_O_without_peptide_A2": 35.46975810907631,
+            "1_H_solute_A2": 14.38818019417589,
+            "1_H_without_peptide_A2": 14.38818019417589
+          },
+          {
+            "0_O_solute_A2": 24.386853828927542,
+            "0_O_without_peptide_A2": 24.386853828927542,
+            "0_H_solute_A2": 25.431506690074727,
+            "0_H_without_peptide_A2": 25.431506690074727,
+            "1_O_solute_A2": 32.891559832425386,
+            "1_O_without_peptide_A2": 32.891559832425386,
+            "1_H_solute_A2": 16.24643224877425,
+            "1_H_without_peptide_A2": 16.24643224877425
+          },
+          {
+            "0_O_solute_A2": 24.096667009910554,
+            "0_O_without_peptide_A2": 24.096667009910554,
+            "0_H_solute_A2": 25.882796474762902,
+            "0_H_without_peptide_A2": 25.882796474762902,
+            "1_O_solute_A2": 29.98969164225552,
+            "1_O_without_peptide_A2": 29.98969164225552,
+            "1_H_solute_A2": 20.661993083272264,
+            "1_H_without_peptide_A2": 20.661993083272264
+          },
+          {
+            "0_O_solute_A2": 24.052022883907945,
+            "0_O_without_peptide_A2": 24.052022883907945,
+            "0_H_solute_A2": 25.58193661830412,
+            "0_H_without_peptide_A2": 25.58193661830412,
+            "1_O_solute_A2": 30.815607973303866,
+            "1_O_without_peptide_A2": 30.815607973303866,
+            "1_H_solute_A2": 18.971868595518515,
+            "1_H_without_peptide_A2": 18.971868595518515
+          },
+          {
+            "0_O_solute_A2": 23.795319159392914,
+            "0_O_without_peptide_A2": 23.795319159392914,
+            "0_H_solute_A2": 24.935972808848494,
+            "0_H_without_peptide_A2": 24.935972808848494,
+            "1_O_solute_A2": 33.25987387194695,
+            "1_O_without_peptide_A2": 33.25987387194695,
+            "1_H_solute_A2": 18.538276449445565,
+            "1_H_without_peptide_A2": 18.538276449445565
+          },
+          {
+            "0_O_solute_A2": 26.08333061702685,
+            "0_O_without_peptide_A2": 26.08333061702685,
+            "0_H_solute_A2": 23.042325477019688,
+            "0_H_without_peptide_A2": 23.042325477019688,
+            "1_O_solute_A2": 34.889384471042334,
+            "1_O_without_peptide_A2": 34.889384471042334,
+            "1_H_solute_A2": 15.45003851108924,
+            "1_H_without_peptide_A2": 15.45003851108924
+          },
+          {
+            "0_O_solute_A2": 26.15029680603077,
+            "0_O_without_peptide_A2": 26.15029680603077,
+            "0_H_solute_A2": 22.49369867994779,
+            "0_H_without_peptide_A2": 22.49369867994779,
+            "1_O_solute_A2": 34.50990940002012,
+            "1_O_without_peptide_A2": 34.50990940002012,
+            "1_H_solute_A2": 16.538443285925425,
+            "1_H_without_peptide_A2": 16.538443285925425
+          },
+          {
+            "0_O_solute_A2": 26.139135774530118,
+            "0_O_without_peptide_A2": 26.139135774530118,
+            "0_H_solute_A2": 22.61758215025435,
+            "0_H_without_peptide_A2": 22.61758215025435,
+            "1_O_solute_A2": 33.28219593494825,
+            "1_O_without_peptide_A2": 33.28219593494825,
+            "1_H_solute_A2": 16.75081494930809,
+            "1_H_without_peptide_A2": 16.75081494930809
+          },
+          {
+            "0_O_solute_A2": 25.21277015997589,
+            "0_O_without_peptide_A2": 25.21277015997589,
+            "0_H_solute_A2": 22.13089708833573,
+            "0_H_without_peptide_A2": 22.13089708833573,
+            "1_O_solute_A2": 32.467440635400564,
+            "1_O_without_peptide_A2": 32.467440635400564,
+            "1_H_solute_A2": 19.724018236665472,
+            "1_H_without_peptide_A2": 19.724018236665472
+          },
+          {
+            "0_O_solute_A2": 27.154789641089568,
+            "0_O_without_peptide_A2": 27.154789641089568,
+            "0_H_solute_A2": 20.71508599911793,
+            "0_H_without_peptide_A2": 20.71508599911793,
+            "1_O_solute_A2": 33.360323155452825,
+            "1_O_without_peptide_A2": 33.360323155452825,
+            "1_H_solute_A2": 18.113533122680224,
+            "1_H_without_peptide_A2": 18.113533122680224
+          },
+          {
+            "0_O_solute_A2": 27.288722019097413,
+            "0_O_without_peptide_A2": 27.288722019097413,
+            "0_H_solute_A2": 20.104517466892755,
+            "0_H_without_peptide_A2": 20.104517466892755,
+            "1_O_solute_A2": 33.750959257975694,
+            "1_O_without_peptide_A2": 33.750959257975694,
+            "1_H_solute_A2": 18.414392979139006,
+            "1_H_without_peptide_A2": 18.414392979139006
+          },
+          {
+            "0_O_solute_A2": 26.473966719549715,
+            "0_O_without_peptide_A2": 26.473966719549715,
+            "0_H_solute_A2": 23.325487694863252,
+            "0_H_without_peptide_A2": 23.325487694863252,
+            "1_O_solute_A2": 33.44961140745806,
+            "1_O_without_peptide_A2": 33.44961140745806,
+            "1_H_solute_A2": 17.59145278353116,
+            "1_H_without_peptide_A2": 17.59145278353116
+          }
+        ]
+      },
+      "lac-130363": {
+        "frames": 31,
+        "medians": {
+          "0_O_solute_A2": 25.558762136496146,
+          "0_O_without_peptide_A2": 25.558762136496146,
+          "0_H_solute_A2": 23.714835744398144,
+          "0_H_without_peptide_A2": 23.714835744398144,
+          "1_O_solute_A2": 32.81343261192082,
+          "1_O_without_peptide_A2": 32.81343261192082,
+          "1_H_solute_A2": 18.263963050909616,
+          "1_H_without_peptide_A2": 18.263963050909616
+        },
+        "frames_data": [
+          {
+            "0_O_solute_A2": 24.07434494690925,
+            "0_O_without_peptide_A2": 24.07434494690925,
+            "0_H_solute_A2": 24.440438927622267,
+            "0_H_without_peptide_A2": 24.440438927622267,
+            "1_O_solute_A2": 32.44511857239925,
+            "1_O_without_peptide_A2": 32.44511857239925,
+            "1_H_solute_A2": 19.193089078208796,
+            "1_H_without_peptide_A2": 19.193089078208796
+          },
+          {
+            "0_O_solute_A2": 23.639064718383768,
+            "0_O_without_peptide_A2": 23.639064718383768,
+            "0_H_solute_A2": 26.466818549065245,
+            "0_H_without_peptide_A2": 26.466818549065245,
+            "1_O_solute_A2": 32.42279650939795,
+            "1_O_without_peptide_A2": 32.42279650939795,
+            "1_H_solute_A2": 18.671008739059733,
+            "1_H_without_peptide_A2": 18.671008739059733
+          },
+          {
+            "0_O_solute_A2": 24.744006836948447,
+            "0_O_without_peptide_A2": 24.744006836948447,
+            "0_H_solute_A2": 23.9979979622417,
+            "0_H_without_peptide_A2": 23.9979979622417,
+            "1_O_solute_A2": 31.284371296331308,
+            "1_O_without_peptide_A2": 31.284371296331308,
+            "1_H_solute_A2": 20.546958432273318,
+            "1_H_without_peptide_A2": 20.546958432273318
+          },
+          {
+            "0_O_solute_A2": 25.034193655965435,
+            "0_O_without_peptide_A2": 25.034193655965435,
+            "0_H_solute_A2": 24.2280672642396,
+            "0_H_without_peptide_A2": 24.2280672642396,
+            "1_O_solute_A2": 31.139277886822814,
+            "1_O_without_peptide_A2": 31.139277886822814,
+            "1_H_solute_A2": 19.37891428366863,
+            "1_H_without_peptide_A2": 19.37891428366863
+          },
+          {
+            "0_O_solute_A2": 25.235092222977197,
+            "0_O_without_peptide_A2": 25.235092222977197,
+            "0_H_solute_A2": 22.909593187405523,
+            "0_H_without_peptide_A2": 22.909593187405523,
+            "1_O_solute_A2": 31.708490493356134,
+            "1_O_without_peptide_A2": 31.708490493356134,
+            "1_H_solute_A2": 18.671008739059733,
+            "1_H_without_peptide_A2": 18.671008739059733
+          },
+          {
+            "0_O_solute_A2": 24.889100246456945,
+            "0_O_without_peptide_A2": 24.889100246456945,
+            "0_H_solute_A2": 24.74129878408105,
+            "0_H_without_peptide_A2": 24.74129878408105,
+            "1_O_solute_A2": 33.79560338397831,
+            "1_O_without_peptide_A2": 33.79560338397831,
+            "1_H_solute_A2": 15.352701498705516,
+            "1_H_without_peptide_A2": 15.352701498705516
+          },
+          {
+            "0_O_solute_A2": 25.659211420002023,
+            "0_O_without_peptide_A2": 25.659211420002023,
+            "0_H_solute_A2": 23.714835744398144,
+            "0_H_without_peptide_A2": 23.714835744398144,
+            "1_O_solute_A2": 34.420621148014895,
+            "1_O_without_peptide_A2": 34.420621148014895,
+            "1_H_solute_A2": 14.414726652098722,
+            "1_H_without_peptide_A2": 14.414726652098722
+          },
+          {
+            "0_O_solute_A2": 25.659211420002023,
+            "0_O_without_peptide_A2": 25.659211420002023,
+            "0_H_solute_A2": 24.67935704892777,
+            "0_H_without_peptide_A2": 24.67935704892777,
+            "1_O_solute_A2": 33.51657759646197,
+            "1_O_without_peptide_A2": 33.51657759646197,
+            "1_H_solute_A2": 15.370399137320737,
+            "1_H_without_peptide_A2": 15.370399137320737
+          },
+          {
+            "0_O_solute_A2": 25.17928706547393,
+            "0_O_without_peptide_A2": 25.17928706547393,
+            "0_H_solute_A2": 24.281160180085266,
+            "0_H_without_peptide_A2": 24.281160180085266,
+            "1_O_solute_A2": 32.21073691088553,
+            "1_O_without_peptide_A2": 32.21073691088553,
+            "1_H_solute_A2": 18.396695340523785,
+            "1_H_without_peptide_A2": 18.396695340523785
+          },
+          {
+            "0_O_solute_A2": 24.788650962951063,
+            "0_O_without_peptide_A2": 24.788650962951063,
+            "0_H_solute_A2": 24.688205868235382,
+            "0_H_without_peptide_A2": 24.688205868235382,
+            "1_O_solute_A2": 32.08796556437835,
+            "1_O_without_peptide_A2": 32.08796556437835,
+            "1_H_solute_A2": 18.263963050909616,
+            "1_H_without_peptide_A2": 18.263963050909616
+          },
+          {
+            "0_O_solute_A2": 25.659211420002023,
+            "0_O_without_peptide_A2": 25.659211420002023,
+            "0_H_solute_A2": 22.785709717098964,
+            "0_H_without_peptide_A2": 22.785709717098964,
+            "1_O_solute_A2": 33.28219593494825,
+            "1_O_without_peptide_A2": 33.28219593494825,
+            "1_H_solute_A2": 17.989649652373668,
+            "1_H_without_peptide_A2": 17.989649652373668
+          },
+          {
+            "0_O_solute_A2": 26.674865286561477,
+            "0_O_without_peptide_A2": 26.674865286561477,
+            "0_H_solute_A2": 22.281327016565122,
+            "0_H_without_peptide_A2": 22.281327016565122,
+            "1_O_solute_A2": 34.922867565544294,
+            "1_O_without_peptide_A2": 34.922867565544294,
+            "1_H_solute_A2": 15.635863716549075,
+            "1_H_without_peptide_A2": 15.635863716549075
+          },
+          {
+            "0_O_solute_A2": 26.306551247039916,
+            "0_O_without_peptide_A2": 26.306551247039916,
+            "0_H_solute_A2": 22.47600104133257,
+            "0_H_without_peptide_A2": 22.47600104133257,
+            "1_O_solute_A2": 35.64833461308676,
+            "1_O_without_peptide_A2": 35.64833461308676,
+            "1_H_solute_A2": 15.52082906555013,
+            "1_H_without_peptide_A2": 15.52082906555013
+          },
+          {
+            "0_O_solute_A2": 25.134642939471316,
+            "0_O_without_peptide_A2": 25.134642939471316,
+            "0_H_solute_A2": 23.139662489403413,
+            "0_H_without_peptide_A2": 23.139662489403413,
+            "1_O_solute_A2": 34.47642630551816,
+            "1_O_without_peptide_A2": 34.47642630551816,
+            "1_H_solute_A2": 17.20210473399627,
+            "1_H_without_peptide_A2": 17.20210473399627
+          },
+          {
+            "0_O_solute_A2": 23.57209852937985,
+            "0_O_without_peptide_A2": 23.57209852937985,
+            "0_H_solute_A2": 24.511229482083156,
+            "0_H_without_peptide_A2": 24.511229482083156,
+            "1_O_solute_A2": 31.66384636735352,
+            "1_O_without_peptide_A2": 31.66384636735352,
+            "1_H_solute_A2": 21.431840363034446,
+            "1_H_without_peptide_A2": 21.431840363034446
+          },
+          {
+            "0_O_solute_A2": 25.52527904199418,
+            "0_O_without_peptide_A2": 25.52527904199418,
+            "0_H_solute_A2": 22.688372704715242,
+            "0_H_without_peptide_A2": 22.688372704715242,
+            "1_O_solute_A2": 30.46961599678361,
+            "1_O_without_peptide_A2": 30.46961599678361,
+            "1_H_solute_A2": 22.334419932410793,
+            "1_H_without_peptide_A2": 22.334419932410793
+          },
+          {
+            "0_O_solute_A2": 26.998535200080422,
+            "0_O_without_peptide_A2": 26.998535200080422,
+            "0_H_solute_A2": 22.272478197257513,
+            "0_H_without_peptide_A2": 22.272478197257513,
+            "1_O_solute_A2": 31.39598161133784,
+            "1_O_without_peptide_A2": 31.39598161133784,
+            "1_H_solute_A2": 20.954004120423434,
+            "1_H_without_peptide_A2": 20.954004120423434
+          },
+          {
+            "0_O_solute_A2": 27.846773594130077,
+            "0_O_without_peptide_A2": 27.846773594130077,
+            "0_H_solute_A2": 21.73270021949323,
+            "0_H_without_peptide_A2": 21.73270021949323,
+            "1_O_solute_A2": 34.25320567550509,
+            "1_O_without_peptide_A2": 34.25320567550509,
+            "1_H_solute_A2": 16.86584960030704,
+            "1_H_without_peptide_A2": 16.86584960030704
+          },
+          {
+            "0_O_solute_A2": 26.92040797957585,
+            "0_O_without_peptide_A2": 26.92040797957585,
+            "0_H_solute_A2": 23.9979979622417,
+            "0_H_without_peptide_A2": 23.9979979622417,
+            "1_O_solute_A2": 35.38046985707108,
+            "1_O_without_peptide_A2": 35.38046985707108,
+            "1_H_solute_A2": 14.397029013483499,
+            "1_H_without_peptide_A2": 14.397029013483499
+          },
+          {
+            "0_O_solute_A2": 26.139135774530118,
+            "0_O_without_peptide_A2": 26.139135774530118,
+            "0_H_solute_A2": 23.582103454783976,
+            "0_H_without_peptide_A2": 23.582103454783976,
+            "1_O_solute_A2": 33.52773862796263,
+            "1_O_without_peptide_A2": 33.52773862796263,
+            "1_H_solute_A2": 16.096002320544862,
+            "1_H_without_peptide_A2": 16.096002320544862
+          },
+          {
+            "0_O_solute_A2": 25.558762136496146,
+            "0_O_without_peptide_A2": 25.558762136496146,
+            "0_H_solute_A2": 24.05993969739498,
+            "0_H_without_peptide_A2": 24.05993969739498,
+            "1_O_solute_A2": 30.335683618775775,
+            "1_O_without_peptide_A2": 30.335683618775775,
+            "1_H_solute_A2": 19.467402476744745,
+            "1_H_without_peptide_A2": 19.467402476744745
+          },
+          {
+            "0_O_solute_A2": 26.50744981405168,
+            "0_O_without_peptide_A2": 26.50744981405168,
+            "0_H_solute_A2": 22.688372704715242,
+            "0_H_without_peptide_A2": 22.688372704715242,
+            "1_O_solute_A2": 29.878081327248985,
+            "1_O_without_peptide_A2": 29.878081327248985,
+            "1_H_solute_A2": 19.63553004358936,
+            "1_H_without_peptide_A2": 19.63553004358936
+          },
+          {
+            "0_O_solute_A2": 26.373517436043837,
+            "0_O_without_peptide_A2": 26.373517436043837,
+            "0_H_solute_A2": 23.53785935824592,
+            "0_H_without_peptide_A2": 23.53785935824592,
+            "1_O_solute_A2": 31.150438918323463,
+            "1_O_without_peptide_A2": 31.150438918323463,
+            "1_H_solute_A2": 18.476334714292285,
+            "1_H_without_peptide_A2": 18.476334714292285
+          },
+          {
+            "0_O_solute_A2": 25.960559270519663,
+            "0_O_without_peptide_A2": 25.960559270519663,
+            "0_H_solute_A2": 24.2280672642396,
+            "0_H_without_peptide_A2": 24.2280672642396,
+            "1_O_solute_A2": 33.15942458844107,
+            "1_O_without_peptide_A2": 33.15942458844107,
+            "1_H_solute_A2": 16.10485113985247,
+            "1_H_without_peptide_A2": 16.10485113985247
+          },
+          {
+            "0_O_solute_A2": 25.67037245150268,
+            "0_O_without_peptide_A2": 25.67037245150268,
+            "0_H_solute_A2": 24.148427890471094,
+            "0_H_without_peptide_A2": 24.148427890471094,
+            "1_O_solute_A2": 33.1259414939391,
+            "1_O_without_peptide_A2": 33.1259414939391,
+            "1_H_solute_A2": 17.01627952853643,
+            "1_H_without_peptide_A2": 17.01627952853643
+          },
+          {
+            "0_O_solute_A2": 25.52527904199418,
+            "0_O_without_peptide_A2": 25.52527904199418,
+            "0_H_solute_A2": 23.325487694863252,
+            "0_H_without_peptide_A2": 23.325487694863252,
+            "1_O_solute_A2": 31.284371296331308,
+            "1_O_without_peptide_A2": 31.284371296331308,
+            "1_H_solute_A2": 19.83905288766442,
+            "1_H_without_peptide_A2": 19.83905288766442
+          },
+          {
+            "0_O_solute_A2": 25.491795947492225,
+            "0_O_without_peptide_A2": 25.491795947492225,
+            "0_H_solute_A2": 23.70598692509053,
+            "0_H_without_peptide_A2": 23.70598692509053,
+            "1_O_solute_A2": 30.49193805978492,
+            "1_O_without_peptide_A2": 30.49193805978492,
+            "1_H_solute_A2": 21.361049808573554,
+            "1_H_without_peptide_A2": 21.361049808573554
+          },
+          {
+            "0_O_solute_A2": 24.81097302595237,
+            "0_O_without_peptide_A2": 24.81097302595237,
+            "0_H_solute_A2": 23.838719214704703,
+            "0_H_without_peptide_A2": 23.838719214704703,
+            "1_O_solute_A2": 32.81343261192082,
+            "1_O_without_peptide_A2": 32.81343261192082,
+            "1_H_solute_A2": 19.113449704440296,
+            "1_H_without_peptide_A2": 19.113449704440296
+          },
+          {
+            "0_O_solute_A2": 25.38018563248569,
+            "0_O_without_peptide_A2": 25.38018563248569,
+            "0_H_solute_A2": 23.962602685011262,
+            "0_H_without_peptide_A2": 23.962602685011262,
+            "1_O_solute_A2": 35.96084349510505,
+            "1_O_without_peptide_A2": 35.96084349510505,
+            "1_H_solute_A2": 15.166876293245679,
+            "1_H_without_peptide_A2": 15.166876293245679
+          },
+          {
+            "0_O_solute_A2": 27.35568820810133,
+            "0_O_without_peptide_A2": 27.35568820810133,
+            "0_H_solute_A2": 22.051257714567228,
+            "0_H_without_peptide_A2": 22.051257714567228,
+            "1_O_solute_A2": 36.27335237712335,
+            "1_O_without_peptide_A2": 36.27335237712335,
+            "1_H_solute_A2": 14.361633736253056,
+            "1_H_without_peptide_A2": 14.361633736253056
+          },
+          {
+            "0_O_solute_A2": 28.427147232164053,
+            "0_O_without_peptide_A2": 28.427147232164053,
+            "0_H_solute_A2": 21.538026194725777,
+            "0_H_without_peptide_A2": 21.538026194725777,
+            "1_O_solute_A2": 33.97417988798876,
+            "1_O_without_peptide_A2": 33.97417988798876,
+            "1_H_solute_A2": 17.43217403599416,
+            "1_H_without_peptide_A2": 17.43217403599416
+          }
+        ]
+      }
+    }
+  }
+}
