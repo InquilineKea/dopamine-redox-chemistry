@@ -1,0 +1,63 @@
+{
+  "EGT higher basis": {
+    "status": "not converged / not started",
+    "log_tail": [
+      "Solvent Energy = -0.000334334249808497",
+      "init E= -1068.07917070889",
+      "  HOMO = -0.192832244408514  LUMO = 0.00731862580400877  gap/eV = 5.44638",
+      "ddCOSMO E_diel = -0.107130127544922",
+      "Solvent Energy = -0.107130127544922",
+      "cycle= 1 E= -1064.29720165026  delta_E= 3.78  |g|= 1.21  |ddm|= 18.5",
+      "  HOMO = -0.220729896858767  LUMO = 0.0340163837824733  gap/eV = 6.93200",
+      "ddCOSMO E_diel = -0.0518508942093517",
+      "Solvent Energy = -0.0518508942093517",
+      "cycle= 2 E= -1064.24422294458  delta_E= 0.053  |g|= 1.44  |ddm|= 25.2",
+      "  HOMO = -0.277056382790998  LUMO = 0.0388559860746458  gap/eV = 8.59641",
+      "Reservation released; scratch retained"
+    ]
+  },
+  "GSH_rad": {
+    "status": "not converged / not started",
+    "log_tail": [
+      "Solvent Energy = -0.150242922927014",
+      "cycle= 12 E= -1396.09925933684  delta_E= -0.00237  |g|= 0.0456  |ddm|= 0.218",
+      "  alpha nocc = 81  HOMO = -0.207949529580862  LUMO = 0.0867764919331724",
+      "  beta  nocc = 80  HOMO = -0.21898100307383  LUMO = -0.13153181463672",
+      "  HOMO = -0.207949529581  LUMO = -0.131531814637  gap/eV = 2.07943",
+      "ddCOSMO E_diel = -0.143871012589393",
+      "Solvent Energy = -0.143871012589393",
+      "cycle= 13 E= -1396.10115167937  delta_E= -0.00189  |g|= 0.0499  |ddm|= 0.161",
+      "  alpha nocc = 81  HOMO = -0.202707119189046  LUMO = 0.0804804990959078",
+      "  beta  nocc = 80  HOMO = -0.214610241301207  LUMO = -0.13225202505197",
+      "  HOMO = -0.202707119189  LUMO = -0.132252025052  gap/eV = 1.91718",
+      "Reservation released; scratch retained"
+    ]
+  },
+  "GSSH": {
+    "status": "not converged / not started",
+    "log_tail": [
+      "Scheduler: Queue wait expired; no job started"
+    ]
+  },
+  "GSSH_rad": {
+    "status": "not converged / not started",
+    "log_tail": [
+      "Scheduler: Queue wait expired; no job started"
+    ]
+  },
+  "DOQ": {
+    "status": "staged not run"
+  },
+  "ascorbate_model": {
+    "status": "staged not run"
+  },
+  "CGA_total_Hessian": {
+    "status": "not run; fixed-density components complete"
+  },
+  "HAT_reaction_barriers": {
+    "status": "not evaluated by endpoints"
+  },
+  "ET_donation_and_quinone_adducts": {
+    "status": "not evaluated"
+  }
+}

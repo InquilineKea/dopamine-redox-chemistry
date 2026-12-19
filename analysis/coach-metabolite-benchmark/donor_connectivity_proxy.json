@@ -1,0 +1,97 @@
+[
+  {
+    "tag": "GSH",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "GSH_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "GSSH",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "GSSH_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "CysSSH",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "CysSSH_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "HS_minus",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "HS_minus_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S2",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S2_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S3",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "H2S3_rad",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "DHLA",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "DHLA_rad1",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "DHLA_rad2",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "SecH",
+    "lost": [],
+    "gained": []
+  },
+  {
+    "tag": "SecH_rad",
+    "lost": [],
+    "gained": []
+  }
+]
