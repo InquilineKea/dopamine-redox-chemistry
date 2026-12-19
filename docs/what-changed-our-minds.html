@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What changed our minds? · Dopamine redox chemistry</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f3eb;--paper:#fffcf3;--ink:#142820;--dim:#495b52;--line:#b6c7b9;--green:#126151;--rust:#8a4330;--greenbg:#e5f0e7;--rustbg:#f8e8df}
+@media(prefers-color-scheme:dark){:root{--bg:#12231e;--paper:#1b2d27;--ink:#f3f1e4;--dim:#bfd0c4;--line:#5d746a;--green:#a5e8ca;--rust:#ffc3a9;--greenbg:#254439;--rustbg:#503327}}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 96% 0%,var(--greenbg),transparent 55%),var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{width:min(100%,73rem);margin:auto;padding:clamp(1rem,4vw,3.1rem)}a{color:var(--green);text-underline-offset:.19em}a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:.6rem 1rem;font-size:.86rem}header{padding:clamp(2rem,8vw,6rem) 0 2rem}.eyebrow,.badge,.micro{font:700 .76rem/1.45 ui-monospace,monospace;letter-spacing:.10em;text-transform:uppercase}.eyebrow,.quiet,.micro{color:var(--dim)}h1,h2,h3{font-family:Georgia,serif;line-height:1.06;text-wrap:balance}h1{font-size:clamp(3rem,8.9vw,7rem);letter-spacing:-.055em;margin:.14em 0;max-width:11ch}h2{font-size:clamp(1.8rem,5.5vw,3.2rem);letter-spacing:-.034em;margin:.28em 0}h3{font-size:1.35rem;margin:.45rem 0}.lede{max-width:57ch;font-size:1.18rem}.sheet{padding:clamp(1rem,4vw,2.4rem);background:var(--paper);border:1px solid var(--line);border-radius:1.15rem;margin:0 0 1.25rem}.badge{display:inline-block;border-radius:2rem;padding:.3em .65em;background:var(--rustbg);color:var(--rust)}.open{background:var(--greenbg);color:var(--green)}.pair{display:grid;gap:1rem;margin-top:1rem}.molecule{margin:0;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:var(--greenbg)}.molecule:nth-child(1){background:var(--rustbg)}.molecule figcaption{padding:1rem;display:flex;gap:.5rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap}.angle{font:700 1.5rem ui-monospace,monospace}.molecule svg{display:block;width:100%;height:auto;color:var(--ink)}.molecule svg text{font:700 12px ui-monospace,monospace;fill:#182721}.slider{margin:1rem 0;padding:.7rem 1rem;border-radius:.6rem;background:var(--greenbg)}.slider label{display:block;font-weight:700}.slider input{width:100%;accent-color:var(--green)}.quiet{font-size:.88rem}.chartgrid{display:grid;gap:1rem}.readout{border-left:4px solid var(--green);padding:.3rem 1rem;background:var(--greenbg);margin:1.4rem 0}.plot{margin:1.3rem 0}.row{display:grid;grid-template-columns:minmax(7rem,1.3fr) 2fr minmax(3.3rem,.5fr);align-items:center;gap:.55rem;margin:.55rem 0;font-size:.86rem}.axis{height:.85rem;position:relative;background:var(--greenbg);border-radius:.2rem}.axis:after{content:"";position:absolute;left:var(--zero,50%);top:-.15rem;bottom:-.15rem;border-left:1px solid var(--dim)}.bar{position:absolute;left:var(--start);width:var(--width);height:100%;background:var(--green);border-radius:.14rem}.bar.pos{background:var(--rust)}.num{text-align:right;font-family:ui-monospace,monospace}.note{border-top:1px solid var(--line);padding:.85rem 0;margin:.8rem 0 0}.note summary{font-weight:700;cursor:pointer}.note p{margin:.5em 0}footer{font-size:.9rem;color:var(--dim);margin-top:1.6rem}@media(min-width:700px){.pair,.chartgrid{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><main>
+<nav aria-label="Project navigation"><a href="https://inquilinekea.github.io/dopamine-redox-chemistry/">Research home</a><a href="https://inquilinekea.github.io/dopamine-redox-chemistry/evidence-map.html">Evidence map</a><a href="https://inquilinekea.github.io/dopamine-redox-chemistry/radical-walkthrough.html">Product-fate walkthrough</a></nav>
+<header><p class="eyebrow">Evidence gallery / 01–02</p><h1>What changed our minds?</h1><p class="lede">One result fell apart when we changed the molecular shape. Another still disagrees across methods. Here’s how to tell a correction from an open question.</p></header>
+<section class="sheet" aria-labelledby="s4"><span class="badge">01 · Claim withdrawn</span><h2 id="s4">Six models agreed. None rechecked the shape.</h2><p>Several DFT methods favored one product pair for diallyl tetrasulfide reacting with methylthiolate. The double hybrid agreed. But they all scored the same starting conformer set, and a wider search found a different shape for one of the products: allyl methyl sulfide, <code>AA_Me1</code>.</p>
+<div class="pair">
+<figure class="molecule"><figcaption><strong>Archived four-seed shape</strong><span class="angle">−131.6°</span></figcaption><svg id="oldMol" viewBox="0 0 420 255" role="img" aria-label="Archived allyl methyl sulfide structure, aligned on the carbon–carbon single bond"></svg></figure>
+<figure class="molecule"><figcaption><strong>Best within the expanded band</strong><span class="angle">+69.7°</span></figcaption><svg id="newMol" viewBox="0 0 420 255" role="img" aria-label="Lower-energy sampled allyl methyl sulfide structure, same viewing axis"></svg></figure>
+</div>
+<div class="slider"><label for="view">Rotate both views together <output id="viewLabel" for="view">32°</output></label><input id="view" type="range" min="-75" max="75" value="32" step="1"><div class="quiet">At 0°, look down the same C–C bond in both structures. Gold is sulfur; dashed gold highlights the S-side bond. Rotation changes the view, not the coordinates.</div></div>
+<p class="quiet">Rendered from the two archived XYZ files, with aligned cameras and the same scale. Torsion labels use the report convention (180° offset from the standard signed XYZ dihedral for the stated atom order). The shortest angular difference is about 159°. These are structures of one product, not a trajectory.</p>
+<div class="plot" aria-label="S4 carbon minus sulfur product contrast in kcal per mole">
+<h3>The contrast went from positive to near zero</h3><p class="quiet">Carbon-channel products minus sulfur-channel products, kcal/mol. Zero is the center; neither side is a rate.</p>
+<div class="row"><span>Archived revDSD</span><span class="axis" aria-hidden="true"><span class="bar pos" style="--start:50%;--width:36.83%"></span></span><b class="num">+2.21</b></div>
+<div class="row"><span>Rescored minima</span><span class="axis" aria-hidden="true"><span class="bar" style="--start:32%;--width:18%"></span></span><b class="num">−1.08</b></div>
+<div class="row"><span>Restricted 310 K ensemble</span><span class="axis" aria-hidden="true"><span class="bar" style="--start:40.67%;--width:9.33%"></span></span><b class="num">−0.56</b></div>
+</div>
+<p class="readout"><strong>What survived:</strong> the chain-length trend. <strong>What didn’t:</strong> a reliable sign at S₄. The structural correction moved the estimate; it did not prove which channel wins. All 112 conformers came from a 2 kcal/mol xTB window, so conformers outside the window could still matter.</p>
+<details class="note"><summary>Why the sixth calculation was not a sixth geometry test</summary><p>It reduced uncertainty about using a different energy model on the archived inputs, not uncertainty about the inputs themselves. The deeper search also found that revDSD’s best <code>AA_tail3</code> and <code>AA_tail4</code> structures ranked tenth and seventeenth at xTB. Even picking xTB’s favorite after a broader search was not enough.</p><p>Methods: ORCA revDSD-PBEP86-D4/2021, def2-TZVPPD, CPCM water on GFN2-xTB/ALPB-water structures. Archived run: four processes, MaxCore 2,000 MB per process, 3 min 7 s batch. See the archived input/output and band logs for grid and per-job settings. The 310 K number reweights restricted electronic conformer energies; it is not a full solution free energy.</p></details>
+<p><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid">Original four-seed benchmark and XYZ</a> · <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4">Correction, wide-band XYZ and scripts</a></p>
+</section>
+<section class="sheet" aria-labelledby="nac"><span class="badge open">02 · Open question</span><h2 id="nac">NAC still traps. The fate of the trapped product is model-sensitive.</h2>
+<p>These calculations ask whether a second <strong>aminochrome</strong> can oxidize the NAC adduct. They don’t ask whether oxygen can do it, how fast it happens, or whether a cell benefits.</p>
+<div class="chartgrid">
+<div class="plot"><h3>Trapping</h3><p class="quiet">Electronic ΔE, kcal/mol · one-sided axis: −50 to 0</p>
+<div class="row"><span>GFN2-xTB</span><span class="axis" style="--zero:100%" aria-hidden="true"><span class="bar" style="--start:23.92%;--width:76.08%"></span></span><b class="num">−38.04</b></div>
+<div class="row"><span>GFN1-xTB</span><span class="axis" style="--zero:100%" aria-hidden="true"><span class="bar" style="--start:9.46%;--width:90.54%"></span></span><b class="num">−45.27</b></div>
+<div class="row"><span>PBE</span><span class="axis" style="--zero:100%" aria-hidden="true"><span class="bar" style="--start:82.30%;--width:17.70%"></span></span><b class="num">−8.85</b></div></div>
+<div class="plot"><h3>Formal reoxidation</h3><p class="quiet">Electronic ΔE, kcal/mol · centered axis: −8 to +8</p>
+<div class="row"><span>GFN2-xTB</span><span class="axis" aria-hidden="true"><span class="bar" style="--start:5.25%;--width:44.75%"></span></span><b class="num">−7.16</b></div>
+<div class="row"><span>GFN1-xTB</span><span class="axis" aria-hidden="true"><span class="bar" style="--start:10.56%;--width:39.44%"></span></span><b class="num">−6.31</b></div>
+<div class="row"><span>PBE</span><span class="axis" aria-hidden="true"><span class="bar pos" style="--start:50%;--width:22.75%"></span></span><b class="num">+3.64</b></div></div></div>
+<p class="readout"><strong>What would change our minds:</strong> check the same atom-balanced exchange across a small matched ensemble of conformers and defined protonation states. First isolate method changes on identical geometries; then test how relaxation and sampling affect the sign.</p>
+<details class="note"><summary>Models, settings and limits</summary><p>GFN2/GFN1-xTB: ALPB water, default quadrature, one thread, no configured memory cap. PySCF 2.14.0 PBE/6-31+G: DF-J/ddCOSMO water, XC grid 0, GFN2-xTB selected geometries, one thread and LOAD 650 MB per point. For the full six-point accepted set: 16,264–32,600 XC points, 46–359 s per point, 399–673 MiB peak RSS. Signs are electronic endpoints, not free energies or measured rates.</p></details>
+<p><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md">NAC source data and matched reactions</a></p>
+</section>
+<footer>Research record · Negative results stay visible. No claim about cellular protection follows from either example.</footer>
+</main>
+<script type="application/json" id="coords">{"angles":[-131.6,69.7],"coords":[[[0.21415,2.76114,1.00141],[1.11834,1.25849,1.47295],[0.0,0.0,0.74744],[-0.0,-0.0,-0.74744],[1.09473,-0.0,-1.48643],[0.78483,3.59915,1.38668],[0.14975,2.81182,-0.08155],[-0.77422,2.74291,1.4522],[0.37549,-0.94566,1.13915],[-0.99382,0.18344,1.15336],[-0.97783,0.0062,-1.20866],[2.07281,0.01401,-1.03386],[1.05752,-0.00523,-2.56127]],[[0.78302,-2.67045,0.85829],[-0.59839,-1.61698,1.38456],[0.0,0.0,0.74236],[0.0,-0.0,-0.74236],[1.09792,-0.0,-1.47839],[0.92586,-2.55848,-0.21267],[1.67838,-2.38505,1.40281],[0.50456,-3.69015,1.09955],[-0.70544,0.72464,1.14619],[0.99266,0.16856,1.15833],[-0.97743,-0.05353,-1.20194],[1.06105,-0.0221,-2.55349],[2.07803,0.04168,-1.03185]]]}</script>
+<script>
+"use strict";
+const model=JSON.parse(document.getElementById("coords").textContent);
+const elements=["C","S","C","C","C","H","H","H","H","H","H","H","H"];
+const links=[[0,1],[1,2],[2,3],[3,4],[0,5],[0,6],[0,7],[2,8],[2,9],[3,10],[4,11],[4,12]];
+const colors={C:"#315347",S:"#e7ad42",H:"#f3f3e9"};
+function project(a,angle){
+ const t=angle*Math.PI/180,c=Math.cos(t),s=Math.sin(t);
+ return a.map(([x,y,z])=>[210+30*(c*x+s*z),127-30*y,-s*x+c*z]);
+}
+function draw(svg,i,angle){
+ const p=project(model.coords[i],angle),objects=[];
+ for(const [a,b] of links){
+  const [x,y,z]=p[a],[u,v,w]=p[b],h=elements[b]==="H",em=a===1&&b===2;
+  const len=Math.hypot(u-x,v-y)||1, dx=-2.8*(v-y)/len,dy=2.8*(u-x)/len;
+  const mk=(x,y,u,v,w,c,d="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" '+d+'/>';
+  const markup=a===3&&b===4?mk(x+dx,y+dy,u+dx,v+dy,3.3,"#5b7768")+mk(x-dx,y-dy,u-dx,v-dy,3.3,"#5b7768"):mk(x,y,u,v,em?6:h?2.4:4.5,em?"#be8122":h?"#8b9e91":"#5b7768",em?'stroke-dasharray="6 4"':"");
+  objects.push([(z+w)/2-.01,markup]);
+ }
+ for(const [j,[x,y,z]] of p.entries()){
+  const e=elements[j],r=e==="H"?5.2:e==="S"?14:10.5;
+  objects.push([z,'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+colors[e]+'" stroke="#41594b" stroke-width="1.35"/>'+(e==="S"?'<text x="'+x+'" y="'+(y+4)+'" text-anchor="middle">S</text>':"")]);
+ }
+ svg.innerHTML='<line x1="210" x2="210" y1="25" y2="230" stroke="#82978b" opacity=".32" stroke-dasharray="3 5"/>'+objects.sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join("");
+}
+const view=document.getElementById("view");
+function redraw(){const angle=Number(view.value);document.getElementById("viewLabel").value=angle+"°";draw(document.getElementById("oldMol"),0,angle);draw(document.getElementById("newMol"),1,angle);}
+view.addEventListener("input",redraw);redraw();
+</script></body></html>
