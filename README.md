@@ -6,7 +6,7 @@ Computational studies of dopamine oxidation, ring closure, semiquinone reactions
 
 > **Why there are two research rings.** NQO1 offers a two-electron route for reducing aminochrome without releasing a free semiquinone in that enzyme step. P187S weakens FAD binding and protein stability in biochemical studies ([Pey et al.](https://pubmed.ncbi.nlm.nih.gov/25179580/)); genotype–phenotype work measured low activity in particular samples ([Siegel et al.](https://pubmed.ncbi.nlm.nih.gov/10208650/)). Neither establishes residual NQO1 activity in dopaminergic neurons or tells us which backup branch carries flux. The [NQO1 notebook](https://nqo1.wordpress.com/nqo1-beginners-guide/) asks how to preserve enzyme function; this repo asks what happens to the chemistry when quinones and radicals are intercepted by other routes.
 
-[ORCA run ledger: methods, grids, and compute load](analysis/orca-run-ledger/README.md) · [Audited gap map and next tests](analysis/redox-mechanism-notes/GAP_MAP.md) · [Repository corrections and checks](analysis/pathway-gap-review/REPOSITORY_REPAIR.md)
+[ORCA run ledger: methods, grids, and compute load](analysis/orca-run-ledger/README.md) · [Audited gap map and next tests](analysis/redox-mechanism-notes/GAP_MAP.md) · [Repository corrections and checks](analysis/pathway-gap-review/REPOSITORY_REPAIR.md) · [Project cleanup and active scope](analysis/pathway-gap-review/PROJECT_CLEANUP.md)
 
 ## Two findings that changed a decision
 
