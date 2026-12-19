@@ -6,7 +6,7 @@
 
 This is a computational chemistry screen, not a biochemical or clinical recommendation. Experimental positive control: [human GSTM2-2-catalyzed aminochrome–glutathione conjugation](https://pubmed.ncbi.nlm.nih.gov/9038184/); the endpoint used here is the reported **C4-S glutathionyl dihydroxyindoline scaffold**, without the enzyme.
 
-[Reaction matrix](reaction_matrix.csv) · [Full reproducibility archive](reproduction.zip)
+[Lipoate and antioxidant follow-up](LIPOATE_AND_ANTIOXIDANTS.md) · [Reaction matrix](reaction_matrix.csv) · [Full reproducibility archive](reproduction.zip)
 
 ![DFT endpoint comparisons by donor and target](sulfur-donor-dft-panel.png)
 
