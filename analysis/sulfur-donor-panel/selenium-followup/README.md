@@ -57,6 +57,12 @@ Values in cm⁻¹. The calculated first overtone differs from twice the calculat
 
 ![Calculated O–O stretch potential and ladder, with benchmark discrepancy noted in text](superoxide-ladder.png)
 
+## Post-checkpoint status
+
+A later, balanced PBE/def2-SVPD endpoint check on the **ring-closed neutral leukoaminochrome semiquinone** returned **+15.71 kcal/mol (methylthiol)** versus **+7.62 kcal/mol (methylselenol)** before the cloud computer reset. Both are uphill in that model, unlike the marginally downhill methylselenol result for the open-chain radical. The closed-pair raw output could not be recovered after the reset, so these are recorded summary values only and are not added to the seven archived, reproducible comparisons.
+
+The full selenoneine tautomer comparison and full GSH/GSSH adduct DFT did not produce a recoverable result. Their incomplete rows are not negative findings. This panel therefore does not establish an advantage for full selenoneine or glutathione persulfide, and it does not validate a catalytic pathway.
+
 ## What earns a reaction-path calculation
 
 1. For GSSH vs. GSH, first establish a robust difference in matched microstates and check both oxidation of the adduct and competing pathways. For selenoneine, require the result to survive the selone/selenol comparison, not just the methyl Se–H proxy.
