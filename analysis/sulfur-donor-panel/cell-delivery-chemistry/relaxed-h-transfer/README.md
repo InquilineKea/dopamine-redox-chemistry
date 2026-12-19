@@ -8,7 +8,7 @@ We vary donor–H and acceptor–H distances as two coordinates, allowing all ot
 - **soft/tight:** same two distance targets, harmonic penalties of 40 and 75 eV/Å², respectively; target tolerances 0.045 and 0.040 Å, force threshold 0.045 eV/Å and 245-step limit. The raw electronic energy without the artificial penalty is tabulated. Tight repeats start from soft geometries where available.
 - **Acceptance:** optimizer convergence, preserved heavy-atom connectivity, no H captured by the wrong atom, two distances within defined tolerance. Peak process RSS and per-point elapsed wall time are in the CSV. Each point requested one CPU thread. Independent orientations ran in parallel; the running modafinil DFT force check was not cancelled.
 
-Checkpoint: 20/40 exact points, 10/20 soft points and 17/20 tighter points accepted so far.
+Checkpoint: 20/40 exact points, 10/20 soft points and 17/20 tighter points accepted in the completed grid.
 
 ## Profiles, electronic kcal/mol relative to that same profile's donor-like node
 
@@ -36,7 +36,7 @@ A dash is not zero: either that point or its donor-like reference is missing/rej
 ## Unconstrained saddle validation
 
 - **ascH_ascH_0_1_2**: candidate not verified: IRC gates not all met; appreciable imaginary frequencies: 784.3i. forward → acceptor, converged=False, skeleton retained=True; reverse → acceptor, converged=False, skeleton retained=True.
-- **retry_allylSSH_0_0_1**: started; appreciable imaginary frequencies: none recorded. 
+- **retry_allylSSH_0_0_1**: failed the appreciable H-transfer-mode gate; appreciable imaginary frequencies: none recorded. 
 - **retry_allylSSH_0_1_1**: failed the appreciable H-transfer-mode gate; appreciable imaginary frequencies: none recorded. 
 - **tight_allylSSH_0_1_1**: failed the appreciable H-transfer-mode gate; appreciable imaginary frequencies: none recorded. 
 
