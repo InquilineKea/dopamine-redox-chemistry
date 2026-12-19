@@ -1,0 +1,1776 @@
+[
+  {
+    "model": "GFN2-xTB via tblite 0.8.0, ASE 3.30.0; ALPB water; default quadrature, accuracy .16, spin-polarized doublets",
+    "reference": "separated microstate electronic energies; no kinetics, pH averaging, spin eigenfunction or biological efficacy",
+    "threads": 1,
+    "load": "no explicit memory limit",
+    "wall_s": 17.668108945,
+    "peak_RSS_MiB": 117.98046875,
+    "states": {
+      "AC": {
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -863.5380032770915,
+        "relaxed_eV": -863.5380032770915,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.002406998916723773,
+        "wall_s": 0.0352066490000027,
+        "xyz_sha256": "25c4ac24e5c2a5ce0b3a0aad7b4068ee6f4d29fe7dbdd218e34960b03411aaf3"
+      },
+      "ACm": {
+        "formula": "C8H7NO2",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -871.8015128977186,
+        "relaxed_eV": -872.0088652171557,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.053345132406085696,
+        "wall_s": 0.14054989000001683,
+        "xyz_sha256": "f0e8cfdaf0862f7f7d1f2e1a1c62a84db8c340112ee2aa374b3fb730612bd585"
+      },
+      "LAC": {
+        "formula": "C8H9NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -892.501680037065,
+        "relaxed_eV": -892.501680037065,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.0009807310576682813,
+        "wall_s": 0.022576186000009102,
+        "xyz_sha256": "82a2bcc5ad3f825c10124feff7b05af946d87a876c22b9614c216e80d6156c97"
+      },
+      "SQ_O0": {
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -877.5318230235569,
+        "relaxed_eV": -877.9616243342615,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05328942102959197,
+        "wall_s": 0.24933997299999078,
+        "xyz_sha256": "0a90719a7b12bf59828db1919884a508a583d27dc99c0ae26891c28cd22a2a48"
+      },
+      "SQ_O7": {
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -877.1779064939554,
+        "relaxed_eV": -877.5629836824103,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05201389098204659,
+        "wall_s": 0.2147211870000092,
+        "xyz_sha256": "c10e3207c6bd690df070e4b9a377f2807c7951629f90d047a6957092f12afc57"
+      },
+      "asc": {
+        "formula": "C6H7O6",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -1119.82890112905,
+        "relaxed_eV": -1120.0048738365176,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.048210019521355105,
+        "wall_s": 0.6794702709999854,
+        "xyz_sha256": "655b37e5ee0aaf05f841593a27cd58034fa6aa5183a7b87784408723fc66c050"
+      },
+      "ascRad": {
+        "formula": "C6H6O6",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -1104.9280306127864,
+        "relaxed_eV": -1105.3254773116178,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.033091327099044394,
+        "wall_s": 0.2759103360000097,
+        "xyz_sha256": "d9135ba80a389b48dc1a74fcfe5fd6ca836faada83d94ec33bd54dd31168b3d0"
+      },
+      "cys": {
+        "formula": "C3H7NO2S2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -750.1219367085068,
+        "relaxed_eV": -750.1220566154672,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.02562869714020977,
+        "wall_s": 0.030029449000011255,
+        "xyz_sha256": "416e1007ced05255a0629cede96077f3602c4e7d59d98626aad649d5026c2378"
+      },
+      "cysRad": {
+        "formula": "C3H6NO2S2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -735.9097160516893,
+        "relaxed_eV": -735.9099731879152,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.037713842872847,
+        "wall_s": 0.030838037000023633,
+        "xyz_sha256": "2d11036b1d4d859347cab31bc18c797f4f4951b032b13efc1c723d0d0e50a736"
+      },
+      "cysAnion": {
+        "formula": "C3H6NO2S2",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -745.0858729132557,
+        "relaxed_eV": -745.179623829182,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04920291106398254,
+        "wall_s": 0.45177545399999985,
+        "xyz_sha256": "ac86eb93dcc03ccb7fe4a0de4b26c7d1fb99ef8df15813f72b83dc7c041b5459"
+      },
+      "cysAnionOx": {
+        "formula": "C3H6NO2S2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -735.8265404538716,
+        "relaxed_eV": -735.908140096837,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.03589173560583408,
+        "wall_s": 0.10038599000000659,
+        "xyz_sha256": "ad3472075b8a7ab6ddfd38abcc2d5ddd64b0ca796f4d8979b752c8959fcc52cf"
+      },
+      "tetra": {
+        "formula": "C6H12N2O4S4",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1473.4452725704311,
+        "relaxed_eV": -1473.4452725704311,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04474388169721137,
+        "wall_s": 0.13300142900001788,
+        "xyz_sha256": "da6d4b7856fc96d9b93ca9b319089073ccbe45cb853c8b2b1b9ff54e1b90d85e"
+      },
+      "tro": {
+        "formula": "C14H17O4",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -1504.895483681075,
+        "relaxed_eV": -1504.895483681075,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04485124935075584,
+        "wall_s": 0.08016447399998583,
+        "xyz_sha256": "efa7f8640fc0b6eda57359ef22cd452b263c6a8c5519adc6411e51dea15a228e"
+      },
+      "troRad": {
+        "formula": "C14H16O4",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -1490.2018449678274,
+        "relaxed_eV": -1490.2018449678274,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.041954911276779985,
+        "wall_s": 0.08190577499999563,
+        "xyz_sha256": "fecf2e9e392f7e964db9712157a35dd991d821fd18e18ef85e095b2cbdc4703a"
+      },
+      "DHA": {
+        "formula": "C6H6O6",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1095.4197409298479,
+        "relaxed_eV": -1095.4197409298479,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.02545047241846036,
+        "wall_s": 0.023444366000006767,
+        "xyz_sha256": "422df9a58f48f10db7ee1d7375c43ec2a58c00f5a71c294b9531e16bb4e3d2c5"
+      },
+      "DHA_hyd_A": {
+        "formula": "C6H8O7",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1236.5181956463975,
+        "relaxed_eV": -1236.5181956463975,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.02877554683518933,
+        "wall_s": 0.028719260000002578,
+        "xyz_sha256": "0b364a74cf3293e50da0e3d58c86c560c557ddc9d847ee89e83b9d1df44c8faa"
+      },
+      "DHA_hyd_B": {
+        "formula": "C6H8O7",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1236.5469763268397,
+        "relaxed_eV": -1236.5469763268397,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.029829282453331853,
+        "wall_s": 0.029429601999993338,
+        "xyz_sha256": "a7473d8078a2a681a52ef28ac766ac15de59eefe7d561803d720b1fa1e25864d"
+      },
+      "water": {
+        "formula": "H2O",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -138.37065733202937,
+        "relaxed_eV": -138.37065733202937,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.02070356014026303,
+        "wall_s": 0.0026837279999938346,
+        "xyz_sha256": "7792bf71d057836a137e8f46fbe1fd91497b12a87fb40ec96ecd0eed83b3eea9"
+      },
+      "formic": {
+        "formula": "CH2O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -307.31257659818834,
+        "relaxed_eV": -307.31257659818834,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.034051361473033843,
+        "wall_s": 0.003429990000000771,
+        "xyz_sha256": "7d1c00521c1b188552d2bc0f6c6ba7f121c992688dbb2ddd6e3e76a1d403bbb5"
+      },
+      "formate": {
+        "formula": "CHO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -302.25934304767776,
+        "relaxed_eV": -302.25934304767776,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.01871573939370223,
+        "wall_s": 0.003446781000008059,
+        "xyz_sha256": "cfc13bee5e2b28037c55835d3566e35beae020ac4d86acc947adc98736ae9211"
+      },
+      "egt": {
+        "formula": "C9H15N3O2S",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1281.7804560925365,
+        "relaxed_eV": -1282.3780048944318,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05082568905028476,
+        "wall_s": 1.7164144040000053,
+        "xyz_sha256": "690a8db0a506913568cc850cc07a7fa9aec9774004c434eb88da50bfe4d77256"
+      },
+      "egt1": {
+        "formula": "C9H14N3O2S",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1266.6248049431863,
+        "relaxed_eV": -1267.4280677591544,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.053991219389046795,
+        "wall_s": 2.376066769000005,
+        "xyz_sha256": "cf8d5ba831413e8d1c3303d3ea6a65855327f22816a39b2e7de1a44c4acbc5aa"
+      },
+      "egt2": {
+        "formula": "C9H14N3O2S",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1266.6756240531163,
+        "relaxed_eV": -1267.5093481094968,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05274409698970809,
+        "wall_s": 3.0899118930000213,
+        "xyz_sha256": "df708025a807726aea92c166bf1864537590e1d049e2a54a23b0696a26045123"
+      },
+      "ascOx": {
+        "formula": "C6H7O6",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1109.1932203812642,
+        "relaxed_eV": -1109.9283967725253,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04358670382428805,
+        "wall_s": 0.4897981599999923,
+        "xyz_sha256": "bf0e535139bd444e80df8b0472b3442b3947b75a5b7582f9b0814773c2994192"
+      },
+      "cysOx": {
+        "formula": "C3H7NO2S2",
+        "charge": 1,
+        "multiplicity": 2,
+        "frozen_eV": -739.2239035986767,
+        "relaxed_eV": -739.5472383580127,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04290266722311943,
+        "wall_s": 1.0659588720000102,
+        "xyz_sha256": "6a67e2d292225550598bfe6013bd67f9d481ddd1d92b3ea56d7fc2370a07edae"
+      },
+      "troOx": {
+        "formula": "C14H17O4",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1495.1722686996875,
+        "relaxed_eV": -1495.4033401353556,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.054116988175215576,
+        "wall_s": 1.5868380519999903,
+        "xyz_sha256": "621e35acdfc1071c5517c52dfaf01336fbe08b3d564a2d628d824d7b23b89e14"
+      },
+      "egtOx": {
+        "formula": "C9H15N3O2S",
+        "charge": 1,
+        "multiplicity": 2,
+        "frozen_eV": -1271.5261228495553,
+        "relaxed_eV": -1272.2626845220389,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.054437474035934005,
+        "wall_s": 4.721847340000011,
+        "xyz_sha256": "b53d63523d140d489484534cd68523d044e6995130ef547ec1dbf401a3d6f6c1"
+      }
+    },
+    "reactions": {
+      "ascRad-first-SQ_O0": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 20.917087633962534,
+        "relaxed_kcal_mol": 5.898322399650197
+      },
+      "ascRad-repair-SQ_O0": {
+        "reactants": [
+          "asc",
+          "SQ_O0"
+        ],
+        "products": [
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -1.5908664172589542,
+        "relaxed_kcal_mol": 3.21327568844829
+      },
+      "ascRad-first-SQ_O7": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 29.078596682048495,
+        "relaxed_kcal_mol": 15.091194206691128
+      },
+      "ascRad-repair-SQ_O7": {
+        "reactants": [
+          "asc",
+          "SQ_O7"
+        ],
+        "products": [
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -9.752375465344917,
+        "relaxed_kcal_mol": -5.9795961185926405
+      },
+      "ascRad-net-2donors": {
+        "reactants": [
+          "asc",
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 19.326221216698336,
+        "relaxed_kcal_mol": 9.11159808810373
+      },
+      "asc-ET": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 54.70356566762851,
+        "relaxed_kcal_mol": 37.02636431374793
+      },
+      "cysRad-first-SQ_O0": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 5.036444632743407,
+        "relaxed_kcal_mol": -4.878173619301149
+      },
+      "cysRad-repair-SQ_O0": {
+        "reactants": [
+          "cys",
+          "SQ_O0"
+        ],
+        "products": [
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -17.471509418483322,
+        "relaxed_kcal_mol": -7.5632203305083
+      },
+      "cysRad-first-SQ_O7": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 13.197953680824128,
+        "relaxed_kcal_mol": 4.314698187734537
+      },
+      "cysRad-repair-SQ_O7": {
+        "reactants": [
+          "cys",
+          "SQ_O7"
+        ],
+        "products": [
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -25.633018466564042,
+        "relaxed_kcal_mol": -16.756092137543988
+      },
+      "cysRad-net-2donors": {
+        "reactants": [
+          "cys",
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -12.435064785739915,
+        "relaxed_kcal_mol": -12.44139394980945
+      },
+      "cys-ET": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 60.75355485298966,
+        "relaxed_kcal_mol": 48.51838522629293
+      },
+      "troRad-first-SQ_O0": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 16.13820873482302,
+        "relaxed_kcal_mol": 6.226755064818474
+      },
+      "troRad-repair-SQ_O0": {
+        "reactants": [
+          "tro",
+          "SQ_O0"
+        ],
+        "products": [
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -6.369745316393223,
+        "relaxed_kcal_mol": 3.5417083536218104
+      },
+      "troRad-first-SQ_O7": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 24.299717782908985,
+        "relaxed_kcal_mol": 15.419626871854161
+      },
+      "troRad-repair-SQ_O7": {
+        "reactants": [
+          "tro",
+          "SQ_O7"
+        ],
+        "products": [
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -14.5312543644687,
+        "relaxed_kcal_mol": -5.651163453413877
+      },
+      "troRad-net-2donors": {
+        "reactants": [
+          "tro",
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 9.768463418440284,
+        "relaxed_kcal_mol": 9.768463418440284
+      },
+      "tro-ET": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 33.66160524573101,
+        "relaxed_kcal_mol": 23.55131328445915
+      },
+      "egt1-first-SQ_O0": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 26.792468601763048,
+        "relaxed_kcal_mol": 12.137137077113715
+      },
+      "egt1-repair-SQ_O0": {
+        "reactants": [
+          "egt",
+          "SQ_O0"
+        ],
+        "products": [
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 4.284514550546804,
+        "relaxed_kcal_mol": 9.452090365906566
+      },
+      "egt1-first-SQ_O7": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 34.95397764984901,
+        "relaxed_kcal_mol": 21.330008884149404
+      },
+      "egt1-repair-SQ_O7": {
+        "reactants": [
+          "egt",
+          "SQ_O7"
+        ],
+        "products": [
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -3.8769944975286723,
+        "relaxed_kcal_mol": 0.25921855886039175
+      },
+      "egt1-net-2donors": {
+        "reactants": [
+          "egt",
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 31.076983152320338,
+        "relaxed_kcal_mol": 21.589227443009793
+      },
+      "egt-ET": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egtOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 45.90948330465603,
+        "relaxed_kcal_mol": 37.92211228383538
+      },
+      "egt2-first-SQ_O0": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 25.62055208807432,
+        "relaxed_kcal_mol": 10.262767672835254
+      },
+      "egt2-repair-SQ_O0": {
+        "reactants": [
+          "egt",
+          "SQ_O0"
+        ],
+        "products": [
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 3.1125980368475883,
+        "relaxed_kcal_mol": 7.5777209616281045
+      },
+      "egt2-first-SQ_O7": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 33.78206113614979,
+        "relaxed_kcal_mol": 19.455639479870943
+      },
+      "egt2-repair-SQ_O7": {
+        "reactants": [
+          "egt",
+          "SQ_O7"
+        ],
+        "products": [
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -5.048911011227888,
+        "relaxed_kcal_mol": -1.6151508454180696
+      },
+      "egt2-net-2donors": {
+        "reactants": [
+          "egt",
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 28.733150124932394,
+        "relaxed_kcal_mol": 17.84048863446336
+      },
+      "persulfide_anion_ET": {
+        "reactants": [
+          "cysAnion",
+          "AC"
+        ],
+        "products": [
+          "cysAnionOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 22.96422017349323,
+        "relaxed_kcal_mol": 18.46277711061094
+      },
+      "cys-net-with-tetrasulfide": {
+        "reactants": [
+          "cys",
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "tetra",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -49.9278365913787,
+        "relaxed_kcal_mol": -49.92230635100384
+      },
+      "asc-single-donor-proton-reference-DHA": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": 11.500686980559339,
+        "relaxed_kcal_mol": 15.558714012603987
+      },
+      "asc-second-proton-reference-DHA-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -9.416400653413682,
+        "relaxed_kcal_mol": 9.660391612948548
+      },
+      "asc-second-proton-reference-DHA-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -17.57790970148916,
+        "relaxed_kcal_mol": 0.46751980591286085
+      },
+      "asc-single-donor-proton-reference-DHA_hyd_A": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -51.403814993885376,
+        "relaxed_kcal_mol": -47.34578796184073
+      },
+      "asc-second-proton-reference-DHA_hyd_A-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -72.32090262784791,
+        "relaxed_kcal_mol": -53.24411036148568
+      },
+      "asc-second-proton-reference-DHA_hyd_A-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -80.48241167593388,
+        "relaxed_kcal_mol": -62.436982168531856
+      },
+      "asc-single-donor-proton-reference-DHA_hyd_B": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -52.067513250939164,
+        "relaxed_kcal_mol": -48.009486218894516
+      },
+      "asc-second-proton-reference-DHA_hyd_B-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -72.9846008849017,
+        "relaxed_kcal_mol": -53.90780861853947
+      },
+      "asc-second-proton-reference-DHA_hyd_B-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -81.14610993298767,
+        "relaxed_kcal_mol": -63.100680425585644
+      }
+    },
+    "egt_site_atom_indices": [
+      [
+        8,
+        28
+      ],
+      [
+        11,
+        29
+      ]
+    ]
+  },
+  {
+    "model": "GFN1-xTB via tblite 0.8.0, ASE 3.30.0; ALPB water; default quadrature, accuracy .16, spin-polarized doublets",
+    "reference": "separated microstate electronic energies; no kinetics, pH averaging, spin eigenfunction or biological efficacy",
+    "threads": 1,
+    "load": "no explicit memory limit",
+    "wall_s": 22.572829850999995,
+    "peak_RSS_MiB": 122.42578125,
+    "states": {
+      "AC": {
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -905.0109654262126,
+        "relaxed_eV": -905.0381295928293,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04614999864872163,
+        "wall_s": 0.13610457000001475,
+        "xyz_sha256": "842e8d84eb2b34b8ba6ba431e496d904ed56c0f599744c427091825efc46ca4f"
+      },
+      "ACm": {
+        "formula": "C8H7NO2",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -913.9790786504002,
+        "relaxed_eV": -914.1472587138065,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.0358498282689001,
+        "wall_s": 0.20246777299999508,
+        "xyz_sha256": "ab166a05cfe8628193d15320cfe0a0e4e7caf0129a4f05464872291ca17fb1f3"
+      },
+      "LAC": {
+        "formula": "C8H9NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -935.9547709655477,
+        "relaxed_eV": -935.984138493009,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05058283655043104,
+        "wall_s": 0.2150698130000137,
+        "xyz_sha256": "b6139b74ca0f4e3cfbdcc7d74a0b0eb3e01eb179db887a75e520109984b344e7"
+      },
+      "SQ_O0": {
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -919.7708949769767,
+        "relaxed_eV": -920.323880020859,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04784791878101816,
+        "wall_s": 0.37738721499999883,
+        "xyz_sha256": "3545ea38b57d3bae2052ff4ca58159391d4e33d8b7d9ee594d3188daeab40206"
+      },
+      "SQ_O7": {
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -919.5319175341135,
+        "relaxed_eV": -920.0478642837746,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04832208719338252,
+        "wall_s": 0.21191392699998346,
+        "xyz_sha256": "b5c77fa9ea2335e7bdb42c63fff4ef510e722038a48458703387382bfc76e0a4"
+      },
+      "asc": {
+        "formula": "C6H7O6",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -1225.250917895036,
+        "relaxed_eV": -1225.3747575406344,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05361336755209918,
+        "wall_s": 0.31851412399998935,
+        "xyz_sha256": "edfae89b79f2415eca38e4b57c5d35a0062acc1ee5ed5b2e2b90633653e5f72b"
+      },
+      "ascRad": {
+        "formula": "C6H6O6",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -1209.343040632447,
+        "relaxed_eV": -1209.8365738495456,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.03953326002221754,
+        "wall_s": 0.3335335120000025,
+        "xyz_sha256": "bc2966a86598535dcbb51ee75b25d08012ee1adcdd70c66f10c8ad93a0d63abd"
+      },
+      "cys": {
+        "formula": "C3H7NO2S2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -820.4976335723201,
+        "relaxed_eV": -820.5583843441335,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05457832262830826,
+        "wall_s": 0.2991328369999735,
+        "xyz_sha256": "28d90aee292089a04b388a03301c6163c8f479e26b3971d10433785b316a76c3"
+      },
+      "cysRad": {
+        "formula": "C3H6NO2S2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -804.736668631745,
+        "relaxed_eV": -804.8029643913057,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.050903018752027275,
+        "wall_s": 0.5012967079999839,
+        "xyz_sha256": "093e2938f341432df6e5ed8307ac2bfa0ab3440ac59a019e598eb42142d469cd"
+      },
+      "cysAnion": {
+        "formula": "C3H6NO2S2",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -813.0806427628237,
+        "relaxed_eV": -814.4876838209833,
+        "accepted_relaxed": false,
+        "converged": true,
+        "connectivity": false,
+        "max_force_eV_A": 0.05471268197823074,
+        "wall_s": 1.9434270739999988,
+        "xyz_sha256": "c5c88390e832cdfe74c5f339ea68c374b1ba9a8d33667eb3e99f86bdaf2de01e"
+      },
+      "cysAnionOx": {
+        "formula": "C3H6NO2S2",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -804.6333841970261,
+        "relaxed_eV": -804.8028757998559,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.054894494249775494,
+        "wall_s": 0.5623444629999881,
+        "xyz_sha256": "5a7de35cfa712a373f254eb0c7141585473bd4a61192b103eed133cbf13b72d3"
+      },
+      "tetra": {
+        "formula": "C6H12N2O4S4",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1611.9554670590655,
+        "relaxed_eV": -1612.1174431427132,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05228439527362304,
+        "wall_s": 2.7504399290000094,
+        "xyz_sha256": "b372170a627e7436cb1eef4ba6b2109d35827d8fe8b3424ddc8d0916e58fdbe9"
+      },
+      "tro": {
+        "formula": "C14H17O4",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -1578.0293270397626,
+        "relaxed_eV": -1578.0847918526308,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04775754820908362,
+        "wall_s": 0.754284025000004,
+        "xyz_sha256": "d9444d8c0f0e61bf45fcbd3c23cb6e97261ff601e1cb39185980bcdc856f6d7a"
+      },
+      "troRad": {
+        "formula": "C14H16O4",
+        "charge": -1,
+        "multiplicity": 2,
+        "frozen_eV": -1562.4486679001086,
+        "relaxed_eV": -1562.503634734063,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04945362382696844,
+        "wall_s": 0.9971037749999994,
+        "xyz_sha256": "e9b0bef4f7ab1d0b12c359febe4b31995af6d7804902218dc032b2e8465268fc"
+      },
+      "DHA": {
+        "formula": "C6H6O6",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1199.5829714714744,
+        "relaxed_eV": -1199.605813790714,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05238469265445947,
+        "wall_s": 0.1276981649999982,
+        "xyz_sha256": "7cb60bdb2f0a4ca7bacea4bf6dfc659e3f9410d474cca96e644a6e9f88a84f02"
+      },
+      "DHA_hyd_A": {
+        "formula": "C6H8O7",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1359.699474510483,
+        "relaxed_eV": -1359.734815210803,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.051079318978065745,
+        "wall_s": 0.2175527450000061,
+        "xyz_sha256": "297b3c0204154e182841cbbca2c60b53ff19484cf3dcf2ab27379dab55fa7b21"
+      },
+      "DHA_hyd_B": {
+        "formula": "C6H8O7",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1359.6704731936022,
+        "relaxed_eV": -1359.7580307830897,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04690424396662891,
+        "wall_s": 0.7217953329999887,
+        "xyz_sha256": "923b75a31760bd89c358f621cf63d6dcac87d84e1d53f969f7b0a64d8e233424"
+      },
+      "water": {
+        "formula": "H2O",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -157.55103726390857,
+        "relaxed_eV": -157.56092184252498,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.052751372933160005,
+        "wall_s": 0.008757580999997572,
+        "xyz_sha256": "b87bc5f9b7668e76a32b0b3606a41bcd554af6b9173532f9312ea8593f6ed686"
+      },
+      "formic": {
+        "formula": "CH2O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -342.8550789621392,
+        "relaxed_eV": -342.866717556474,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05320326890145904,
+        "wall_s": 0.019759445999994796,
+        "xyz_sha256": "1bbf0a8e234051a1fbb589a3ac1dd3d5da9eb8fd4c8a58f8e2c953071e490fb6"
+      },
+      "formate": {
+        "formula": "CHO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "frozen_eV": -336.9303447965057,
+        "relaxed_eV": -336.95829459071444,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.036473458371527684,
+        "wall_s": 0.014096714999993765,
+        "xyz_sha256": "0db51e469b3504fa3a176a8e9c2133d731ab3cad6ae5a1d5b086dda7dddbc0cc"
+      },
+      "egt": {
+        "formula": "C9H15N3O2S",
+        "charge": 0,
+        "multiplicity": 1,
+        "frozen_eV": -1354.9302472072063,
+        "relaxed_eV": -1355.3598166963975,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04963446439377237,
+        "wall_s": 1.2564149739999948,
+        "xyz_sha256": "452021061a7fe3fb8acec9ba6e2a1eedaea89a3795a69bbbc018517a53b3456a"
+      },
+      "egt1": {
+        "formula": "C9H14N3O2S",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1339.0283600105329,
+        "relaxed_eV": -1339.5803855721101,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.049649534028975484,
+        "wall_s": 1.5245367080000278,
+        "xyz_sha256": "f6d9b375e7276278d385571ee836d5a033576942199b35487f7199999be04d61"
+      },
+      "egt2": {
+        "formula": "C9H14N3O2S",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1339.0206998636547,
+        "relaxed_eV": -1339.577962835918,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05164553965219726,
+        "wall_s": 1.619297587999995,
+        "xyz_sha256": "360d87a91f6f7b540cbcb0c37875cecdead75e88150537fe69aea135c04c9ab2"
+      },
+      "ascOx": {
+        "formula": "C6H7O6",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1214.1153104632172,
+        "relaxed_eV": -1214.8388051438108,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.05041364672584744,
+        "wall_s": 0.6637209090000056,
+        "xyz_sha256": "8b877c207190648796042b88e1b16e97e664f400ea1e9184a5be3e212fb43a4d"
+      },
+      "cysOx": {
+        "formula": "C3H7NO2S2",
+        "charge": 1,
+        "multiplicity": 2,
+        "frozen_eV": -808.4511593170412,
+        "relaxed_eV": -809.2287847582402,
+        "accepted_relaxed": false,
+        "converged": true,
+        "connectivity": false,
+        "max_force_eV_A": 0.052993760706147294,
+        "wall_s": 1.0638582119999853,
+        "xyz_sha256": "d9b67b1ad0e3669bfd880e807daf4c5e35d8803333f2ca3e60ccde8f21506cb7"
+      },
+      "troOx": {
+        "formula": "C14H17O4",
+        "charge": 0,
+        "multiplicity": 2,
+        "frozen_eV": -1567.4132725568318,
+        "relaxed_eV": -1567.8094651245196,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.04575005705184743,
+        "wall_s": 3.1134706069999822,
+        "xyz_sha256": "258affb644dca2e7941b8b201bdf63ceb0881e932b4cf8202ed0f0c556a49d3e"
+      },
+      "egtOx": {
+        "formula": "C9H15N3O2S",
+        "charge": 1,
+        "multiplicity": 2,
+        "frozen_eV": -1344.071047694009,
+        "relaxed_eV": -1344.6304536036728,
+        "accepted_relaxed": true,
+        "converged": true,
+        "connectivity": true,
+        "max_force_eV_A": 0.03979114696411501,
+        "wall_s": 2.614091024000004,
+        "xyz_sha256": "a4d630b67661fb7aad80724283d3b97f9882e83c367f2efb42d6af7f455689cb"
+      }
+    },
+    "reactions": {
+      "ascRad-first-SQ_O0": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 26.472303080442288,
+        "relaxed_kcal_mol": 5.821249329086064
+      },
+      "ascRad-repair-SQ_O0": {
+        "reactants": [
+          "asc",
+          "SQ_O0"
+        ],
+        "products": [
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -6.364681813245523,
+        "relaxed_kcal_mol": -2.8151113238363616
+      },
+      "ascRad-first-SQ_O7": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 31.98325382470536,
+        "relaxed_kcal_mol": 12.18632342767392
+      },
+      "ascRad-repair-SQ_O7": {
+        "reactants": [
+          "asc",
+          "SQ_O7"
+        ],
+        "products": [
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -11.875632557508599,
+        "relaxed_kcal_mol": -9.180185422424216
+      },
+      "ascRad-net-2donors": {
+        "reactants": [
+          "asc",
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascRad",
+          "ascRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 20.10762126720725,
+        "relaxed_kcal_mol": 3.0061380052392157
+      },
+      "asc-ET": {
+        "reactants": [
+          "asc",
+          "AC"
+        ],
+        "products": [
+          "ascOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 49.98360378129964,
+        "relaxed_kcal_mol": 32.903326354807234
+      },
+      "cysRad-first-SQ_O0": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 23.084424456228714,
+        "relaxed_kcal_mol": 10.830836526809044
+      },
+      "cysRad-repair-SQ_O0": {
+        "reactants": [
+          "cys",
+          "SQ_O0"
+        ],
+        "products": [
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -9.752560437459096,
+        "relaxed_kcal_mol": 2.1944758738866192
+      },
+      "cysRad-first-SQ_O7": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 28.595375200497035,
+        "relaxed_kcal_mol": 17.1959106253969
+      },
+      "cysRad-repair-SQ_O7": {
+        "reactants": [
+          "cys",
+          "SQ_O7"
+        ],
+        "products": [
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -15.263511181722171,
+        "relaxed_kcal_mol": -4.170598224695992
+      },
+      "cysRad-net-2donors": {
+        "reactants": [
+          "cys",
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysRad",
+          "cysRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 13.331864018769618,
+        "relaxed_kcal_mol": 13.025312400695665
+      },
+      "cys-ET": {
+        "reactants": [
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "cysOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 70.98869170314028
+      },
+      "troRad-first-SQ_O0": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 18.926473915474894,
+        "relaxed_kcal_mol": 6.812240107594345
+      },
+      "troRad-repair-SQ_O0": {
+        "reactants": [
+          "tro",
+          "SQ_O0"
+        ],
+        "products": [
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -13.910510978223403,
+        "relaxed_kcal_mol": -1.8241205453280802
+      },
+      "troRad-first-SQ_O7": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 24.437424659737967,
+        "relaxed_kcal_mol": 13.1773142061822
+      },
+      "troRad-repair-SQ_O7": {
+        "reactants": [
+          "tro",
+          "SQ_O7"
+        ],
+        "products": [
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -19.421461722486477,
+        "relaxed_kcal_mol": -8.189194643915934
+      },
+      "troRad-net-2donors": {
+        "reactants": [
+          "tro",
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troRad",
+          "troRad",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 5.015962937261977,
+        "relaxed_kcal_mol": 4.988119562255778
+      },
+      "tro-ET": {
+        "reactants": [
+          "tro",
+          "AC"
+        ],
+        "products": [
+          "troOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 38.00242816884044,
+        "relaxed_kcal_mol": 26.893155663561732
+      },
+      "egt1-first-SQ_O0": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 26.33416887906723,
+        "relaxed_kcal_mol": 11.38454729399022
+      },
+      "egt1-repair-SQ_O0": {
+        "reactants": [
+          "egt",
+          "SQ_O0"
+        ],
+        "products": [
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -6.502816014620579,
+        "relaxed_kcal_mol": 2.748186641067795
+      },
+      "egt1-first-SQ_O7": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 31.845119623340793,
+        "relaxed_kcal_mol": 17.749621392567587
+      },
+      "egt1-repair-SQ_O7": {
+        "reactants": [
+          "egt",
+          "SQ_O7"
+        ],
+        "products": [
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -12.01376675889414,
+        "relaxed_kcal_mol": -3.61688745752006
+      },
+      "egt1-net-2donors": {
+        "reactants": [
+          "egt",
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt1",
+          "egt1",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 19.831352864446654,
+        "relaxed_kcal_mol": 14.13273393504753
+      },
+      "egt-ET": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egtOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": 43.60948576163426,
+        "relaxed_kcal_mol": 37.363482952665656
+      },
+      "egt2-first-SQ_O0": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "SQ_O0"
+        ],
+        "frozen_kcal_mol": 26.510816062305874,
+        "relaxed_kcal_mol": 11.440416917749737
+      },
+      "egt2-repair-SQ_O0": {
+        "reactants": [
+          "egt",
+          "SQ_O0"
+        ],
+        "products": [
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -6.3261688313819375,
+        "relaxed_kcal_mol": 2.8040562648377985
+      },
+      "egt2-first-SQ_O7": {
+        "reactants": [
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "SQ_O7"
+        ],
+        "frozen_kcal_mol": 32.021766806579436,
+        "relaxed_kcal_mol": 17.80549101633759
+      },
+      "egt2-repair-SQ_O7": {
+        "reactants": [
+          "egt",
+          "SQ_O7"
+        ],
+        "products": [
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -11.837119575655498,
+        "relaxed_kcal_mol": -3.561017833750056
+      },
+      "egt2-net-2donors": {
+        "reactants": [
+          "egt",
+          "egt",
+          "AC"
+        ],
+        "products": [
+          "egt2",
+          "egt2",
+          "LAC"
+        ],
+        "frozen_kcal_mol": 20.184647230923936,
+        "relaxed_kcal_mol": 14.24447318257705
+      },
+      "persulfide_anion_ET": {
+        "reactants": [
+          "cysAnion",
+          "AC"
+        ],
+        "products": [
+          "cysAnionOx",
+          "ACm"
+        ],
+        "frozen_kcal_mol": -12.01119374665314
+      },
+      "cys-net-with-tetrasulfide": {
+        "reactants": [
+          "cys",
+          "cys",
+          "AC"
+        ],
+        "products": [
+          "tetra",
+          "LAC"
+        ],
+        "frozen_kcal_mol": -43.90740877790283,
+        "relaxed_kcal_mol": -44.8915845508114
+      },
+      "asc-single-donor-proton-reference-DHA": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": 14.963414103517584,
+        "relaxed_kcal_mol": 16.86551186323914
+      },
+      "asc-second-proton-reference-DHA-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -11.508888976924704,
+        "relaxed_kcal_mol": 11.044262534153074
+      },
+      "asc-second-proton-reference-DHA-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic"
+        ],
+        "products": [
+          "DHA",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -17.01983972118778,
+        "relaxed_kcal_mol": 4.679188435575707
+      },
+      "asc-single-donor-proton-reference-DHA_hyd_A": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -44.19763203243333,
+        "relaxed_kcal_mol": -42.35580998936469
+      },
+      "asc-second-proton-reference-DHA_hyd_A-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -70.66993511287562,
+        "relaxed_kcal_mol": -48.17705931845075
+      },
+      "asc-second-proton-reference-DHA_hyd_A-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_A",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -76.18088585713869,
+        "relaxed_kcal_mol": -54.542133417038606
+      },
+      "asc-single-donor-proton-reference-DHA_hyd_B": {
+        "reactants": [
+          "asc",
+          "AC",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -43.528845778246065,
+        "relaxed_kcal_mol": -42.89117380379276
+      },
+      "asc-second-proton-reference-DHA_hyd_B-SQ_O0": {
+        "reactants": [
+          "ascRad",
+          "SQ_O0",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -70.00114885868835,
+        "relaxed_kcal_mol": -48.712423132878826
+      },
+      "asc-second-proton-reference-DHA_hyd_B-SQ_O7": {
+        "reactants": [
+          "ascRad",
+          "SQ_O7",
+          "formic",
+          "water"
+        ],
+        "products": [
+          "DHA_hyd_B",
+          "LAC",
+          "formate"
+        ],
+        "frozen_kcal_mol": -75.51209960295142,
+        "relaxed_kcal_mol": -55.07749723146668
+      }
+    },
+    "egt_site_atom_indices": [
+      [
+        8,
+        28
+      ],
+      [
+        11,
+        29
+      ]
+    ]
+  }
+]
