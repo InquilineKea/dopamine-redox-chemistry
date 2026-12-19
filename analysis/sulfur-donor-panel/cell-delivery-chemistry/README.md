@@ -32,6 +32,17 @@ The models distinguish delivery of a parent sulfur compound from chemistry of it
 | DMSO oxidation coupled to net two-H reduction of AC | -35.70 | +67.20 |
 | DMS oxidation coupled to net two-H reduction of DOQ | -44.02 | +36.61 |
 | DMSO oxidation coupled to net two-H reduction of DOQ | -55.03 | +43.16 |
+| Modafinil peroxide oxygen transfer to sulfone | -58.90 | — |
+| Modafinil oxidation coupled to net two-H reduction of aminochrome | -37.04 | — |
+| Modafinil oxidation coupled to net two-H reduction of dopaminequinone | -56.36 | — |
+| Mod benz C-H donation to DA_SQ | -3.45 | — |
+| Mod benz C-H donation to LAC_SQ | +3.17 | — |
+| Mod alpha C-H donation to DA_SQ | +7.78 | — |
+| Mod alpha C-H donation to LAC_SQ | +14.41 | — |
+| ModSul benz C-H donation to DA_SQ | -1.98 | — |
+| ModSul benz C-H donation to LAC_SQ | +4.64 | — |
+| ModSul alpha C-H donation to DA_SQ | +14.52 | — |
+| ModSul alpha C-H donation to LAC_SQ | +21.15 | — |
 
 A dash is missing or not accepted. See the CSV for missing terms. Never mix electronic energies from different models within a contrast.
 
@@ -48,9 +59,10 @@ A dash is missing or not accepted. See the CSV for missing terms. Never mix elec
 - **GFN2-xTB, tblite 0.8.0, ALPB water**, ordinary xTB quadrature, spin-polarization correction enabled for open shells. One requested CPU thread per process; RDKit ETKDGv3 starts (maximum 4 for larger molecules, 7 for smaller before pruning), ASE BFGS force threshold 0.055 eV/Å and a 145-step cap. Retained only force-converged heavy-connectivity-preserving structure(s), then selected their lowest sampled energy. Several monomers use existing fixed archive geometries; O2 retains the same 1.208 Å bond geometry in both states for the vertical check. No exhaustive sampling or microstate populations.
 - **PySCF 2.14.0 PBE/6-31+G**, DF-J/def2-universal-jfit, ddCOSMO water (ε 78.3553, Lebedev order 7, lmax 3), XC grid level 0, one CPU thread and 420 MB configured per point, at the identical frozen optimized/baseline geometries. The energy/gradient convergence thresholds were 3e−8 Eh and 1e−4. Per-point numerical grid counts, actual RAM and wall time, charge and spin diagnostic are in the PBE ledger. A nonstationary electronic endpoint does not give a thermal free energy or activation barrier.
 - Multiple samples were optimized but only the selected pair enters each reaction. Compare small differences cautiously, especially for flexible glutathione and small-basis ions.
-- [Contrasts](contrasts.csv) · [Accepted and attempted PBE points](species.csv) · Scripts, structures and raw records: [part 1](evidence-1.json), [part 2](evidence-2.json), [part 3](evidence-3.json), [part 4](evidence-4.json), [part 5](evidence-5.json).
+- [Contrasts](contrasts.csv) · [Accepted and attempted PBE points](species.csv) · Scripts, structures and raw records: [part 1](evidence-1.json), [part 2](evidence-2.json), [part 3](evidence-3.json), [part 4](evidence-4.json), [part 5](evidence-5.json), [part 6](evidence-6.json), [part 7](evidence-7.json).
 
 [Route map: all proposed and measured branches](ROUTE_MAP.md).
+[Why the screen was fast: numerical profiles, measured runtimes, and timeouts](PERFORMANCE.md).
 
 ## PBE0/def2-SVPD cross-check
 
@@ -64,4 +76,18 @@ No complete aminochrome-coupled contrast at this profile yet.
 
 These are fixed-geometry electronic differences, not a peroxide-scavenging rate or biological effect.
 
+## PBE/def2-SVPD cross-check
+
+PySCF PBE/def2-SVPD, DF-J/ddCOSMO water, XC grid level 1, one CPU thread, 420 MB configured. At identical starting geometries, electronic differences were:
+
+- DMS → DMSO via peroxide: -43.40 kcal/mol.
+
+- DMSO → MSM via peroxide: -61.75 kcal/mol.
+
+No complete aminochrome-coupled contrast at this profile yet.
+
+These are fixed-geometry electronic differences, not a peroxide-scavenging rate or biological effect.
+
 Aminochrome and dopaminequinone were also tested as closed-shell quinones in atom-balanced net two-H reductions coupled to sulfur oxidation. E.g., DMSO + H2O + aminochrome → MSM + leukoaminochrome. This is a formal net balance; it does not specify an oxygen-transfer mechanism, activation barrier, or source of transferable protons in a cell.
+
+**Modafinil pair:** neutral modafinil sulfoxide and its analytically distinct [sulfone](https://pubchem.ncbi.nlm.nih.gov/compound/6460146) were added as chemical comparators, not drug recommendations. We screen formal peroxide oxidation and quinone-reduction coupling of parent to sulfone, plus loss of a benzhydryl or amide-adjacent carbon H from each. Sulfone is the end state for the tested oxidation, not assumed incapable of other chemistry. Achiral continuum endpoints do not address enantiomer-specific uptake, enzyme metabolism, binding or pharmacology.
