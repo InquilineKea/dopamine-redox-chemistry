@@ -73,3 +73,17 @@ Model for the wire tests: GFN2-xTB/tblite 0.8.0, ALPB water, default quadrature,
 **The xTB saddle geometry fails stationarity at PBE.** The matched single point converged, and the analytic gradient at that exact geometry (from the saved converged orbitals) gave maximum force **1.109 eV/Å** (on C5) versus **0.00133 eV/Å** at xTB. The PBE force projects **−0.878 eV/Å** onto the normalized Cartesian xTB mode oriented toward opening C3–H and forming water–H; locally it pushes the proton back toward carbon along that mode. Energy reconstructed from the saved density agrees within 3.64×10⁻¹² Eh; vector net force is <3×10⁻¹¹ eV/Å per Cartesian component with grid response enabled. This rejects the **geometry** as a PBE stationary point; a distinct saddle or water-bound minimum elsewhere is not ruled out. Matched PBE endpoint energies and endpoint relaxation are separate tests.
 
 DFT: PySCF 2.14.0 PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1 (94,472 points), one CPU thread, 950 MB configured. At the candidate: convergence wall 306 s, 977 MiB peak; force wall 101 s, 955 MiB peak. [Inputs, raw result records and scripts](preorganized-water-and-pbe-force.json).
+
+## Matched PBE endpoint comparison completed
+
+All three PBE electronic states converged on the original xTB geometries (intact neutral C₈H₁₁NO₄ two-water clusters, identical atom mapping and method).
+
+| Geometry (from xTB) | GFN2-xTB ΔE | PBE ΔE |
+|---|---:|---:|
+| C3-bound relaxed endpoint | 0.00 | 0.00 |
+| First-hop xTB saddle | +19.48 | +21.29 |
+| First-water-bound relaxed endpoint | +19.28 | **+22.86** |
+
+Units are kcal/mol relative to the C3-bound geometry separately at each level. Thus the PBE water-bound geometry is **1.57 kcal/mol above** the xTB saddle geometry, reversing the shallow ordering. It is also not stationary under PBE: grid-response analytic force peaks at **1.251 eV/Å on H15**. Projecting relative forces along the current separations gives −1.440 eV/Å along increasing C3–H and +2.332 eV/Å along increasing water-O–H, favoring the return direction at this geometry. Rebuilt SCF energy error 1.59×10⁻¹² Eh; net force negligible. A proposed step with **0.080 Å maximum atomic displacement** shortened C3–H from 1.714 to 1.623 Å and stretched water–H from 1.026 to 1.175 Å, but the reconverged energy increased **8.49 kcal/mol**. Reject that geometry change as an optimization step. The analytic force describes the local slope, not a valid finite step of arbitrary size; the next check is a smaller trust-region step and eventual separate endpoint relaxations. No disappearance of all water-bound basins or rate is asserted.
+
+Electronic model: PySCF 2.14.0 PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1 (94,472 points), 950 MB configured. The three matched single points used 1 thread and took 295–334 s, with 977–978 MiB process peaks. The water-bound force used 1 thread, 101 s and 955 MiB peak; the 0.080 Å trial used 2 threads, 157 s and 957 MiB peak. [Raw points, gradient and input checksums](first-hop-matched-pbe-endpoints.json).
