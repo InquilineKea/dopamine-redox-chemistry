@@ -1,0 +1,30 @@
+{
+  "system": "H2 gas-phase STO-3G; smoke test, not a molecular Hessian",
+  "SCF_converged": true,
+  "SCF_Eh": -1.1499893220643667,
+  "first_derivative": {
+    "available": true,
+    "seconds": 0.5947873630000231,
+    "shape": [
+      2,
+      3
+    ],
+    "data": [
+      [
+        2.228363543100305e-18,
+        -9.259937528188159e-18,
+        -0.05960546699186903
+      ],
+      [
+        -6.768706522100176e-18,
+        5.414651658082144e-18,
+        0.05960546699186925
+      ]
+    ]
+  },
+  "analytic_hessian": {
+    "available": false,
+    "seconds": 0.07141164399990885,
+    "error": "NotImplementedError('Only exc and vxc are implemented.')"
+  }
+}

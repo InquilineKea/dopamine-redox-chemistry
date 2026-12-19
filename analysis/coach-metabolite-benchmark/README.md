@@ -1,5 +1,7 @@
 # COACH metabolite benchmark: dopamine oxidation / sulfur & selenium donors
 
+**[Follow-up: recovered GSH/GSSH, dopaminequinone affinity, and the ascorbate geometry-pair benchmark](follow-up/README.md)**
+
 Completed on SimuBox, Dec 18–19, 2026. **Exploratory electronic endpoint screen, not biological efficacy, rates, solution free energies or validated transition states.** 33 converged method/geometry rows including baseline, and six fixed-density component integrations. Staged but incomplete entries are explicitly recorded in incomplete.json. Existing user repository coordinates are reused; new sulfur/Se donor geometries come from RDKit seeded embedding followed by spin-polarized GFN2-xTB/ALPB(water) relaxation. One conformer/microstate per state, not pH-weighted, no explicit water/proton relay or conformer ensemble; distance-based connectivity proxy unchanged from seed for all 19 new states. Radical products remove one H atom at conserved charge; parent and product are separately relaxed at xTB only, not COACH. Selenium is a selected selenol microstate, not selenolate or dietary selenium.
 
 ## Main results
