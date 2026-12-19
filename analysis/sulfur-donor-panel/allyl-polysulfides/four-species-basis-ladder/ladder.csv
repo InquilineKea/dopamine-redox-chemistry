@@ -1,0 +1,4 @@
+model,basis,accepted_points,contrast_E_kcalmol
+COACH,6-31+G,4,1.978101108162469
+COACH,def2-TZVPD,0,
+wb97x-d4,def2-TZVPD,0,
