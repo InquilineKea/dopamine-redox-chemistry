@@ -35,3 +35,19 @@ The first DFT snapshot converged (⟨S²⟩ 0.75593, total charge −1). The cyc
 On the same atom-mapped, constrained geometries, the **frame-3 minus frame-0** energy difference is **+19.95 kcal/mol at PBE** versus **+16.59 at GFN2-xTB**. The nominally transferring H is 1.446 Å from the ascorbate O and 1.397 Å from the cyclic O at frame 3. Net spin goes from ~99% on the cyclic fragment in the encounter geometry to **approximately 50:50 on the two molecular fragments** at frame 3 by both Mulliken and Löwdin populations, with little spin on H itself. This is a change in an adiabatic semilocal electronic state, not proof of a completed radical handoff. The midpoint charge/spin distribution needs a hybrid/density sensitivity check; a related system showed semilocal spin-delocalization sensitivity.
 
 Model: charge −1 doublet, PySCF 2.14.0 PBE/def2-SVPD DF-J/ddCOSMO water, XC grid level 1 (156,160 points at each), two threads, 850 MB configured per point, measured 1,116–1,121 MiB peak and 885–944 s in the recorded runs. Both SCFs passed the numerical/spin and geometry-hash gates (⟨S²⟩ 0.75593 and 0.75278). No internal stability check was run on these two states, and two fixed geometries do not define a barrier, a saddle or a rate. [Matched points and fragment spin code](ascorbate-matched-frames.json).
+
+### Reoxidation follow-up: measured oxidant resistance vs formal exchange
+
+[Segura-Aguilar et al. (1997)](https://pubmed.ncbi.nlm.nih.gov/9038184/) identified the C4-S glutathionyl diol by NMR and found it stable against O₂, superoxide and hydrogen peroxide under their conditions. A Mn(III)–pyrophosphate complex did oxidize it to the glutathionyl quinone. That is an oxidant-specific experimental finding, not universal redox inertness.
+
+The separate computational comparison partitions the balanced aminochrome exchange into two formal H-equivalent transfers through isolated semiquinone states. The first leg is reduced C4–GS + unmodified semiquinone → C4–GS semiquinone + unmodified leukoaminochrome; the second is C4–GS semiquinone + aminochrome → C4–GS quinone + unmodified semiquinone. Atoms and total charge balance separately for each leg. For the comparisons below, oxygens were matched by the bond distance to the indoline nitrogen; crossed-site reference comparisons are in the source ledger, not replicates.
+
+| Matched formal exchange, relaxed endpoints | Electronic ΔE (kcal/mol) |
+|---|---:|
+| First H equivalent, GSH O20 vs parent O7 (zero-based atom indices) | −1.74 |
+| Second H equivalent, same site bookkeeping | −5.56 |
+| First H equivalent, GSH O23 vs parent O0 | −5.54 |
+| Second H equivalent, same site bookkeeping | −1.76 |
+| Net two-H exchange, independent of intermediate | −7.30 |
+
+Model: GFN2-xTB/tblite 0.8.0, ALPB water, default quadrature, spin-polarized doublets, one thread, no explicit memory cap, peak 93.3 MiB. All eight selected states passed the 0.035 eV/Å relaxation and distance-based connectivity gates. The O20 first leg changes from +1.05 on fixed inherited geometries to −1.74 when relaxed; do not assign a robust site preference. The earlier −7.30 frozen exchange is reproduced to 0.001 kcal/mol. The model does not predict a generic energetic block to this exchange; it does not have O₂, peroxide, superoxide, metal, rate or a connecting pathway. The exact matched four-species PBE/def2-SVPD exchange remains pending the oxidized adduct. [Scripts, geometry, resource settings and exact point records](glutathionyl-reoxidation-step-probe.json).
