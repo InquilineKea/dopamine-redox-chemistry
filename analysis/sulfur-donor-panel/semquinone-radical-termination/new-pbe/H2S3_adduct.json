@@ -1,0 +1,15 @@
+{
+  "label": "H2S3_adduct",
+  "molecule": "H2S3_adduct",
+  "converged": true,
+  "method": "PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3",
+  "charge": 0,
+  "spin": 0,
+  "formula": "C8H9NO2S3",
+  "sha256": "f1cc49c8d06cc1f4fc4d87062629a83a7de74a16d122a54edb13c94e98202a85",
+  "geometry": "geom/H2S3_adduct.xyz",
+  "xc": "pbe",
+  "E_Eh": -1708.8686492597628,
+  "S2": 0.0,
+  "seconds": 116.088525165
+}

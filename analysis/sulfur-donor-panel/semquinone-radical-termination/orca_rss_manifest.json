@@ -1,0 +1,716 @@
+{
+  "species": {
+    "H2S": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "bdeef6eb122c22954e869fbb2e82441362d7b1b1a123472f9eb2704fbc014d45",
+      "formula": {
+        "S": 1,
+        "H": 2
+      },
+      "input_sha256": "fbeee41a6351e755421a7f0e9dff855260451a777bc4dcd800ef67c3abfc2929"
+    },
+    "DA_SQ": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "68ffe9b749b1d16b1e4877b4ebec7a17074d3dc1a5432e0a3d0a6c808835509d",
+      "formula": {
+        "N": 1,
+        "C": 8,
+        "O": 2,
+        "H": 10
+      },
+      "input_sha256": "d01f253883c62fa1196694393e23665998e6e7ed6b5df3940c1558b57b671998"
+    },
+    "H2S_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "6c55da79de9e8572392542279743699ccd5ec6d3764fdac9f1c6cad0dc00fec9",
+      "formula": {
+        "S": 1,
+        "H": 1
+      },
+      "input_sha256": "40750bc90cb812d6daaea9c69aefa6e5c23de43215a7defc172a65c35b6887ef"
+    },
+    "DA": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "68745ea14405561686225e7f2dbdee4b84a51e2da3ccd4d4d109fcd15f82b226",
+      "formula": {
+        "N": 1,
+        "C": 8,
+        "O": 2,
+        "H": 11
+      },
+      "input_sha256": "76ca5766c14036fdfd7c0c187f75b0515928a98a28959f0e3a5cd6e17fbfccc5"
+    },
+    "DOQ": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "ac732f66416dbbad484b546c951ae7ab9936c4fb58442ef159832f30d928d631",
+      "formula": {
+        "N": 1,
+        "C": 8,
+        "O": 2,
+        "H": 9
+      },
+      "input_sha256": "f3842c9b08769a381e2d883263496a7a23e361ad8dea0adf8e931c721d0bb457"
+    },
+    "LEUCO_SQ": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "35352c2fce14ea80a903ba9023b47ae7f4d881f6486bda0df29bd9a42215b3a0",
+      "formula": {
+        "O": 2,
+        "C": 8,
+        "N": 1,
+        "H": 8
+      },
+      "input_sha256": "3442686fddeafa7086e8421b3975a472730198f72f1f049b6363c1381c6b4010"
+    },
+    "LEUCO": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "b1c88bbb2c8afd5eb60f886dc8dc677eab7c4cf5c86678026d178cab8b560587",
+      "formula": {
+        "O": 2,
+        "C": 8,
+        "N": 1,
+        "H": 9
+      },
+      "input_sha256": "bc4860c01fb300cbf38a7f6c9344d288ff3b42aa91ccd60970867f2a86cd68ce"
+    },
+    "AC": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "8158c212f54dc952eb5908cbd65bfbaaf13f5f62d97479121876136f1486b79d",
+      "formula": {
+        "C": 8,
+        "N": 1,
+        "O": 2,
+        "H": 7
+      },
+      "input_sha256": "3d021dce6b58776bafcb5cca441599364705d60cebb7ed521046f6e6f0043557"
+    },
+    "H2S_adduct": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "f488065e0620f92bea10e5780e9368bdd525534643d3e467e07f3842a93f0fe8",
+      "formula": {
+        "S": 1,
+        "O": 2,
+        "C": 8,
+        "N": 1,
+        "H": 9
+      },
+      "input_sha256": "f116619d91608981a1de00aeeffec11adfcc53362965f0c51dee206ad3dd4d04"
+    },
+    "H2S2": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "a374212eb325c01781dec13f1d04d2c05abf06a8d1413ece37ce7580be489fe1",
+      "formula": {
+        "S": 2,
+        "H": 2
+      },
+      "input_sha256": "ece4e4d42a54e9af8fe0bae1bcd1ad835ee502fb58a15b0c90c54065aea39be7"
+    },
+    "H2S2_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "ec50be8beaae154219bb1f5b3ac952ff593b1a9f41c28aa0a10688c55b15400b",
+      "formula": {
+        "S": 2,
+        "H": 1
+      },
+      "input_sha256": "f60fd32a4218a446a42cdc87b0eccea3c8d4dc566a7cffd72e4be57ed5006c34"
+    },
+    "H2S2_adduct": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "dc524ff2ec25b24e3b3f48694b3141835005580a4708242aab9682fdb8778123",
+      "formula": {
+        "S": 2,
+        "O": 2,
+        "C": 8,
+        "N": 1,
+        "H": 9
+      },
+      "input_sha256": "8a6b459f436a8737e63ebd8a2ecb2b70a19ab3c927de239d5f5d9e3348765574"
+    },
+    "H2S3": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "15b86f112d4d7a3d9595d56fd006848cf8d701b6e12213ec59abd30f482975b7",
+      "formula": {
+        "S": 3,
+        "H": 2
+      },
+      "input_sha256": "1d66997c1743b9842957b12f98f135b042e8c72310ca334b1faf0da9b714ffe5"
+    },
+    "H2S3_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "516bf137b2fc2b864160f249e55d79a11785aa31c939f740fbdae3fa772c5f0d",
+      "formula": {
+        "S": 3,
+        "H": 1
+      },
+      "input_sha256": "9483ee225497465c19d27c63e0bc9cc19efb78e8e9da336e70b82fb8a3afc375"
+    },
+    "H2S3_adduct": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "f1cc49c8d06cc1f4fc4d87062629a83a7de74a16d122a54edb13c94e98202a85",
+      "formula": {
+        "S": 3,
+        "O": 2,
+        "C": 8,
+        "N": 1,
+        "H": 9
+      },
+      "input_sha256": "04d8620cb8a15b8cc3d1fc8a8e4d11525b5e45efb851a740042073aadc9fcad8"
+    },
+    "CysSSH": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "467d25de65e78bce0215429ccc16c988946364ba9188bec8ee8d3027357bc696",
+      "formula": {
+        "N": 1,
+        "C": 3,
+        "S": 2,
+        "O": 2,
+        "H": 7
+      },
+      "input_sha256": "26492ef30d20d4768a7e7935cf8ee3c764cd5b64486373bfc92715becf022ad9"
+    },
+    "CysSSH_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "baaa1f200ce0fc6c6c1cb871e2afd918ccc71ad14b9e013ed3f9f25804a26c33",
+      "formula": {
+        "N": 1,
+        "C": 3,
+        "S": 2,
+        "O": 2,
+        "H": 6
+      },
+      "input_sha256": "ecd9571de64ef719bc7bbcb3580104a37ea303175647b00a06c7505676d9d256"
+    },
+    "CysSSH_adduct": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "64ce01c90cd5458933f6a8029d6893e77ed814a2da6c9ff885d4631c81849d47",
+      "formula": {
+        "N": 2,
+        "C": 11,
+        "S": 2,
+        "O": 4,
+        "H": 14
+      },
+      "input_sha256": "e9587c211d4d9be270e8607c63a8060964c00cc2056f0876b1fa0479682c666f"
+    },
+    "MeSSH": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 0,
+      "geometry_sha256": "8d346e5be10b8486afe3da3b0d749ddf29c419f1896548aa65837ec3c280b635",
+      "formula": {
+        "C": 1,
+        "S": 2,
+        "H": 4
+      },
+      "input_sha256": "e463b431eaa1c2e03ba6fd6f27f9f083255fc0ac8cd175390009b69e22f0f798"
+    },
+    "MeSSH_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": 0,
+      "spin": 1,
+      "geometry_sha256": "df53338d6121fb9b553d18b1d1dc58a25019a3c5750fa5c5765c6c0d32055b3e",
+      "formula": {
+        "C": 1,
+        "S": 2,
+        "H": 3
+      },
+      "input_sha256": "511f571db52b854a22f521030c8cb87a096c44856f8fbe0fa5781854971e190f"
+    },
+    "DHLA": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": -1,
+      "spin": 0,
+      "geometry_sha256": "d8d40736acc92e1264322c887d673c829b8c5078bd6741247a90744dc44e4e8b",
+      "formula": {
+        "O": 2,
+        "C": 8,
+        "S": 2,
+        "H": 15
+      },
+      "input_sha256": "aff87691d5f6a9c7e86cb1eb1e82d770592952b4ee28a690cc0625e56f56998a"
+    },
+    "DHLA_rad": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": -1,
+      "spin": 1,
+      "geometry_sha256": "6d4ad1845d23781b421bc978cd3da7b0a0297c76e1eee0e33600b0cd94962554",
+      "formula": {
+        "O": 2,
+        "C": 8,
+        "S": 2,
+        "H": 14
+      },
+      "input_sha256": "f4252f5bff3f60d73cb1c16ae986677c6e8131795611067b9a18f0bacc17945e"
+    },
+    "DHLA_adduct": {
+      "model": "ORCA 6.1.1 / wB97M-V/def2-TZVPD RIJCOSX CPCM water",
+      "grid": "DEFGRID3",
+      "threads": 1,
+      "charge": -1,
+      "spin": 0,
+      "geometry_sha256": "afacff658e8faff0f67339c06b9f26a48dbeacf4c407253b6d95d63d45103223",
+      "formula": {
+        "O": 4,
+        "C": 16,
+        "S": 2,
+        "N": 1,
+        "H": 22
+      },
+      "input_sha256": "8ed683b99725feec5858ddf655517349d23ebdf1fcd7403e8245d88050f8a28e"
+    }
+  },
+  "channels": [
+    {
+      "sulfur": "H2S",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "H2S",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S_adduct"
+      ]
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S2",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S2_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S2_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S2",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S2",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S2_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S2_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2_adduct"
+      ]
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S3",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S3_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S3_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S3",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S3",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S3_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S3_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3_adduct"
+      ]
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "CysSSH",
+        "DA_SQ"
+      ],
+      "right": [
+        "CysSSH_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "CysSSH_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "CysSSH",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "CysSSH",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "CysSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "CysSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH_adduct"
+      ]
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "MeSSH",
+        "DA_SQ"
+      ],
+      "right": [
+        "MeSSH_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "MeSSH_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "MeSSH",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "MeSSH",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "MeSSH_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "MeSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "MeSSH",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "DHLA",
+        "DA_SQ"
+      ],
+      "right": [
+        "DHLA_rad",
+        "DA"
+      ]
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "DHLA_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "DHLA",
+        "DOQ"
+      ]
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "DHLA",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA_rad",
+        "LEUCO"
+      ]
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "DHLA_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA",
+        "AC"
+      ]
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "DHLA_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA_adduct"
+      ]
+    }
+  ]
+}
