@@ -1,0 +1,28 @@
+{
+  "neutral": {
+    "left": [
+      "DOQ",
+      "LEUCO"
+    ],
+    "right": [
+      "DA",
+      "AC"
+    ],
+    "opt_E_kcal": -19.33032682279677,
+    "seed_E_kcal": -19.33032682279677,
+    "all_min_force_ok": true
+  },
+  "NH3plus": {
+    "left": [
+      "DOQH",
+      "LEUCO"
+    ],
+    "right": [
+      "DAH",
+      "AC"
+    ],
+    "opt_E_kcal": -21.74206066969946,
+    "seed_E_kcal": -21.74206066969946,
+    "all_min_force_ok": true
+  }
+}

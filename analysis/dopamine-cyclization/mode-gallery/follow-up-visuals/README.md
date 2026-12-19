@@ -33,3 +33,5 @@ The one-water trial relaxed to N···Owater = **2.71 Å** and Owater···O8 = 
 ![Net oxidation of leukoaminochrome to aminochrome, as separate endpoints](leuko-to-aminochrome.svg)
 
 [Back to the atom-displacement animations and Hessian provenance](../README.md).
+
+[Full pathway, Hessian and eigenmode analysis with reproducibility bundle](../../pathways-and-hessians/).

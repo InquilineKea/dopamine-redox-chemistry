@@ -1,0 +1,43 @@
+{
+  "method": "omegaB97M-V/def2-SVP C-PCM(water) at GFN2-xTB geometries",
+  "delta_electronic_kcalmol": -17.176291502713017,
+  "reaction": "DOQ + LEUCO -> DA + AC",
+  "species": {
+    "DA": {
+      "label": "DA",
+      "source": "DA.xyz",
+      "converged": true,
+      "E_Eh": -516.1038679554584,
+      "seconds_scf": 67.09704449800029,
+      "N_C_A": 3.9495637335838736,
+      "memory_MiB": 1161.80078125
+    },
+    "AC": {
+      "label": "AC",
+      "source": "AC.xyz",
+      "converged": true,
+      "E_Eh": -513.6991975206201,
+      "seconds_scf": 72.48786727099969,
+      "N_C_A": 1.4905847414951716,
+      "memory_MiB": 1040.9765625
+    },
+    "DOQ": {
+      "label": "DOQ",
+      "source": "DOQ.xyz",
+      "converged": true,
+      "E_Eh": -514.8618244650188,
+      "seconds_scf": 80.39289304600015,
+      "N_C_A": 3.0287313105034537,
+      "memory_MiB": 1072.41015625
+    },
+    "LEUCO": {
+      "label": "LEUCO",
+      "source": "LEUCO.xyz",
+      "converged": true,
+      "E_Eh": -514.9138688482251,
+      "seconds_scf": 51.33922303899999,
+      "N_C_A": 4.858437943269715,
+      "memory_MiB": 1069.84765625
+    }
+  }
+}
