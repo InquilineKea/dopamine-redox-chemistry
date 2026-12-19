@@ -1,0 +1,768 @@
+{
+  "GFN2-xTB.water.json": {
+    "method": "GFN2-xTB",
+    "solvent": "water",
+    "versions": "ASE 3.30.0, tblite 0.8.0",
+    "grid": "default tblite numerical settings; accuracy .15, not a DFT XC grid",
+    "threads": 1,
+    "memory_load": "uncapped",
+    "peak_RSS_MiB": 123.72265625,
+    "wall_s": 6.374490165999987,
+    "states": {
+      "F": {
+        "frozen_eV": -1465.7017061824345,
+        "relaxed_eV": -1466.2857989745244,
+        "max_force_eV_A": 0.05602938772345524,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 1.3329395999999178,
+        "sha256": "fbe43d0922325e0c9546ba611895ffda092dd268c955a8ef295bc3233ece510a"
+      },
+      "FH": {
+        "frozen_eV": -1479.6305290295036,
+        "relaxed_eV": -1480.4242218439754,
+        "max_force_eV_A": 0.04883314929420133,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H13N4O2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 1.537866197999847,
+        "sha256": "d4c14e331ff054785e43302eb09fb8c39ce1f7e4d36e5cc94f76246e7ab84dca"
+      },
+      "FH2": {
+        "frozen_eV": -1493.097784520769,
+        "relaxed_eV": -1494.3185539094643,
+        "max_force_eV_A": 0.05252031508208727,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H14N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 1.4019144930000493,
+        "sha256": "d4dfdbc55d96228f7507767140c4a5a1d6abbdc3793bc76a2ad613aaf9cfbe7f"
+      },
+      "FH2p": {
+        "frozen_eV": -1484.1406186778063,
+        "relaxed_eV": -1485.047720344255,
+        "max_force_eV_A": 0.04671305649087498,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H14N4O2",
+        "charge": 1,
+        "multiplicity": 2,
+        "wall_s": 1.402957165000089,
+        "sha256": "9c12c06417929b994c112a8f05c8df4c451a2d66aba6361210dd2f735a334438"
+      },
+      "Q": {
+        "frozen_eV": -863.5380032770915,
+        "relaxed_eV": -863.5380032770915,
+        "max_force_eV_A": 0.002406998916723773,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.03807561199982956,
+        "sha256": "25c4ac24e5c2a5ce0b3a0aad7b4068ee6f4d29fe7dbdd218e34960b03411aaf3"
+      },
+      "Qacid": {
+        "frozen_eV": -871.8015128977186,
+        "relaxed_eV": -872.0084771912259,
+        "max_force_eV_A": 0.056124466690990776,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": -1,
+        "multiplicity": 2,
+        "wall_s": 0.14419091800004935,
+        "sha256": "594bad955d120c6017e4c5946f16e7df22a2ff9571b30546ea1192e00952bbb6"
+      },
+      "QH0": {
+        "frozen_eV": -877.5318230235569,
+        "relaxed_eV": -877.9610877882897,
+        "max_force_eV_A": 0.058569864566752436,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.24176230700004453,
+        "sha256": "9fcd8ef0f69d8afa2a9ff7edaaf3126bdc66df17c091989db250cbd2d5145b9b"
+      },
+      "QH7": {
+        "frozen_eV": -877.1779064939554,
+        "relaxed_eV": -877.5624553918774,
+        "max_force_eV_A": 0.05659970806814364,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.24943113699987407,
+        "sha256": "9871bd111f0f8f3f14fa90afb264958cff4fe2711b12f4288e2490efd9654be9"
+      },
+      "QH2": {
+        "frozen_eV": -892.501680037065,
+        "relaxed_eV": -892.501680037065,
+        "max_force_eV_A": 0.0009807310576682813,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H9NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.02418578400011029,
+        "sha256": "82a2bcc5ad3f825c10124feff7b05af946d87a876c22b9614c216e80d6156c97"
+      }
+    },
+    "cycles": {
+      "proton_at_O0": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH",
+          "QH0"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ],
+      "proton_at_O7": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH",
+          "QH7"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ],
+      "initial_pure_ET": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH2p",
+          "Qacid"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ]
+    },
+    "steps_and_net_kcal_mol": {
+      "proton_at_O0": {
+        "frozen": [
+          -12.142860176798223,
+          -24.006818156604407,
+          -36.14967833340263
+        ],
+        "relaxed": [
+          -12.193321048648869,
+          -9.274246195603833,
+          -21.467567244252702
+        ]
+      },
+      "proton_at_O7": {
+        "frozen": [
+          -3.9813511287227468,
+          -32.16832720467988,
+          -36.14967833340263
+        ],
+        "relaxed": [
+          -3.000639616555226,
+          -18.466927627697476,
+          -21.467567244252702
+        ]
+      },
+      "initial_pure_ET": {
+        "frozen": [
+          15.996092471944525,
+          -52.145770805347155,
+          -36.14967833340263
+        ],
+        "relaxed": [
+          18.456731990802066,
+          -39.92429923505477,
+          -21.467567244252702
+        ]
+      }
+    }
+  },
+  "GFN1-xTB.water.json": {
+    "method": "GFN1-xTB",
+    "solvent": "water",
+    "versions": "ASE 3.30.0, tblite 0.8.0",
+    "grid": "default tblite numerical settings; accuracy .15, not a DFT XC grid",
+    "threads": 1,
+    "memory_load": "uncapped",
+    "peak_RSS_MiB": 125.7578125,
+    "wall_s": 8.34959787899993,
+    "states": {
+      "F": {
+        "frozen_eV": -1528.3523327129867,
+        "relaxed_eV": -1528.8375474714155,
+        "max_force_eV_A": 0.043796319671647585,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 1.521192271000018,
+        "sha256": "84e95c8723dfc70d288bf57f18bd2456e34a0df8c6a432dec8289302b4fb88e0"
+      },
+      "FH": {
+        "frozen_eV": -1543.2452369275559,
+        "relaxed_eV": -1543.9671328357826,
+        "max_force_eV_A": 0.04274624765070982,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H13N4O2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 1.8722390600000836,
+        "sha256": "c6db5c3481061fa9ddc018e842c80c6fedaefd09d689376caa78f7e5c5c8983e"
+      },
+      "FH2": {
+        "frozen_eV": -1558.0249685190238,
+        "relaxed_eV": -1559.2736464872937,
+        "max_force_eV_A": 0.05783340904064283,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H14N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 2.1134775790001186,
+        "sha256": "bc1c267b2ed7729003d757346f74fe99dd26ee03c59b3528ae013dbfac461531"
+      },
+      "FH2p": {
+        "frozen_eV": -1547.9615757652118,
+        "relaxed_eV": -1548.8694265117806,
+        "max_force_eV_A": 0.04487265015124744,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H14N4O2",
+        "charge": 1,
+        "multiplicity": 2,
+        "wall_s": 1.68453938499988,
+        "sha256": "277cdfaf8bc6be3c2f51e85f31f3306e7c7f3c22cb00b15c81ffef14437c3dae"
+      },
+      "Q": {
+        "frozen_eV": -905.0109654262126,
+        "relaxed_eV": -905.0379014097426,
+        "max_force_eV_A": 0.059373485729169555,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.1024162140001863,
+        "sha256": "d35d99a38359a9eb1a650104638550f90ffec4d55a60ac479cb319c186327534"
+      },
+      "Qacid": {
+        "frozen_eV": -913.9790786506155,
+        "relaxed_eV": -914.146997887423,
+        "max_force_eV_A": 0.05889044451689842,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": -1,
+        "multiplicity": 2,
+        "wall_s": 0.18748544400000355,
+        "sha256": "217cef81f6be7a073d7474c7d49e0783101860a8e6bf6306b83161885670c013"
+      },
+      "QH0": {
+        "frozen_eV": -919.7708949769767,
+        "relaxed_eV": -920.3230760240951,
+        "max_force_eV_A": 0.05354479461336159,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.41633089899983133,
+        "sha256": "27a13b67019aceed58568dbce098051f10e38de0881a4ea6a0f2129f24d1c026"
+      },
+      "QH7": {
+        "frozen_eV": -919.5319175341135,
+        "relaxed_eV": -920.0479261395578,
+        "max_force_eV_A": 0.04283154350520101,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.22863691799989283,
+        "sha256": "85f1d14af733f65065ec41fa6f2e3fc5a581fe2b464769bae97b45955942d0c0"
+      },
+      "QH2": {
+        "frozen_eV": -935.9547709655477,
+        "relaxed_eV": -935.984138493009,
+        "max_force_eV_A": 0.05058283655043104,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H9NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.22194628199986255,
+        "sha256": "b6139b74ca0f4e3cfbdcc7d74a0b0eb3e01eb179db887a75e520109984b344e7"
+      }
+    },
+    "cycles": {
+      "proton_at_O0": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH",
+          "QH0"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ],
+      "proton_at_O7": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH",
+          "QH7"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ],
+      "initial_pure_ET": [
+        [
+          "FH2",
+          "Q"
+        ],
+        [
+          "FH2p",
+          "Qacid"
+        ],
+        [
+          "F",
+          "QH2"
+        ]
+      ]
+    },
+    "steps_and_net_kcal_mol": {
+      "proton_at_O0": {
+        "frozen": [
+          0.4566459061765827,
+          -29.770516302817427,
+          -29.313870396640844
+        ],
+        "relaxed": [
+          0.4920898864034479,
+          -12.2561531740086,
+          -11.764063287605152
+        ]
+      },
+      "proton_at_O7": {
+        "frozen": [
+          5.967596650450144,
+          -35.281467047090985,
+          -29.313870396640844
+        ],
+        "relaxed": [
+          6.837196950940646,
+          -18.601260238545798,
+          -11.764063287605152
+        ]
+      },
+      "initial_pure_ET": {
+        "frozen": [
+          25.257745942293116,
+          -54.57161633893396,
+          -29.313870396640844
+        ],
+        "relaxed": [
+          29.866257328674617,
+          -41.63032061627977,
+          -11.764063287605152
+        ]
+      }
+    }
+  },
+  "deprot/GFN2-xTB.water.json": {
+    "method": "GFN2-xTB",
+    "solvent": "water",
+    "versions": "ASE 3.30.0, tblite 0.8.0",
+    "grid": "default tblite numerical settings; accuracy .15, not a DFT XC grid",
+    "threads": 1,
+    "memory_load": "uncapped",
+    "peak_RSS_MiB": 123.140625,
+    "wall_s": 5.616859231000035,
+    "states": {
+      "F": {
+        "frozen_eV": -1465.7017061824345,
+        "relaxed_eV": -1466.2857989745244,
+        "max_force_eV_A": 0.05602938772345524,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 1.5072461059999114,
+        "sha256": "fbe43d0922325e0c9546ba611895ffda092dd268c955a8ef295bc3233ece510a"
+      },
+      "Fm": {
+        "frozen_eV": -1474.008130555834,
+        "relaxed_eV": -1474.797036308487,
+        "max_force_eV_A": 0.05952774519270976,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": -1,
+        "multiplicity": 2,
+        "wall_s": 1.377538679000054,
+        "sha256": "55898ec2d87351d80bb7aa8a5463a93259de8b8541b8c9a9ef26c096ce4f356a"
+      },
+      "FHm": {
+        "frozen_eV": -1487.8411399934548,
+        "relaxed_eV": -1489.1096190338785,
+        "max_force_eV_A": 0.05619331496648748,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H13N4O2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 1.6679925260000346,
+        "sha256": "9e2fd8ef8e7821acafa2d77cb887d6713bb7a3c428b7134d32d486c14b858d80"
+      },
+      "Q": {
+        "frozen_eV": -863.5380032770915,
+        "relaxed_eV": -863.5380032770915,
+        "max_force_eV_A": 0.002406998916723773,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.036180318000106126,
+        "sha256": "25c4ac24e5c2a5ce0b3a0aad7b4068ee6f4d29fe7dbdd218e34960b03411aaf3"
+      },
+      "QH0": {
+        "frozen_eV": -877.5318230235569,
+        "relaxed_eV": -877.9610877882897,
+        "max_force_eV_A": 0.058569864566752436,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.25560088299994277,
+        "sha256": "9fcd8ef0f69d8afa2a9ff7edaaf3126bdc66df17c091989db250cbd2d5145b9b"
+      },
+      "QH7": {
+        "frozen_eV": -877.1779064939554,
+        "relaxed_eV": -877.5624553918774,
+        "max_force_eV_A": 0.05659970806814364,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.301832364999882,
+        "sha256": "9871bd111f0f8f3f14fa90afb264958cff4fe2711b12f4288e2490efd9654be9"
+      },
+      "QH2m0": {
+        "frozen_eV": -885.9744868178271,
+        "relaxed_eV": -886.1557114088716,
+        "max_force_eV_A": 0.05998581470237308,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 0.19905314199991153,
+        "sha256": "a5bec57dc86333d6d1913812471ff57c4032d996c42617d10fda99522fb81920"
+      },
+      "QH2m7": {
+        "frozen_eV": -886.1947832847014,
+        "relaxed_eV": -886.3984431417398,
+        "max_force_eV_A": 0.04082863433031181,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 0.27038358300001164,
+        "sha256": "dede9fc9ac55a8fffa0a6cd96208fae65fb0ea9b2f86658610762cd37bc5df2e"
+      }
+    },
+    "cycles": {
+      "anion_O0_PCET_then_ET": [
+        [
+          "FHm",
+          "Q"
+        ],
+        [
+          "Fm",
+          "QH0"
+        ],
+        [
+          "F",
+          "QH2m7"
+        ]
+      ],
+      "anion_O7_PCET_then_ET": [
+        [
+          "FHm",
+          "Q"
+        ],
+        [
+          "Fm",
+          "QH7"
+        ],
+        [
+          "F",
+          "QH2m0"
+        ]
+      ]
+    },
+    "steps_and_net_kcal_mol": {
+      "anion_O0_PCET_then_ET": {
+        "frozen": [
+          -3.708373813835535,
+          -8.221912881757618,
+          -11.930286695593153
+        ],
+        "relaxed": [
+          -2.5482317135707078,
+          1.7037589431647924,
+          -0.8444727704059153
+        ]
+      },
+      "anion_O7_PCET_then_ET": {
+        "frozen": [
+          4.4531352342504285,
+          -11.303264725323192,
+          -6.850129491072764
+        ],
+        "relaxed": [
+          6.644449718522936,
+          -1.891395760551266,
+          4.75305395797167
+        ]
+      }
+    }
+  },
+  "deprot/GFN1-xTB.water.json": {
+    "method": "GFN1-xTB",
+    "solvent": "water",
+    "versions": "ASE 3.30.0, tblite 0.8.0",
+    "grid": "default tblite numerical settings; accuracy .15, not a DFT XC grid",
+    "threads": 1,
+    "memory_load": "uncapped",
+    "peak_RSS_MiB": 125.47265625,
+    "wall_s": 6.584052353000061,
+    "states": {
+      "F": {
+        "frozen_eV": -1528.3523327129867,
+        "relaxed_eV": -1528.8375474714155,
+        "max_force_eV_A": 0.043796319671647585,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 1.5206115210000917,
+        "sha256": "84e95c8723dfc70d288bf57f18bd2456e34a0df8c6a432dec8289302b4fb88e0"
+      },
+      "Fm": {
+        "frozen_eV": -1537.3084243286958,
+        "relaxed_eV": -1538.0251073753095,
+        "max_force_eV_A": 0.051709870936652316,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H12N4O2",
+        "charge": -1,
+        "multiplicity": 2,
+        "wall_s": 1.6842748490000758,
+        "sha256": "84c19b0d7eec6d035e9e06e24eb9de0596dafde16059833fdea092252bae27f6"
+      },
+      "FHm": {
+        "frozen_eV": -1552.223738193516,
+        "relaxed_eV": -1553.4412173119385,
+        "max_force_eV_A": 0.058880035857442954,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C13H13N4O2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 1.9515783580000061,
+        "sha256": "29b902c6afcf7bf9503a811ea817800cc4e3b4e4e2b70aadfdc33dfe055ec469"
+      },
+      "Q": {
+        "frozen_eV": -905.0109654262126,
+        "relaxed_eV": -905.0379014097426,
+        "max_force_eV_A": 0.059373485729169555,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H7NO2",
+        "charge": 0,
+        "multiplicity": 1,
+        "wall_s": 0.11344860700000936,
+        "sha256": "d35d99a38359a9eb1a650104638550f90ffec4d55a60ac479cb319c186327534"
+      },
+      "QH0": {
+        "frozen_eV": -919.7708949769767,
+        "relaxed_eV": -920.3230760240951,
+        "max_force_eV_A": 0.05354479461336159,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.3474052459998802,
+        "sha256": "27a13b67019aceed58568dbce098051f10e38de0881a4ea6a0f2129f24d1c026"
+      },
+      "QH7": {
+        "frozen_eV": -919.5319175341135,
+        "relaxed_eV": -920.0479261395578,
+        "max_force_eV_A": 0.04283154350520101,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": 0,
+        "multiplicity": 2,
+        "wall_s": 0.2856225400000767,
+        "sha256": "85f1d14af733f65065ec41fa6f2e3fc5a581fe2b464769bae97b45955942d0c0"
+      },
+      "QH2m0": {
+        "frozen_eV": -929.1026739823724,
+        "relaxed_eV": -929.4419317213793,
+        "max_force_eV_A": 0.05426835659719162,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 0.31323400599990237,
+        "sha256": "4dec7010bf8c34550c651f9c8172358b2a6b2d7bb8416f435d1fccb713392583"
+      },
+      "QH2m7": {
+        "frozen_eV": -929.1794510064962,
+        "relaxed_eV": -929.5283043746676,
+        "max_force_eV_A": 0.05665838427796215,
+        "opt_converged": true,
+        "connectivity_pass": true,
+        "accepted_relaxed": true,
+        "formula": "C8H8NO2",
+        "charge": -1,
+        "multiplicity": 1,
+        "wall_s": 0.3662542479999047,
+        "sha256": "6cb29a28e559d331b39f47af17274be94e47a435d81dccb3ac93d694c087a87d"
+      }
+    },
+    "cycles": {
+      "anion_O0_PCET_then_ET": [
+        [
+          "FHm",
+          "Q"
+        ],
+        [
+          "Fm",
+          "QH0"
+        ],
+        [
+          "F",
+          "QH2m7"
+        ]
+      ],
+      "anion_O7_PCET_then_ET": [
+        [
+          "FHm",
+          "Q"
+        ],
+        [
+          "Fm",
+          "QH7"
+        ],
+        [
+          "F",
+          "QH2m0"
+        ]
+      ]
+    },
+    "steps_and_net_kcal_mol": {
+      "anion_O0_PCET_then_ET": {
+        "frozen": [
+          3.5832474016676232,
+          -10.434077242476087,
+          -6.850829840808465
+        ],
+        "relaxed": [
+          3.019440258063333,
+          -0.40744405918652293,
+          2.6119961988768097
+        ]
+      },
+      "anion_O7_PCET_then_ET": {
+        "frozen": [
+          9.094198145930697,
+          -14.174507751983317,
+          -5.0803096060526185
+        ],
+        "relaxed": [
+          9.364547322600531,
+          -4.760750423952922,
+          4.603796898647608
+        ]
+      }
+    }
+  }
+}
