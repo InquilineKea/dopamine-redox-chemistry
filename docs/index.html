@@ -141,12 +141,36 @@ footer p{max-width:70ch}
 <header>
   <p class="eyebrow">Working research record &middot; xTB, DFT and DLPNO-CCSD(T0) &middot; December 2026</p>
   <h1>Does the conclusion survive a change of model?</h1>
-  <p class="callout"><b>Explore the pathways:</b> <a href="evidence-map.html">Open the interactive evidence map</a> to see what disappears, what forms, and what was actually tested. Toggle experiments, computed endpoints, and verified paths independently.</p>
+  <p class="callout"><b>Explore the pathways:</b> <a href="evidence-map.html">Open the interactive evidence map</a> to see what disappears, what forms, and what was actually tested. Toggle experiments, computed endpoints, and verified paths independently. Then <a href="#motion-gallery">watch the archived normal modes</a>.</p>
   <p class="lede">Most of the chemistry here was first screened with a cheap method, then re-checked with an expensive one. Twice the answer moved, and the two cases are different in kind: in one the cheap model points the <b>opposite way</b> from five independent functionals, though a conformer audit shows that particular crossing is not yet secure; in the other it got the <b>size</b> wrong by six to eight orders of magnitude in rate, on two matched pairs. This page is the index; each result links to its own write-up, its raw numbers and what it does not show.</p>
   <div class="meta">
     <span>7 analysis trees</span><span>8 electronic-structure methods</span><span>2 correlated benchmarks</span><span>raw outputs deposited</span>
   </div>
 </header>
+
+<section id="motion-gallery">
+  <p class="resnum">Watch it move</p>
+  <h2>Two imaginary modes, two completely different motions</h2>
+  <p>A first-order saddle has one downhill curvature direction: the imaginary mode. The animations show that local displacement, not a molecular trajectory, a barrier or a rate. These two animations are built from the Cartesian Hessian matrices and their own saddle geometries, not drawn by hand, and they look nothing alike.</p>
+  <div class="modes">
+    <div class="mode">
+      <img src="ring-closure-mode.gif" alt="Animation of the dopaminequinone ring-closure mode: the nitrogen and a ring carbon swing toward each other while the attached hydrogens ride along">
+      <p class="freq">89.5i cm&#8315;&sup1; &middot; dopaminequinone ring closure</p>
+      <h3>Heavy atoms, not hydrogens</h3>
+      <p>N0 and C10 carry <b>47.1%</b> of the mode. Their separation shortens by <b>0.365 &Aring;</b> per phase unit while the N&ndash;H and C&ndash;H bonds change by <b>+0.004</b> and <b>+0.006 &Aring;</b>. The ring closes <em>before</em> any hydrogen moves to an oxygen. A hydrogen can travel across the frame without its bond breaking, because the atom it is attached to is travelling too.</p>
+    </div>
+    <div class="mode">
+      <img src="cga-hat-mode.gif" alt="Animation of the chlorogenic-acid hydrogen-atom-transfer mode: a single hydrogen shuttles between two oxygens that barely move">
+      <p class="freq">1391.5i cm&#8315;&sup1; &middot; CGA + dopamine semiquinone</p>
+      <h3>Here it really is the hydrogen</h3>
+      <p>H38 carries <b>76.7%</b> of the mode. The donor O&middot;&middot;&middot;H distance lengthens by <b>0.377 &Aring;</b> as the acceptor H&middot;&middot;&middot;O shortens by <b>0.371 &Aring;</b>, while the two oxygens move apart by only <b>+0.007 &Aring;</b>. The heavy-atom frame holds still and one proton crosses it.</p>
+    </div>
+  </div>
+  <p class="callout"><b>Why keep both on the front page.</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark above measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
+  <p>The ring-closure saddle is a <b>GFN2-xTB/ALPB water</b> Hessian, not a hybrid one, and the full proton-transfer route onward to leukoaminochrome was never validated. Matched &omega;B97M-V single points put the rise at 13.07 kcal/mol against xTB&rsquo;s 2.11; neither is a solution free-energy barrier.</p>
+  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/mode-gallery/README.md">Per-atom participation, displacement tables and multi-frame XYZ <span class="arrow">&rarr;</span></a></p>
+  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/primary-mode-atlas/README.md">The full mode atlas and movies <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/pathways-and-hessians/README.md">Pathways and Hessian transfer <span class="arrow">&rarr;</span></a></p>
+</section>
 
 <section>
   <p class="resnum">Result 1 &middot; retracted sign</p>
@@ -206,29 +230,7 @@ footer p{max-width:70ch}
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/FINDINGS.md">FINDINGS.md, the written record <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/record/raw_benchmark">Raw correlated outputs <span class="arrow">&rarr;</span></a></p>
 </section>
 
-<section>
-  <p class="resnum">Watch it move</p>
-  <h2>Two imaginary modes, two completely different motions</h2>
-  <p>A transition state has exactly one direction in which the energy falls away &mdash; the imaginary mode. These two animations are built from the Cartesian Hessian matrices and their own saddle geometries, not drawn by hand, and they look nothing alike.</p>
-  <div class="modes">
-    <div class="mode">
-      <img src="ring-closure-mode.gif" alt="Animation of the dopaminequinone ring-closure mode: the nitrogen and a ring carbon swing toward each other while the attached hydrogens ride along">
-      <p class="freq">89.5i cm&#8315;&sup1; &middot; dopaminequinone ring closure</p>
-      <h3>Heavy atoms, not hydrogens</h3>
-      <p>N0 and C10 carry <b>47.1%</b> of the mode. Their separation shortens by <b>0.365 &Aring;</b> per phase unit while the N&ndash;H and C&ndash;H bonds change by <b>+0.004</b> and <b>+0.006 &Aring;</b>. The ring closes <em>before</em> any hydrogen moves to an oxygen. A hydrogen can travel across the frame without its bond breaking, because the atom it is attached to is travelling too.</p>
-    </div>
-    <div class="mode">
-      <img src="cga-hat-mode.gif" alt="Animation of the chlorogenic-acid hydrogen-atom-transfer mode: a single hydrogen shuttles between two oxygens that barely move">
-      <p class="freq">1391.5i cm&#8315;&sup1; &middot; CGA + dopamine semiquinone</p>
-      <h3>Here it really is the hydrogen</h3>
-      <p>H38 carries <b>76.7%</b> of the mode. The donor O&middot;&middot;&middot;H distance lengthens by <b>0.377 &Aring;</b> as the acceptor H&middot;&middot;&middot;O shortens by <b>0.371 &Aring;</b>, while the two oxygens move apart by only <b>+0.007 &Aring;</b>. The heavy-atom frame holds still and one proton crosses it.</p>
-    </div>
-  </div>
-  <p class="callout"><b>Why keep both on the front page.</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark above measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
-  <p>The ring-closure saddle is a <b>GFN2-xTB/ALPB water</b> Hessian, not a hybrid one, and the full proton-transfer route onward to leukoaminochrome was never validated. Matched &omega;B97M-V single points put the rise at 13.07 kcal/mol against xTB&rsquo;s 2.11; neither is a solution free-energy barrier.</p>
-  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/mode-gallery/README.md">Per-atom participation, displacement tables and multi-frame XYZ <span class="arrow">&rarr;</span></a></p>
-  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/primary-mode-atlas/README.md">The full mode atlas and movies <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/pathways-and-hessians/README.md">Pathways and Hessian transfer <span class="arrow">&rarr;</span></a></p>
-</section>
+
 
 <section>
   <h2>The rest of the record</h2>
