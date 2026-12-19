@@ -1,0 +1,105 @@
+[
+  {
+    "i": 3,
+    "slug": "08-side-chain-hinge",
+    "title": "The side chain hinges",
+    "col": "#77d8ba",
+    "amp": 0.47,
+    "metric": "Hinge bend (C3\u2013C2\u2013C1)",
+    "tag": "Dopamine  /  low mode with large hinge-angle motion",
+    "desc": "The tail swings relative to the ring. This is not whole-molecule rotation.",
+    "kind": "hinge",
+    "score": 3.4150365778799596,
+    "freq_cm": 171.1346397445603,
+    "source_xyz": "data_branches/DA.xyz",
+    "source_hessian": "data_branches/DA_raw_hessian.npy",
+    "frame_index": 0,
+    "ring_indices": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      10
+    ],
+    "mode_index_one_based_increasing": 4
+  },
+  {
+    "i": 16,
+    "slug": "09-ring-out-of-plane",
+    "title": "The ring puckers out of plane",
+    "col": "#c3a5fa",
+    "amp": 0.34,
+    "metric": "Ring puckering RMS height",
+    "tag": "Dopaminequinone  /  strongest ring-normal distortion",
+    "desc": "Seen edge-on, some ring carbons rise while others fall.",
+    "kind": "pucker",
+    "score": 0.24611283695099961,
+    "freq_cm": 746.4365354879561,
+    "source_xyz": "data_branches/DOQ.xyz",
+    "source_hessian": "data_branches/DOQ_raw_hessian.npy",
+    "frame_index": 0,
+    "ring_indices": [
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+    ],
+    "mode_index_one_based_increasing": 17
+  },
+  {
+    "i": 15,
+    "slug": "10-ring-breathing",
+    "title": "The ring breathes in and out",
+    "col": "#90b6ff",
+    "amp": 0.14,
+    "metric": "Mean in-plane ring radius",
+    "tag": "Dopaminequinone  /  strongest radial ring projection",
+    "desc": "The ring expands and contracts within the plane. It is not perfectly symmetric.",
+    "kind": "breathe",
+    "freq_cm": 684.1228723748388,
+    "source_xyz": "data_branches/DOQ.xyz",
+    "source_hessian": "data_branches/DOQ_raw_hessian.npy",
+    "frame_index": 0,
+    "ring_indices": [
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+    ],
+    "mode_index_one_based_increasing": 16
+  },
+  {
+    "i": 3,
+    "slug": "11-coupled-water-motion",
+    "title": "Three molecules move together",
+    "col": "#ffae91",
+    "amp": 0.33,
+    "metric": "Mass-weighted mode share",
+    "tag": "Dopamine-derived intermediate + two explicit waters  /  trial cluster",
+    "desc": "One mode moves the solute and two waters; this is not a validated transfer saddle.",
+    "kind": "water",
+    "share": [
+      0.34603523131638575,
+      0.29818501996153407,
+      0.35577974872207985
+    ],
+    "freq_cm": 89.05181486594988,
+    "source_xyz": "hybrid_relay/proton/two_water/mapped/two_water_relay.band.xyz",
+    "source_hessian": "hybrid_relay/proton/two_water/mapped/relay_candidate_Hessian_eV_A2.npy",
+    "frame_index": 1,
+    "ring_indices": [
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+    ],
+    "mode_index_one_based_increasing": 4
+  }
+]

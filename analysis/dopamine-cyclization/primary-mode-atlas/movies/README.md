@@ -1,5 +1,7 @@
 # Dopamine motion atlas: seven short movies
 
+[New close-ups: side-chain hinge, ring puckering, breathing, and coupled water motion](../hinge-modes/).
+
 [Watch all seven in one 28-second reel](watch-all.mp4)
 
 ![Frames from the seven animations](movie-contact-sheet.jpg)
