@@ -1,0 +1,50 @@
+{
+  "isomer": "para",
+  "pyscf": "2.15.1",
+  "basis": "def2-svpd",
+  "xc_grid_level": 1,
+  "threads": 2,
+  "configured_LOAD_MB": 700,
+  "peak_RSS_MiB": null,
+  "solvent": "gas phase",
+  "partial": true,
+  "data": [
+    {
+      "xc": "pbe",
+      "role": "neutral_at_neutral",
+      "energy_Eh": -380.760809425865,
+      "charge": 0,
+      "multiplicity": 1,
+      "s2": 0.0,
+      "xc_grid_points": "not recorded",
+      "seconds_energy_and_gradient": null
+    },
+    {
+      "xc": "pbe",
+      "role": "anion_at_neutral",
+      "energy_Eh": -380.833853961741,
+      "charge": -1,
+      "multiplicity": 2,
+      "s2": 0.75204698,
+      "xc_grid_points": "not recorded",
+      "seconds_energy_and_gradient": null
+    },
+    {
+      "xc": "pbe",
+      "role": "anion_at_anion",
+      "energy_Eh": -380.84195295733,
+      "charge": -1,
+      "multiplicity": 2,
+      "s2": 0.75266579,
+      "xc_grid_points": "not recorded",
+      "seconds_energy_and_gradient": null
+    }
+  ],
+  "summary": [
+    {
+      "xc": "pbe",
+      "vertical_eV": 1.9876430788822417,
+      "relaxed_electronic_eV": 2.208027976059801
+    }
+  ]
+}
