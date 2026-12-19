@@ -21,5 +21,5 @@ PP,4,Cys,carbon substitution minus terminal sulfur substitution,PP_Cys2 + PP_tai
 PP,4,Cys,one inward sulfur substitution minus terminal sulfur substitution,PP_Cys2 + PP_tail3,PP_Cys3 + PP_tail2,12.50277,5.67842,,,
 S8,8,,S8 first vertical electron attachment,S8_intact_0,S8_intact_m1,,-70.50318,-69.97057,,
 S8,8,,S8 second vertical electron attachment,S8_relaxed_m1,S8_relaxed_m2,,-69.34291,,,
-S8,8,,S8 radical-anion structural relaxation,S8_intact_m1,S8_relaxed_m1,,-26.49726,,,
+S8,8,,S8 radical-anion structural relaxation,S8_intact_m1,S8_relaxed_m1,,-26.49726,-24.81581,,
 S8,8,,S8 dianion triplet minus singlet,S8_relaxed_m2,S8_relaxed_m2_triplet,,19.7066,,,

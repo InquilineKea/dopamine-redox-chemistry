@@ -29,6 +29,18 @@ Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel prod
 - **Di-n-propyl S4, Me:** GFN2-xTB -1.87, PBE -3.07, Skala -0.47, COACH +0.38, ωB97M-V +0.53 kcal/mol.
 - **Di-n-propyl S4, Cys:** GFN2-xTB +4.47, PBE -2.52 kcal/mol.
 
+## Cysteine follow-up: isolate the part that changes
+
+Define the alkene effect as the diallyl carbon-minus-terminal-S product contrast minus the corresponding propyl contrast. At fixed sulfur count, exchanging methylthiolate for cysteine thiolate leaves the two leaving-group ions identical in the archive. Subtracting the methylthiolate alkene effect from the cysteine alkene effect therefore cancels those ions exactly. This isolates a difference between the chosen neutral substitution products, not an interaction energy or an activation barrier.
+
+| Functional or method | Cysteine minus methylthiolate alkene effect (kcal/mol) |
+|---|---:|
+| GFN2-xTB | -7.32 |
+| PBE | -1.25 |
+
+**The three chain lengths are not three independent confirmations of the cysteine-specific effect.** They share the exact same neutral product geometries for each scaffold and thiolate. The cysteine-specific correction changes from **−7.32 kcal/mol (GFN2-xTB)** to **−1.25 (PBE)**, a **+6.07 kcal/mol** model change common to the three lengths. A separate model-dependent shift in the methylthiolate baseline then brings the PBE cysteine alkene effect positive at all three lengths. This tells us what to check next: alternative conformers and solvation of the neutral cysteine product pairs, not just more sulfur-chain lengths.
+
+
 The earlier conformer audit found that all six xTB allyl-minus-propyl ranges included zero. Single-minimum model agreement does not remove that structural uncertainty. A difference around 1 kcal/mol is not a robust mechanism assignment.
 
 ## Coverage, provenance, and controls
@@ -38,10 +50,10 @@ A blank is unavailable or rejected, never a zero. The [full reaction coverage ma
 | Model | Accepted species | Full endpoint reactions | Other product or S₈ contrasts |
 |---|---:|---:|---:|
 | GFN2-xTB | 44 | 46/46 | 20/24 |
-| PBE | 26 | 0/46 | 24/24 |
-| Skala | 16 | 0/46 | 11/24 |
-| COACH | 12 | 0/46 | 6/24 |
-| ωB97M-V | 12 | 0/46 | 6/24 |
+| PBE | 28 | 2/46 | 24/24 |
+| Skala | 17 | 0/46 | 12/24 |
+| COACH | 13 | 0/46 | 6/24 |
+| ωB97M-V | 13 | 0/46 | 6/24 |
 
 - **GFN2-xTB / ALPB water:** archived graph-preserving optimized minima. The original archive gives the alternate-conformer sensitivity.
 - **PBE / 6-31+G:** fixed archived xTB geometries, DF-J, ddCOSMO water (ε 78.3553, angular order 7/lmax 3), PySCF level-0 XC, same preset as archived polysulfide PBE. Numerical settings differ from the more expensive models.
