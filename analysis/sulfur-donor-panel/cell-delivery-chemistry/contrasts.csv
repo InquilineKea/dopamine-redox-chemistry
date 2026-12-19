@@ -40,4 +40,4 @@ allyl radical captures oxygen (doublet covalent endpoint),allylSS_rad + O2,allyl
 allyl radical transfers an electron to O2 at fixed separated geometries,allylSS_rad + O2,allyl_rad_cation + O2red,25.2854,,,allyl_rad_cation
 mod radical captures oxygen (doublet covalent endpoint),Mod_benz_rad + O2,mod_O2_adduct,-71.9156,,,Mod_benz_rad; mod_O2_adduct
 mod radical transfers an electron to O2 at fixed separated geometries,Mod_benz_rad + O2,mod_rad_cation + O2red,5.5693,,,Mod_benz_rad; mod_rad_cation
-Two allyl perthiyl radicals recombine to diallyl tetrasulfide,allylSS_rad + allylSS_rad,allylS4allyl,-36.5469,,,allylS4allyl
+Two allyl perthiyl radicals recombine to diallyl tetrasulfide,allylSS_rad + allylSS_rad,allylS4allyl,-36.5469,,-20.2023,
