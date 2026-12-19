@@ -1,0 +1,128 @@
+{
+  "data": {
+    "DA_neutral": null,
+    "DA_ammonium": null,
+    "DOPAL": {
+      "DE": 0
+    },
+    "DOPAL_hydrate": null,
+    "DOPAC_carboxylate": {
+      "DE": -5.185329528575576,
+      "sampled_upper_lower_envelope": [
+        -5.185329528575576,
+        -5.185329528575576
+      ]
+    },
+    "DOPAC_acid": {
+      "DE": 0.018724867310316404,
+      "sampled_upper_lower_envelope": [
+        0.018724867310316404,
+        0.018724867310316404
+      ]
+    }
+  },
+  "points": {
+    "DOPAC_acid/cat.pbe.json": {
+      "name": "DOPAC_acid",
+      "state": "cat",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -609.888192429867,
+      "charge": 0,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 17992,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 443.921875,
+      "wall_s": 73.618820701,
+      "sha256": "85b5012ebf8243105c90b87df692221a9fe31306627e7ac1db50c5ccd1f68f02"
+    },
+    "DOPAC_acid/quinone.pbe.json": {
+      "name": "DOPAC_acid",
+      "state": "quinone",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -608.650373529296,
+      "charge": 0,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 16752,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 431.91796875,
+      "wall_s": 71.42381935200001,
+      "sha256": "73cd01007a16b924b5c83b13698b43b8008ef445008dbb4450d3708f9baab03a"
+    },
+    "DOPAC_carboxylate/cat.pbe.json": {
+      "name": "DOPAC_carboxylate",
+      "state": "cat",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -609.4323125238902,
+      "charge": -1,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 17376,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 437.71484375,
+      "wall_s": 66.09161839400002,
+      "sha256": "4d47bd7e5f0bf86bc0fe9487e9b953bd023d5a5ceef78845fb6604f5a83fd579"
+    },
+    "DOPAC_carboxylate/quinone.pbe.json": {
+      "name": "DOPAC_carboxylate",
+      "state": "quinone",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -608.202786811887,
+      "charge": -1,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 16136,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 427.703125,
+      "wall_s": 63.51686174500003,
+      "sha256": "78ad6905adab0a5228d588939a3ba9f641dc7b3b0de8108b412f501556bc59b6"
+    },
+    "DOPAL/cat.pbe.json": {
+      "name": "DOPAL",
+      "state": "cat",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -534.7141587201178,
+      "charge": 0,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 16912,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 413.703125,
+      "wall_s": 55.109145585999954,
+      "sha256": "85090dd66d9a59dac1b651061ebda3f2474c0ce84b60721b13a5cdffe552ab47"
+    },
+    "DOPAL/quinone.pbe.json": {
+      "name": "DOPAL",
+      "state": "quinone",
+      "method": "PySCF 2.14.0 PBE/6-31+G DF-J/ddCOSMO water XC grid0, def2-universal-jfit, solvent Lebedev7 lmax3",
+      "energy": -533.4763696595222,
+      "charge": 0,
+      "spin": 0,
+      "converged": true,
+      "S2": 0,
+      "accepted": true,
+      "xc_points": 15672,
+      "configured_ram_MB": 560,
+      "threads": 1,
+      "peak_RSS_MiB": 403.22265625,
+      "wall_s": 52.91541940099995,
+      "sha256": "854527fd0d5e666ecc332e18fbaefa8f986dad14bb3b5fdf6e9b0e677df518b3"
+    }
+  }
+}
