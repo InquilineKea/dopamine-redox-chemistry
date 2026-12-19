@@ -6,7 +6,7 @@
 
 When a dopamine-derived radical disappears, has the reaction stopped a damaging chain, or moved the unpaired electron onto something else? We built an evidence map that separates **measured chemistry**, **computed endpoints**, **path evidence**, and **negative or unresolved results**. The demo is about what survives those distinctions, not the best antioxidant on a leaderboard.
 
-- **Ring 1 — keep the enzyme working.** The [NQO1 project](https://nqo1.wordpress.com/#two-rings) studies whether P187S protein stabilization is possible without sacrificing catalysis.
+- **Ring 1 — keep the enzyme working.** The [NQO1 project](https://nqo1.wordpress.com/#two-rings) studies whether P187S protein stabilization is possible without sacrificing catalysis. See the [ten-compound MOE atlas](https://nqo1.wordpress.com/2026/12/11/nqo1-iteration-10-compound-atlas-ten-new-moe-leads-chaperone-hypotheses-versus-inhibitor-risk/) for the candidate shortlist.
 - **Ring 2 — intercept the chemistry.** This repository follows dopamine quinones and semiquinones. Quinone trapping, one-electron or H-atom repair, and DOPAL aldehyde clearance are distinct branches.
 - **Quick vocabulary.** Dopamine-o-quinone is open-chain. Ring closure leads to the reduced cyclic leukoaminochrome after proton relocation; further oxidation gives aminochrome. The cyclic leukoaminochrome-o-semiquinone is not the open-chain dopamine semiquinone. A modeled imaginary mode illustrates a local displacement, not a measured trajectory.
 
