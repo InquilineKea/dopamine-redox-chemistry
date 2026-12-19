@@ -1,0 +1,13 @@
+{
+  "start": {
+    "available_mib": 7859,
+    "free_disk_mib": 1774
+  },
+  "wall_seconds": 134.13796561000004,
+  "lowest_observed_headroom": {
+    "available_mib": 7635,
+    "free_disk_mib": 1654
+  },
+  "exit_code": 0,
+  "status": "terminated_normally"
+}
