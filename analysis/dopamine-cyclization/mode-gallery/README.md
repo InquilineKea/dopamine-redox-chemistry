@@ -1,5 +1,7 @@
 # Two imaginary modes, two different atomic motions
 
+**[Follow-up visual record: locate autooxidation, see the hybrid forces, and compare one vs. two waters](follow-up-visuals/README.md).**
+
 These figures were regenerated from the **Cartesian Hessian matrices and their own saddle geometries**, not hand-drawn arrows. The center panels show the direction of the positive mode displacement; the flanking panels and looping GIFs show the same mode along both signs.
 
 ## Dopaminequinone: 89.5i cm⁻¹
