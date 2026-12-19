@@ -16,10 +16,16 @@ The first short attempts in the parent directory were stopped by an explicitly c
 - Search DA_SQ_04: candidate failed strict two-endpoint validation.
 - Mod: converged.
 - Mod_benz_rad: converged.
-- extended_dft_status: DFT force check started.
+- Extended DFT force check: interrupted during the first shifted SCF; no accepted gradient or refined saddle.
 
 **Matched electronic H-transfer endpoint:** +9.379 kcal/mol for modafinil + neutral dopamine semiquinone → modafinil benzhydryl radical + dopamine. Spin, convergence and all four coordinate hashes verified. This difference is between separated fixed-geometry states, not an activation energy or Gibbs energy. The archived target calculations used the same electronic settings with a different process resource configuration.
 
 **Seed 04:** the semiempirical candidate had one appreciable hydrogen-transfer mode near 1487i cm⁻¹. The direct IRC runs hit their step limits; separate continuation/endpoint relaxations then converged to opposite minima and changed only the mapped C–H/O–H connectivity. This is sufficient to seed a DFT refinement, not evidence that the original IRC fully converged. No DFT transition state has been validated.
 
 [Reproduction inputs, scripts and checkpoint logs](evidence.json).
+
+## DFT force check outcome
+
+The process was no longer running on follow-up. The [SCF trace](extended-force-scf-iterations.jsonl) ends at zero-based cycle 28 (29 iterations, 1,099 s logged) of the initial level-shifted SCF (0.25 Eh; orbital gradient norm 2.08e-4). There is no final SCF record, zero-shift solution, accepted gradient, or Sella refinement output for this seed. The executor session could not be recovered; the precise interruption cause is unknown. No elapsed-time cap was configured. The run was not relaunched.
+
+Method: PySCF 2.14.0 PBE/6-31+G, DF-J / def2-universal-jfit, ddCOSMO water, XC grid level 0; two CPU threads and 1,300 MB configured (no final peak RAM measurement). The last logged energy is an SCF iterate, not a transition-state energy. The separated endpoint result above remains unchanged.
