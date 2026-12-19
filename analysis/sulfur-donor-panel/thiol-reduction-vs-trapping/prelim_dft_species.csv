@@ -1,0 +1,3 @@
+species,accepted,method,xc_grid,xc_points,process_threads,configured_max_memory_MB,wall_seconds,peak_rss_MiB,energy_Eh,S2,input_sha256
+AC,True,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,PySCF grid level 0,not recorded,1,380,58.65677126499986,407.65,-513.6704112691966,0.0,ea0d802262aac8d644f2ccb7c22b01a179de5d4a52e5f7e8ebefdaac0a9a672c
+Cys_SH,True,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,PySCF grid level 0,not recorded,1,380,23.54982827599997,331.6,-721.3820186777974,0.0,f90e672d5c4a338c610d7cb5a1aec723be20e4f56d4dea55d1f0fad38aa58090

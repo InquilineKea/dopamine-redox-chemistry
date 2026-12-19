@@ -1,0 +1,15 @@
+donor,endpoint,left,right,method,delta_E_kcalmol,status
+Cys,DAQ 5-S addition,Cys_SH + DOQ,Cys_DAQ5,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: DOQ; Cys_DAQ5
+Cys,AC C4 addition,Cys_SH + AC,Cys_AC4,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: Cys_AC4
+Cys,"AC C4 thiolate addition, O5 phenolate",Cys_Sminus + AC,Cys_AC4_O5,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: Cys_Sminus; Cys_AC4_O5
+Cys,"AC C4 thiolate addition, O6 phenolate",Cys_Sminus + AC,Cys_AC4_O6,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: Cys_Sminus; Cys_AC4_O6
+Cys,DAQ-adduct two-H oxidation exchange vs DAQ,Cys_DAQ5 + DOQ,Cys_DAQ5_oxidized + DA,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: Cys_DAQ5; DOQ; Cys_DAQ5_oxidized; DA
+NAC,DAQ 5-S addition,NAC_SH + DOQ,NAC_DAQ5,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: NAC_SH; DOQ; NAC_DAQ5
+NAC,AC C4 addition,NAC_SH + AC,NAC_AC4,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: NAC_SH; NAC_AC4
+NAC,"AC C4 thiolate addition, O5 phenolate",NAC_Sminus + AC,NAC_AC4_O5,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: NAC_Sminus; NAC_AC4_O5
+NAC,"AC C4 thiolate addition, O6 phenolate",NAC_Sminus + AC,NAC_AC4_O6,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: NAC_Sminus; NAC_AC4_O6
+NAC,DAQ-adduct two-H oxidation exchange vs DAQ,NAC_DAQ5 + DOQ,NAC_DAQ5_oxidized + DA,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: NAC_DAQ5; DOQ; NAC_DAQ5_oxidized; DA
+GSH,"AC C4 addition, enzyme-free",GSH + AC,GSH_adduct,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: GSH; GSH_adduct
+GSH,AC-adduct two-H oxidation exchange vs AC,GSH_adduct + AC,GSH_oxadduct + LEUCO,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: GSH_adduct; GSH_oxadduct; LEUCO
+DHLA,net two-H reduction of AC,DHLA + AC,lipoate + LEUCO,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: DHLA; lipoate; LEUCO
+DHLA,net two-H reduction of DAQ,DHLA + DOQ,lipoate + DA,PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3,,missing or rejected: DHLA; DOQ; lipoate; DA
