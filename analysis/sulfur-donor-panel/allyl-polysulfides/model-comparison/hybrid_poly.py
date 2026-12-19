@@ -3,6 +3,8 @@ from pathlib import Path
 from pyscf import lib,dft,gto
 lib.num_threads(1)
 model,tag=sys.argv[1:]
+past=Path("broad/results")/f"{tag}_{model}.json"
+if past.is_file() and json.loads(past.read_text()).get("converged"): sys.exit(0)
 r=next(x for x in json.loads(Path("broad/manifest.json").read_text()) if x["tag"]==tag)
 raw=Path(r["xyz"]).read_bytes()
 assert hashlib.sha256(raw).hexdigest()==r["sha256"]

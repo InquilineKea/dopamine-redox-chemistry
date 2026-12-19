@@ -6,15 +6,15 @@ Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel prod
 
 | Scaffold | S atoms | Thiolate | xTB | PBE | Skala | COACH | ωB97M-V |
 |---|---:|---|---:|---:|---:|---:|---:|
-| Diallyl | 2 | Me | -11.58 | -1.33 | -3.37 | — | — |
+| Diallyl | 2 | Me | -11.58 | -1.33 | -3.37 | — | -3.51 |
 | Diallyl | 2 | Cys | -12.55 | -2.03 | — | — | — |
 | Diallyl | 3 | Me | -5.13 | -1.11 | -1.36 | -0.96 | -1.08 |
 | Diallyl | 3 | Cys | -6.10 | -1.81 | — | — | — |
-| Diallyl | 4 | Me | -2.02 | +1.07 | +1.54 | — | — |
+| Diallyl | 4 | Me | -2.02 | +1.07 | +1.54 | +1.97 | +2.31 |
 | Diallyl | 4 | Cys | -2.99 | +0.38 | — | — | — |
 | Di-n-propyl | 2 | Me | -12.27 | -5.27 | -6.03 | — | — |
 | Di-n-propyl | 2 | Cys | -5.93 | -4.72 | — | — | — |
-| Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | — | — |
+| Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | — | -3.57 |
 | Di-n-propyl | 3 | Cys | +0.14 | -5.16 | — | — | — |
 | Di-n-propyl | 4 | Me | -1.87 | -3.07 | -0.47 | — | — |
 | Di-n-propyl | 4 | Cys | +4.47 | -2.52 | — | — | — |
@@ -23,7 +23,7 @@ Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel prod
 
 ## Where the models disagree
 
-- **Diallyl S4, Me:** GFN2-xTB -2.02, PBE +1.07, Skala +1.54 kcal/mol.
+- **Diallyl S4, Me:** GFN2-xTB -2.02, PBE +1.07, Skala +1.54, COACH +1.97, ωB97M-V +2.31 kcal/mol.
 - **Diallyl S4, Cys:** GFN2-xTB -2.99, PBE +0.38 kcal/mol.
 - **Di-n-propyl S3, Cys:** GFN2-xTB +0.14, PBE -5.16 kcal/mol.
 - **Di-n-propyl S4, Cys:** GFN2-xTB +4.47, PBE -2.52 kcal/mol.
@@ -37,10 +37,10 @@ A blank is unavailable or rejected, never a zero. The [full reaction coverage ma
 | Model | Accepted species | Full endpoint reactions | Other product or S₈ contrasts |
 |---|---:|---:|---:|
 | GFN2-xTB | 44 | 46/46 | 20/24 |
-| PBE | 24 | 0/46 | 20/24 |
-| Skala | 12 | 0/46 | 6/24 |
-| COACH | 5 | 0/46 | 1/24 |
-| ωB97M-V | 5 | 0/46 | 1/24 |
+| PBE | 26 | 0/46 | 24/24 |
+| Skala | 13 | 0/46 | 6/24 |
+| COACH | 8 | 0/46 | 2/24 |
+| ωB97M-V | 10 | 0/46 | 4/24 |
 
 - **GFN2-xTB / ALPB water:** archived graph-preserving optimized minima. The original archive gives the alternate-conformer sensitivity.
 - **PBE / 6-31+G:** fixed archived xTB geometries, DF-J, ddCOSMO water (ε 78.3553, angular order 7/lmax 3), PySCF level-0 XC, same preset as archived polysulfide PBE. Numerical settings differ from the more expensive models.
@@ -49,4 +49,4 @@ A blank is unavailable or rejected, never a zero. The [full reaction coverage ma
 - S₈ energy differences, where shown, use the exact archived charge geometries. A formal vertical electron attachment has no electrode or hydrated-electron reference. Do not mix attachment numbers from differently relaxed rings or solvents.
 - The [onion thiosulfinate benchmark](../../allium-rss/glutathione/hybrid-benchmark/) is a separate four-model proton-exchange test, not a missing data source for polysulfide substitution. Its four DFT models agree on an electronic cost of about +27 to +31 kcal/mol for the chosen fragments.
 
-Source: [original allyl polysulfide archive](../) and [initial Skala checkpoint](../../../skala-pathway-expansion/). The full model matrix is not yet complete.
+Source: [original allyl polysulfide archive](../) and [initial Skala checkpoint](../../../skala-pathway-expansion/). The full model matrix is not yet complete. The [reproduction bundle](polysulfide_reproduction.zip) contains the input geometries, raw result records, checks and plotting scripts.
