@@ -54,3 +54,7 @@ All four Sella 2.6.0 stationary-point searches on spin-polarized tblite 0.8.0 GF
 Electronic rise above the corresponding **local encounter complex** is approximately 0.60 and 2.63 kcal/mol, respectively, for the two ascorbate candidates. These small numbers are **exploratory xTB local rises**, not post-optimized DFT barriers, aqueous activation free energies, separated-reactant barriers, or rate predictions. A bounded PySCF PBE electronic-energy and gradient check on the dopamine/ascorbate candidate and its encounter structure was started; surviving converged output and spin/force checks are required before drawing any DFT conclusion.
 
 [Machine-readable numerical Hessian and endpoint records](saddle-evidence.json).
+
+### Independent DFT check: no accepted result
+
+Both frozen ascorbate/dopamine-complex UKS PBE/6-31+G DF-J/ddCOSMO-water calculations (PySCF 2.14.0, grid level 0 requested; one CPU thread and 420 MB configured per point) hit their individual 200-second wall-time caps before returning an accepted energy or gradient. Near-degenerate orbital warnings were logged; they are not by themselves evidence of an incorrect root. Actual grid point counts and peak RSS were not recorded for these timed-out jobs. Do not infer a DFT barrier or rate from them, and do not mix them with the semiempirical estimates above. The next discriminating test is stable, spin-tracked, separately initialized DFT wavefunctions for the two matched geometries, rather than a large unconstrained path search.
