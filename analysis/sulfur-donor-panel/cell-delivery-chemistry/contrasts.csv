@@ -25,3 +25,14 @@ DMS oxidation coupled to net two-H reduction of AC,DMS + H2O + AC,DMSO + LAC,-24
 DMSO oxidation coupled to net two-H reduction of AC,DMSO + H2O + AC,MSM + LAC,-35.7044,,67.1967,
 DMS oxidation coupled to net two-H reduction of DOQ,DMS + H2O + DOQ,DMSO + DA,-44.0158,,36.6128,
 DMSO oxidation coupled to net two-H reduction of DOQ,DMSO + H2O + DOQ,MSM + DA,-55.0251,,43.1558,
+Modafinil peroxide oxygen transfer to sulfone,Mod + H2O2,ModSul + H2O,-58.8997,,,Mod; ModSul
+Modafinil oxidation coupled to net two-H reduction of aminochrome,Mod + H2O + AC,ModSul + LAC,-37.0387,,,Mod; ModSul
+Modafinil oxidation coupled to net two-H reduction of dopaminequinone,Mod + H2O + DOQ,ModSul + DA,-56.3594,,,Mod; ModSul
+Mod benz C-H donation to DA_SQ,Mod + DA_SQ,Mod_benz_rad + DA,-3.4484,,,Mod; Mod_benz_rad
+Mod benz C-H donation to LAC_SQ,Mod + LAC_SQ,Mod_benz_rad + LAC,3.1733,,,Mod; Mod_benz_rad
+Mod alpha C-H donation to DA_SQ,Mod + DA_SQ,Mod_alpha_rad + DA,7.7835,,,Mod; Mod_alpha_rad
+Mod alpha C-H donation to LAC_SQ,Mod + LAC_SQ,Mod_alpha_rad + LAC,14.4052,,,Mod; Mod_alpha_rad
+ModSul benz C-H donation to DA_SQ,ModSul + DA_SQ,ModSul_benz_rad + DA,-1.9788,,,ModSul; ModSul_benz_rad
+ModSul benz C-H donation to LAC_SQ,ModSul + LAC_SQ,ModSul_benz_rad + LAC,4.6429,,,ModSul; ModSul_benz_rad
+ModSul alpha C-H donation to DA_SQ,ModSul + DA_SQ,ModSul_alpha_rad + DA,14.5249,,,ModSul; ModSul_alpha_rad
+ModSul alpha C-H donation to LAC_SQ,ModSul + LAC_SQ,ModSul_alpha_rad + LAC,21.1466,,,ModSul; ModSul_alpha_rad
