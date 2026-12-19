@@ -1,0 +1,3 @@
+tag,model,basis,solvent,accepted,converged,charge,multiplicity,S2,energy_Eh,seconds,geometry_sha256
+DOQ,Skala 1.1 rev1+D3 compact (30×110),6-31+G,ddCOSMO water,True,True,0,1,0.0,-515.0416238897965,214.50535742699998,cdb2366a4302fe0c60b286ecec39a9a602480c975e01cf0b1cb50c0005be44a1
+CLOSE_XTB,Skala 1.1 rev1+D3 compact (30×110),6-31+G,ddCOSMO water,True,True,0,1,0.0,-515.0279154261532,229.749208512,e8aec1120e335668c6d183f84d959a59bcf12c77b59b4eea10403dc7fdb1e49d
