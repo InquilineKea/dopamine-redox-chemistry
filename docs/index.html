@@ -141,48 +141,46 @@ footer p{max-width:70ch}
 .front-cases article h3{margin-top:.45rem}
 .front-method{font-size:.85rem;color:var(--muted)}
 .front-audit{margin-bottom:1.35rem}
-.table-scroll{overflow-x:auto}.notebook-notes{border:1px solid var(--rule);border-radius:.5rem;padding:.55rem;margin:.7rem 0}.notebook-notes summary{cursor:pointer}#branch-map iframe{width:100%;height:45rem;border:1px solid var(--rule);border-radius:.7rem;background:var(--panel)}@media(max-width:680px){#branch-map iframe{height:38rem}}s{color:var(--muted)}</style>
+.table-scroll{overflow-x:auto}.notebook-notes{border:1px solid var(--rule);border-radius:.5rem;padding:.55rem;margin:.7rem 0}.notebook-notes summary{cursor:pointer}#branch-map iframe{width:100%;height:45rem;border:1px solid var(--rule);border-radius:.7rem;background:var(--panel)}@media(max-width:680px){#branch-map iframe{height:38rem}}s{color:var(--muted)}
+#masthead h1{max-width:19ch;text-wrap:balance}
+.start-decision{margin:.8rem 0 1rem}
+.front-nav+.front-cases{margin-top:.75rem}
+.decision-cta{display:inline-block;padding:.55rem .9rem;border:2px solid var(--accent);border-radius:.45rem;background:var(--panel);color:var(--ink);font-weight:750;text-decoration:none}
+.decision-cta:hover,.decision-cta:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px}
+#product-fate-panel{margin-top:1rem;padding-top:.85rem}
+#product-fate-panel .front-cases h3{margin:.15rem 0 .4rem}
+.saddle-preview{max-width:790px;margin:1rem 0}.saddle-preview img{display:block;width:100%;height:auto;border-radius:12px}
+.saddle-preview figcaption{color:var(--muted);margin-top:.45rem}
+#other-motion{margin-top:.8rem;padding:.6rem .8rem;border:1px solid var(--rule);border-radius:.5rem}#other-motion>summary{cursor:pointer}
+#advance-or-hold ol{padding-left:1.3em}#advance-or-hold li{margin-bottom:.65em}
+</style>
 <link rel="stylesheet" href="assets/cell-theme.css">
 </head>
 <body>
 <div class="wrap">
 
 <header id="masthead">
-  <p class="eyebrow">Working research record &middot; experiments, xTB, DFT and DLPNO-CCSD(T0) &middot; December 2026</p>
-  <h1>Downhill overall, uphill first</h1>
-  <p class="lede">A favorable endpoint can hide an unfavorable first step. And making a radical disappear is not enough: you need to know what it leaves behind. This project uses dopamine redox chemistry to test both ideas, keeping experimental results, calculated endpoints and checked reaction paths separate.</p>
-  <p class="callout"><b>Where this could lead:</b> We’re building a screen to find compounds that intercept a reactive dopamine byproduct without blunting dopamine signaling. The next milestone is an identified, stable product and protection in human dopamine-producing neurons. <a href="judges.html">Judge guide: the lead strategy, what extends beyond Parkinson’s, and what a partner could buy</a>.</p>
-  <p class="callout"><b>Joining for ScienceClaw?</b> <a href="start-here.html">Start with the visual teammate guide</a>: two research rings, archived animations, and three ways to contribute.</p>
+  <p class="eyebrow">Dopamine redox chemistry · a screening research project</p>
+  <h1>Did we stop the damage, or just move it?</h1>
+  <p class="lede">We’re testing how to intercept a reactive dopamine byproduct without blunting dopamine’s useful signal. A disappearing peak is not enough: find out what took its place.</p>
+  <p class="start-decision"><a class="decision-cta" href="judges.html#decision-demo">Try the 20-second decision demo <span aria-hidden="true">→</span></a></p>
   <nav class="front-nav" aria-label="Research shortcuts">
-    <a href="judges.html">Judge guide</a> <a href="#branch-map">Interactive evidence map</a> <a href="#case-gstm2">GSTM2 benchmark</a> <a href="#case-dhla">DHLA technical comparison</a>
-    <a href="redox-ladder.html">Redox ladder</a>
-    <a href="radical-walkthrough.html">Did we stop the radical?</a>
-    <a href="what-changed-our-minds.html">What changed our minds?</a>
-    <a href="#nacet-results">NAC/NACET results</a>
-    <a href="neuromelanin.html">Neuromelanin pathway</a>
-    <a href="reactive-metabolite-screen/index.html">Reactive-metabolite screening</a>
-    <a href="#motion-gallery">Normal-mode animations</a>
-    <a href="#negative-and-retracted">Negative &amp; retracted results</a>
+    <a href="evidence-map.html">Full evidence map</a>
+    <a href="methods-and-runs.html">Methods and run ledger</a>
+    <a href="#motion-gallery">Mechanism viewer</a>
+    <a href="start-here.html">Teammate guide</a>
   </nav>
 </header>
 
-<section id="screening-findings" aria-labelledby="screening-findings-title">
-  <p class="resnum">Reactive-metabolite screening</p>
-  <h2 id="screening-findings-title">What disappeared, and what did it leave behind?</h2>
-  <p><strong>NAC traps dopamine quinone. The adducts can still oxidize.</strong> The original experiment used dopamine-o-quinone, not aminochrome. <a href="reactive-metabolite-screen/adduct-case.html">See why trapping can be misleading</a>.</p>
-  <p><strong>Why test NQO1 dependence?</strong> P187S had a 46.7% allele frequency in the reported “Other East Asian” reference group. About 22% with two copies is a Hardy–Weinberg estimate, not observed disease prevalence. <a href="reactive-metabolite-screen/prevention.html">Read the population context and prevention routes</a>.</p>
-  <p><strong>Right gap, shifted absolute values.</strong> PBE/def2-SVPD gas phase found an ortho–para gap of 0.047 eV versus 0.05 eV measured, but both absolute values were about 0.36 eV high. <a href="reactive-metabolite-screen/benchmark.html">See the spectroscopy benchmark and full run settings</a>.</p>
-</section>
+
 
 <section id="product-fate-panel" aria-labelledby="product-fate-title">
-<p class="kicker">Two experimental controls · two different substrates</p>
-<h2 id="product-fate-title">Did we stop the damage, or just move it?</h2>
-<ul>
-<li><strong>GSTM2 + aminochrome:</strong> a published experiment identified the C4 glutathione product. It resisted several oxidants under the reported conditions, but not every oxidant tested. <a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">GSTM2 study</a>.</li>
-<li><strong>NAC + dopamine-<i>o</i>-quinone:</strong> the adducts could oxidize more readily than dopamine under the study conditions. That is a different substrate and a warning: trapping is not necessarily durable detoxification. <a href="https://doi.org/10.1006/bioo.1996.0011">NAC study</a>.</li>
-</ul>
-<p><strong>Advance only if:</strong> we can identify the product, show that it stays less reactive after a challenge, and preserve dopamine signaling in human dopamine-producing neurons. Track the separate DOPAL branch so diversion doesn't look like rescue. That is the next test, not a result.</p>
-<p><a href="judges.html#decision-demo">Try the synthetic 80% disappearance demo</a> · <a href="methods-and-runs.html">What the models can and cannot establish</a></p>
+  <p class="eyebrow">Two experimental controls · two different starting compounds</p>
+  <h2 id="product-fate-title">What formed after the starting compound disappeared?</h2>
+  <div class="front-cases">
+    <article><h3>GSTM2 + aminochrome</h3><p>Researchers identified a C4 glutathione product. It resisted several oxidants under the conditions tested, but not all of them.</p><p><a href="#case-gstm2">See the product benchmark</a></p></article>
+    <article><h3>NAC + dopamine-<i>o</i>-quinone</h3><p>The adducts could oxidize more readily than dopamine under the study conditions. This is a different starting compound, and a reminder that trapping isn’t necessarily detoxification.</p><p><a href="reactive-metabolite-screen/adduct-case.html">See the trapping result</a></p></article>
+  </div>
 </section>
 <section id="case-leads" aria-labelledby="case-leads-heading">
   <p class="resnum">Product-fate evidence</p>
@@ -204,7 +202,17 @@ footer p{max-width:70ch}
   </div>
 </section>
 
-<section id="branch-map" aria-labelledby="branch-map-heading"><h2 id="branch-map-heading">Follow a branch, then inspect the evidence</h2><p>Filter the same map by experiment, computed endpoint or verified path. A dim branch is still selectable. <a href="evidence-map.html" target="_blank" rel="noopener">Open the full-width map in a new tab</a>.</p><iframe src="evidence-map.html?embed=1" title="Interactive dopamine redox evidence map"></iframe></section>
+<section id="branch-map" aria-labelledby="branch-map-heading">
+  <h2 id="branch-map-heading">Follow a branch, then inspect the evidence</h2>
+  <p>The map separates experiments, computed endpoints, and verified paths. Failed and retracted results are kept visible as a separate layer. <a href="evidence-map.html">Open the interactive evidence map</a> · <a href="methods-and-runs.html">Look up exact model settings</a>.</p>
+</section>
+<section id="screening-findings" aria-labelledby="screening-findings-title">
+  <p class="resnum">Reactive-metabolite screening</p>
+  <h2 id="screening-findings-title">What disappeared, and what did it leave behind?</h2>
+  <p><strong>NAC traps dopamine quinone. The adducts can still oxidize.</strong> The original experiment used dopamine-o-quinone, not aminochrome. <a href="reactive-metabolite-screen/adduct-case.html">See why trapping can be misleading</a>.</p>
+  <p><strong>Why test NQO1 dependence?</strong> P187S had a 46.7% allele frequency in the reported “Other East Asian” reference group. About 22% with two copies is a Hardy–Weinberg estimate, not observed disease prevalence. <a href="reactive-metabolite-screen/prevention.html">Read the population context and prevention routes</a>.</p>
+  <p><strong>Right gap, shifted absolute values.</strong> PBE/def2-SVPD gas phase found an ortho–para gap of 0.047 eV versus 0.05 eV measured, but both absolute values were about 0.36 eV high. <a href="reactive-metabolite-screen/benchmark.html">See the spectroscopy benchmark and full run settings</a>.</p>
+</section>
 <section id="case-gstm2"><p class="resnum">Experimental benchmark · separate endpoint model</p><h2>GSTM2: the choice of oxidant changes the question</h2><div class="table-scroll"><table><caption>Experimental oxidation and formal computed exchange are different comparisons</caption><thead><tr><th scope="col">Evidence</th><th scope="col">What was observed or computed</th></tr></thead><tbody><tr><th scope="row">Purified GSTM2, product identified by NMR</th><td>Product resisted O₂, O₂•⁻ and H₂O₂ under the published conditions; Mn(III)–pyrophosphate oxidized it.</td></tr><tr><th scope="row">Neutral aminochrome + reduced C4–GS (formal xTB exchange)</th><td>−7.30 kcal/mol electronic ΔE. Relaxed site splits: O20/O7 −1.74 / −5.56; O23/O0 −5.54 / −1.76. Neither is an oxidation assay or a path barrier.</td></tr></tbody></table></div><p>The calculation contains no enzyme, Mn(III), O₂, superoxide, or peroxide. It cannot reverse or reproduce the assay. The authentic oxidized-adduct PBE endpoint is unresolved. The independent static surface check also cannot establish an oxidation rate.</p><p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary experimental study</a> · <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/redox-mechanism-notes/mapped-pathway-pilots/glutathionyl-reoxidation-step-probe.json">GFN2-xTB/ALPB default quadrature input and results</a> · <a href="evidence-map.html#gstm2_c4_conjugate">Open this branch in the map</a></p><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li></ul></details></section>
 
 <section id="negative-and-retracted" aria-labelledby="audit-heading">
@@ -217,25 +225,31 @@ footer p{max-width:70ch}
 <section id="case-dhla"><p class="resnum">Technical comparison · computed electronic endpoints</p><h2>DHLA: net downhill is not first-step downhill</h2><div class="table-scroll"><table><caption>Formal first H to aminochrome · electronic ΔE (kcal/mol)</caption><thead><tr><th scope="col">Donor / surviving S–H</th><th scope="col">GFN2-xTB</th><th scope="col">Matched PBE</th></tr></thead><tbody><tr><th scope="row">Intact DHLA / C6</th><td>+15.06</td><td>Not accepted</td></tr><tr><th scope="row">Intact DHLA / C8</th><td>+14.86</td><td>Not accepted</td></tr><tr><th scope="row">C8 S-methyl cap / C6</th><td>+7.83</td><td>+17.70</td></tr><tr><th scope="row">C6 S-methyl cap / C8</th><td>+14.35</td><td>Not accepted</td></tr></tbody></table></div><p>Archived PBE bookkeeping gives <b>+20.95</b> for the first H and <b>−26.19</b> for the formal second step, net <b>−5.24</b> kcal/mol. Substituting the newer intact donor geometry gives <b>−1.09</b> for that same net comparison. Three encounter seeds were relaxed without a spontaneous H handoff; that observation does not identify a barrier. The two intact radical controls did not meet the PBE convergence gate.</p><p class="front-method">Models: GFN2-xTB/tblite 0.8.0 ALPB water, default quadrature; PySCF PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0. New PBE intact parent: 23,408 XC points, one thread, 580 MB configured, 469 MiB peak RSS, 104 s. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md">Full resource ledger and endpoints</a>.</p><a href="evidence-map.html#dhla_ac_reduction">Open the DHLA comparison in the map</a></section>
 
 <section id="motion-gallery">
-  <p class="resnum">Watch it move</p>
-  <h2>Two imaginary modes, two completely different motions</h2>
+  <p class="resnum">Mechanism viewer</p>
+  <h2>What actually moves at the saddle?</h2>
   <p>A first-order saddle has one downhill curvature direction: the imaginary mode. The animations show that local displacement, not a molecular trajectory, a barrier or a rate. These two animations are built from the Cartesian Hessian matrices and their own saddle geometries, not drawn by hand, and they look nothing alike.</p>
-  <p class="callout"><a href="saddle-mode-scrubber.html"><strong>Open the split-screen saddle scrubber</strong></a>. Drag through either archived mode and watch the atom positions and bond-distance plot update together.</p>
+  <figure class="saddle-preview">
+    <a href="saddle-mode-scrubber.html"><img src="assets/saddle-modes-still.svg" alt="Open the saddle scrubber: ring closure and hydrogen transfer beside their bond-distance plots" width="1000" height="668" loading="lazy"></a>
+    <figcaption>Still preview at the same signed displacement in each molecule and its plot. <strong>Imaginary mode, not a reaction trajectory.</strong></figcaption>
+  </figure>
+  <p><a class="mechanism-link" href="saddle-mode-scrubber.html"><strong>Open the split-screen saddle scrubber →</strong></a> · <a href="redox-ladder.html">Redox ladder</a> · <a href="#other-motion">Other animations</a></p>
+  <p>Drag either mode: the atoms and bond-distance plot update together. Ring closure mostly moves the heavy atoms; hydrogen transfer moves one H between two oxygens.</p>
+  <details id="other-motion"><summary>Other animations and mode-by-mode details</summary>
   <div class="modes">
     <div class="mode">
-      <img src="ring-closure-mode.gif" alt="Animation of the dopaminequinone ring-closure mode: the nitrogen and a ring carbon swing toward each other while the attached hydrogens ride along">
+      <p><a href="ring-closure-mode.gif">Watch the original animation</a></p>
       <p class="freq">89.5i cm&#8315;&sup1; &middot; dopaminequinone ring closure</p>
       <h3>Heavy atoms, not hydrogens</h3>
-      <p>N0 and C10 carry <b>47.1%</b> of the mode. Their separation shortens by <b>0.365 &Aring;</b> per phase unit while the N&ndash;H and C&ndash;H bonds change by <b>+0.004</b> and <b>+0.006 &Aring;</b>. The ring closes <em>before</em> any hydrogen moves to an oxygen. A hydrogen can travel across the frame without its bond breaking, because the atom it is attached to is travelling too.</p>
+      <p>N0 and C10 carry <b>47.1%</b> of the mode. Their separation shortens by <b>0.365 &Aring;</b> per phase unit while the N&ndash;H and C&ndash;H bonds change by <b>+0.004</b> and <b>+0.006 &Aring;</b>. Along this local mode, the C–N gap changes much more than the tracked H bonds. A hydrogen can travel across the frame without its bond breaking, because the atom it is attached to is travelling too.</p>
     </div>
     <div class="mode">
-      <img src="cga-hat-mode.gif" alt="Animation of the chlorogenic-acid hydrogen-atom-transfer mode: a single hydrogen shuttles between two oxygens that barely move">
+      <p><a href="cga-hat-mode.gif">Watch the original animation</a></p>
       <p class="freq">1391.5i cm&#8315;&sup1; &middot; CGA + dopamine semiquinone</p>
       <h3>Here it really is the hydrogen</h3>
       <p>H38 carries <b>76.7%</b> of the mode. The donor O&middot;&middot;&middot;H distance lengthens by <b>0.377 &Aring;</b> as the acceptor H&middot;&middot;&middot;O shortens by <b>0.371 &Aring;</b>, while the two oxygens move apart by only <b>+0.007 &Aring;</b>. The heavy-atom frame barely moves while the hydrogen nucleus shifts. The animation does not visualize the electronic spin density.</p>
     </div>
   </div>
-  <p class="callout"><b>Why keep both on the front page.</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark below measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
+  <p class="callout"><b>Why compare both modes?</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark below measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
   <p>The ring-closure saddle is a <b>GFN2-xTB/ALPB water</b> Hessian, not a hybrid one, and the full proton-transfer route onward to leukoaminochrome was never validated. Matched &omega;B97M-V single points put the rise at 13.07 kcal/mol against xTB&rsquo;s 2.11; neither is a solution free-energy barrier.</p>
   <div class="mode" style="margin-top:1.2rem">
     <h3>Normal modes in motion: watch the 28-second reel</h3>
@@ -248,6 +262,7 @@ footer p{max-width:70ch}
   </div>
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/mode-gallery/README.md">Per-atom participation, displacement tables and multi-frame XYZ <span class="arrow">&rarr;</span></a></p>
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/primary-mode-atlas/README.md">The full mode atlas and movies <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/analysis/dopamine-cyclization/pathways-and-hessians/README.md">Pathways and Hessian transfer <span class="arrow">&rarr;</span></a></p>
+  </details>
 </section>
 
 
@@ -292,7 +307,8 @@ footer p{max-width:70ch}
 
 <section id="hat-method-benchmark">
   <p class="resnum">Archived benchmark 2 &middot; method sensitivity</p>
-  <h2>A cheap H-transfer barrier failed both matched benchmarks</h2>
+  <h2>Why we don’t trust a fast score alone</h2>
+  <p>These earlier PC calculations tested the method on chemical controls, not candidate efficacy. Their role is to flag when a quick calculation might steer the screen wrong.</p>
   <p>Hydrogen-atom transfer between a phenolic donor and a semiquinone radical, screened with r&sup2;SCAN-3c and then re-run against a correlated reference on the same geometries.</p>
   <div class="tbl">
   <table>
@@ -305,7 +321,7 @@ footer p{max-width:70ch}
   </table>
   </div>
   <p class="callout"><b>Both pairs move the same way, and the second is worse.</b> At 310 K these gaps are roughly 6.6 and 8.5 orders of magnitude in an <em>illustrative</em> Boltzmann factor with everything else held fixed. That is a scale for the size of the error, not a predicted rate. The two pairs ran at different PNO settings, so they are two data points rather than a replicate.</p>
-  <p class="out"><a href="hat-benchmark.html">Full findings page, charts and limits <span class="arrow">&rarr;</span></a></p>
+  <p class="out"><a href="methods-and-runs.html">Exact methods and per-run settings</a> · <a href="hat-benchmark.html">Full findings page, charts and limits <span class="arrow">&rarr;</span></a></p>
   <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/FINDINGS.md">FINDINGS.md, the written record <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/record/raw_benchmark">Raw correlated outputs <span class="arrow">&rarr;</span></a></p>
 </section>
 
@@ -348,10 +364,24 @@ footer p{max-width:70ch}
   </div>
 </section>
 
+<section id="external-notebook-notes"><h2>External notebook notes</h2><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li><li><code>md_pilot</code> · <a href="https://nqo1.wordpress.com/2026/12/14/nqo1-p187s-chaperone-campaign-exact-provenance-a-strain-gate-inside-its-own-noise-and-why-no-ligand-is-validated-yet/">NQO1 P187S chaperone campaign: exact provenance, a strain gate inside its own noise, and why no ligand is validated yet</a></li><li><code>casscf_check</code> · <a href="https://nqo1.wordpress.com/2026/12/14/what-the-barrier-re-check-taught-us-r%c2%b2scan-3c-density-errors-and-a-two-state-transition-state-in-chlorogenic-acid-%e2%86%92-dopamine-semiquinone-hydrogen-transfer/">What the Barrier Re-check Taught Us: r²SCAN-3c, Density Errors and a Two-State Transition State in Chlorogenic Acid → Dopamine Semiquinone Hydrogen Transfer</a></li></ul></details></section>
+<section id="advance-or-hold" aria-labelledby="advance-title">
+  <p class="eyebrow">Proposed experimental decision · not yet measured</p>
+  <h2 id="advance-title">Advance or hold?</h2>
+  <ol>
+    <li><strong>Identify the product.</strong> Account for what formed, what merely bound, and what is missing.</li>
+    <li><strong>Challenge it again.</strong> Check for reoxidation and secondary reactive products. Track DOPAL separately so a shift to another harmful branch doesn’t count as a win.</li>
+    <li><strong>Preserve the signal.</strong> Check function and dopamine signaling in human dopamine-producing neurons. Compare normal with low NQO1 activity to learn how the route works, not who needs a treatment.</li>
+  </ol>
+  <p><strong>Hold</strong> if any answer is missing. The campaign has not yet validated a drug lead. <a href="nqo1-pocket-mapping.html">NQO1 pocket mapping</a> is separate prior work, not evidence of detoxification or enzyme rescue.</p>
+</section>
 <footer>
+  <nav class="front-nav" aria-label="Additional research pages">
+    <a href="judges.html">Judge guide</a><a href="reactive-metabolite-screen/index.html">Screening project</a><a href="radical-walkthrough.html">Radical handoff walkthrough</a><a href="what-changed-our-minds.html">What changed our minds</a><a href="neuromelanin.html">Neuromelanin</a>
+  </nav>
   <p>Work in progress, published so it can be read and criticised. Numbers are electronic energies unless a free energy is named. No warranty.</p>
 </footer>
 
 </div>
-<section id="external-notebook-notes" class="wrap"><h2>External notebook notes</h2><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li><li><code>md_pilot</code> · <a href="https://nqo1.wordpress.com/2026/12/14/nqo1-p187s-chaperone-campaign-exact-provenance-a-strain-gate-inside-its-own-noise-and-why-no-ligand-is-validated-yet/">NQO1 P187S chaperone campaign: exact provenance, a strain gate inside its own noise, and why no ligand is validated yet</a></li><li><code>casscf_check</code> · <a href="https://nqo1.wordpress.com/2026/12/14/what-the-barrier-re-check-taught-us-r%c2%b2scan-3c-density-errors-and-a-two-state-transition-state-in-chlorogenic-acid-%e2%86%92-dopamine-semiquinone-hydrogen-transfer/">What the Barrier Re-check Taught Us: r²SCAN-3c, Density Errors and a Two-State Transition State in Chlorogenic Acid → Dopamine Semiquinone Hydrogen Transfer</a></li></ul></details></section></body>
+</body>
 </html>
