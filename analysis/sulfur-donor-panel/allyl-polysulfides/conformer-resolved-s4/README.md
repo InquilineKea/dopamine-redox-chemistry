@@ -26,7 +26,7 @@ conformer, which is the arrangement an allyl sulfide is expected to prefer -
 from there the sulfur lone pair can hyperconjugate into the alkene.
 
 ETKDG saturated well before 400 seeds (15 to 69 distinct structures survived
-pruning), so this is the global minimum region, not another finite scout.
+pruning), which suggests repeated sampling of the same basins, not proof of a global minimum.
 
 ## Why xTB could not be used to pick the conformer
 
@@ -34,8 +34,8 @@ Moving `AA_Me1` to gauche lowers it by 1.39 kcal/mol at GFN2-xTB but **3.22 at
 revDSD-PBEP86-D4/2021** - the correlated method rewards the gauche arrangement
 more than tight binding does, consistent with a hyperconjugative origin.
 
-Worse, for `AA_tail3` the two methods disagree about which conformer wins at
-all. xTB's top five are a near-degenerate family (spread 0.01 kcal/mol); at
+In the **earlier, narrower scout**, the two methods already disagreed about which `AA_tail3` conformer wins. The expanded band below supersedes the scout's rank-six and 1.55 kcal/mol figures (full-band winner: xTB rank 10; xTB-pick penalty: 1.65 kcal/mol).
+ xTB's top five are a near-degenerate family (spread 0.01 kcal/mol); at
 revDSD every one of them sits about **1.55 kcal/mol above** the structure xTB
 ranked **sixth**. A whole conformer family is mis-ranked. So choosing on xTB
 energies and scoring at revDSD is not a valid protocol here, and the first
