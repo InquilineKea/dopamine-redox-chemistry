@@ -1,0 +1,150 @@
+2026-12-19T08:11:50 === revDSD-PBEP86-D4/def2-TZVPPD/CPCM(Water) batch start ===
+2026-12-19T08:11:50 start AA_Me1
+2026-12-19T08:11:51 end AA_Me1 FAILED -- tail follows
+  * Host name:     <host>
+  * Process ID:    96552
+  * Working dir.:  C:\Users\User\.codex\rowan_biomni_handoff_2026-12-11\orca_ammonium_sqo\hat_panel\revdsd_s4
+  ***********************************
+
+
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+                                 INPUT ERROR
+            UNRECOGNIZED OR DUPLICATED KEYWORD(S) IN SIMPLE INPUT LINE
+              REVDSD-PBEP86-D4                                   
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+2026-12-19T08:11:51 start AA_Me2
+2026-12-19T08:11:51 end AA_Me2 FAILED -- tail follows
+  * Host name:     <host>
+  * Process ID:    103844
+  * Working dir.:  C:\Users\User\.codex\rowan_biomni_handoff_2026-12-11\orca_ammonium_sqo\hat_panel\revdsd_s4
+  ***********************************
+
+
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+                                 INPUT ERROR
+            UNRECOGNIZED OR DUPLICATED KEYWORD(S) IN SIMPLE INPUT LINE
+              REVDSD-PBEP86-D4                                   
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+2026-12-19T08:11:51 start AA_tail3
+2026-12-19T08:11:51 end AA_tail3 FAILED -- tail follows
+  * Host name:     <host>
+  * Process ID:    57124
+  * Working dir.:  C:\Users\User\.codex\rowan_biomni_handoff_2026-12-11\orca_ammonium_sqo\hat_panel\revdsd_s4
+  ***********************************
+
+
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+                                 INPUT ERROR
+            UNRECOGNIZED OR DUPLICATED KEYWORD(S) IN SIMPLE INPUT LINE
+              REVDSD-PBEP86-D4                                   
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+2026-12-19T08:11:51 start AA_tail4
+2026-12-19T08:11:52 end AA_tail4 FAILED -- tail follows
+  * Host name:     <host>
+  * Process ID:    82212
+  * Working dir.:  C:\Users\User\.codex\rowan_biomni_handoff_2026-12-11\orca_ammonium_sqo\hat_panel\revdsd_s4
+  ***********************************
+
+
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+                                 INPUT ERROR
+            UNRECOGNIZED OR DUPLICATED KEYWORD(S) IN SIMPLE INPUT LINE
+              REVDSD-PBEP86-D4                                   
+            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+[file orca_main/main_input_keywordline.cpp, line 13872]: 
+
+2026-12-19T08:11:52 === batch done ===
+2026-12-19T08:13:37 === revDSD-PBEP86-D4/def2-TZVPPD/CPCM(Water) batch start ===
+2026-12-19T08:13:37 start AA_Me1
+2026-12-19T08:13:38 end AA_Me1 FAILED -- tail follows
+***************************************
+The coordinates will be read from file: AA_Me1.xyz
+***************************************
+
+
+ReadChargeInXYXFile::Warning
+Found 'charge' in the comment line of the xyz file
+not followed by a number. If the intention was to pass
+a charge, it's value will be ignored
+ScanXYZ::Error: 
+Expected the z atomic coordinate. Instead found 0.05758209.
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+2026-12-19T08:13:38 start AA_Me2
+2026-12-19T08:13:39 end AA_Me2 FAILED -- tail follows
+***************************************
+The coordinates will be read from file: AA_Me2.xyz
+***************************************
+
+
+ReadChargeInXYXFile::Warning
+Found 'charge' in the comment line of the xyz file
+not followed by a number. If the intention was to pass
+a charge, it's value will be ignored
+ScanXYZ::Error: 
+Expected the z atomic coordinate. Instead found 0.06937423.
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+2026-12-19T08:13:39 start AA_tail3
+2026-12-19T08:13:40 end AA_tail3 FAILED -- tail follows
+***************************************
+The coordinates will be read from file: AA_tail3.xyz
+***************************************
+
+
+ReadChargeInXYXFile::Warning
+Found 'charge' in the comment line of the xyz file
+not followed by a number. If the intention was to pass
+a charge, it's value will be ignored
+ScanXYZ::Error: 
+Expected the z atomic coordinate. Instead found 0.09061892.
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+2026-12-19T08:13:40 start AA_tail4
+2026-12-19T08:13:40 end AA_tail4 FAILED -- tail follows
+***************************************
+The coordinates will be read from file: AA_tail4.xyz
+***************************************
+
+
+ReadChargeInXYXFile::Warning
+Found 'charge' in the comment line of the xyz file
+not followed by a number. If the intention was to pass
+a charge, it's value will be ignored
+ScanXYZ::Error: 
+Expected the z atomic coordinate. Instead found 0.09338193.
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+[file orca_tools/Tool-Scanner/qcscancoord.cpp, line 1391]:        Wrong syntax in xyz coordinates
+
+2026-12-19T08:13:41 === batch done ===
+2026-12-19T08:14:23 === revDSD-PBEP86-D4/def2-TZVPPD/CPCM(Water) batch start ===
+2026-12-19T08:14:23 start AA_Me1
+2026-12-19T08:15:05 end AA_Me1 ok
+2026-12-19T08:15:05 start AA_Me2
+2026-12-19T08:15:53 end AA_Me2 ok
+2026-12-19T08:15:54 start AA_tail3
+2026-12-19T08:16:34 end AA_tail3 ok
+2026-12-19T08:16:35 start AA_tail4
+2026-12-19T08:17:30 end AA_tail4 ok
+2026-12-19T08:17:30 === batch done ===

@@ -1,0 +1,18 @@
+# revDSD-PBEP86-D4 single point on the archived GFN2-xTB/ALPB-water geometry.
+#
+# Purpose: the five-method comparison (PBE, PBE0, Skala, COACH, wB97M-V) has no
+# method with explicit correlation.  This adds one.  Same geometries as those
+# five, so the contrast stays matched.
+#
+# def2-TZVPPD, not the def2-TZVPP first proposed: AA_tail3 and AA_tail4 are
+# ANIONS, and the MP2 correlation term of a double hybrid converges badly for
+# anions without diffuse functions.  Using TZVPP here would bias exactly the
+# two species that carry the charge.
+#
+# CPCM(Water) is ORCA's nearest equivalent to the ddCOSMO water used for the
+# PBE/Skala/COACH numbers.  Not identical - do not mix absolute energies across
+# the two solvent models, only balanced contrasts.
+! revDSD-PBEP86-D4/2021 def2-TZVPPD def2-TZVPPD/C def2/J RIJCOSX CPCM(Water) TightSCF NoAutoStart
+%pal nprocs 4 end
+%maxcore 2000
+* xyzfile -1 1 AA_tail4.xyz
