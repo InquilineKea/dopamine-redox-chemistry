@@ -26,3 +26,21 @@ All six same-geometry single points passed the convergence, identity, charge and
 Model: **PySCF 2.14.0 PBE/6-31+G**, DF-J/def2-universal-jfit, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0 (15,672–17,992 actual points), one CPU thread and 560 MB configured per point, peak measured 403–444 MiB, wall 53–74 s per point. [Exact point records](dopal-pbe-endpoints.json). DOPAL hydrate and dopamine charge controls were only assessed at xTB.
 
 [Inputs, selected coordinates, full conformer ledger and scripts](dopal-branch-evidence.json) · [Interception diagram](INTERCEPTION_MAP.md).
+
+
+## Matched one-water sensitivity pilot
+
+One explicit water was placed as an H-bond donor toward each side-chain oxygen of the archived catechol and quinone geometries. Water and substrate were held fixed. The same local distance/orientation grid, and the same short-contact exclusions, were used for each matched pair. The comparison conserves atoms and charge; an “exchange versus DOPAL” compares two catechol/quinone differences, not oxidation of the DOPAL aldehyde itself.
+
+**Model and load:** tblite 0.8.0 GFN2-xTB / ALPB water, default numerical quadrature, SCF accuracy 0.18; 1 CPU thread, no configured RAM cap, 108 MiB peak process RSS, 5.54 s wall for the complete screen. Entries are electronic kcal/mol. The “one water” column picks the lowest sampled interaction separately for each state; it is not Boltzmann averaged. The last column shows the min/median/max of that system’s ring-exchange shift over its matched local water seeds, not a confidence interval.
+
+| Side-chain state | Dry exchange vs DOPAL | One water vs one-water DOPAL | Paired seeds | Within-system shift from water, min / median / max |
+|---|---:|---:|---:|---:|
+| DOPAL, aldehyde | 0.00 | 0.00 | 24 | −0.03 / +0.58 / +1.95 |
+| DOPAL, covalent hydrate | −1.09 | −0.61 | 48 | −8.22 / +0.32 / +8.02 |
+| DOPAC, carboxylate | −8.72 | −7.48 | 48 | −0.19 / +1.22 / +2.69 |
+| DOPAC, neutral acid | +0.35 | +0.38 | 46 | −1.77 / +0.25 / +2.12 |
+
+The DOPAC carboxylate contrast survives this **particular** one-water grid. Neutral DOPAC stays close to zero at the sampled minima. The DOPAL hydrate is much more sensitive to water orientation; the median alone hides that. This is a useful geometry test, not evidence of a faster reaction, a preferred solution microstate, or converged explicit solvation. A covalent aldehyde hydrate and a nearby explicit water are different models. This pilot does not assign a DOPAL–carnosine product.
+
+[Raw trial values, exact archived inputs and script](dopal-one-water-pilot.json).
