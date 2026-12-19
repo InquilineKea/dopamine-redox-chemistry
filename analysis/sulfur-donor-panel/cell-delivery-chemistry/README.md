@@ -28,10 +28,10 @@ The models distinguish delivery of a parent sulfur compound from chemistry of it
 | DMSO methyl C-H donation to LAC_SQ | +21.76 | +38.34 |
 | MSM methyl C-H donation to DA_SQ | +22.67 | +31.43 |
 | MSM methyl C-H donation to LAC_SQ | +29.29 | +40.60 |
-| DMS oxidation coupled to net two-H reduction of AC | -24.70 | — |
-| DMSO oxidation coupled to net two-H reduction of AC | -35.70 | — |
-| DMS oxidation coupled to net two-H reduction of DOQ | -44.02 | — |
-| DMSO oxidation coupled to net two-H reduction of DOQ | -55.03 | — |
+| DMS oxidation coupled to net two-H reduction of AC | -24.70 | +60.65 |
+| DMSO oxidation coupled to net two-H reduction of AC | -35.70 | +67.20 |
+| DMS oxidation coupled to net two-H reduction of DOQ | -44.02 | +36.61 |
+| DMSO oxidation coupled to net two-H reduction of DOQ | -55.03 | +43.16 |
 
 A dash is missing or not accepted. See the CSV for missing terms. Never mix electronic energies from different models within a contrast.
 
@@ -49,5 +49,19 @@ A dash is missing or not accepted. See the CSV for missing terms. Never mix elec
 - **PySCF 2.14.0 PBE/6-31+G**, DF-J/def2-universal-jfit, ddCOSMO water (ε 78.3553, Lebedev order 7, lmax 3), XC grid level 0, one CPU thread and 420 MB configured per point, at the identical frozen optimized/baseline geometries. The energy/gradient convergence thresholds were 3e−8 Eh and 1e−4. Per-point numerical grid counts, actual RAM and wall time, charge and spin diagnostic are in the PBE ledger. A nonstationary electronic endpoint does not give a thermal free energy or activation barrier.
 - Multiple samples were optimized but only the selected pair enters each reaction. Compare small differences cautiously, especially for flexible glutathione and small-basis ions.
 - [Contrasts](contrasts.csv) · [Accepted and attempted PBE points](species.csv) · Scripts, structures and raw records: [part 1](evidence-1.json), [part 2](evidence-2.json), [part 3](evidence-3.json), [part 4](evidence-4.json), [part 5](evidence-5.json).
+
+[Route map: all proposed and measured branches](ROUTE_MAP.md).
+
+## PBE0/def2-SVPD cross-check
+
+PySCF PBE0/def2-SVPD, DF-J/ddCOSMO water, XC grid level 1, one CPU thread, 420 MB configured. At identical starting geometries, electronic differences were:
+
+- DMS → DMSO via peroxide: -43.49 kcal/mol.
+
+- DMSO → MSM via peroxide: -66.12 kcal/mol.
+
+No complete aminochrome-coupled contrast at this profile yet.
+
+These are fixed-geometry electronic differences, not a peroxide-scavenging rate or biological effect.
 
 Aminochrome and dopaminequinone were also tested as closed-shell quinones in atom-balanced net two-H reductions coupled to sulfur oxidation. E.g., DMSO + H2O + aminochrome → MSM + leukoaminochrome. This is a formal net balance; it does not specify an oxygen-transfer mechanism, activation barrier, or source of transferable protons in a cell.
