@@ -1,0 +1,37 @@
+{
+  "description": "Git object identifiers verified via the public repository; these are not raw file SHA-256 sums. Hessians listed here are historical ascorbate__sqa, not the missing neutral cyclic radical Hessians. Full workstation outputs, neutral cyclic ascorbate frequency matrices, and required MORead orbitals are not established from the public archive.",
+  "files": [
+    {
+      "path": "record/raw_benchmark/ts_dlpno.out",
+      "git_blob_sha": "8d3b5faa9fc53e6f9c6e1405ff911e1c0be45b57"
+    },
+    {
+      "path": "record/raw_benchmark/re_dlpno.out",
+      "git_blob_sha": "ba259c8cfb02d37c568ef08bb8653cfc62419ac5"
+    },
+    {
+      "path": "record/raw_benchmark/catechol_dlpno.out",
+      "git_blob_sha": "1c2cab49f8b1fb8efb6d6051bdd3deffde191eae"
+    },
+    {
+      "path": "record/raw_benchmark/sq_dlpno.out",
+      "git_blob_sha": "ab908f9ba8784badb4a629714cc88096b775eddd"
+    },
+    {
+      "path": "record/raw_benchmark/phenol_pair/re_dlpno_npno.out",
+      "git_blob_sha": "fac44b429680a9631b640bf8a399aa1515208e58"
+    },
+    {
+      "path": "record/raw_benchmark/phenol_pair/ts_dlpno_npno.out",
+      "git_blob_sha": "2ab6e0ba1b06a93f86f76b1c92c6de5733fc08e5"
+    },
+    {
+      "path": "record/kie_hessians/ascorbate__sqa/r2_re_freq.hess",
+      "git_blob_sha": "5be3e7821ed567b6cff853e0c90ba410557babb6"
+    },
+    {
+      "path": "record/kie_hessians/ascorbate__sqa/r2_ts_freq.hess",
+      "git_blob_sha": "3ad4643d6fcedc7b955b0184414671da0aad5caf"
+    }
+  ]
+}
