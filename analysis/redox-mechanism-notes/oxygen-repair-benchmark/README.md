@@ -1,6 +1,6 @@
 # Oxygen versus repair: first checkpoint
 
-**Bare superoxide failed an internal orbital-stability test.** PySCF converged both O2 states at their GFN2-xTB/ALPB-water starting geometries, and triplet O2 passed internal stability, but the doublet O2 radical anion did not (even though ⟨S²⟩ was 0.75291). Therefore **no superoxide-dependent driving force, reorganization energy, or rate** is admitted from these endpoints. A three-water cluster is being tested separately, including stability-followed starting orbitals. A finite solvent cluster cannot just be substituted into a bare-fragment energy cycle without balancing water.
+**Bare superoxide failed an internal orbital-stability test.** PySCF converged both O2 states at their GFN2-xTB/ALPB-water starting geometries, and triplet O2 passed internal stability, but the doublet O2 radical anion did not (even though ⟨S²⟩ was 0.75291). Therefore **no superoxide-dependent driving force, reorganization energy, or rate** is admitted from these endpoints. The separately evaluated three-water cluster passes the internal stability tests (see below). A finite solvent cluster cannot just be substituted into a bare-fragment energy cycle without balancing water.
 
 Electronic pilot: PySCF 2.14.0, PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid level 1 (10,360 points for the rejected superoxide endpoint), one CPU thread, 800 MB configured; rejected calculation 3.99 s, 165 MiB process peak. Geometry distortion costs for dopamine-o-quinone and aminochrome will be separated from solvent reorganization and are not a Marcus activation barrier.
 
@@ -21,3 +21,16 @@ PySCF 2.14.0 PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1, 
 ## Benzoquinone four-point control
 
 All four states converge and pass atom, geometry-hash and spin gates. On the xTB-relaxed reference geometries, charge-matched electron-attachment energy gain is **4.172 eV** versus **3.905 eV** at the neutral geometry. Evaluating the neutral on the anion geometry costs **3.51 kcal/mol**; evaluating the anion on the neutral geometry costs **6.16 kcal/mol**. Each uses the same PBE/def2-SVPD, DF-J/ddCOSMO water, XC grid 1 (51,328 points), one thread, and 800 MB configured; 44–56 s per point, up to 623 MiB peak process RSS. These are solute-geometry distortion estimates on xTB geometries with equilibrium continuum, not a full Marcus reorganization or ET barrier. [Four-point data and geometry hashes](benzoquinone-fourpoint.json). Still no accepted oxygen-dependent driving force.
+
+## Three-water oxygen comparator cleared the internal stability gate
+
+Both charge-matched O₂·(H₂O)₃ states passed internal orbital stability. The relaxed-geometry anion is a clean doublet (⟨S²⟩ = 0.75265), with **98.8% of the net Mulliken spin** on the two O₂ atoms (98.5% by Löwdin); this is not a water-centered electron. O–O distance increases from **1.217 to 1.328 Å** between the two independently selected xTB geometries.
+
+| Three-water cluster diagnostic | Result |
+|---|---:|
+| Electronic attachment gain at neutral geometry | 2.342 eV |
+| Electronic attachment gain between charge-matched xTB geometries | 4.670 eV |
+| Neutral evaluated on the anion geometry, relative to neutral reference | +6.03 kcal/mol |
+| Anion evaluated on the neutral geometry, relative to anion reference | +53.67 kcal/mol |
+
+PySCF 2.14.0 **PBE/def2-SVPD**, DF-J/def2-universal-jfit, ddCOSMO water, XC grid 1 (40,736 XC points for each state), one CPU thread and 800 MB configured. The charge-matched anion stability calculation took 379.2 s and peaked at 443 MiB process RSS. Geometry: GFN2-xTB/ALPB water, a single three-water arrangement started and relaxed independently by charge. These electronic distortion costs include local water-shell motion and equilibrium continuum response. They are not a bulk solvent reorganization energy, a Marcus barrier, a redox potential, or a rate. Bare superoxide still fails the earlier gate. Do not equate the cluster result with free oxygen in solution or use unequal water counts in any subsequent energy cycle. [All four records, geometry hashes, and population code](hydrated-oxygen-evidence.json).
