@@ -38,13 +38,13 @@ H2S3,Hydrogen trisulfide,HAT endpoint,DA_SQ,accepted,-10.493746267923015,-23.894
 H2S3,Hydrogen trisulfide,HAT endpoint,LEUCO_SQ,accepted,-1.3231615827945877,-17.27287044762285,,H2S3 + LEUCO_SQ,H2S3_rad + LEUCO,True
 H2S3,Hydrogen trisulfide,ET from deprotonated S,AC,accepted,32.61572065528614,26.869685706330092,,H2S3_anion + AC,H2S3_rad + AC@-1@1,True
 H2S3,Hydrogen trisulfide,ET from deprotonated S,DOQ,accepted,18.101452585553744,14.701505428208604,,H2S3_anion + DOQ,H2S3_rad + DOQ@-1@1,True
-H2S3,Hydrogen trisulfide,S-addition endpoint,AC,pending_or_failed,,-40.11292926388451,H2S3_adduct,H2S3 + AC,H2S3_adduct,True
+H2S3,Hydrogen trisulfide,S-addition endpoint,AC,adduct_converged_reaction_not_verified,,-40.11292926388451,matched reactant records not verified,H2S3 + AC,H2S3_adduct,True
 H2S3,Hydrogen trisulfide,S-anion addition endpoint,AC,pending_or_failed,,-18.28511215577052,H2S3_adduct_phenolate,H2S3_anion + AC,H2S3_adduct_phenolate,True
 DHLA,Dihydrolipoate,HAT endpoint,DA_SQ,accepted,-2.2199747983254645,-14.989900415681452,,DHLA + DA_SQ,DHLA_rad + DA,True
 DHLA,Dihydrolipoate,HAT endpoint,LEUCO_SQ,accepted,6.950609886945643,-8.368196280522758,,DHLA + LEUCO_SQ,DHLA_rad + LEUCO,True
 DHLA,Dihydrolipoate,ET from deprotonated S,AC,accepted,27.011927044677762,14.448743147873873,,DHLA_anion + AC,DHLA_rad + AC@-1@1,True
 DHLA,Dihydrolipoate,ET from deprotonated S,DOQ,accepted,12.49765897494537,2.2805628697523868,,DHLA_anion + DOQ,DHLA_rad + DOQ@-1@1,True
-DHLA,Dihydrolipoate,S-addition endpoint,AC,pending_or_failed,,-34.03613359654288,DHLA_adduct,DHLA + AC,DHLA_adduct,True
+DHLA,Dihydrolipoate,S-addition endpoint,AC,adduct_converged_reaction_not_verified,,-34.03613359654288,matched reactant records not verified,DHLA + AC,DHLA_adduct,True
 DHLA,Dihydrolipoate,S-anion addition endpoint,AC,pending_or_failed,,-31.34438522128026,DHLA_adduct_phenolate,DHLA_anion + AC,DHLA_adduct_phenolate,True
 H2S,Hydrogen sulfide,Adduct oxidation exchange,AC,pending_or_failed,,-2.7098549761147415,H2S_oxadduct,H2S_adduct + AC,H2S_oxadduct + LEUCO,True
 H2S2,Hydrogen disulfide,Adduct oxidation exchange,AC,pending_or_failed,,-0.19469605577161356,H2S2_oxadduct,H2S2_adduct + AC,H2S2_oxadduct + LEUCO,True
