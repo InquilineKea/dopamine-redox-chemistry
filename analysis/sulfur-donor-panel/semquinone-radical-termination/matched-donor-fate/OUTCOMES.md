@@ -1,5 +1,7 @@
 # Latest outcomes: radical reactions and H-transfer saddle searches
 
+**Follow-up:** [Matched 2×2 audit and cysteine radical termination endpoint](REPAIR_2X2.md) · [Reproduction records](repair-2x2-evidence.json).
+
 Electronic PBE values use PySCF 2.14.0, 6-31+G, DF-J/def2-universal-jfit, ddCOSMO water ε=78.3553 (Lebedev order 7, lmax 3), XC grid 0, 420 MB configured, and one CPU thread per point. See species.csv for actual quadrature points, measured RSS, spin and per-point wall time.
 
 | Donor | Target | Diagnostic | Electronic ΔE (kcal/mol) |
