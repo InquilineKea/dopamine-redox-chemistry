@@ -1,0 +1,7 @@
+{
+  "q": 0.36,
+  "lambda_hybrid": -0.22691311452427074,
+  "lambda_xtb_fd": -0.02517593253935923,
+  "units": "eV/(\u00c5\u00b2 amu)",
+  "note": "Directional curvature only at frozen xTB geometry; projected direction need not be a hybrid eigenvector, and reference is not stationary at hybrid DFT."
+}
