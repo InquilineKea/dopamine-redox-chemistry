@@ -50,7 +50,16 @@ We compared GSH vs. GSSH and NAC vs. NACET, each as S–H and deprotonated at te
 | NAC + aminochrome → reduced C4–NAC adduct | −8.85 |
 | Reduced C4–NAC adduct + aminochrome → oxidized C4–NAC adduct + leukoaminochrome | +3.64 |
 
-**No matched NACET PBE reaction energy.** Its parent converged, but the reduced adduct timed out at 420 s and the oxidized adduct run ended without an exit marker or accepted energy. The PBE result cannot rank NAC versus NACET. No estimate is substituted for a missing point.
+**NACET follow-up: both missing adducts converged.** The earlier reduced-adduct timeout and the interrupted oxidized-adduct attempt were resolved by restarting from their latest orbital checkpoints. No iteration energies are used. The equations are atom- and charge-balanced and reuse the same accepted aminochrome/leukoaminochrome references.
+
+| Fixed-geometry PBE electronic ΔE (kcal/mol) | NAC | NACET | NACET − NAC |
+|---|---:|---:|---:|
+| Aminochrome C4 trapping | −8.85 | −2.36 | +6.49 |
+| Formal reoxidation of reduced adduct by a second aminochrome | +3.64 | −0.71 | −4.35 |
+
+Esterification weakens the modeled trapping endpoint in the same direction as GFN2-xTB (+1.60) and GFN1-xTB (+3.45). The reoxidation contrast is more model-sensitive: GFN2-xTB −0.49, GFN1-xTB +0.63, PBE −4.35. The **−0.71** NACET result is near zero at this level. NAC is represented as a carboxylate with S–H intact and NACET as the neutral ester with S–H intact; this is a comparison of those modeled solution states, not an isolated electronic substituent effect, pH-transformed equilibrium, oxygen assay, or rate.
+
+NACET restart settings: unchanged electronic model and geometry protocol, with **3 threads** and **1,000 MB LOAD** per point. Reduced adduct: **37,872 XC points, 104.0 s, 750.0 MiB peak RSS**. Oxidized adduct: **36,632 XC points, 167.9 s, 747.4 MiB peak RSS**; initial level shift removed before final convergence. The six-point resource summary below refers to the preceding benchmark only.
 
 [Validated component results](pbe-results.json): PySCF 2.14.0 PBE/6-31+G, DF-J/def2-universal-jfit, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0, one thread, LOAD 650 MB configured per point. Across six accepted points: 16,264–32,600 actual XC points, 399–673 MiB peak RSS, 46–359 s wall time per point. Reused references and checkpoint restarts are kept distinct from the original xTB endpoints.
 
