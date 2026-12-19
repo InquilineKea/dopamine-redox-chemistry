@@ -44,3 +44,8 @@ One explicit water was placed as an H-bond donor toward each side-chain oxygen o
 The DOPAC carboxylate contrast survives this **particular** one-water grid. Neutral DOPAC stays close to zero at the sampled minima. The DOPAL hydrate is much more sensitive to water orientation; the median alone hides that. This is a useful geometry test, not evidence of a faster reaction, a preferred solution microstate, or converged explicit solvation. A covalent aldehyde hydrate and a nearby explicit water are different models. This pilot does not assign a DOPAL–carnosine product.
 
 [Raw trial values, exact archived inputs and script](dopal-one-water-pilot.json).
+
+
+### PBE check of covalent aldehyde hydration
+
+Both missing covalent-hydrate endpoints converged at the same settings as the unhydrated controls. The hydrate's formal two-H ring oxidation is **−0.83 kcal/mol** relative to neutral DOPAL (GFN2-xTB comparison **−1.09**). For comparison, neutral DOPAC is **+0.02**, and DOPAC carboxylate **−5.19** at PBE. **PySCF 2.14.0 PBE/6-31+G, DF-J/def2-universal-jfit, ddCOSMO water (Lebedev 7, lmax 3), XC grid 0**, one CPU thread and 560 MB configured per state. Hydrate catechol/quinone: **19,232/17,992 grid points, 455/442 MiB peak RSS, 83.5/92.8 s**. Geometries are archived GFN2-xTB/ALPB-water minima, not PBE optimizations. The electronic contrast is not the free energy of adding water to DOPAL or proof that the hydrate dominates. [Matched inputs and numerical results](dopal-covalent-hydrate-pbe.json).
