@@ -1,0 +1,22 @@
+# Retry of ts_dlpno, which crashed in orca_mdci_mpi.exe with exit code
+# 0xc0000409 (stack buffer overrun) during PNO amplitude optimisation -
+# past the PNO setup, so NOT the triples-reservation OOM that hit catechol.
+# re_dlpno reported 3,906,388 amplitudes to optimise before it died.
+#
+# One change from the crashed run: TightPNO -> NormalPNO, which cuts the
+# amplitude count substantially.  Everything else is identical.
+#
+# NormalPNO is adequate for what this leg is for.  The quantity is a BARRIER,
+# a difference between this and ts at the SAME settings, where PNO truncation
+# error largely cancels; the effect being measured is a ~9 kcal/mol functional
+# error, not tenths.  It is NOT directly comparable to the catechol anchor,
+# which is TightPNO - label it NormalPNO wherever it is quoted.
+! UHF DLPNO-CCSD(T) def2-TZVP def2-TZVP/C def2/J RIJCOSX CPCM(Water) TightSCF NormalPNO NoAutoStart
+%pal nprocs 2 end
+%maxcore 6400
+%scf
+  MaxIter 500
+  STABPerform true
+  STABRestartUHFifUnstable true
+end
+* xyzfile 0 2 ts.xyz

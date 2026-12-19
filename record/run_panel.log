@@ -3971,3 +3971,48 @@ ALSO VERIFIED, not corrections:
 
   Published: saddle_wb97mv.xyz (31 atoms, warning on its comment line) and
   section 7 of hessian_anatomy.py, which reproduces every number above.
+
+================================================================================
+2026-12-19T02:16  PHENOL BARRIER BENCHMARK COMPLETE  (NormalPNO retry)
+================================================================================
+Both legs terminated normally.  This is the SECOND matched donor pair for
+Result 1, which until now rested on catechol alone.
+
+  re_dlpno_npno   E(CCSD(T)) = -688.371546254 Eh   (T) = -0.122976833   3h36m27s
+  ts_dlpno_npno   E(CCSD(T)) = -688.339446091 Eh   (T) = -0.126884683   5h34m28s
+
+  DLPNO-CCSD(T0)/def2-TZVP, NormalPNO, CPCM(water), UHF
+  barrier = ts - re = 0.032100163 Eh = 20.143 kcal/mol
+
+GEOMETRY PROVENANCE - verified, not assumed.  re.xyz measures O-H 0.974 /
+H...O 2.042 and pr.xyz measures 0.991 / 1.741, which match the phenol_stacked
+conformer lines in this log (2026-12-17T13:30:57) and NOT the `phenol` or
+`phenol_coplanar` conformers (0.987/1.757 and 0.987/1.762).  So the matching
+r2SCAN-3c barrier is 8.11 kcal/mol, not 9.72 or 10.05.
+
+  r2SCAN-3c          8.11 kcal/mol
+  DLPNO-CCSD(T0)    20.14 kcal/mol
+  ERROR            +12.03 kcal/mol  = 8.48 decades of TST rate at 310.15 K
+
+For comparison, the catechol pair: 5.47 vs 14.88, error +9.41 kcal/mol.
+The phenol error is LARGER.  Two matched pairs, same direction, same cause.
+
+LIMITS ON THIS NUMBER - all three apply:
+  1. NOT MATCHED TO CATECHOL.  The catechol pair ran TightPNO (TCutPNO 1.0e-7,
+     TCutPairs 1.0e-5); this phenol pair ran NormalPNO (3.33e-7, 1.0e-4).
+     The two donors are therefore NOT at the same level of theory and must not
+     be quoted as a matched replicate.  Report them as two data points.
+  2. NOT A FULL CCSD(T).  These are DLPNO-CCSD(T0): the local approximation
+     optimized 2,022,784 PNO amplitudes out of 667,164,900 untruncated
+     canonical amplitudes (0.30%), the triples are semicanonical T0 and not
+     iterative T1, the basis is a single def2-TZVP with no CBS extrapolation,
+     and F12 was off.  Canonical CCSD(T) at 531 basis functions is not
+     reachable, so the truncation error is NOT measured here - it rests on the
+     published DLPNO benchmarks, which is the weakest link in the chain.
+  3. ELECTRONIC BARRIER ONLY, single-point on r2SCAN-3c geometries, CPCM
+     implicit water, no ZPE, no thermal correction, no tunneling.  The decade
+     conversion assumes TST with an unchanged prefactor: it is a scale for the
+     size of the error, not a predicted rate.
+
+T1 diagnostics: re 0.017528, ts 0.018778.  Acceptable for open-shell species
+(the usual open-shell flag is ~0.04-0.05), but not small.
