@@ -8,10 +8,15 @@ The first short attempts in the parent directory were stopped by an explicitly c
 
 ## Snapshot
 
-- Mod_benz_rad_cycles: SCF iteration 9, orbital gradient norm 0.00142. A running iterate is not an energy result.
-- Mod_cycles: SCF iteration 9, orbital gradient norm 0.00152. A running iterate is not an energy result.
+- Mod_benz_rad_cycles: SCF iteration 4, orbital gradient norm 6.84e-06. A running iterate is not an energy result.
+- Mod_cycles: SCF iteration 4, orbital gradient norm 3.72e-06. A running iterate is not an energy result.
 - Search DA_SQ_00: stationary search step cap; no saddle.
-- Search DA_SQ_01: started.
-- Search DA_SQ_04: started.
+- Search DA_SQ_01: candidate failed strict two-endpoint validation.
+- Search DA_SQ_02: started.
+- Search DA_SQ_04: candidate failed strict two-endpoint validation.
+- Mod: converged.
+- Mod_benz_rad: converged.
+
+**Matched electronic H-transfer endpoint:** +9.379 kcal/mol for modafinil + neutral dopamine semiquinone → modafinil benzhydryl radical + dopamine. Spin, convergence and all four coordinate hashes verified. This difference is between separated fixed-geometry states, not an activation energy or Gibbs energy. The archived target calculations used the same electronic settings with a different process resource configuration.
 
 [Reproduction inputs, scripts and checkpoint logs](evidence.json).
