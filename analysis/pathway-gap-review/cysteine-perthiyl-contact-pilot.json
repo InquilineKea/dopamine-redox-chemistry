@@ -1,0 +1,458 @@
+{
+  "notes": "Fixed-geometry electronic pilot. Matched separated fragment energies, not a solution free energy or kinetic or product assignment. Runtime and grid measurements in each result. Scripts use local ASE and PySCF. Extract files under their original relative names; the provided seeds skip input generation.",
+  "sources": {
+    "point.py": "import sys,hashlib,json,resource,time,os\nfrom pathlib import Path\nimport numpy as np\nfrom ase.io import read\nfrom pyscf import dft,gto,lib,scf\nlib.num_threads(1)\nkey,tag=sys.argv[1:3];W=Path('seeds');O=Path('results');O.mkdir(exist_ok=True)\nj=json.loads((W/'manifest.json').read_text())[key];p=W/(key+'.xyz');h=hashlib.sha256(p.read_bytes()).hexdigest();assert h==j['sha256']\na=read(p);q=j['q'];s=j['spin_2S'];assert a.get_chemical_formula()==j['formula'] and (sum(a.numbers)-q-s)%2==0\nm=gto.M(atom=list(zip(a.get_chemical_symbols(),a.positions)),basis='def2-SVPD',charge=q,spin=s,verbose=4,max_memory=680)\nf=(dft.UKS(m) if s else dft.RKS(m)).density_fit(auxbasis='def2-universal-jfit',only_dfj=True).ddCOSMO()\nf.xc='PBE0';f.with_solvent.eps=78.3553;f.with_solvent.lebedev_order=7;f.with_solvent.lmax=3;f.grids.level=1\nf.conv_tol=3e-8;f.conv_tol_grad=1e-4;f.max_cycle=70;f.diis_space=12;f.chkfile=str(O/(key+'.'+tag+'.chk'))\n# Fragment local initialization for one doublet oxygen check; other initializations are deliberately independent.\ndm=None\nif tag=='fragment':\n assert key.startswith('O2_') and j['spin_2S']==1\n from scipy.linalg import block_diag\n ra=O/'CysSS.atom.chk';oa=O/'O2_triplet.atom.chk'\n if not (ra.exists() and oa.exists()):raise SystemExit('fragment checkpoints not ready')\n def read_dm(z):\n  d=scf.chkfile.load(z,'scf')\n  C=np.asarray(d['mo_coeff']);n=np.asarray(d['mo_occ']);return np.asarray([(c*occ)@c.T for c,occ in zip(C,n)])\n r=read_dm(str(ra));o=read_dm(str(oa))\n dm=np.asarray([block_diag(r[1],o[0]),block_diag(r[0],o[1])])\n assert dm.shape==(2,m.nao_nr(),m.nao_nr())\nelif Path(f.chkfile).exists():\n try:dm=(scf.uhf if s else scf.hf).init_guess_by_chkfile(m,f.chkfile,project=False)\n except Exception:dm=None\nelse:f.init_guess='atom' if tag=='atom' else 'minao'\nt=time.monotonic();e=f.kernel(dm0=dm);s2=float(f.spin_square()[0]) if s else 0.\nout=dict(key=key,seed=tag,**j,method='PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1',energy_Eh=float(e),converged=bool(f.converged),S2=s2,threads=1,configured_MB=680,XC_points=len(f.grids.coords),wall_s=time.monotonic()-t,peak_RSS_MiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)\nif f.converged:\n occ=np.asarray(f.mo_occ); out['highest_occupied_Eh']=float(np.max(np.asarray(f.mo_energy)[occ>0]))\n if s:\n  d=f.make_rdm1(); S=f.get_ovlp(); sp=(d[0]-d[1])@S\n  pop=[float(np.diag(sp)[i:k].sum()) for _,_,i,k in m.aoslice_by_atom()]\n  j2=j['terminal_atom'];out['atomic_mulliken_spin']=pop\n  if j2 is not None:out['fragment_spin']=[sum(pop[:j2]),sum(pop[j2:])]\nout['numerically_accepted']=bool(f.converged and np.isfinite(e) and abs(s2-(s/2)*(s/2+1))<.2)\nout['internal_stability_tested']=False\n(O/(key+'.'+tag+'.json')).write_text(json.dumps(out,indent=2)+'\\n'); print(out,flush=True)\n",
+    "summarize.py": "import json,hashlib,sys\nfrom collections import Counter\nfrom pathlib import Path\nfrom ase.io import read\nW=Path('seeds');P=Path('results'); data=json.loads((W/'manifest.json').read_text());points={}\nfor f in sorted(P.glob('*.json')):\n d=json.loads(f.read_text()); k=d['key']; p=W/(k+'.xyz')\n assert d['sha256']==hashlib.sha256(p.read_bytes()).hexdigest()==data[k]['sha256']\n assert (d['q'],d['spin_2S'])==(data[k]['q'],data[k]['spin_2S'])\n d['elements']=dict(Counter(read(p).get_chemical_symbols()));points[k,d['seed']]=d\nrows=[]\nfor (k,tag),d in points.items():\n if not d['parent_tags']:continue\n refs=[points.get((j,'atom')) for j in d['parent_tags']]\n result=dict(key=k,seed=tag,converged=d['converged'],numerically_accepted=d['numerically_accepted'],S2=d['S2'],fragment_spin=d.get('fragment_spin'),highest_occupied_Eh=d.get('highest_occupied_Eh'),interpretation='rigid trial energy; no internal stability/Hessian, BSSE, relaxation or rate inferred')\n if d['numerically_accepted'] and all(ref and ref['numerically_accepted'] and ref['method']==d['method'] for ref in refs):\n  assert Counter(d['elements'])==sum((Counter(r['elements']) for r in refs),Counter())\n  assert d['q']==sum(r['q'] for r in refs)\n  result['deltaE_kcal_mol']=(d['energy_Eh']-sum(r['energy_Eh'] for r in refs))*627.509474\n rows.append(result)\nsummary=dict(method='All points same PBE0/def2-SVPD, density-fitted J, exact K, ddCOSMO water XC grid 1, absence of orbital stability check explicitly noted',rows=rows,points=list(points.values()))\nPath('summary.json').write_text(json.dumps(summary,indent=2)+'\\n')\nprint(json.dumps(rows,indent=2))\n",
+    "run.sh": "#!/usr/bin/env bash\nset -eu\ncd -- \"$(dirname \"$0\")\"\nexec 8>cys-fate.lock\nflock -n 8 || exit 0\nexport PYTHONPATH=\"$PWD/../deps\" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1\nmkdir -p results\ntest -s seeds/manifest.json || python seed.py\nrun(){\n  a=\"$1\"; b=\"$2\"\n  test -s \"results/$a.$b.json\" || timeout 900 python -u point.py \"$a\" \"$b\" >>\"results/$a.$b.log\" 2>&1\n}\nexport -f run\nprintf '%s\\n' 'CysSS atom' 'O2_triplet atom' 'MeS_anion atom' 'O2_close_doublet minao' 'MeS_hemi_doublet minao' 'O2_contact_quartet minao' 'O2_contact_doublet minao' 'MeS_close_doublet minao' 'MeS_outer_doublet minao' 'O2_close_quartet minao' | xargs -P3 -n2 bash -c 'run \"$@\"' _ || true\nif test -s results/CysSS.atom.json && test -s results/O2_triplet.atom.json; then\n  printf '%s\\n' 'O2_contact_doublet fragment' 'O2_close_doublet fragment' 'MeS_hemi_doublet atom' | xargs -P3 -n2 bash -c 'run \"$@\"' _\nfi\n"
+  },
+  "coordinates": {
+    "seeds/O2_contact_doublet.xyz": "16\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nO       4.596998422016453      1.158928636572730      1.964541062789535\nO       4.070601960060884      1.223062630531426      3.051501104533568\n",
+    "seeds/MeS_close_doublet.xyz": "19\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nS       4.156821201521184      1.071094742326796      1.427391901402631\nC       5.301281974808884      1.299462867366224      2.823979721008580\nH       5.400806994892884      2.362781154808520      3.042037029916266\nH       4.911296451358977      0.783578780242434      3.701404874598307\nH       6.277161292945994      0.888798588087814      2.564915238385059\n",
+    "seeds/O2_contact_quartet.xyz": "16\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nO       4.596998422016453      1.158928636572730      1.964541062789535\nO       4.070601960060884      1.223062630531426      3.051501104533568\n",
+    "seeds/MeS_hemi_doublet.xyz": "19\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nS       4.534115961945700      1.146380937394739      1.887805468305691\nC       5.678576735233399      1.374749062434167      3.284393287911640\nH       5.778101755317399      2.438067349876463      3.502450596819326\nH       5.288591211783492      0.858864975310377      4.161818441501367\nH       6.654456053370509      0.964084783155757      3.025328805288119\n",
+    "seeds/MeS_outer_doublet.xyz": "19\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nS       4.974293182440969      1.234214831640673      2.424954629692595\nC       6.118753955728669      1.462582956680101      3.821542449298543\nH       6.218278975812670      2.525901244122397      4.039599758206229\nH       5.728768432278763      0.946698869556311      4.698967602888271\nH       7.094633273865780      1.051918677401691      3.562477966675022\n",
+    "seeds/CysSS.xyz": "14\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\n",
+    "seeds/O2_close_quartet.xyz": "16\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nO       3.980750313323076      1.035961184628423      1.212532236847870\nO       3.454353851367507      1.100095178587119      2.299492278591903\n",
+    "seeds/MeS_anion.xyz": "5\n\nS       0.000000000000000      0.000000000000000      0.000000000000000\nC       1.820000000000000      0.000000000000000      0.000000000000000\nH       2.183333333333334      1.027661855324449      0.000000000000000\nH       2.183333333333334     -0.513830927662224      0.889981273211222\nH       2.183333333333334     -0.513830927662225     -0.889981273211221\n",
+    "seeds/O2_triplet.xyz": "2\n\nO       0.005291694970082      0.000000000000000      0.000000000000000\nO       1.214708305029918     -0.000000000000000     -0.000000000000000\n",
+    "seeds/O2_close_doublet.xyz": "16\n\nN      -0.087708010000000      0.720186870000000      1.150988830000000\nC      -0.711355510000000      0.339417180000000     -0.129928070000000\nC       0.210102810000000     -0.468648270000000     -1.013825720000000\nS       1.569961940000000      0.554907370000000     -1.729357740000000\nS       2.804848310000000      0.801319210000000     -0.222423380000000\nC      -1.952604020000000     -0.618349310000000      0.251072950000000\nO      -2.684981700000000     -0.955161240000000     -0.673868760000000\nO      -1.987172470000000     -0.899714050000000      1.458224140000000\nH      -0.590345700000000      0.081389160000000      1.832437000000000\nH       0.931955580000000      0.561658560000000      1.157254050000000\nH      -0.274370900000000      1.690940920000000      1.408052990000000\nH      -1.106635170000000      1.199167440000000     -0.671216580000000\nH       0.667153810000000     -1.291320940000000     -0.468255020000000\nH      -0.348323730000000     -0.853812250000000     -1.864390980000000\nO       3.980750313323076      1.035961184628423      1.212532236847870\nO       3.454353851367507      1.100095178587119      2.299492278591903\n"
+  },
+  "seed_manifest": {
+    "CysSS": {
+      "q": 0,
+      "spin_2S": 1,
+      "formula": "C3H6NO2S2",
+      "sha256": "ee2072c23fdbb4f3f987bd7bad7928281123619208b1fb930cd460b66dabd5f0",
+      "parent_tags": [],
+      "tag": "archived cysteine perthiyl zwitterion",
+      "terminal_atom": null
+    },
+    "O2_triplet": {
+      "q": 0,
+      "spin_2S": 2,
+      "formula": "O2",
+      "sha256": "b429cbb0f0c077b92409fe0c40de4661b1c13d4d48e1168c743d78d4c66ffb4e",
+      "parent_tags": [],
+      "tag": "archived O2 geometry; recompute at same PBE0 settings",
+      "terminal_atom": null
+    },
+    "MeS_anion": {
+      "q": -1,
+      "spin_2S": 0,
+      "formula": "CH3S",
+      "sha256": "7591b982ca9c9e515b9328988f8bcdc278c62ccd92df2daf0008983624b0c1d3",
+      "parent_tags": [],
+      "tag": "idealized methylthiolate fragment",
+      "terminal_atom": null
+    },
+    "O2_close_doublet": {
+      "q": 0,
+      "spin_2S": 1,
+      "formula": "C3H6NO4S2",
+      "sha256": "cb4904a4a01303214412fecf808478cc317073720050a13a7a255e38656c3585",
+      "parent_tags": [
+        "CysSS",
+        "O2_triplet"
+      ],
+      "tag": "S–O 1.87 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "O2_contact_doublet": {
+      "q": 0,
+      "spin_2S": 1,
+      "formula": "C3H6NO4S2",
+      "sha256": "5e4c3f00c8855770e7b8c04ea48bdcb25104d97e20f2345df2302d4c15fc283b",
+      "parent_tags": [
+        "CysSS",
+        "O2_triplet"
+      ],
+      "tag": "S–O 2.85 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "O2_contact_quartet": {
+      "q": 0,
+      "spin_2S": 3,
+      "formula": "C3H6NO4S2",
+      "sha256": "5e4c3f00c8855770e7b8c04ea48bdcb25104d97e20f2345df2302d4c15fc283b",
+      "parent_tags": [
+        "CysSS",
+        "O2_triplet"
+      ],
+      "tag": "S–O 2.85 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "O2_close_quartet": {
+      "q": 0,
+      "spin_2S": 3,
+      "formula": "C3H6NO4S2",
+      "sha256": "cb4904a4a01303214412fecf808478cc317073720050a13a7a255e38656c3585",
+      "parent_tags": [
+        "CysSS",
+        "O2_triplet"
+      ],
+      "tag": "S–O 1.87 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "MeS_close_doublet": {
+      "q": -1,
+      "spin_2S": 1,
+      "formula": "C4H9NO2S3",
+      "sha256": "cc64956d6345f522baa925ba0e6c9d6dd42142d02c5f61bb32b74db14c9eb0fa",
+      "parent_tags": [
+        "CysSS",
+        "MeS_anion"
+      ],
+      "tag": "S–S 2.15 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "MeS_hemi_doublet": {
+      "q": -1,
+      "spin_2S": 1,
+      "formula": "C4H9NO2S3",
+      "sha256": "3db64e7605d05f8d7f311e26e079af2c9effabef28b10c6b3f834a5406d13b23",
+      "parent_tags": [
+        "CysSS",
+        "MeS_anion"
+      ],
+      "tag": "S–S 2.75 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    },
+    "MeS_outer_doublet": {
+      "q": -1,
+      "spin_2S": 1,
+      "formula": "C4H9NO2S3",
+      "sha256": "7990c95e9b5f575f80519e4ca9fbc77734381f7ed9a489ba5f2a962ccec20956",
+      "parent_tags": [
+        "CysSS",
+        "MeS_anion"
+      ],
+      "tag": "S–S 3.45 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14
+    }
+  },
+  "results": {
+    "results/MeS_hemi_doublet.minao.json": {
+      "key": "MeS_hemi_doublet",
+      "seed": "minao",
+      "q": -1,
+      "spin_2S": 1,
+      "formula": "C4H9NO2S3",
+      "sha256": "3db64e7605d05f8d7f311e26e079af2c9effabef28b10c6b3f834a5406d13b23",
+      "parent_tags": [
+        "CysSS",
+        "MeS_anion"
+      ],
+      "tag": "S–S 2.75 Å / rigid, no stationary-point claim",
+      "terminal_atom": 14,
+      "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+      "energy_Eh": -1556.3396612046056,
+      "converged": true,
+      "S2": 0.7560483690344313,
+      "threads": 1,
+      "configured_MB": 680,
+      "XC_points": 77400,
+      "wall_s": 624.3016898489999,
+      "peak_RSS_MiB": 731.375,
+      "highest_occupied_Eh": -0.19467257255394405,
+      "atomic_mulliken_spin": [
+        0.0024307494981175926,
+        0.005361279362173956,
+        -0.015816238360975097,
+        0.2500983897849762,
+        0.45361652859586427,
+        0.003087153083356633,
+        0.00048014531660556606,
+        -0.0005941483533807798,
+        0.0008022083122272261,
+        -0.005530425787080672,
+        -0.00119913120319382,
+        -0.0038001054416008317,
+        0.0053404058619324485,
+        0.0020058535542170114,
+        0.3255915748205484,
+        -0.043461418622420346,
+        0.012770062587081688,
+        -0.0030991899567577503,
+        0.011916306948309155
+      ],
+      "fragment_spin": [
+        0.6962826642232397,
+        0.30371733577676113
+      ],
+      "numerically_accepted": true,
+      "internal_stability_tested": false
+    },
+    "results/CysSS.atom.json": {
+      "key": "CysSS",
+      "seed": "atom",
+      "q": 0,
+      "spin_2S": 1,
+      "formula": "C3H6NO2S2",
+      "sha256": "ee2072c23fdbb4f3f987bd7bad7928281123619208b1fb930cd460b66dabd5f0",
+      "parent_tags": [],
+      "tag": "archived cysteine perthiyl zwitterion",
+      "terminal_atom": null,
+      "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+      "energy_Eh": -1118.4474843640844,
+      "converged": true,
+      "S2": 0.7549227688420288,
+      "threads": 1,
+      "configured_MB": 680,
+      "XC_points": 58488,
+      "wall_s": 267.02382347300005,
+      "peak_RSS_MiB": 671.02734375,
+      "highest_occupied_Eh": -0.25624038279548644,
+      "atomic_mulliken_spin": [
+        0.0004450930275168535,
+        0.003135812186170504,
+        -0.033881398709555664,
+        0.3798356684420067,
+        0.6388670291055819,
+        0.008484775398814485,
+        0.0010680422537073257,
+        -0.0010859694078799778,
+        0.002163153394456145,
+        -0.005190165741213251,
+        -0.001090747199593133,
+        -0.004556901052154267,
+        0.00806581572319877,
+        0.003739792578938394
+      ],
+      "numerically_accepted": true,
+      "internal_stability_tested": false
+    },
+    "results/O2_triplet.atom.json": {
+      "key": "O2_triplet",
+      "seed": "atom",
+      "q": 0,
+      "spin_2S": 2,
+      "formula": "O2",
+      "sha256": "b429cbb0f0c077b92409fe0c40de4661b1c13d4d48e1168c743d78d4c66ffb4e",
+      "parent_tags": [],
+      "tag": "archived O2 geometry; recompute at same PBE0 settings",
+      "terminal_atom": null,
+      "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+      "energy_Eh": -150.06150102130786,
+      "converged": true,
+      "S2": 2.009949864885626,
+      "threads": 1,
+      "configured_MB": 680,
+      "XC_points": 10360,
+      "wall_s": 0.818248514000004,
+      "peak_RSS_MiB": 150.02734375,
+      "highest_occupied_Eh": -0.33786189100449493,
+      "atomic_mulliken_spin": [
+        0.9999999999972632,
+        1.0000000000027378
+      ],
+      "numerically_accepted": true,
+      "internal_stability_tested": false
+    },
+    "results/MeS_anion.atom.json": {
+      "key": "MeS_anion",
+      "seed": "atom",
+      "q": -1,
+      "spin_2S": 0,
+      "formula": "CH3S",
+      "sha256": "7591b982ca9c9e515b9328988f8bcdc278c62ccd92df2daf0008983624b0c1d3",
+      "parent_tags": [],
+      "tag": "idealized methylthiolate fragment",
+      "terminal_atom": null,
+      "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+      "energy_Eh": -437.8886446012856,
+      "converged": true,
+      "S2": 0,
+      "threads": 1,
+      "configured_MB": 680,
+      "XC_points": 18912,
+      "wall_s": 2.8928457250000292,
+      "peak_RSS_MiB": 233.81640625,
+      "highest_occupied_Eh": -0.184240114766865,
+      "numerically_accepted": true,
+      "internal_stability_tested": false
+    }
+  },
+  "summary": {
+    "method": "All points same PBE0/def2-SVPD, density-fitted J, exact K, ddCOSMO water XC grid 1, absence of orbital stability check explicitly noted",
+    "rows": [
+      {
+        "key": "MeS_hemi_doublet",
+        "seed": "minao",
+        "converged": true,
+        "numerically_accepted": true,
+        "S2": 0.7560483690344313,
+        "fragment_spin": [
+          0.6962826642232397,
+          0.30371733577676113
+        ],
+        "highest_occupied_Eh": -0.19467257255394405,
+        "interpretation": "rigid trial energy; no internal stability/Hessian, BSSE, relaxation or rate inferred",
+        "deltaE_kcal_mol": -2.216513584842683
+      }
+    ],
+    "points": [
+      {
+        "key": "CysSS",
+        "seed": "atom",
+        "q": 0,
+        "spin_2S": 1,
+        "formula": "C3H6NO2S2",
+        "sha256": "ee2072c23fdbb4f3f987bd7bad7928281123619208b1fb930cd460b66dabd5f0",
+        "parent_tags": [],
+        "tag": "archived cysteine perthiyl zwitterion",
+        "terminal_atom": null,
+        "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+        "energy_Eh": -1118.4474843640844,
+        "converged": true,
+        "S2": 0.7549227688420288,
+        "threads": 1,
+        "configured_MB": 680,
+        "XC_points": 58488,
+        "wall_s": 267.02382347300005,
+        "peak_RSS_MiB": 671.02734375,
+        "highest_occupied_Eh": -0.25624038279548644,
+        "atomic_mulliken_spin": [
+          0.0004450930275168535,
+          0.003135812186170504,
+          -0.033881398709555664,
+          0.3798356684420067,
+          0.6388670291055819,
+          0.008484775398814485,
+          0.0010680422537073257,
+          -0.0010859694078799778,
+          0.002163153394456145,
+          -0.005190165741213251,
+          -0.001090747199593133,
+          -0.004556901052154267,
+          0.00806581572319877,
+          0.003739792578938394
+        ],
+        "numerically_accepted": true,
+        "internal_stability_tested": false,
+        "elements": {
+          "N": 1,
+          "C": 3,
+          "S": 2,
+          "O": 2,
+          "H": 6
+        }
+      },
+      {
+        "key": "MeS_anion",
+        "seed": "atom",
+        "q": -1,
+        "spin_2S": 0,
+        "formula": "CH3S",
+        "sha256": "7591b982ca9c9e515b9328988f8bcdc278c62ccd92df2daf0008983624b0c1d3",
+        "parent_tags": [],
+        "tag": "idealized methylthiolate fragment",
+        "terminal_atom": null,
+        "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+        "energy_Eh": -437.8886446012856,
+        "converged": true,
+        "S2": 0,
+        "threads": 1,
+        "configured_MB": 680,
+        "XC_points": 18912,
+        "wall_s": 2.8928457250000292,
+        "peak_RSS_MiB": 233.81640625,
+        "highest_occupied_Eh": -0.184240114766865,
+        "numerically_accepted": true,
+        "internal_stability_tested": false,
+        "elements": {
+          "S": 1,
+          "C": 1,
+          "H": 3
+        }
+      },
+      {
+        "key": "MeS_hemi_doublet",
+        "seed": "minao",
+        "q": -1,
+        "spin_2S": 1,
+        "formula": "C4H9NO2S3",
+        "sha256": "3db64e7605d05f8d7f311e26e079af2c9effabef28b10c6b3f834a5406d13b23",
+        "parent_tags": [
+          "CysSS",
+          "MeS_anion"
+        ],
+        "tag": "S–S 2.75 Å / rigid, no stationary-point claim",
+        "terminal_atom": 14,
+        "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+        "energy_Eh": -1556.3396612046056,
+        "converged": true,
+        "S2": 0.7560483690344313,
+        "threads": 1,
+        "configured_MB": 680,
+        "XC_points": 77400,
+        "wall_s": 624.3016898489999,
+        "peak_RSS_MiB": 731.375,
+        "highest_occupied_Eh": -0.19467257255394405,
+        "atomic_mulliken_spin": [
+          0.0024307494981175926,
+          0.005361279362173956,
+          -0.015816238360975097,
+          0.2500983897849762,
+          0.45361652859586427,
+          0.003087153083356633,
+          0.00048014531660556606,
+          -0.0005941483533807798,
+          0.0008022083122272261,
+          -0.005530425787080672,
+          -0.00119913120319382,
+          -0.0038001054416008317,
+          0.0053404058619324485,
+          0.0020058535542170114,
+          0.3255915748205484,
+          -0.043461418622420346,
+          0.012770062587081688,
+          -0.0030991899567577503,
+          0.011916306948309155
+        ],
+        "fragment_spin": [
+          0.6962826642232397,
+          0.30371733577676113
+        ],
+        "numerically_accepted": true,
+        "internal_stability_tested": false,
+        "elements": {
+          "N": 1,
+          "C": 4,
+          "S": 3,
+          "O": 2,
+          "H": 9
+        }
+      },
+      {
+        "key": "O2_triplet",
+        "seed": "atom",
+        "q": 0,
+        "spin_2S": 2,
+        "formula": "O2",
+        "sha256": "b429cbb0f0c077b92409fe0c40de4661b1c13d4d48e1168c743d78d4c66ffb4e",
+        "parent_tags": [],
+        "tag": "archived O2 geometry; recompute at same PBE0 settings",
+        "terminal_atom": null,
+        "method": "PySCF 2.14.0 PBE0/def2-SVPD DF-J/def2-universal-jfit exact exchange (not density-fitted), ddCOSMO water, solvent Lebedev7 lmax3, XC grid 1",
+        "energy_Eh": -150.06150102130786,
+        "converged": true,
+        "S2": 2.009949864885626,
+        "threads": 1,
+        "configured_MB": 680,
+        "XC_points": 10360,
+        "wall_s": 0.818248514000004,
+        "peak_RSS_MiB": 150.02734375,
+        "highest_occupied_Eh": -0.33786189100449493,
+        "atomic_mulliken_spin": [
+          0.9999999999972632,
+          1.0000000000027378
+        ],
+        "numerically_accepted": true,
+        "internal_stability_tested": false,
+        "elements": {
+          "O": 2
+        }
+      }
+    ]
+  }
+}
