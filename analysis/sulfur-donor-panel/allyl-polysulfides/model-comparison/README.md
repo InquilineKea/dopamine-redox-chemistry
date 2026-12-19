@@ -1,0 +1,50 @@
+# Allyl versus n-propyl sulfur chains: model agreement
+
+## Product pair comparison
+
+Electronic ΔE = **carbon-channel product sum minus terminal-sulfur-channel product sum** in kcal/mol. A negative number means that the carbon-channel products are lower in the chosen model. The shared reactants cancel. These signs do **not** predict the rate, dominant mechanism, yield, cellular effect or preferred dietary compound.
+
+| Scaffold | S atoms | Thiolate | xTB | PBE | Skala | COACH | ωB97M-V |
+|---|---:|---|---:|---:|---:|---:|---:|
+| Diallyl | 2 | Me | -11.58 | -1.33 | — | — | — |
+| Diallyl | 2 | Cys | -12.55 | -2.03 | — | — | — |
+| Diallyl | 3 | Me | -5.13 | -1.11 | -1.36 | — | — |
+| Diallyl | 3 | Cys | -6.10 | -1.81 | — | — | — |
+| Diallyl | 4 | Me | -2.02 | +1.07 | — | — | — |
+| Diallyl | 4 | Cys | -2.99 | +0.38 | — | — | — |
+| Di-n-propyl | 2 | Me | -12.27 | -5.27 | — | — | — |
+| Di-n-propyl | 2 | Cys | -5.93 | — | — | — | — |
+| Di-n-propyl | 3 | Me | -6.20 | -5.71 | -3.91 | — | — |
+| Di-n-propyl | 3 | Cys | +0.14 | — | — | — | — |
+| Di-n-propyl | 4 | Me | -1.87 | -3.07 | — | — | — |
+| Di-n-propyl | 4 | Cys | +4.47 | — | — | — | — |
+
+![Comparison by sulfur count, scaffold, and thiolate](branch_comparison.png)
+
+## Where the models disagree
+
+- **Diallyl S4, Me:** GFN2-xTB -2.02, PBE +1.07 kcal/mol.
+- **Diallyl S4, Cys:** GFN2-xTB -2.99, PBE +0.38 kcal/mol.
+
+The earlier conformer audit found that all six xTB allyl-minus-propyl ranges included zero. Single-minimum model agreement does not remove that structural uncertainty. A difference around 1 kcal/mol is not a robust mechanism assignment.
+
+## Coverage, provenance, and controls
+
+A blank is unavailable or rejected, never a zero. The [full reaction coverage matrix](reaction_energies_comparison.csv) includes balanced substitution and C4 aminochrome-capture rows; the [branch matrix](branch_contrast_comparison.csv) also includes inward-sulfur comparisons and separate S₈ controls when validated. The [species ledger](accepted_electronic_energies.csv) records accepted electronic energies and geometry hashes. Absolute total energies are not compared across methods.
+
+| Model | Accepted species | Full endpoint reactions | Other product or S₈ contrasts |
+|---|---:|---:|---:|
+| GFN2-xTB | 44 | 46/46 | 20/24 |
+| PBE | 20 | 0/46 | 13/24 |
+| Skala | 8 | 0/46 | 2/24 |
+| COACH | 2 | 0/46 | 0/24 |
+| ωB97M-V | 2 | 0/46 | 0/24 |
+
+- **GFN2-xTB / ALPB water:** archived graph-preserving optimized minima. The original archive gives the alternate-conformer sensitivity.
+- **PBE / 6-31+G:** fixed archived xTB geometries, DF-J, ddCOSMO water (ε 78.3553, angular order 7/lmax 3), PySCF level-0 XC, same preset as archived polysulfide PBE. Numerical settings differ from the more expensive models.
+- **Skala 1.1 rev1 + D3 / 6-31+G:** fixed archived xTB geometries, density fitted, ddCOSMO water (ε 78.3553, order 17/lmax 6), unpruned compact (30 radial × 110 angular) XC.
+- **COACH + VV10 + D4-ATM and ωB97M-V / 6-31+G:** fixed archived xTB geometries, density fitted, same water continuum and reduced unpruned XC (30 × 110) and VV10 (20 × 50) grids. Grid-convergence is not established. Numerical model details are in the [runner](hybrid_poly.py).
+- S₈ energy differences, where shown, use the exact archived charge geometries. A formal vertical electron attachment has no electrode or hydrated-electron reference. Do not mix attachment numbers from differently relaxed rings or solvents.
+- The [onion thiosulfinate benchmark](../../allium-rss/glutathione/hybrid-benchmark/) is a separate four-model proton-exchange test, not a missing data source for polysulfide substitution. Its four DFT models agree on an electronic cost of about +27 to +31 kcal/mol for the chosen fragments.
+
+Source: [original allyl polysulfide archive](../) and [initial Skala checkpoint](../../../skala-pathway-expansion/). The full model matrix is not yet complete.
