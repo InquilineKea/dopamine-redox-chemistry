@@ -49,3 +49,17 @@ The uphill region nevertheless seeded an **unrestrained, locally optimized xTB f
 The mass-weighted descent traces move in the intended directions. Separate optimizations of their endpoints give C3–H / H–water-O distances **1.094/2.079 Å** (C-bound) and **1.714/1.026 Å** (water-bound). The downhill trace on the C-bound side hit its step cap before the endpoint optimization; its relaxed endpoint retained a soft **16.5i cm⁻¹** mode. The water-bound endpoint's lowest mode was +25.4 cm⁻¹, but the energy well is shallow: **0.20 kcal/mol** below the saddle, versus **19.48 kcal/mol** relative electronic energy of the saddle above the relaxed C-bound geometry. This brackets the local proton-transfer event at xTB level. The water-bound geometry **is not quinone methide** (the last H remains on water, >3.2 Å from O5), and there is no full IRC to the quinone-methide or DHI products. The local barrier estimate is not a free-energy barrier or a rate, and the shallow well could disappear with a different method or solvent arrangement.
 
 All calculations in this section use **GFN2-xTB via tblite 0.8.0 / ALPB water**, default quadrature, one CPU thread, no explicit memory cap, with per-process peak RSS under 90 MiB in the saddle diagnostics. Constraining forces were used only in the geometry scans, not the final stationary-point search, its Hessian, or downhill calculations. [Point records, code, saddle and end geometries](first-hop-stationary-point.json).
+
+## Robust to small water displacements at GFN2, not to a method change
+
+At GFN2-xTB/ALPB water, **13/13** starts from the C3-bound geometry returned to C3 and **13/13** starts from the first-water-bound geometry stayed water-bound. This included each unperturbed point and separate translations of water 2 by ±0.12 or ±0.25 Å along and perpendicular to the water–water axis, or rotations by ±12° or ±25°. All converged, preserved off-path graph, and retained attached hydrogens. In the water-bound group, water 2 remained **4.09–4.20 Å from O5**, not positioned to finish the relay. This is a local basin test, not independent solvent-microstate or ensemble sampling.
+
+| Method scored on the same three GFN2-water geometries | Candidate minus C3-bound point | Candidate minus water-bound point |
+|---|---:|---:|
+| GFN2-xTB / ALPB water | +19.48 | +0.20 |
+| GFN1-xTB / ALPB water | +36.18 | −3.50 |
+| GFN2-xTB / gas | +43.20 | −9.05 |
+
+Numbers are electronic kcal/mol; comparisons at GFN1 and in gas do **not** identify a stationary point or a barrier. More importantly, **unrestrained GFN1-xTB/ALPB-water relaxation returned both starting geometries to C3-bound H** (C3–H ≈1.093 Å in each). The unchanged off-path covalent graph and atom counts were verified. This does not rule out another water-bound minimum elsewhere, but the specific shallow GFN2 state is not robust to changing xTB model. Gas is a fixed-geometry dielectric control only.
+
+Both xTB variants use tblite 0.8.0, default quadrature, one CPU thread, no configured memory cap, and up to 86.2 MiB measured process peak across this sensitivity check. [Seeds, protocols, outcome and position statistics](first-hop-sensitivity.json). The next discriminating step is to compare **the same three geometries at matched DFT**, then test the gradient and separately relax both endpoints using that method. Only a stationary DFT saddle, mode analysis and connected path could establish the DFT mechanism.
