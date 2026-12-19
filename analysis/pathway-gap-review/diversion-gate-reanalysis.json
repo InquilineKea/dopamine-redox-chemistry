@@ -1,0 +1,127 @@
+{
+  "pH_model": {
+    "krec_assumed_M_inv_s": 1700000000,
+    "GSH_total_M": 0.003,
+    "O2_assumed_M": 0.00002,
+    "free_thiolate_model_uM": {
+      "7.4": 91.96029009514652,
+      "5.5": 1.1938462329146293
+    },
+    "thiolate_fraction_ratio": 77.02858840592623,
+    "scenarios": [
+      {
+        "k_assumed_GS_M_inv_s": 100000,
+        "O2_pseudo_s_inv": 0,
+        "GSH_pH7_4_pseudo_s_inv": 9.196029009514652,
+        "GSH_pH5_5_pseudo_s_inv": 0.11938462329146292,
+        "crossover_7_4_nM": 2.7047144145631328,
+        "crossover_5_5_nM": 0.035113124497489094,
+        "sum_reduction_ratio": 77.02858840592623,
+        "max_pH_invariant_rate_for_tenfold_s_inv": 0.8891314196222248
+      },
+      {
+        "k_assumed_GS_M_inv_s": 100000,
+        "O2_pseudo_s_inv": 102.00000000000001,
+        "GSH_pH7_4_pseudo_s_inv": 9.196029009514652,
+        "GSH_pH5_5_pseudo_s_inv": 0.11938462329146292,
+        "crossover_7_4_nM": 32.704714414563135,
+        "crossover_5_5_nM": 30.035113124497496,
+        "sum_reduction_ratio": 1.0888826780508523,
+        "max_pH_invariant_rate_for_tenfold_s_inv": 0.8891314196222248
+      },
+      {
+        "k_assumed_GS_M_inv_s": 1000000,
+        "O2_pseudo_s_inv": 0,
+        "GSH_pH7_4_pseudo_s_inv": 91.96029009514652,
+        "GSH_pH5_5_pseudo_s_inv": 1.1938462329146293,
+        "crossover_7_4_nM": 27.04714414563133,
+        "crossover_5_5_nM": 0.35113124497489095,
+        "sum_reduction_ratio": 77.02858840592623,
+        "max_pH_invariant_rate_for_tenfold_s_inv": 8.891314196222247
+      },
+      {
+        "k_assumed_GS_M_inv_s": 1000000,
+        "O2_pseudo_s_inv": 102.00000000000001,
+        "GSH_pH7_4_pseudo_s_inv": 91.96029009514652,
+        "GSH_pH5_5_pseudo_s_inv": 1.1938462329146293,
+        "crossover_7_4_nM": 57.047144145631336,
+        "crossover_5_5_nM": 30.351131244974894,
+        "sum_reduction_ratio": 1.8795722533431563,
+        "max_pH_invariant_rate_for_tenfold_s_inv": 8.891314196222247
+      }
+    ]
+  },
+  "mass_targets": {
+    "candidate": "C17H20N4O5: hypothetical DOPAL + carnosine minus water; multiple structures share this composition",
+    "neutral_Da": 360.14336976017,
+    "protonated_m_z": 361.150646226791,
+    "deprotonated_m_z": 359.136093293549,
+    "hydrated_or_addition_candidate_protonated_m_z": 379.161210910821
+  },
+  "metal_model": {
+    "assumptions": "Buffered free metal activities, one ligand microstate and matched 1:1 constants; no hydrolysis, redox, kinetic or multi-ligand terms. Delta log K values are swept assumptions, not imported measurements.",
+    "scenarios": [
+      {
+        "delta_log_K_Fe_minus_Zn": -2,
+        "free_Zn_over_Fe": 1,
+        "zinc_fraction_among_two_complexes": 0.9900990099009901
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": -2,
+        "free_Zn_over_Fe": 10,
+        "zinc_fraction_among_two_complexes": 0.999000999000999
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": -2,
+        "free_Zn_over_Fe": 100,
+        "zinc_fraction_among_two_complexes": 0.9999000099990001
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 0,
+        "free_Zn_over_Fe": 1,
+        "zinc_fraction_among_two_complexes": 0.5
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 0,
+        "free_Zn_over_Fe": 10,
+        "zinc_fraction_among_two_complexes": 0.9090909090909091
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 0,
+        "free_Zn_over_Fe": 100,
+        "zinc_fraction_among_two_complexes": 0.9900990099009901
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 2,
+        "free_Zn_over_Fe": 1,
+        "zinc_fraction_among_two_complexes": 0.009900990099009901
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 2,
+        "free_Zn_over_Fe": 10,
+        "zinc_fraction_among_two_complexes": 0.09090909090909091
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 2,
+        "free_Zn_over_Fe": 100,
+        "zinc_fraction_among_two_complexes": 0.5
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 10,
+        "free_Zn_over_Fe": 1,
+        "zinc_fraction_among_two_complexes": 9.999999999e-11
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 10,
+        "free_Zn_over_Fe": 10,
+        "zinc_fraction_among_two_complexes": 9.99999999e-10
+      },
+      {
+        "delta_log_K_Fe_minus_Zn": 10,
+        "free_Zn_over_Fe": 100,
+        "zinc_fraction_among_two_complexes": 9.9999999e-9
+      }
+    ]
+  },
+  "reproduce_with_python3": "\"\"\"Scenario arithmetic for Report 07, not validated kinetics or speciation.\"\"\"\nimport json\nfrom itertools import product\n\ndef fraction(pH,pKa=8.9):\n    return 1/(1+10**(pKa-pH))\n\ndef check():\n    O2=20e-6\n    GSH=3e-3\n    krec=1.7e9\n    KO2=5.1e6*O2\n    hi,lo=(GSH*fraction(pH) for pH in (7.4,5.5))\n    scenarios=[]\n    for k, oxygen in product((1e5,1e6),(0,KO2)):\n        a,b=k*hi,k*lo\n        scenarios.append(dict(k_assumed_GS_M_inv_s=k,O2_pseudo_s_inv=oxygen,GSH_pH7_4_pseudo_s_inv=a,GSH_pH5_5_pseudo_s_inv=b,crossover_7_4_nM=(a+oxygen)/(2*krec)*1e9,crossover_5_5_nM=(b+oxygen)/(2*krec)*1e9,sum_reduction_ratio=(a+oxygen)/(b+oxygen),max_pH_invariant_rate_for_tenfold_s_inv=(a-10*b)/9))\n    # Expected analytical targets, not product identifications.\n    mass={'C':12.,'H':1.00782503223,'N':14.00307400443,'O':15.99491461957}\n    prot=1.007276466621\n    water=2*mass['H']+mass['O']\n    nominal=17*mass['C']+20*mass['H']+4*mass['N']+5*mass['O']\n    # Conditional 1:1 occupancy among the two metal-bound states only.\n    metals=[dict(delta_log_K_Fe_minus_Zn=d,free_Zn_over_Fe=r,zinc_fraction_among_two_complexes=r/(r+10**d)) for d,r in product((-2,0,2,10),(1,10,100))]\n    assert scenarios[0]['sum_reduction_ratio']>76 and scenarios[-1]['sum_reduction_ratio']<2\n    assert nominal+prot>361.15 and nominal+prot<361.151\n    return dict(\n        pH_model=dict(krec_assumed_M_inv_s=krec,GSH_total_M=GSH,O2_assumed_M=O2,\n          free_thiolate_model_uM={'7.4':hi*1e6,'5.5':lo*1e6},\n          thiolate_fraction_ratio=hi/lo,scenarios=scenarios),\n        mass_targets=dict(candidate='C17H20N4O5: hypothetical DOPAL + carnosine minus water; multiple structures share this composition',\n          neutral_Da=nominal,protonated_m_z=nominal+prot,deprotonated_m_z=nominal-prot,hydrated_or_addition_candidate_protonated_m_z=nominal+water+prot),\n        metal_model=dict(assumptions='Buffered free metal activities, one ligand microstate and matched 1:1 constants; no hydrolysis, redox, kinetic or multi-ligand terms. Delta log K values are swept assumptions, not imported measurements.', scenarios=metals))\nif __name__=='__main__':\n    print(json.dumps(check(),indent=2))\n"
+}
