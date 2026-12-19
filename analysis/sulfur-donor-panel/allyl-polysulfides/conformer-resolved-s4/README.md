@@ -44,7 +44,8 @@ below only to show why it was discarded.
 
 ## Result
 
-Six lowest xTB conformers per species, all 24 re-scored at
+Every conformer within **2.0 kcal/mol** of the xTB minimum, per species - 15,
+21, 30 and 46 structures, **112 single points** - re-scored at
 revDSD-PBEP86-D4/2021 / def2-TZVPPD / CPCM(Water), conformer then chosen and
 Boltzmann-weighted on the **correlated** energies at 310.15 K:
 
@@ -54,16 +55,39 @@ Boltzmann-weighted on the **correlated** energies at 310.15 K:
 | revDSD on that same archived geometry | +2.21 |
 | revDSD on xTB's 400-seed pick *(invalid, see above)* | −2.41 |
 | GFN2-xTB, 400 seeds, its own minimum | −3.77 |
-| **revDSD, conformer chosen at revDSD** | **−0.85** |
-| **revDSD, ensemble free energy over the band** | **−1.12** |
+| revDSD over the six lowest xTB conformers *(superseded, too narrow)* | −0.85 min / −1.12 ensemble |
+| **revDSD, conformer chosen at revDSD** | **−1.08** |
+| **revDSD, ensemble free energy over the band** | **−0.56** |
+
+An earlier version of this directory used only the six lowest xTB conformers
+and reported −0.85 / −1.12. That window was too narrow: for `AA_tail3` the
+winner sat at rank 6, its very edge. Widening to 2.0 kcal/mol moved the
+ensemble by 0.56 kcal/mol, so the six-conformer figure was not converged. Where
+revDSD's winner now sits inside the widened window:
+
+| species | conformers in band | xTB rank of revDSD's best | xTB's own pick is off by |
+|---|---:|---:|---:|
+| `AA_Me1` | 15 | 1 | +0.00 |
+| `AA_Me2` | 21 | 3 | +0.01 |
+| `AA_tail3` | 30 | **10** | **+1.65** |
+| `AA_tail4` | 46 | **17** | +0.32 |
+
+Both winners now sit well inside the window rather than at its edge, which is
+the convergence test the six-conformer band failed.
 
 ## What to conclude
 
 **The S4 contrast is not resolved at this level of theory.** Handled properly
-it sits about one kcal/mol from zero, and the entire 3.3 kcal/mol swing from
-+2.21 to −1.12 came from conformer selection, not from the method. The claim
-that DFT reverses xTB's sign at S4 was an artifact of one torsion in one
+it sits within about one kcal/mol of zero, and the entire 2.8 kcal/mol swing
+from +2.21 to −0.56 came from conformer selection, not from the method. The
+claim that DFT reverses xTB's sign at S4 was an artifact of one torsion in one
 species.
+
+Both converged figures are smaller in magnitude than revDSD's own accuracy for
+relative conformer energies, so the right statement is that **the contrast is
+sign-ambiguous**, not that it is negative. Across methods the spread -
++1.07 to +2.31 for the hybrids, about zero for revDSD on proper sampling,
+−3.77 for xTB - exceeds the quantity being measured.
 
 What survives is the **trend**: the contrast becomes less negative as the chain
 grows from S2 to S4, in every method tried. The *sign at S4* should not be
@@ -71,11 +95,14 @@ quoted in either direction.
 
 ## Limits of this directory
 
-- The band is the six lowest xTB conformers. For `AA_tail3`, the revDSD winner
-  is xTB rank 6 - the **edge of the window** - so a lower structure may sit at
-  rank 7 or beyond. That species deserves a wider window before −1.12 is
-  treated as converged. The sign is not safe either way; the point of this
-  directory is that it never was.
+- The band is every conformer within 2.0 kcal/mol at **xTB**, so the window is
+  drawn on the cheap method. revDSD's winner now sits inside it for all four
+  species, but 23 of `AA_tail4`'s 69 conformers fall outside and were never
+  scored; one of them could re-enter once correlated energies are applied. At
+  2.0 kcal/mol each excluded structure would carry at most about 4% Boltzmann
+  weight at 310 K, so the **minimum** is the safer of the two numbers and the
+  **ensemble** retains some residual uncertainty. The sign is not safe either
+  way; the point of this directory is that it never was.
 - Every number is a single point on a GFN2-xTB geometry. Nothing here is
   optimized at DFT, and no Hessian or free-energy correction is applied.
 - The duplicate filter is a translation-only heavy-atom RMSD at 0.25 A, used
