@@ -1,5 +1,7 @@
 # Sulfur donors in the dopamine oxidation pathway: computed endpoint screen
 
+**[Follow-up: selenium vs sulfur and the superoxide overtone benchmark](selenium-followup/README.md)**
+
 This is a computational chemistry screen, not a biochemical or clinical recommendation. Experimental positive control: [human GSTM2-2-catalyzed aminochrome–glutathione conjugation](https://pubmed.ncbi.nlm.nih.gov/9038184/); the endpoint used here is the reported **C4-S glutathionyl dihydroxyindoline scaffold**, without the enzyme.
 
 [Reaction matrix](reaction_matrix.csv) · [Full reproducibility archive](reproduction.zip)

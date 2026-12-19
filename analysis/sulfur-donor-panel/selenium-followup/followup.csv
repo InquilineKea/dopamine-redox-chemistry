@@ -1,0 +1,117 @@
+method,family,comparison,target,left,right,status,delta_E_kcalmol,xtb_delta_E_kcalmol,balance_verified,pending
+dft,GSH,Anion addition to phenolate,AC,GSH_anion + AC,GSH_adduct_phenolate,pending_or_failed,,,False,GSH_anion;GSH_adduct_phenolate
+dft,GSH,S–H addition to catechol,AC,GSH + AC,GSH_adduct,pending_or_failed,,,False,GSH;GSH_adduct
+dft,GSH,Adduct two-H oxidation exchange,AC,GSH_adduct + AC,GSH_oxadduct + LEUCO,pending_or_failed,,,False,GSH_adduct;GSH_oxadduct
+dft,GSH,HAT endpoint,DA_SQ,GSH + DA_SQ,GSH_rad + DA,pending_or_failed,,,False,GSH;GSH_rad
+dft,GSH,HAT endpoint,LEUCO_SQ,GSH + LEUCO_SQ,GSH_rad + LEUCO,pending_or_failed,,,False,GSH;GSH_rad
+dft,GSSH,Anion addition to phenolate,AC,GSSH_anion + AC,GSSH_adduct_phenolate,pending_or_failed,,,False,GSSH_anion;GSSH_adduct_phenolate
+dft,GSSH,S–H addition to catechol,AC,GSSH + AC,GSSH_adduct,pending_or_failed,,,False,GSSH;GSSH_adduct
+dft,GSSH,Adduct two-H oxidation exchange,AC,GSSH_adduct + AC,GSSH_oxadduct + LEUCO,pending_or_failed,,,False,GSSH_adduct;GSSH_oxadduct
+dft,GSSH,HAT endpoint,DA_SQ,GSSH + DA_SQ,GSSH_rad + DA,pending_or_failed,,,False,GSSH;GSSH_rad
+dft,GSSH,HAT endpoint,LEUCO_SQ,GSSH + LEUCO_SQ,GSSH_rad + LEUCO,pending_or_failed,,,False,GSSH;GSSH_rad
+def2,EGT_selone,Neutral tautomer energy relative to selone/thione,SEN_selenol,EGT_selone,SEN_selenol,pending_or_failed,,29.54994809052623,False,EGT_selone;SEN_selenol
+def2,EGT_selone,Neutral tautomer energy relative to selone/thione,SEN_selenol_alt,EGT_selone,SEN_selenol_alt,pending_or_failed,,25.28207325081997,False,EGT_selone;SEN_selenol_alt
+def2,EGT_thione,Neutral tautomer energy relative to selone/thione,EGT_thiol,EGT_thione,EGT_thiol,pending_or_failed,,13.102324032585496,False,EGT_thione;EGT_thiol
+def2,EGT_thione,Neutral tautomer energy relative to selone/thione,EGT_thiol_alt,EGT_thione,EGT_thiol_alt,pending_or_failed,,11.5689127362756,False,EGT_thione;EGT_thiol_alt
+def2,MeSH,HAT endpoint site 1,DA_SQ,MeSH + DA_SQ,MeSH_rad1 + DA,accepted,6.261896725704858,,True,
+def2,MeSH,HAT endpoint site 1,LEUCO_SQ,MeSH + LEUCO_SQ,MeSH_rad1 + LEUCO,pending_or_failed,,,False,LEUCO_SQ
+def2,MeSH,ET from X anion,AC,MeSH_anion + AC,MeSH_rad1 + AC@-1@1,pending_or_failed,,,False,AC;AC@-1@1
+def2,MeSH,ET from X anion,DOQ,MeSH_anion + DOQ,MeSH_rad1 + DOQ@-1@1,pending_or_failed,,,False,DOQ;DOQ@-1@1
+def2,MeSH,X–H net C4 addition,AC,MeSH + AC,MeSH_adduct,pending_or_failed,,,False,AC;MeSH_adduct
+def2,MeSH,X-anion net C4 addition,0,MeSH_anion + AC,MeSH_phenolate_0,pending_or_failed,,,False,AC;MeSH_phenolate_0
+def2,MeSH,X-anion net C4 addition,3,MeSH_anion + AC,MeSH_phenolate_3,pending_or_failed,,,False,AC;MeSH_phenolate_3
+def2,MeSeH,HAT endpoint site 1,DA_SQ,MeSeH + DA_SQ,MeSeH_rad1 + DA,accepted,-1.8285429324456686,,True,
+def2,MeSeH,HAT endpoint site 1,LEUCO_SQ,MeSeH + LEUCO_SQ,MeSeH_rad1 + LEUCO,pending_or_failed,,,False,LEUCO_SQ
+def2,MeSeH,ET from X anion,AC,MeSeH_anion + AC,MeSeH_rad1 + AC@-1@1,pending_or_failed,,,False,AC;AC@-1@1
+def2,MeSeH,ET from X anion,DOQ,MeSeH_anion + DOQ,MeSeH_rad1 + DOQ@-1@1,pending_or_failed,,,False,DOQ;DOQ@-1@1
+def2,MeSeH,X–H net C4 addition,AC,MeSeH + AC,MeSeH_adduct,pending_or_failed,,,False,AC;MeSeH_adduct
+def2,MeSeH,X-anion net C4 addition,0,MeSeH_anion + AC,MeSeH_phenolate_0,pending_or_failed,,,False,AC;MeSeH_phenolate_0
+def2,MeSeH,X-anion net C4 addition,3,MeSeH_anion + AC,MeSeH_phenolate_3,pending_or_failed,,,False,AC;MeSeH_phenolate_3
+def2,Cys,HAT endpoint site 1,DA_SQ,Cys + DA_SQ,Cys_rad1 + DA,pending_or_failed,,,False,Cys;Cys_rad1
+def2,Cys,HAT endpoint site 1,LEUCO_SQ,Cys + LEUCO_SQ,Cys_rad1 + LEUCO,pending_or_failed,,,False,Cys;LEUCO_SQ;Cys_rad1
+def2,Cys,ET from X anion,AC,Cys_anion + AC,Cys_rad1 + AC@-1@1,pending_or_failed,,,False,Cys_anion;AC;Cys_rad1;AC@-1@1
+def2,Cys,ET from X anion,DOQ,Cys_anion + DOQ,Cys_rad1 + DOQ@-1@1,pending_or_failed,,,False,Cys_anion;DOQ;Cys_rad1;DOQ@-1@1
+def2,Cys,X–H net C4 addition,AC,Cys + AC,Cys_adduct,pending_or_failed,,,False,Cys;AC;Cys_adduct
+def2,Cys,X-anion net C4 addition,0,Cys_anion + AC,Cys_phenolate_0,pending_or_failed,,,False,Cys_anion;AC;Cys_phenolate_0
+def2,Cys,X-anion net C4 addition,3,Cys_anion + AC,Cys_phenolate_3,pending_or_failed,,,False,Cys_anion;AC;Cys_phenolate_3
+def2,Sec,HAT endpoint site 1,DA_SQ,Sec + DA_SQ,Sec_rad1 + DA,pending_or_failed,,,False,Sec;Sec_rad1
+def2,Sec,HAT endpoint site 1,LEUCO_SQ,Sec + LEUCO_SQ,Sec_rad1 + LEUCO,pending_or_failed,,,False,Sec;LEUCO_SQ;Sec_rad1
+def2,Sec,ET from X anion,AC,Sec_anion + AC,Sec_rad1 + AC@-1@1,pending_or_failed,,,False,Sec_anion;AC;Sec_rad1;AC@-1@1
+def2,Sec,ET from X anion,DOQ,Sec_anion + DOQ,Sec_rad1 + DOQ@-1@1,pending_or_failed,,,False,Sec_anion;DOQ;Sec_rad1;DOQ@-1@1
+def2,Sec,X–H net C4 addition,AC,Sec + AC,Sec_adduct,pending_or_failed,,,False,Sec;AC;Sec_adduct
+def2,Sec,X-anion net C4 addition,0,Sec_anion + AC,Sec_phenolate_0,pending_or_failed,,,False,Sec_anion;AC;Sec_phenolate_0
+def2,Sec,X-anion net C4 addition,3,Sec_anion + AC,Sec_phenolate_3,pending_or_failed,,,False,Sec_anion;AC;Sec_phenolate_3
+def2,EGT_thione,HAT endpoint site 1,DA_SQ,EGT_thione + DA_SQ,EGT_thione_rad1 + DA,pending_or_failed,,,False,EGT_thione;EGT_thione_rad1
+def2,EGT_thione,HAT endpoint site 1,LEUCO_SQ,EGT_thione + LEUCO_SQ,EGT_thione_rad1 + LEUCO,pending_or_failed,,,False,EGT_thione;LEUCO_SQ;EGT_thione_rad1
+def2,EGT_thione,HAT endpoint site 2,DA_SQ,EGT_thione + DA_SQ,EGT_thione_rad2 + DA,pending_or_failed,,,False,EGT_thione;EGT_thione_rad2
+def2,EGT_thione,HAT endpoint site 2,LEUCO_SQ,EGT_thione + LEUCO_SQ,EGT_thione_rad2 + LEUCO,pending_or_failed,,,False,EGT_thione;LEUCO_SQ;EGT_thione_rad2
+def2,EGT_selone,HAT endpoint site 1,DA_SQ,EGT_selone + DA_SQ,EGT_selone_rad1 + DA,pending_or_failed,,,False,EGT_selone;EGT_selone_rad1
+def2,EGT_selone,HAT endpoint site 1,LEUCO_SQ,EGT_selone + LEUCO_SQ,EGT_selone_rad1 + LEUCO,pending_or_failed,,,False,EGT_selone;LEUCO_SQ;EGT_selone_rad1
+def2,EGT_selone,HAT endpoint site 2,DA_SQ,EGT_selone + DA_SQ,EGT_selone_rad2 + DA,pending_or_failed,,,False,EGT_selone;EGT_selone_rad2
+def2,EGT_selone,HAT endpoint site 2,LEUCO_SQ,EGT_selone + LEUCO_SQ,EGT_selone_rad2 + LEUCO,pending_or_failed,,,False,EGT_selone;LEUCO_SQ;EGT_selone_rad2
+def2,EGT_thiol,HAT endpoint site 1,DA_SQ,EGT_thiol + DA_SQ,EGT_thiol_rad1 + DA,pending_or_failed,,,False,EGT_thiol;EGT_thiol_rad1
+def2,EGT_thiol,HAT endpoint site 1,LEUCO_SQ,EGT_thiol + LEUCO_SQ,EGT_thiol_rad1 + LEUCO,pending_or_failed,,,False,EGT_thiol;LEUCO_SQ;EGT_thiol_rad1
+def2,EGT_thiol,ET from X anion,AC,EGT_thiol_anion + AC,EGT_thiol_rad1 + AC@-1@1,pending_or_failed,,,False,EGT_thiol_anion;AC;EGT_thiol_rad1;AC@-1@1
+def2,EGT_thiol,ET from X anion,DOQ,EGT_thiol_anion + DOQ,EGT_thiol_rad1 + DOQ@-1@1,pending_or_failed,,,False,EGT_thiol_anion;DOQ;EGT_thiol_rad1;DOQ@-1@1
+def2,EGT_thiol,X–H net C4 addition,AC,EGT_thiol + AC,EGT_thiol_adduct,pending_or_failed,,,False,EGT_thiol;AC;EGT_thiol_adduct
+def2,EGT_thiol,X-anion net C4 addition,0,EGT_thiol_anion + AC,EGT_thiol_phenolate_0,pending_or_failed,,,False,EGT_thiol_anion;AC;EGT_thiol_phenolate_0
+def2,EGT_thiol,X-anion net C4 addition,3,EGT_thiol_anion + AC,EGT_thiol_phenolate_3,pending_or_failed,,,False,EGT_thiol_anion;AC;EGT_thiol_phenolate_3
+def2,SEN_selenol,HAT endpoint site 1,DA_SQ,SEN_selenol + DA_SQ,SEN_selenol_rad1 + DA,pending_or_failed,,,False,SEN_selenol;SEN_selenol_rad1
+def2,SEN_selenol,HAT endpoint site 1,LEUCO_SQ,SEN_selenol + LEUCO_SQ,SEN_selenol_rad1 + LEUCO,pending_or_failed,,,False,SEN_selenol;LEUCO_SQ;SEN_selenol_rad1
+def2,SEN_selenol,ET from X anion,AC,SEN_selenol_anion + AC,SEN_selenol_rad1 + AC@-1@1,pending_or_failed,,,False,SEN_selenol_anion;AC;SEN_selenol_rad1;AC@-1@1
+def2,SEN_selenol,ET from X anion,DOQ,SEN_selenol_anion + DOQ,SEN_selenol_rad1 + DOQ@-1@1,pending_or_failed,,,False,SEN_selenol_anion;DOQ;SEN_selenol_rad1;DOQ@-1@1
+def2,SEN_selenol,X–H net C4 addition,AC,SEN_selenol + AC,SEN_selenol_adduct,pending_or_failed,,,False,SEN_selenol;AC;SEN_selenol_adduct
+def2,SEN_selenol,X-anion net C4 addition,0,SEN_selenol_anion + AC,SEN_selenol_phenolate_0,pending_or_failed,,,False,SEN_selenol_anion;AC;SEN_selenol_phenolate_0
+def2,SEN_selenol,X-anion net C4 addition,3,SEN_selenol_anion + AC,SEN_selenol_phenolate_3,pending_or_failed,,,False,SEN_selenol_anion;AC;SEN_selenol_phenolate_3
+def2,EGT_thiol_alt,HAT endpoint site 1,DA_SQ,EGT_thiol_alt + DA_SQ,EGT_thiol_alt_rad1 + DA,pending_or_failed,,,False,EGT_thiol_alt;EGT_thiol_alt_rad1
+def2,EGT_thiol_alt,HAT endpoint site 1,LEUCO_SQ,EGT_thiol_alt + LEUCO_SQ,EGT_thiol_alt_rad1 + LEUCO,pending_or_failed,,,False,EGT_thiol_alt;LEUCO_SQ;EGT_thiol_alt_rad1
+def2,EGT_thiol_alt,ET from X anion,AC,EGT_thiol_alt_anion + AC,EGT_thiol_alt_rad1 + AC@-1@1,pending_or_failed,,,False,EGT_thiol_alt_anion;AC;EGT_thiol_alt_rad1;AC@-1@1
+def2,EGT_thiol_alt,ET from X anion,DOQ,EGT_thiol_alt_anion + DOQ,EGT_thiol_alt_rad1 + DOQ@-1@1,pending_or_failed,,,False,EGT_thiol_alt_anion;DOQ;EGT_thiol_alt_rad1;DOQ@-1@1
+def2,EGT_thiol_alt,X–H net C4 addition,AC,EGT_thiol_alt + AC,EGT_thiol_alt_adduct,pending_or_failed,,,False,EGT_thiol_alt;AC;EGT_thiol_alt_adduct
+def2,EGT_thiol_alt,X-anion net C4 addition,0,EGT_thiol_alt_anion + AC,EGT_thiol_alt_phenolate_0,pending_or_failed,,,False,EGT_thiol_alt_anion;AC;EGT_thiol_alt_phenolate_0
+def2,EGT_thiol_alt,X-anion net C4 addition,3,EGT_thiol_alt_anion + AC,EGT_thiol_alt_phenolate_3,pending_or_failed,,,False,EGT_thiol_alt_anion;AC;EGT_thiol_alt_phenolate_3
+def2,SEN_selenol_alt,HAT endpoint site 1,DA_SQ,SEN_selenol_alt + DA_SQ,SEN_selenol_alt_rad1 + DA,pending_or_failed,,,False,SEN_selenol_alt;SEN_selenol_alt_rad1
+def2,SEN_selenol_alt,HAT endpoint site 1,LEUCO_SQ,SEN_selenol_alt + LEUCO_SQ,SEN_selenol_alt_rad1 + LEUCO,pending_or_failed,,,False,SEN_selenol_alt;LEUCO_SQ;SEN_selenol_alt_rad1
+def2,SEN_selenol_alt,ET from X anion,AC,SEN_selenol_alt_anion + AC,SEN_selenol_alt_rad1 + AC@-1@1,pending_or_failed,,,False,SEN_selenol_alt_anion;AC;SEN_selenol_alt_rad1;AC@-1@1
+def2,SEN_selenol_alt,ET from X anion,DOQ,SEN_selenol_alt_anion + DOQ,SEN_selenol_alt_rad1 + DOQ@-1@1,pending_or_failed,,,False,SEN_selenol_alt_anion;DOQ;SEN_selenol_alt_rad1;DOQ@-1@1
+def2,SEN_selenol_alt,X–H net C4 addition,AC,SEN_selenol_alt + AC,SEN_selenol_alt_adduct,pending_or_failed,,,False,SEN_selenol_alt;AC;SEN_selenol_alt_adduct
+def2,SEN_selenol_alt,X-anion net C4 addition,0,SEN_selenol_alt_anion + AC,SEN_selenol_alt_phenolate_0,pending_or_failed,,,False,SEN_selenol_alt_anion;AC;SEN_selenol_alt_phenolate_0
+def2,SEN_selenol_alt,X-anion net C4 addition,3,SEN_selenol_alt_anion + AC,SEN_selenol_alt_phenolate_3,pending_or_failed,,,False,SEN_selenol_alt_anion;AC;SEN_selenol_alt_phenolate_3
+def2,EGT_selone,Net addition referenced to selone/thione,SEN_selenol,EGT_selone + AC,SEN_selenol_adduct,pending_or_failed,,,False,EGT_selone;AC;SEN_selenol_adduct
+def2,EGT_selone,Net addition referenced to selone/thione,SEN_selenol_alt,EGT_selone + AC,SEN_selenol_alt_adduct,pending_or_failed,,,False,EGT_selone;AC;SEN_selenol_alt_adduct
+def2,EGT_thione,Net addition referenced to selone/thione,EGT_thiol,EGT_thione + AC,EGT_thiol_adduct,pending_or_failed,,,False,EGT_thione;AC;EGT_thiol_adduct
+def2,EGT_thione,Net addition referenced to selone/thione,EGT_thiol_alt,EGT_thione + AC,EGT_thiol_alt_adduct,pending_or_failed,,,False,EGT_thione;AC;EGT_thiol_alt_adduct
+def2,MeSH / MeSeH,Se-to-S H exchange (Se-H weaker when negative),matched radicals,MeSeH + MeSH_rad1,MeSeH_rad1 + MeSH,accepted,-8.090439658221866,-10.74983830301429,True,
+def2,MeSH / MeSeH,Se-to-S electron exchange (Se anion easier to oxidize when negative),matched radicals,MeSeH_anion + MeSH_rad1,MeSeH_rad1 + MeSH_anion,accepted,-3.954238577030698,28.792669240132568,True,
+def2,Cys / Sec,Se-to-S H exchange (Se-H weaker when negative),matched radicals,Sec + Cys_rad1,Sec_rad1 + Cys,pending_or_failed,,-14.049510472298653,False,Sec;Cys_rad1;Sec_rad1;Cys
+def2,Cys / Sec,Se-to-S electron exchange (Se anion easier to oxidize when negative),matched radicals,Sec_anion + Cys_rad1,Sec_rad1 + Cys_anion,pending_or_failed,,14.33426511918014,False,Sec_anion;Cys_rad1;Sec_rad1;Cys_anion
+def2,EGT_thiol / SEN_selenol,Se-to-S H exchange (Se-H weaker when negative),matched radicals,SEN_selenol + EGT_thiol_rad1,SEN_selenol_rad1 + EGT_thiol,pending_or_failed,,-15.790410928660371,False,SEN_selenol;EGT_thiol_rad1;SEN_selenol_rad1;EGT_thiol
+def2,EGT_thiol / SEN_selenol,Se-to-S electron exchange (Se anion easier to oxidize when negative),matched radicals,SEN_selenol_anion + EGT_thiol_rad1,SEN_selenol_rad1 + EGT_thiol_anion,pending_or_failed,,19.581549345903277,False,SEN_selenol_anion;EGT_thiol_rad1;SEN_selenol_rad1;EGT_thiol_anion
+def2,EGT_thiol_alt / SEN_selenol_alt,Se-to-S H exchange (Se-H weaker when negative),matched radicals,SEN_selenol_alt + EGT_thiol_alt_rad1,SEN_selenol_alt_rad1 + EGT_thiol_alt,pending_or_failed,,-10.54971494068725,False,SEN_selenol_alt;EGT_thiol_alt_rad1;SEN_selenol_alt_rad1;EGT_thiol_alt
+def2,EGT_thiol_alt / SEN_selenol_alt,Se-to-S electron exchange (Se anion easier to oxidize when negative),matched radicals,SEN_selenol_alt_anion + EGT_thiol_alt_rad1,SEN_selenol_alt_rad1 + EGT_thiol_alt_anion,pending_or_failed,,18.971043436167292,False,SEN_selenol_alt_anion;EGT_thiol_alt_rad1;SEN_selenol_alt_rad1;EGT_thiol_alt_anion
+def2,EGT_thione / EGT_selone,Se-to-S ring N-H exchange (Se form weaker when negative),1,EGT_selone + EGT_thione_rad1,EGT_selone_rad1 + EGT_thione,pending_or_failed,,2.9154738919148326,False,EGT_selone;EGT_thione_rad1;EGT_selone_rad1;EGT_thione
+def2,EGT_thione / EGT_selone,Se-to-S ring N-H exchange (Se form weaker when negative),2,EGT_selone + EGT_thione_rad2,EGT_selone_rad2 + EGT_thione,pending_or_failed,,3.0632914722458944,False,EGT_selone;EGT_thione_rad2;EGT_selone_rad2;EGT_thione
+def2,MeSH,Adduct two-H oxidation exchange,AC,MeSH_adduct + AC,MeSH_oxadduct + LEUCO,pending_or_failed,,,False,MeSH_adduct;AC;MeSH_oxadduct
+def2,MeSeH,Adduct two-H oxidation exchange,AC,MeSeH_adduct + AC,MeSeH_oxadduct + LEUCO,pending_or_failed,,,False,MeSeH_adduct;AC;MeSeH_oxadduct
+def2,Cys,Adduct two-H oxidation exchange,AC,Cys_adduct + AC,Cys_oxadduct + LEUCO,pending_or_failed,,,False,Cys_adduct;AC;Cys_oxadduct
+def2,Sec,Adduct two-H oxidation exchange,AC,Sec_adduct + AC,Sec_oxadduct + LEUCO,pending_or_failed,,,False,Sec_adduct;AC;Sec_oxadduct
+def2,EGT_thiol,Adduct two-H oxidation exchange,AC,EGT_thiol_adduct + AC,EGT_thiol_oxadduct + LEUCO,pending_or_failed,,,False,EGT_thiol_adduct;AC;EGT_thiol_oxadduct
+def2,EGT_thiol_alt,Adduct two-H oxidation exchange,AC,EGT_thiol_alt_adduct + AC,EGT_thiol_alt_oxadduct + LEUCO,pending_or_failed,,,False,EGT_thiol_alt_adduct;AC;EGT_thiol_alt_oxadduct
+def2,SEN_selenol,Adduct two-H oxidation exchange,AC,SEN_selenol_adduct + AC,SEN_selenol_oxadduct + LEUCO,pending_or_failed,,,False,SEN_selenol_adduct;AC;SEN_selenol_oxadduct
+def2,SEN_selenol_alt,Adduct two-H oxidation exchange,AC,SEN_selenol_alt_adduct + AC,SEN_selenol_alt_oxadduct + LEUCO,pending_or_failed,,,False,SEN_selenol_alt_adduct;AC;SEN_selenol_alt_oxadduct
+def2,Thione / selone,Se-to-S H exchange referenced to thione/selone,SEN_selenol,EGT_selone + EGT_thiol_rad1,SEN_selenol_rad1 + EGT_thione,pending_or_failed,,0.6572131292856048,False,EGT_selone;EGT_thiol_rad1;SEN_selenol_rad1;EGT_thione
+def2,EGT_selone,HAT ending as the selenol-site radical,DA_SQ,EGT_selone + DA_SQ,SEN_selenol_rad1 + DA,pending_or_failed,,,False,EGT_selone;SEN_selenol_rad1
+def2,EGT_thione,HAT ending as the thiol-site radical,DA_SQ,EGT_thione + DA_SQ,EGT_thiol_rad1 + DA,pending_or_failed,,,False,EGT_thione;EGT_thiol_rad1
+def2,EGT_selone,HAT ending as the selenol-site radical,LEUCO_SQ,EGT_selone + LEUCO_SQ,SEN_selenol_rad1 + LEUCO,pending_or_failed,,,False,EGT_selone;LEUCO_SQ;SEN_selenol_rad1
+def2,EGT_thione,HAT ending as the thiol-site radical,LEUCO_SQ,EGT_thione + LEUCO_SQ,EGT_thiol_rad1 + LEUCO,pending_or_failed,,,False,EGT_thione;LEUCO_SQ;EGT_thiol_rad1
+def2,Thione / selone,Se-to-S H exchange referenced to thione/selone,SEN_selenol_alt,EGT_selone + EGT_thiol_alt_rad1,SEN_selenol_alt_rad1 + EGT_thione,pending_or_failed,,3.1634455738728526,False,EGT_selone;EGT_thiol_alt_rad1;SEN_selenol_alt_rad1;EGT_thione
+def2,EGT_selone,HAT ending as the selenol-site radical,DA_SQ,EGT_selone + DA_SQ,SEN_selenol_alt_rad1 + DA,pending_or_failed,,,False,EGT_selone;SEN_selenol_alt_rad1
+def2,EGT_thione,HAT ending as the thiol-site radical,DA_SQ,EGT_thione + DA_SQ,EGT_thiol_alt_rad1 + DA,pending_or_failed,,,False,EGT_thione;EGT_thiol_alt_rad1
+def2,EGT_selone,HAT ending as the selenol-site radical,LEUCO_SQ,EGT_selone + LEUCO_SQ,SEN_selenol_alt_rad1 + LEUCO,pending_or_failed,,,False,EGT_selone;LEUCO_SQ;SEN_selenol_alt_rad1
+def2,EGT_thione,HAT ending as the thiol-site radical,LEUCO_SQ,EGT_thione + LEUCO_SQ,EGT_thiol_alt_rad1 + LEUCO,pending_or_failed,,,False,EGT_thione;LEUCO_SQ;EGT_thiol_alt_rad1
+hybrid,MeSH / MeSeH,Se-to-S H exchange (Se-H weaker when negative),matched radicals,MeSeH + MeSH_rad1,MeSeH_rad1 + MeSH,accepted,-8.21298369494677,-10.74983830301429,True,
+hybrid,MeSH / MeSeH,Se-to-S electron exchange (Se anion easier to oxidize when negative),matched radicals,MeSeH_anion + MeSH_rad1,MeSeH_rad1 + MeSH_anion,accepted,-3.468485848304151,28.792669240132568,True,
+def2,MeIm_selone,Neutral tautomer offset,MeIm_selenol,MeIm_selone,MeIm_selenol,pending_or_failed,,30.72190158712745,False,MeIm_selone;MeIm_selenol
+def2,MeIm_thione,Neutral tautomer offset,MeIm_thiol,MeIm_thione,MeIm_thiol,accepted,18.9658340186784,13.938014924627376,True,
+def2,MeIm_thione / MeIm_selone,Se-to-S ring N-H exchange,1,MeIm_selone + MeIm_thione_rad1,MeIm_selone_rad1 + MeIm_thione,pending_or_failed,,6.865953741196452,False,MeIm_selone;MeIm_selone_rad1
+ecp_pilot,EGT_selone,Gas-phase ECP tautomer offset,SEN_selenol,EGT_selone,SEN_selenol,pending_or_failed,,29.54994809052623,False,EGT_selone;SEN_selenol
