@@ -1,5 +1,7 @@
 # Hinge, in-and-out, and collective motion
 
+[Computed overtones and the two-mode test of the hinge resonance](../overtones-and-ergothioneine/).
+
 ![End-on and edge-on examples of all four motions](motion-preview.jpg)
 
 [Watch the 18-second reel](hinge-and-in-out-modes.mp4)

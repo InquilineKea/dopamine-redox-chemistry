@@ -1,0 +1,84 @@
+{
+  "mode_indices_1based": [
+    4,
+    10
+  ],
+  "harmonic_cm": [
+    171.1346397445603,
+    362.46619176410087
+  ],
+  "spectra": [
+    {
+      "basis": 6,
+      "grid": 171,
+      "domain": 1.0,
+      "uncoupled_hinge_2_cm": 362.03989677552653,
+      "uncoupled_other_1_cm": 413.59550295959235,
+      "coupling_element_cm": -1.4685867348755237,
+      "states": [
+        {
+          "level": 2,
+          "energy_cm": 363.9643799149025,
+          "weight_hinge_2": 0.9980481552975271,
+          "weight_other_1": 0.0008587782081777081,
+          "pair_weight": 0.9989069335057048
+        },
+        {
+          "level": 3,
+          "energy_cm": 414.68156979349527,
+          "weight_hinge_2": 0.0008734094771400054,
+          "weight_other_1": 0.9985555465223666,
+          "pair_weight": 0.9994289559995065
+        }
+      ]
+    },
+    {
+      "basis": 8,
+      "grid": 171,
+      "domain": 1.0,
+      "uncoupled_hinge_2_cm": 362.0398967755217,
+      "uncoupled_other_1_cm": 413.5955029595784,
+      "coupling_element_cm": -1.4685867348755424,
+      "states": [
+        {
+          "level": 2,
+          "energy_cm": 363.96432713580344,
+          "weight_hinge_2": 0.9980480393415481,
+          "weight_other_1": 0.000858784119319423,
+          "pair_weight": 0.9989068234608675
+        },
+        {
+          "level": 3,
+          "energy_cm": 414.6815213247883,
+          "weight_hinge_2": 0.0008734156078728071,
+          "weight_other_1": 0.9985555230312758,
+          "pair_weight": 0.9994289386391486
+        }
+      ]
+    },
+    {
+      "basis": 8,
+      "grid": 171,
+      "domain": 0.87,
+      "uncoupled_hinge_2_cm": 362.12050126874567,
+      "uncoupled_other_1_cm": 413.64493637629835,
+      "coupling_element_cm": -1.4687589532241592,
+      "states": [
+        {
+          "level": 2,
+          "energy_cm": 364.04577863977255,
+          "weight_hinge_2": 0.9980461894592655,
+          "weight_other_1": 0.0008600748385134356,
+          "pair_weight": 0.998906264297779
+        },
+        {
+          "level": 3,
+          "energy_cm": 414.73131214903333,
+          "weight_hinge_2": 0.0008747216976496946,
+          "weight_other_1": 0.9985541332516307,
+          "pair_weight": 0.9994288549492804
+        }
+      ]
+    }
+  ]
+}

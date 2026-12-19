@@ -1,0 +1,14 @@
+delta_e_eV,delta_e_kcal_mol,kind,largest_spin_deviation,left,right,status,target
+1.415793246293513,32.648967871138225,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('DOQ', 0, 0)]","[('EGT', 1, 1), ('DOQ', -1, 1)]",accepted_SCF_spin_gate,DOQ
+2.0831681231092882,48.038998137355435,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('AC', 0, 0)]","[('EGT', 1, 1), ('AC', -1, 1)]",accepted_SCF_spin_gate,AC
+1.1087039157361542,25.56731967625907,fixed-solute electron transfer,0.002877318589852962,"[('EGT', 0, 0), ('DA_SQ', 0, 1)]","[('EGT', 1, 1), ('DA_SQ', -1, 0)]",accepted_SCF_spin_gate,DA_SQ
+1.5459848472269737,35.65125751130747,fixed-solute electron transfer,0.0029536363469588878,"[('EGT', 0, 0), ('LEUCO_SQ', 0, 1)]","[('EGT', 1, 1), ('LEUCO_SQ', -1, 0)]",accepted_SCF_spin_gate,LEUCO_SQ
+4.472288641774703,103.13342612561644,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('DA', 0, 0)]","[('EGT', 1, 1), ('DA', -1, 1)]",accepted_SCF_spin_gate,DA
+4.50298777531883,103.84136496299818,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('LEUCO', 0, 0)]","[('EGT', 1, 1), ('LEUCO', -1, 1)]",accepted_SCF_spin_gate,LEUCO
+4.111764340215308,94.8195382262409,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('DAH', 1, 0)]","[('EGT', 1, 1), ('DAH', 0, 1)]",accepted_SCF_spin_gate,DAH
+1.144007787200098,26.381446292677566,fixed-solute electron transfer,0.0016748124077992088,"[('EGT', 0, 0), ('DOQH', 1, 0)]","[('EGT', 1, 1), ('DOQH', 0, 1)]",accepted_SCF_spin_gate,DOQH
+2.346814982326857,54.118839144123726,fixed-solute electron transfer,0.0036119221922481515,"[('EGT', 0, 0), ('O2', 0, 2)]","[('EGT', 1, 1), ('O2', -1, 1)]",accepted_SCF_spin_gate,O2
+-0.0013265966483964459,-0.0305920454592111,fixed endpoint H transfer N1,0.002877318589852962,"[('EGT', 0, 0), ('DA_SQ', 0, 1)]","[('EGT_N1_minusH', 0, 1), ('DA', 0, 0)]",accepted_SCF_spin_gate,DA_SQ
+0.5513606631800886,12.71467894390863,fixed endpoint H transfer N2,0.002877318589852962,"[('EGT', 0, 0), ('DA_SQ', 0, 1)]","[('EGT_N2_minusH', 0, 1), ('DA', 0, 0)]",accepted_SCF_spin_gate,DA_SQ
+0.37424584980388825,8.630314318946017,fixed endpoint H transfer N1,0.0029536363469588878,"[('EGT', 0, 0), ('LEUCO_SQ', 0, 1)]","[('EGT_N1_minusH', 0, 1), ('LEUCO', 0, 0)]",accepted_SCF_spin_gate,LEUCO_SQ
+0.9269331096261861,21.37558530817118,fixed endpoint H transfer N2,0.0029536363469588878,"[('EGT', 0, 0), ('LEUCO_SQ', 0, 1)]","[('EGT_N2_minusH', 0, 1), ('LEUCO', 0, 0)]",accepted_SCF_spin_gate,LEUCO_SQ

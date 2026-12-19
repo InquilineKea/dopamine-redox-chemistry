@@ -1,5 +1,7 @@
 # Primary normal modes: dopamine and its oxidation products
 
+[Overtone calculations and the corrected ergothioneine DFT study](overtones-and-ergothioneine/).
+
 [Watch seven movies of vibrations, rotation, and straight-line translation](movies/).
 
 [Compare the nine vibrational spectral gaps and the hybrid DFT curvature check](spectral-gaps/).

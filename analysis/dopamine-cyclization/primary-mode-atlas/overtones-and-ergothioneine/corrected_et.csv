@@ -1,0 +1,3 @@
+target,method,delta_E_kcalmol,accepted
+Dopamine semiquinone,"PBE 6-31+G* ddCOSMO water grid1, fixed solute geometries",34.15890203800761,True
+Dopaminequinone,"PBE 6-31+G* ddCOSMO water grid1, fixed solute geometries",,False
