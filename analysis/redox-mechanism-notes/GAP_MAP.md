@@ -21,4 +21,18 @@ At 310.15 K the ideal-gas 1 atm → 1 M correction is **+1.9949 kcal/mol per spe
 
 ## Checkpoint gate before long jobs
 
-Save per-stage input coordinates, explicit atom map, charge, multiplicity, engine version, functional actually reported by the engine, basis, solvent/grid, resource settings and observations, and hashes of outputs. Store converged orbital and force checkpoints outside the ephemeral VM before the next stage; verify persistence with a test restore before trusting a long run. Use separate status values for interruption, unconverged, rejected physical model, endpoint complete, and validated pathway. None of the proposed new DFT branches is claimed as run here.
+Save per-stage input coordinates, explicit atom map, charge, multiplicity, engine version, functional actually reported by the engine, basis, solvent/grid, resource settings and observations, and hashes of outputs. Store converged orbital and force checkpoints outside the ephemeral VM before the next stage; verify persistence with a test restore before trusting a long run. Use separate status values for interruption, unconverged, rejected physical model, endpoint complete, and validated pathway. The ledger below supersedes the initial zero-progress baseline.
+
+## Execution ledger: Dec 19 follow-up
+
+| Audit item | Achieved so far | Still open / what would close it |
+|---|---|---|
+| P0.1 provenance and stale claims | [Public ORCA inventory](archived-orca-manifest.json); corrected duplicate watchdog attribution, two separately converged sulfur adduct statuses, and narrow-versus-expanded S₄ conformer language. | Recover the workstation-only archives before claiming a complete inventory. Two converged adducts are not matched reaction energies. |
+| P0.2 matched correlated reference | Historical logs preserved; unlike PNO thresholds and UHF spin contamination flagged. | Matched spin-appropriate reference on the same paired geometries; not run here. |
+| P0.3 / P5 oxygen and quinone redox | [Three matched fixed-nuclei quinone comparisons](oxygen-repair-benchmark/README.md). Bare superoxide rejected; three-water test not yet cleared. | Finish four-point quinone comparisons and water-balanced, orbital-stable oxygen reference; no electrode potential, solvent reorganization, or rate yet. |
+| P6a neutral ascorbate–cyclic SQ | [Two mapped encounter scan orientations](mapped-pathway-pilots/README.md) at GFN2-xTB. | Matched DFT path, Hessian and both connected basins; no barrier from constrained snapshots. |
+| P1 dopaminequinone closure | [Mapped post-closure proton relay](mapped-pathway-pilots/README.md) recovered on one water orientation. | Separate ring-closure and proton-transfer tests; matched composition controls; validated saddle and IRC. |
+| P2 aminochrome rearrangement | [Neutral aminochrome and DHI endpoints](aminochrome-dhi-endpoints/README.md) at GFN2-xTB. | Matched DFT endpoint check and independently mapped quinone-methide candidates; no direct conversion mechanism inferred. |
+| S2 authentic GSH adduct | Archived full-peptide adduct coordinates and associated [exchange test](mapped-pathway-pilots/README.md); no complete four-energy comparison yet. | Finish balanced, atom- and charge-checked comparison; no GST catalytic inference. |
+| P6 donor controls | [NAC and NACET](../sulfur-donor-panel/thiol-reduction-vs-trapping/ester-fragment-controls/README.md) matched endpoint pairs; cyclic case uphill for both. | Converge longer peptide endpoints; radical product fate and barriers remain unknown. |
+| P3 metals, P4/P7 oxygen reaction branches, P8 NQO1, S1 COMT | Deferred, not run. | Audit prerequisite gates first; do not turn a fixed-nuclei electronic comparison into a mechanism or rate. |
