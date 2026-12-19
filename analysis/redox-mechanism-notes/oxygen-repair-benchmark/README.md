@@ -1,0 +1,7 @@
+# Oxygen versus repair: first checkpoint
+
+**Bare superoxide failed an internal orbital-stability test.** PySCF converged both O2 states at their GFN2-xTB/ALPB-water starting geometries, and triplet O2 passed internal stability, but the doublet O2 radical anion did not (even though ⟨S²⟩ was 0.75291). Therefore **no superoxide-dependent driving force, reorganization energy, or rate** is admitted from these endpoints. A three-water cluster is being tested separately, including stability-followed starting orbitals. A finite solvent cluster cannot just be substituted into a bare-fragment energy cycle without balancing water.
+
+Electronic pilot: PySCF 2.14.0, PBE/def2-SVPD, DF-J/def2-universal-jfit, ddCOSMO water, XC grid level 1 (10,360 points for the rejected superoxide endpoint), one CPU thread, 800 MB configured; rejected calculation 3.99 s, 165 MiB process peak. Geometry distortion costs for dopamine-o-quinone and aminochrome will be separated from solvent reorganization and are not a Marcus activation barrier.
+
+**Checkpoint restore test passed** for a separate H₂ smoke test at PBE/def2-SVPD/DF-J/ddCOSMO water grid 1. The orbital data was saved outside the VM, read back byte-for-byte, and loaded in a fresh Python process. That process reproduced the energy within 4.44×10⁻¹⁶ Eh and evaluated a nuclear gradient without repeating SCF. This demonstrates the transfer mechanism at small scale, not a recovered modafinil wavefunction or a guarantee about every future long job. [Public test script, inputs, and oxygen outputs](initial-checkpoint.json).
