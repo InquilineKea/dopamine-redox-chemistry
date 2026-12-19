@@ -1,0 +1,5 @@
+contrast,left,right,lowest_minimum_contrast_kcalmol,combination_min_kcalmol,combination_max_kcalmol,combinations
+S4 cysteine-thiolate branch: carbon minus terminal sulfur,AA_Cys2 + AA_tail3,AA_Cys1 + AA_tail4,-2.8045,-8.7838,4.8096,1296
+"O6 minus O5 phenolate product, S1",AA_AC1_O5,AA_AC1_O6,-1.1139,-7.9485,8.6401,30
+"O6 minus O5 phenolate product, S2",AA_AC2_O5,AA_AC2_O6,1.1425,-7.0274,10.9612,36
+"O6 minus O5 phenolate product, S3",AA_AC3_O5,AA_AC3_O6,3.0471,-4.546,5.4584,36

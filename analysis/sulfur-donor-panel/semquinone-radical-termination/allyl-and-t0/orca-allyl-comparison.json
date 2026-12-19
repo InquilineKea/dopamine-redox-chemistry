@@ -1,0 +1,391 @@
+{
+  "calculations": {
+    "AC": {
+      "accepted": true,
+      "energy_Eh": -513.699925513743,
+      "s2": 0.0,
+      "cycles": 15,
+      "version": "6.1.1"
+    },
+    "AC_vertical_semianion": {
+      "accepted": true,
+      "energy_Eh": -513.810764050173,
+      "s2": 0.76868,
+      "cycles": 16,
+      "version": "6.1.1"
+    },
+    "AA_tail2": {
+      "accepted": true,
+      "energy_Eh": -913.370410007121,
+      "s2": 0.0,
+      "cycles": 12,
+      "version": "6.1.1"
+    },
+    "AA_tail2_vertical_radical": {
+      "accepted": true,
+      "energy_Eh": -913.230491167732,
+      "s2": 0.752083,
+      "cycles": 17,
+      "version": "6.1.1"
+    },
+    "AA_AC2_O5": {
+      "accepted": true,
+      "energy_Eh": -1427.10384920099,
+      "s2": 0.0,
+      "cycles": 14,
+      "version": "6.1.1"
+    },
+    "AA_tail3": {
+      "accepted": true,
+      "energy_Eh": -1311.433413273411,
+      "s2": 0.0,
+      "cycles": 12,
+      "version": "6.1.1"
+    },
+    "AA_tail3_vertical_radical": {
+      "accepted": false,
+      "energy_Eh": null,
+      "s2": null,
+      "cycles": null,
+      "version": "6.1.1"
+    }
+  },
+  "channels": [
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail1"
+      ],
+      "right": [
+        "AA_AC1_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail1_vertical_radical"
+      ],
+      "right": [
+        "AA_AC1_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail1"
+      ],
+      "right": [
+        "AA_AC1_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail1_vertical_radical"
+      ],
+      "right": [
+        "AA_AC1_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail2"
+      ],
+      "right": [
+        "AA_AC2_O5"
+      ],
+      "delta_e_kcalmol": -21.030151787754725
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail2_vertical_radical"
+      ],
+      "right": [
+        "AA_AC2_O5"
+      ],
+      "delta_e_kcalmol": -39.278317401220825
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail2"
+      ],
+      "right": [
+        "AA_AC2_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail2_vertical_radical"
+      ],
+      "right": [
+        "AA_AC2_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail3"
+      ],
+      "right": [
+        "AA_AC3_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail3_vertical_radical"
+      ],
+      "right": [
+        "AA_AC3_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail3"
+      ],
+      "right": [
+        "AA_AC3_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail3_vertical_radical"
+      ],
+      "right": [
+        "AA_AC3_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail1"
+      ],
+      "right": [
+        "PP_AC1_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail1_vertical_radical"
+      ],
+      "right": [
+        "PP_AC1_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail1"
+      ],
+      "right": [
+        "PP_AC1_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail1_vertical_radical"
+      ],
+      "right": [
+        "PP_AC1_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail2"
+      ],
+      "right": [
+        "PP_AC2_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail2_vertical_radical"
+      ],
+      "right": [
+        "PP_AC2_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail2"
+      ],
+      "right": [
+        "PP_AC2_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail2_vertical_radical"
+      ],
+      "right": [
+        "PP_AC2_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail3"
+      ],
+      "right": [
+        "PP_AC3_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail3_vertical_radical"
+      ],
+      "right": [
+        "PP_AC3_O5"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail3"
+      ],
+      "right": [
+        "PP_AC3_O6"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail3_vertical_radical"
+      ],
+      "right": [
+        "PP_AC3_O6"
+      ],
+      "delta_e_kcalmol": null
+    }
+  ]
+}

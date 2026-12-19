@@ -1,0 +1,186 @@
+{
+  "method": "xTB 6.8.0 GFN2-xTB/ALPB water; loose optimization; OMP/MKL/OpenBLAS 1; xTB default numerical quadrature; no user grid override",
+  "rdkit": "2026.09.3",
+  "species": {
+    "AA_tail1": {
+      "smiles": "C=CC[S-]",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 3,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 3
+    },
+    "AA_tail2": {
+      "smiles": "C=CCS[S-]",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 7,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_tail3": {
+      "smiles": "C=CCSS[S-]",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 10,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_tail4": {
+      "smiles": "C=CCSSS[S-]",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 12,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_AC1_O5": {
+      "smiles": "C=CCSc1c([O-])c(O)cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 12,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 5
+    },
+    "AA_AC1_O6": {
+      "smiles": "C=CCSc1c(O)c([O-])cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 11,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_AC3_O5": {
+      "smiles": "C=CCSSSc1c([O-])c(O)cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 17,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_AC3_O6": {
+      "smiles": "C=CCSSSc1c(O)c([O-])cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 17,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_Cys1": {
+      "smiles": "[NH3+][C@@H](CSCC=C)C(=O)[O-]",
+      "charge": 0,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 16,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_Cys2": {
+      "smiles": "[NH3+][C@@H](CSSCC=C)C(=O)[O-]",
+      "charge": 0,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 16,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_AC2_O5": {
+      "smiles": "C=CCSSc1c([O-])c(O)cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 16,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_AC2_O6": {
+      "smiles": "C=CCSSc1c(O)c([O-])cc2NCCc12",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 14,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_pair2": {
+      "smiles": "C=CCSSCC=C",
+      "charge": 0,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 15,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "AA_pair4": {
+      "smiles": "C=CCSSSSCC=C",
+      "charge": 0,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 18,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "PP_tail2": {
+      "smiles": "CCCS[S-]",
+      "charge": -1,
+      "spin": 0,
+      "source": "archived graph",
+      "etkdg_embedded": 7,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "allyl_S1_H": {
+      "smiles": "C=CCS",
+      "charge": 0,
+      "spin": 0,
+      "source": "separate neutral protonation control",
+      "etkdg_embedded": 3,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 3
+    },
+    "allyl_S2_H": {
+      "smiles": "C=CCSS",
+      "charge": 0,
+      "spin": 0,
+      "source": "separate neutral protonation control",
+      "etkdg_embedded": 7,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    },
+    "allyl_S3_H": {
+      "smiles": "C=CCSSS",
+      "charge": 0,
+      "spin": 0,
+      "source": "separate neutral protonation control",
+      "etkdg_embedded": 9,
+      "requested_seeds": 18,
+      "attempt_cap": 6,
+      "distinct_minima": 6
+    }
+  }
+}
