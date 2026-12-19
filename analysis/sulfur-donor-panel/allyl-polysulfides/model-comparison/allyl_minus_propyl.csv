@@ -1,7 +1,7 @@
-n_sulfur,nucleophile,contrast,GFN2-xTB,PBE,Skala,COACH,ωB97M-V
-2,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,0.69425,3.93685,2.65307,2.7922,2.54023
-2,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-6.6225,2.69103,,,
-3,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,1.07356,4.59592,2.54539,3.2876,2.48297
-3,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-6.24318,3.3501,,,
-4,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-0.14427,4.14567,2.00785,1.58809,1.78747
-4,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-7.46101,2.89985,,,
+n_sulfur,nucleophile,contrast,GFN2-xTB,PBE,Skala,COACH,ωB97M-V,PBE0
+2,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,0.69425,3.93685,2.65307,2.7922,2.54023,
+2,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-6.6225,2.69103,,,,
+3,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,1.07356,4.59592,2.54539,3.2876,2.48297,
+3,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-6.24318,3.3501,,,,
+4,Me,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-0.14427,4.14567,2.00785,1.58809,1.78747,
+4,Cys,Allyl minus n-propyl effect on carbon-minus-terminal-S branch energy,-7.46101,2.89985,,,,
