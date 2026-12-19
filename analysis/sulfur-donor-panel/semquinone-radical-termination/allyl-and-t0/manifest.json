@@ -1,0 +1,657 @@
+{
+  "method": "ORCA 6.1.1/wB97M-V/def2-SVP/CPCM Water/DEFGRID2, frozen archive geometries",
+  "species": {
+    "AC": {
+      "formula": {
+        "C": 8,
+        "N": 1,
+        "O": 2,
+        "H": 7
+      },
+      "charge": 0,
+      "spin": 0,
+      "source_geometry": "AC",
+      "geometry_sha256": "8158c212f54dc952eb5908cbd65bfbaaf13f5f62d97479121876136f1486b79d",
+      "input_sha256": "0eca2d32771f4a1c3b581dc1d6d5e9761f3443d3ed780d53928d8ca2dcbf2288"
+    },
+    "AC_vertical_semianion": {
+      "formula": {
+        "C": 8,
+        "N": 1,
+        "O": 2,
+        "H": 7
+      },
+      "charge": -1,
+      "spin": 1,
+      "source_geometry": "AC",
+      "geometry_sha256": "8158c212f54dc952eb5908cbd65bfbaaf13f5f62d97479121876136f1486b79d",
+      "input_sha256": "77120a673479635e49daefc2448c1f261507298fa8e6cc8179bd26e8fb203401"
+    },
+    "AA_tail1": {
+      "formula": {
+        "C": 3,
+        "S": 1,
+        "H": 5
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_tail1",
+      "geometry_sha256": "9c7be2b7f0c6d9b4bce43e652d6f06b269cd1b9ee72f2931d55f70b11c4526bf",
+      "input_sha256": "7dcfdcd357cb5e6d26a34c99dfd0906b9c95da5b7a37e08050abe4bcdecb84bb"
+    },
+    "AA_tail1_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 1,
+        "H": 5
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "AA_tail1",
+      "geometry_sha256": "9c7be2b7f0c6d9b4bce43e652d6f06b269cd1b9ee72f2931d55f70b11c4526bf",
+      "input_sha256": "2a35e5e4f1c1ff7da829ef73b7cccad0eb21cc287ef96a5fdb670355d8927de3"
+    },
+    "AA_AC1_O5": {
+      "formula": {
+        "C": 11,
+        "S": 1,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC1_O5",
+      "geometry_sha256": "a299bc0f7ce864d1bf38ecd65ec0265d7a8b92d061de3fd8e51295c1d67443a6",
+      "input_sha256": "955bbc36083bb71a859318d58d39833e65e5c8708e6881501f1117f492e8349a"
+    },
+    "AA_AC1_O6": {
+      "formula": {
+        "C": 11,
+        "S": 1,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC1_O6",
+      "geometry_sha256": "e7b0f80f1dee65fc9fa64263c3a5164cff3722224bd094065e1292f23c98b1b9",
+      "input_sha256": "024954431cf145da7f409d12b841ab8a1f569556543a08264f26288f01ed99d3"
+    },
+    "AA_tail2": {
+      "formula": {
+        "C": 3,
+        "S": 2,
+        "H": 5
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_tail2",
+      "geometry_sha256": "f47c7360319ef5ef8d664b61b4edc1cf1b0014b09d9f651ae3c1c089d4fe7479",
+      "input_sha256": "ed32860a0e961059e3fe9bea63b68336ffac9f8c0dd808d63c1b1ab96d349a0f"
+    },
+    "AA_tail2_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 2,
+        "H": 5
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "AA_tail2",
+      "geometry_sha256": "f47c7360319ef5ef8d664b61b4edc1cf1b0014b09d9f651ae3c1c089d4fe7479",
+      "input_sha256": "1fa3fe753b8d1009952ce70e178d52e7e0914a2713ef75618afb5f9b40472e2b"
+    },
+    "AA_AC2_O5": {
+      "formula": {
+        "C": 11,
+        "S": 2,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC2_O5",
+      "geometry_sha256": "4d62324f500814b40754d55f48995df051ebd7d879fc67aaac265858efecfd6c",
+      "input_sha256": "65494310c83c35804bbd83e551fc32e7436d63ad80b8f7f1533dc383ce814d29"
+    },
+    "AA_AC2_O6": {
+      "formula": {
+        "C": 11,
+        "S": 2,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC2_O6",
+      "geometry_sha256": "76462b2e37442a6082d7f11c6dd46df2ef1a1a0a9b3e3cb43bbd0cbef42a49ad",
+      "input_sha256": "e82f4b2c78b2c9aa588ca152fc34c56138285edfc2eed70692fd5616c1e2ae67"
+    },
+    "AA_tail3": {
+      "formula": {
+        "C": 3,
+        "S": 3,
+        "H": 5
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_tail3",
+      "geometry_sha256": "08e2fd8dcfc1a912fcdabdbc8c2727c9ed43741feb281d95e1da4df286dd58f8",
+      "input_sha256": "3aedb7094d6bd4f2194ab456e2f04979d2329982adf6f107c3b4bc8a0b707c59"
+    },
+    "AA_tail3_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 3,
+        "H": 5
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "AA_tail3",
+      "geometry_sha256": "08e2fd8dcfc1a912fcdabdbc8c2727c9ed43741feb281d95e1da4df286dd58f8",
+      "input_sha256": "d3ed8022852dfc3d90bed782f7989307d91f564fd5a53c68b49169801128835c"
+    },
+    "AA_AC3_O5": {
+      "formula": {
+        "C": 11,
+        "S": 3,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC3_O5",
+      "geometry_sha256": "c13074d14130d5b87eb4fc98f3aed1475e05532a1cee8082c26a11a79d9a3f39",
+      "input_sha256": "ff50a5a4ce3d7d50302afbddf39e57cc9a62d0dab68b3e91a102b8126a5ce0e8"
+    },
+    "AA_AC3_O6": {
+      "formula": {
+        "C": 11,
+        "S": 3,
+        "O": 2,
+        "N": 1,
+        "H": 12
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "AA_AC3_O6",
+      "geometry_sha256": "bb5c84eca17bcf884c6033c22bc9c6fb1f55414079b04dccd83c7427ed572ef1",
+      "input_sha256": "edd5deb3e1766f2667e55f19d31e5b6ff79367273d874a83fa2946e488076f00"
+    },
+    "PP_tail1": {
+      "formula": {
+        "C": 3,
+        "S": 1,
+        "H": 7
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_tail1",
+      "geometry_sha256": "e536c9da9389315e9ec011a915b1e7bc1abfad9e755e0be3b5c4a73ed45d105c",
+      "input_sha256": "0c8f367cabd2b38371cb2e11c621ff891b6d1a8a9387c96941bfb25698462adc"
+    },
+    "PP_tail1_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 1,
+        "H": 7
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "PP_tail1",
+      "geometry_sha256": "e536c9da9389315e9ec011a915b1e7bc1abfad9e755e0be3b5c4a73ed45d105c",
+      "input_sha256": "a5d88321d5b38811468c7eeee7c6cf4e1dc39f5c09c3a1979ea6dc280bf613e8"
+    },
+    "PP_AC1_O5": {
+      "formula": {
+        "C": 11,
+        "S": 1,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC1_O5",
+      "geometry_sha256": "06e690c473d7d170ea37721637c4329a642cd80931ff56fd7b66e744df64b584",
+      "input_sha256": "93751f1299dee4a5ae4bfec93824584ff7bc72d6148da61aeadee3ae3c50e0fb"
+    },
+    "PP_AC1_O6": {
+      "formula": {
+        "C": 11,
+        "S": 1,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC1_O6",
+      "geometry_sha256": "de8c7284c8a9717eb5bd8892f31ec04ba69747f3859e52ca62e89c9026213620",
+      "input_sha256": "c61ddb0f064cce7246884894df2d4fd819224a8530bcd06f0468a456b006456b"
+    },
+    "PP_tail2": {
+      "formula": {
+        "C": 3,
+        "S": 2,
+        "H": 7
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_tail2",
+      "geometry_sha256": "82e34d52a29d4a697a9463f852bdc16d35ca48db9b702b7d0bd1dc83f1b4da5c",
+      "input_sha256": "6ef2617154c94dab8c95b48e0c5bc246eab4eda2ee4163afba722e3de86a830f"
+    },
+    "PP_tail2_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 2,
+        "H": 7
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "PP_tail2",
+      "geometry_sha256": "82e34d52a29d4a697a9463f852bdc16d35ca48db9b702b7d0bd1dc83f1b4da5c",
+      "input_sha256": "c6db269e0912f7d26542104d38baa3d49f1a93d75653c9d134f1a52041f218e4"
+    },
+    "PP_AC2_O5": {
+      "formula": {
+        "C": 11,
+        "S": 2,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC2_O5",
+      "geometry_sha256": "0a7de7dcc084a0a1f369d016a823c4bf2bee18f9d68203ac7eaa15694c3a4c70",
+      "input_sha256": "f3784fc9f2d94c6ca5ca0ee9d9a624536a5c117f984ff5f9dbac82dbe86aed51"
+    },
+    "PP_AC2_O6": {
+      "formula": {
+        "C": 11,
+        "S": 2,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC2_O6",
+      "geometry_sha256": "d889e9644d3545288daf39d62f5ceef8274686ab9ba5580cd601e4692c3bc9cf",
+      "input_sha256": "00ad995ae013dd8572875b0445efd481983cac8f809bf5bdd14626ceb4bfabe0"
+    },
+    "PP_tail3": {
+      "formula": {
+        "C": 3,
+        "S": 3,
+        "H": 7
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_tail3",
+      "geometry_sha256": "e05715cdbdb61723968e93bd1cba066c298e400690c37e19d7553222a806af0f",
+      "input_sha256": "c8f523062659151e7b85776b5645193895196f12821bf012fcd0ad6068f02dea"
+    },
+    "PP_tail3_vertical_radical": {
+      "formula": {
+        "C": 3,
+        "S": 3,
+        "H": 7
+      },
+      "charge": 0,
+      "spin": 1,
+      "source_geometry": "PP_tail3",
+      "geometry_sha256": "e05715cdbdb61723968e93bd1cba066c298e400690c37e19d7553222a806af0f",
+      "input_sha256": "681a303a1445f12d6982ef0a5800c6f433179cb6852e422fb683ce714eb86e9a"
+    },
+    "PP_AC3_O5": {
+      "formula": {
+        "C": 11,
+        "S": 3,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC3_O5",
+      "geometry_sha256": "5979dfa89a5265e76be2c5d9d2f2ff0a5ed5e7f692054a40e5a3ab46beae52cb",
+      "input_sha256": "7a42422fe1e7b23116f889c147ce6869a36c335a6d19b58edd6091afeccad225"
+    },
+    "PP_AC3_O6": {
+      "formula": {
+        "C": 11,
+        "S": 3,
+        "O": 2,
+        "N": 1,
+        "H": 14
+      },
+      "charge": -1,
+      "spin": 0,
+      "source_geometry": "PP_AC3_O6",
+      "geometry_sha256": "b3dfc1e995b89f946a9a444df3949089a23818ea6b9d070a6b672866417dd20a",
+      "input_sha256": "4dec1903797009027643177ec57d3a14f4dd70c2dc5da8dbc28b699840a04996"
+    }
+  },
+  "channels": [
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail1"
+      ],
+      "right": [
+        "AA_AC1_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail1_vertical_radical"
+      ],
+      "right": [
+        "AA_AC1_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail1"
+      ],
+      "right": [
+        "AA_AC1_O6"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail1_vertical_radical"
+      ],
+      "right": [
+        "AA_AC1_O6"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail2"
+      ],
+      "right": [
+        "AA_AC2_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail2_vertical_radical"
+      ],
+      "right": [
+        "AA_AC2_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail2"
+      ],
+      "right": [
+        "AA_AC2_O6"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail2_vertical_radical"
+      ],
+      "right": [
+        "AA_AC2_O6"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail3"
+      ],
+      "right": [
+        "AA_AC3_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail3_vertical_radical"
+      ],
+      "right": [
+        "AA_AC3_O5"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "AA_tail3"
+      ],
+      "right": [
+        "AA_AC3_O6"
+      ]
+    },
+    {
+      "scaffold": "AA",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "AA_tail3_vertical_radical"
+      ],
+      "right": [
+        "AA_AC3_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail1"
+      ],
+      "right": [
+        "PP_AC1_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail1_vertical_radical"
+      ],
+      "right": [
+        "PP_AC1_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail1"
+      ],
+      "right": [
+        "PP_AC1_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 1,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail1_vertical_radical"
+      ],
+      "right": [
+        "PP_AC1_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail2"
+      ],
+      "right": [
+        "PP_AC2_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail2_vertical_radical"
+      ],
+      "right": [
+        "PP_AC2_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail2"
+      ],
+      "right": [
+        "PP_AC2_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 2,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail2_vertical_radical"
+      ],
+      "right": [
+        "PP_AC2_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail3"
+      ],
+      "right": [
+        "PP_AC3_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O5",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail3_vertical_radical"
+      ],
+      "right": [
+        "PP_AC3_O5"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "thiolate capture of aminochrome",
+      "left": [
+        "AC",
+        "PP_tail3"
+      ],
+      "right": [
+        "PP_AC3_O6"
+      ]
+    },
+    {
+      "scaffold": "PP",
+      "sulfur_n": 3,
+      "phenolate": "O6",
+      "channel": "radical-pair capture; vertical reactant geometries",
+      "left": [
+        "AC_vertical_semianion",
+        "PP_tail3_vertical_radical"
+      ],
+      "right": [
+        "PP_AC3_O6"
+      ]
+    }
+  ]
+}

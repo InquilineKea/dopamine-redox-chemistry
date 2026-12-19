@@ -1,6 +1,6 @@
-import hashlib,json,math,re
+import hashlib,json,math,re,sys
 from pathlib import Path
-root=Path("orca_rss")
+root=Path(sys.argv[1] if len(sys.argv)>1 else "orca_rss")
 m=json.loads((root/"manifest.json").read_text())
 data={};stat={}
 def last(rx,t):
@@ -25,7 +25,7 @@ for tag,r in m["species"].items():
 for c in m["channels"]:
     if all(t in data for t in c["left"]+c["right"]):
         c["delta_e_kcalmol"]=627.509474*(math.fsum(data[t] for t in c["right"])-math.fsum(data[t] for t in c["left"]))
-        print(c["sulfur"],c["target"],c["channel"],round(c["delta_e_kcalmol"],2))
+        print(c.get("sulfur",c.get("scaffold")),c.get("target",c.get("sulfur_n")),c["channel"],round(c["delta_e_kcalmol"],2))
     else:c["delta_e_kcalmol"]=None
 (root/"results.json").write_text(json.dumps(dict(calculations=stat,channels=m["channels"]),indent=2)+"\n")
 print(f"Accepted {len(data)} of {len(stat)} attempted species")

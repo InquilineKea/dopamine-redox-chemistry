@@ -1,0 +1,13 @@
+scaffold,n_sulfur,nucleophile,branch,reactants,products,xtb_kcalmol,PBE_kcalmol,valid_xtb_endpoint,valid_DFT_endpoint
+AA,1,aminochrome,C4 phenolate O5 endpoint,AA_tail1 + AC,AA_AC1_O5,-36.426845322229106,,True,False
+AA,1,aminochrome,C4 phenolate O6 endpoint,AA_tail1 + AC,AA_AC1_O6,-35.812313128443776,,True,False
+AA,2,aminochrome,C4 phenolate O5 endpoint,AA_tail2 + AC,AA_AC2_O5,-23.94952163478076,,True,False
+AA,2,aminochrome,C4 phenolate O6 endpoint,AA_tail2 + AC,AA_AC2_O6,-23.763816316612516,,True,False
+AA,3,aminochrome,C4 phenolate O5 endpoint,AA_tail3 + AC,AA_AC3_O5,-21.042614772732644,,True,False
+AA,3,aminochrome,C4 phenolate O6 endpoint,AA_tail3 + AC,AA_AC3_O6,-17.652441612468735,,True,False
+PP,1,aminochrome,C4 phenolate O5 endpoint,PP_tail1 + AC,PP_AC1_O5,-30.064058444824987,,True,False
+PP,1,aminochrome,C4 phenolate O6 endpoint,PP_tail1 + AC,PP_AC1_O6,-36.23492038284085,,True,False
+PP,2,aminochrome,C4 phenolate O5 endpoint,PP_tail2 + AC,PP_AC2_O5,-25.947841294063338,,True,False
+PP,2,aminochrome,C4 phenolate O6 endpoint,PP_tail2 + AC,PP_AC2_O6,-24.729421638531637,,True,False
+PP,3,aminochrome,C4 phenolate O5 endpoint,PP_tail3 + AC,PP_AC3_O5,-23.500899549101064,,True,False
+PP,3,aminochrome,C4 phenolate O6 endpoint,PP_tail3 + AC,PP_AC3_O6,-18.746647015191453,,True,False

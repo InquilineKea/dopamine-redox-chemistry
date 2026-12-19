@@ -1,0 +1,13 @@
+{
+  "start": {
+    "available_mib": 7276,
+    "free_disk_mib": 1874
+  },
+  "status": "stopped_resource_guard",
+  "wall_seconds": 73.08316680900009,
+  "lowest_observed_headroom": {
+    "available_mib": 6902,
+    "free_disk_mib": 1113
+  },
+  "exit_code": -15
+}

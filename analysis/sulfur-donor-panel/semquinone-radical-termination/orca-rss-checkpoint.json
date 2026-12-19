@@ -1,0 +1,421 @@
+{
+  "calculations": {
+    "LEUCO_SQ": {
+      "accepted": false,
+      "energy_Eh": null,
+      "s2": null,
+      "cycles": null,
+      "version": "6.1.1"
+    },
+    "H2S3_rad": {
+      "accepted": true,
+      "energy_Eh": -1195.143776564117,
+      "s2": 0.754709,
+      "cycles": 14,
+      "version": "6.1.1"
+    }
+  },
+  "channels": [
+    {
+      "sulfur": "H2S",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S_adduct"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S2",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S2_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S2_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S2",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S2",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S2_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S2",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S2_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S2_adduct"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S3",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S3_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S3_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "H2S3",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "H2S3",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "H2S3_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "H2S3",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "H2S3_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "H2S3_adduct"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "CysSSH",
+        "DA_SQ"
+      ],
+      "right": [
+        "CysSSH_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "CysSSH_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "CysSSH",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "CysSSH",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "CysSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "CysSSH",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "CysSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "CysSSH_adduct"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "MeSSH",
+        "DA_SQ"
+      ],
+      "right": [
+        "MeSSH_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "MeSSH_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "MeSSH",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "MeSSH",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "MeSSH_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "MeSSH",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "MeSSH_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "MeSSH",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "DA_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "DHLA",
+        "DA_SQ"
+      ],
+      "right": [
+        "DHLA_rad",
+        "DA"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "DA_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "DHLA_rad",
+        "DA_SQ"
+      ],
+      "right": [
+        "DHLA",
+        "DOQ"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "HAT relocation",
+      "left": [
+        "DHLA",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA_rad",
+        "LEUCO"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "two radicals to quinone + sulfur hydride",
+      "left": [
+        "DHLA_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA",
+        "AC"
+      ],
+      "delta_e_kcalmol": null
+    },
+    {
+      "sulfur": "DHLA",
+      "target": "LEUCO_SQ",
+      "channel": "C4 conjugate",
+      "left": [
+        "DHLA_rad",
+        "LEUCO_SQ"
+      ],
+      "right": [
+        "DHLA_adduct"
+      ],
+      "delta_e_kcalmol": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "DHLA_adduct",
+  "molecule": "DHLA_adduct",
+  "converged": true,
+  "method": "PBE/6-31+G DF-J ddCOSMO water grid0 Lebedev-7 lmax3",
+  "charge": -1,
+  "spin": 0,
+  "formula": "C16H22NO4S2",
+  "sha256": "afacff658e8faff0f67339c06b9f26a48dbeacf4c407253b6d95d63d45103223",
+  "geometry": "geom/DHLA_adduct.xyz",
+  "xc": "pbe",
+  "E_Eh": -1773.5912617982153,
+  "S2": 0.0,
+  "seconds": 583.485847293
+}

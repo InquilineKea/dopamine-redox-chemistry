@@ -18,7 +18,7 @@ Electronic ΔE in kcal/mol relative to the two separated radicals. The sulfur la
 | H2S2 | -23.84 | -44.87 | -13.22 |
 | H2S3 | -22.36 | -43.47 | -12.67 |
 | CysSSH | -18.02 | -38.99 | -14.22 |
-| DHLA | — | -46.30 | -20.95 |
+| DHLA | -23.53 | -46.30 | -20.95 |
 | MeSH | — | — | -24.12 |
 | MeSSH | — | — | -10.13 |
 | GSH | — | -53.27 | — |
