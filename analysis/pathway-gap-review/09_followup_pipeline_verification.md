@@ -1,5 +1,10 @@
 # Independent Verification Report: Site Presentation, Pathway Diversion & Small-Scale MD Pipeline (`06_`–`08_`)
 
+## Follow-up verification of the Report 07 update
+
+This is a new source-and-arithmetic recheck, **not** a reissue of the original independent PASS or a chemical validation. Recomputed the pH fractions, thiolate-only and two-sink crossovers, and DOPAL–carnosine theoretical masses from the [machine-readable scenario bundle](diversion-gate-reanalysis.json); the bundle also sweeps illustrative conditional metal-affinity ratios. Verified the [paired starts and raw spin diagnostics](cysteine-perthiyl-contact-pilot.json). The oxygen contact failed the pure-doublet acceptance criterion under both starts. The methylthiolate contact agrees across starts but has no stationary-point, BSSE, or orbital-stability test. DOPAL–carnosine product identity and zinc/iron speciation remain open. See the [current Report 07 summary](07_pathway_diversion_and_persulfide_fate.md#current-follow-up-which-diversions-survived-the-first-checks).
+
+
 **Scope and supersessions:** The original PASS applies to the dated review payload at the named commit, not to later calculations or a new deployment. See the [implementation ledger](IMPLEMENTATION_LEDGER.md) for the corrected simultaneous-sink crossover and current scientific results. The current [WordPress manifest](../../data/external_nqo1_wp_manifest.json) supersedes the draft template; its entries stay out of experimental evidence. See the [completed cleanup checklist](PROJECT_CLEANUP.md) and run `python3 scripts/check_site_data.py` against the current site data.
 
 **Audit Role:** Independent Verification
