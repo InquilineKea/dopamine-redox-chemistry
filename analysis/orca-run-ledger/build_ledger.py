@@ -59,7 +59,8 @@ for g,p,o in inventory():
     stages=unique(re.findall(r"\b(NumFreq|AnFreq|Freq|TightOpt|OptTS|Opt|IRC|SP)\b",head,re.I))
     geom=last(r"^\s*\*\s*xyz(?:file)?\s+([-+]?\d+\s+\d+)\b",inp)
     mon=o.with_name("monitor.json");m={}
-    if mon.is_file():
+    if p.name == "job.inp" and o.name == "job.out" and mon.is_file():
+        # The watchdog launches job.inp and writes job.out; sibling decks are not that run.
         try:m=json.loads(mon.read_text())
         except ValueError:pass
     ret=grid_counts(l)
