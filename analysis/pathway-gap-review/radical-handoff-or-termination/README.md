@@ -18,3 +18,5 @@ Run the two full-pair 16 Å states plus matched isolated fragment references. Th
 The calculation uses PySCF PBE0/def2-SVPD with density-fitted J and K (def2-universal-jkfit), ddCOSMO water, XC grid 0, 2 CPU threads and 1,200 MB configured per job. This is a matched new protocol, not a numeric extension of the previous exact-K proxy benchmark. Per-job cap 420 s, no more than two concurrent jobs. Input geometries are rigid and starting guesses are not final assignments.
 
 [Reproducibility bundle](reproducibility.json) includes the input coordinates, runner, gate and theoretical product targets.
+
+**Execution checkpoint:** The initial two 16 Å calculations exhausted default temporary storage before yielding a valid energy. A [serial retry with workspace scratch](retry-workspace.sh) addresses storage without changing the electronic model. No contact energy or verdict is reported at this checkpoint.
