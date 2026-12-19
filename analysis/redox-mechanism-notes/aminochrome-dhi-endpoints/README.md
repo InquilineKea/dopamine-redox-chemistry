@@ -26,3 +26,16 @@ On the neutral DHI scaffold, enumerate valid closed-shell valences after moving 
 Units are kcal/mol, electronic energies. Both methods put the candidate between aminochrome and DHI, with a substantial model dependence in spacing. PBE reuses the two previously converged matching reference points; the candidate used 74,224 XC points, 1 CPU thread, 800 MB configured, 807 MiB measured peak RSS and 156 s. The xTB relaxation used 1 thread, no explicit memory cap, and 119 MiB measured process peak. [Exact geometries, results and scripts](quinone-methide-evidence.json).
 
 **Reference correction:** the approximately +6 kcal/mol aqueous DHI-tautomer comparison in the roadmap comes from [Il’ichev and Simon (2003)](https://doi.org/10.1021/jp034702x), not a measured barrier or a 2009 Pezzella result. Their comparison uses B3LYP/PBE0 and CPCM; the close PBE number here does not establish the identical geometry, an intermediate on the native aminochrome route, or a rate. [Isotopic evidence in a related dopachrome system](https://www.sciencedirect.com/science/article/abs/pii/S0040403900793944) is separate from a verified native dopamine aminochrome path. The next gate is an atom-mapped, proton-balanced relay with connectivity checked on both sides of a saddle.
+
+## Mapped relay cuts
+
+The three separately relaxed structures were reordered against one checked heavy-atom scaffold. In the isolated-fragment bookkeeping, AC → candidate moves one H from C3 to O5, while candidate → DHI moves one H from C2 to O6. In a water relay, the actual labeled H atoms are exchanged stepwise with water rather than one H crossing the full donor–acceptor distance. AC and the quinone-methide starting donor–acceptor separations are 4.91 and 5.87 Å respectively.
+
+| Leg | One water, +/− orientations | Two waters, +/− orientations |
+|---|---:|---:|
+| Aminochrome → candidate | 4/5, 4/5 | 4/5, 4/5 |
+| Candidate → DHI | 4/5, 4/5 | 4/5, **5/5** |
+
+Five biased geometry frames for each leg/orientation, GFN2-xTB/tblite 0.8.0, ALPB water default quadrature, 40 eV/Å² distance restraints, 1 CPU thread, no configured memory cap, up to 83.1 MiB measured process peak. An eligible frame met the constrained force criterion, kept off-path bonds of the mapped molecule and spectator water hydrogens, and put each H within 1.48 Å of its closest heavy atom. Off-path topology was referenced to the isolated endpoints plus intact waters, not to potentially clashing assembled coordinates. Rejected cuts are missing the central frame; high apparent energies from those frames are not interpreted.
+
+For the sole intact cut (second leg, two waters, negative normal), the unbiased xTB points relative to the first constrained frame are 0, +14.04, +26.88, +7.36, and −8.24 kcal/mol. This establishes **a candidate for that leg**, not a continuous minimum-energy path, not a transition state, and not evidence two waters beat one thermodynamically. The first-leg midpoint remains rejected even with two waters; strengthen sampling or change the relay geometry rather than calculating a barrier from those frames. [Atom maps, point records and accepted geometries](native-water-relays.json).
