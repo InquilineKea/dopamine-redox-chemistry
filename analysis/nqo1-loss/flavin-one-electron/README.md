@@ -29,4 +29,7 @@ Flavin surrogate: [lumiflavin, PubChem CID 66184](https://pubchem.ncbi.nlm.nih.g
 
 **Decision:** split the pure-electron and proton-coupled hypotheses. The first pure ET is +18.46 to +29.87 kcal/mol, but the proton-coupled first step changes sign across models and microstates. The strongly downhill neutral-flavin net is not consistent with the near-thermoneutral cross-study pocket proxy, and is not a substitute for it. Do not transfer the numeric split or its sign to human enzyme-bound FAD.
 
-[Inputs, relaxed XYZ, and scripts](inputs-and-scripts.json) · [Full energy and numerical diagnostics, including frozen comparisons](semiempirical-results.json). A matched solution hybrid fixed-geometry audit was started separately; no hybrid numbers are included here unless validated in that audit.
+[Inputs, relaxed XYZ, and scripts](inputs-and-scripts.json) · [Full energy and numerical diagnostics, including frozen comparisons](semiempirical-results.json). 
+
+
+**Hybrid follow-up: no validated comparison.** The fixed-geometry run did not leave recoverable output in the cloud workspace at the final check. The intended model was PBE0/6-31+G, RI-JK (def2-universal-jkfit), ddCOSMO water, XC grid 0, on the GFN2-xTB geometries; one thread and 660 MB configured per point, with a 105 s per-point limit. Actual runtime, peak RAM, and XC point counts are unavailable. No SCF iteration or restart energy was used. The sign of the first proton-coupled step remains model-dependent in the available xTB data. See [hybrid audit status](hybrid-results.json).

@@ -1,0 +1,19 @@
+{
+  "status": "interrupted_no_recoverable_outputs",
+  "accepted_points": [],
+  "accepted_reaction_deltas_kcal_mol": {},
+  "intended_settings": {
+    "model": "PBE0",
+    "basis": "6-31+G",
+    "density_fitting": "RI-JK/def2-universal-jkfit",
+    "solvent": "ddCOSMO water",
+    "xc_grid_preset": 0,
+    "xc_grid_points": null,
+    "geometry_source": "GFN2-xTB",
+    "threads_per_point": 1,
+    "configured_memory_MB_per_point": 660,
+    "wall_cap_seconds_per_point": 105,
+    "measured_wall_seconds": null,
+    "peak_RSS_MiB": null
+  }
+}
