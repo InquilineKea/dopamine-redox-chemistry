@@ -1,0 +1,13 @@
+case             n conformers  min-energy  ensemble   shift        audit range
+AA S2 Me              4x4x4x3      -11.58    -11.53   +0.05   -17.02 to  -8.44
+PP S2 Me              4x3x4x3      -12.27    -12.89   -0.62   -15.57 to -11.09
+AA S2 Cys             3x4x4x3      -12.55    -12.63   -0.09   -17.84 to  -5.70
+PP S2 Cys             2x3x4x3       -5.93     -6.31   -0.38   -12.65 to  -4.44
+AA S3 Me              4x4x4x4       -5.13     -5.26   -0.13   -10.36 to  -2.20
+PP S3 Me              4x4x4x3       -6.20     -6.48   -0.28    -9.11 to  -4.32
+AA S3 Cys             3x4x4x4       -6.10     -6.37   -0.27   -11.18 to   0.54
+PP S3 Cys             2x4x4x3        0.14      0.10   -0.05    -6.18 to   2.33
+AA S4 Me              4x4x4x4       -2.02     -2.20   -0.18    -7.03 to   1.62
+PP S4 Me              4x4x4x4       -1.87     -1.97   -0.09    -5.48 to   1.51
+AA S4 Cys             3x4x4x4       -2.99     -3.30   -0.32    -7.85 to   4.36
+PP S4 Cys             2x4x4x4        4.47      4.61   +0.14    -2.56 to   8.16
