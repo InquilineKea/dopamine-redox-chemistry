@@ -1,5 +1,7 @@
 # Dopamine oxidation and cyclization: calculated saddle, pathway extension, and Hessian audit
 
+[Visual atlas of 40 normal modes](../primary-mode-atlas/).
+
 [Reproducibility bundle](reproducibility.zip) · [Conditioning and sparsity](hessian_conditioning.csv) · [Transfer errors](hessian_transfer_scores.csv) · [Ranked spectra](eigenmode_spectra.csv) · [Energy grid](surface.csv)
 
 [View the published saddle figure](../mode-gallery/follow-up-visuals/dopaminequinone-real-saddle.png).
