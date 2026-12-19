@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dopamine redox chemistry: barriers and curvature</title>
-<meta name="claude:search" content="A results page for a density functional theory study of hydrogen-atom transfer to leukoaminochrome, a dopamine metabolite. It reports that the semilocal method r2SCAN-3c underestimates the reaction barrier by 9.4 kcal/mol - a factor of 4.3 million in transition-state-theory rate at body temperature - and wrongly reported one reaction as barrierless, that no polyphenol tested can repair the leukoaminochrome radical while ascorbate remains unresolved, and that the radical is thermally accessible without any oxidant through comproportionation. Reads like a technical findings page or short preprint, with reaction-coordinate and bond-strength charts, numbered results and a limits section.">
+<meta name="claude:search" content="A results page for a density functional theory study of hydrogen-atom transfer to leukoaminochrome, a dopamine metabolite. It reports that the semilocal method r2SCAN-3c underestimates the reaction barrier on both matched donor pairs tested, by 9.4 kcal/mol on catechol and 12.0 on phenol - factors of 4.3 million and 300 million in transition-state-theory rate at body temperature - and wrongly reported one reaction as barrierless, that no polyphenol tested can repair the leukoaminochrome radical while ascorbate remains unresolved, and that the radical is thermally accessible without any oxidant through comproportionation. Reads like a technical findings page or short preprint, with reaction-coordinate and bond-strength charts, numbered results and a limits section.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -122,8 +122,8 @@ footer p{max-width:70ch}
 
 <header>
   <p class="eyebrow">Computational study &middot; ORCA 6.1.1 &middot; December 2026</p>
-  <h1>A cheap H-transfer barrier failed a matched benchmark</h1>
-  <p class="lede">On one catechol H-transfer geometry pair, r&sup2;SCAN-3c put the electronic barrier <span class="num">9.41</span> kcal/mol below DLPNO-CCSD(T). In a separate ascorbate/leukoaminochrome model, re-scoring three geometries reversed the slope of the last sampled segment. That reopens the screen; it does not locate a transition state.</p>
+  <h1>A cheap H-transfer barrier failed both matched benchmarks</h1>
+  <p class="lede">On both matched H-transfer geometry pairs tested, r&sup2;SCAN-3c put the electronic barrier below DLPNO-CCSD(T) &mdash; by <span class="num">9.41</span> kcal/mol on catechol and <span class="num">12.03</span> on phenol. In a separate ascorbate/leukoaminochrome model, re-scoring three geometries reversed the slope of the last sampled segment. That reopens the screen; it does not locate a transition state.</p>
   <p class="lede" style="font-size:0.94em">The tested phenolic H-donation channels are uphill in the models; ascorbate remains unresolved. Tests of particular reactions do not establish whether a cellular redox cycle runs.</p>
   <div class="meta">
     <span>39 systems</span><span>162 &omega;B97M-V jobs</span><span>DLPNO-CCSD(T) benchmark</span><span>one 24-core workstation</span>
@@ -150,9 +150,19 @@ footer p{max-width:70ch}
   <p>The catechol self-exchange is degenerate and symmetric, which makes it close to an ideal test: exact symmetry requires &Delta;E<sub>rxn</sub> = 0 and degenerate mirror-image SCF solutions, and the panel reproduces both (+0.01 and +0.00). Benchmarked against DLPNO-CCSD(T)/def2-TZVP TightPNO on the same geometries:</p>
   <figure>
     <div class="fig"><div id="chart-barrier"></div></div>
-    <figcaption>All CPCM(water), same geometries. The dashed line is the correlated reference at 14.88 kcal/mol.</figcaption>
+    <figcaption>The catechol pair only. All CPCM(water), same geometries. The dashed line is the correlated reference at 14.88 kcal/mol. The phenol pair is in the table below; it is not plotted here because it ran at a different PNO setting.</figcaption>
   </figure>
-  <p class="callout"><b>How large is 9.41 kcal/mol?</b> At 310 K it represents about 6.6 orders of magnitude in an <em>illustrative</em> Boltzmann factor with all else held equal. The calculation compares electronic energies from an encounter complex, not activation free energies or actual timescales.</p>
+  <p class="callout"><b>How large are 9.41 and 12.03 kcal/mol?</b> At 310 K they represent about 6.6 and 8.5 orders of magnitude in an <em>illustrative</em> Boltzmann factor with all else held equal. The calculation compares electronic energies from an encounter complex, not activation free energies or actual timescales.</p>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>donor pair</th><th>r&sup2;SCAN-3c</th><th>DLPNO-CCSD(T0)</th><th>gap</th><th>correlated setting</th></tr></thead>
+    <tbody>
+      <tr><td>catechol self-exchange</td><td>5.47</td><td>14.88</td><td>+9.41</td><td>TightPNO</td></tr>
+      <tr><td>phenol, stacked conformer</td><td>8.11</td><td>20.14</td><td>+12.03</td><td>NormalPNO</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><b>These two pairs are not a replicate.</b> The phenol legs ran at NormalPNO because the TightPNO attempt died in the open-shell amplitude code, so the two donors are not at the same correlated setting and belong side by side as two data points. Both references are DLPNO-CCSD(T0), a local approximation that optimized under half a percent of the canonical amplitudes with semicanonical rather than iterative triples and no basis-set extrapolation. That is not canonical CCSD(T), which is unreachable at this size; its own truncation error is not measured here. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/record/raw_benchmark/phenol_pair">Raw outputs for the second pair &rarr;</a></p>
   <p><b>This barrier is strongly density-sensitive.</b> Evaluating the same functional on ROHF orbitals raises the barrier from 5.47 to 14.15 kcal/mol. Fragment spin populations diagnose different electronic solutions; they do not establish the exact density or a unique decomposition of the error.</p>
   <p>The matched-basis comparison is the cleanest. For the separate scan in Figure 1, the qualitative slope disagreement persists when the bare semilocal SCF energy is used rather than the composite total.</p>
 </section>
@@ -280,7 +290,7 @@ footer p{max-width:70ch}
   <table>
     <thead><tr><th>finding</th><th>rests on</th><th>strength</th></tr></thead>
     <tbody>
-      <tr><td>Matched barrier gap: 9.41 kcal/mol</td><td>one correlated geometry-pair benchmark</td><td><span class="chip s">strong</span></td></tr>
+      <tr><td>Matched barrier gap: 9.41 and 12.03 kcal/mol</td><td>two correlated geometry-pair benchmarks, at unmatched PNO settings</td><td><span class="chip s">strong</span></td></tr>
       <tr><td>The last sampled slope reverses</td><td>three fixed-geometry re-scores; saddle unresolved</td><td><span class="chip s">strong</span></td></tr>
       <tr><td>Tested phenolic transfers are uphill</td><td>modeled donor and acceptor states only</td><td><span class="chip s">strong</span></td></tr>
       <tr><td>Ascorbate repair</td><td>near-zero raw values; correction transfer unvalidated</td><td><span class="chip o">unresolved</span></td></tr>

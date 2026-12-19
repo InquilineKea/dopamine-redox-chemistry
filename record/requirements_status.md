@@ -467,9 +467,16 @@ DLPNO is truncation noise rather than physics, and that gap is the error bar on 
 Worth knowing, but it cannot overturn a 9.4 kcal/mol discrepancy, so this requirement does not
 wait on it and no conclusion in this file depends on it.
 
-145 GB of scratch from the failed attempts is retained under `dlpno/catechol/`. A second
-benchmark on the phenol reaction (3 jobs, 26 atoms against catechol's 27) has been deferred to
-the night window since 2026-12-16 22:04 and is still queued.
+145 GB of scratch from the failed attempts is retained under `dlpno/catechol/`.
+
+**UPDATE 2026-12-19: the phenol benchmark has delivered.** The `re` and `ts` legs both
+terminated normally after being relaunched at NormalPNO, the TightPNO attempt having died in
+`orca_mdci_mpi` partway through the amplitudes. Barrier 20.143 kcal/mol against r2SCAN-3c's
+8.11, a gap of **+12.03 kcal/mol** — the same direction as catechol and larger. The `pr` leg
+(reaction energy, not barrier) is still unfinished, so the phenol *thermodynamics* remain
+without a correlated anchor; the *barrier* now has one. Because the two donors sit at different
+PNO settings they are two data points rather than a replicate, and that is how this file and
+FINDINGS.md report them.
 
 ## 9. Preservation of raw data — met
 
@@ -506,9 +513,9 @@ Requirement by requirement, 8 of 9 are met. What remains is one genuine gap and 
    `ascorbate__laca`, `catechol__lac` and `catechol__sqa` were each closed as "barrierless at
    this level" by a self-consistent r2SCAN-3c scan. See requirement 1 above. One re-score is
    under way; the other two are untested.
-3. **`pr_dlpno` is running** (reaction energy, not barrier), then the deferred **phenol
-   benchmark** (3 jobs) and the **`ascorbate` + o-benzosemiquinone control**, the last POSTPONED
-   variant, after which the driver logs `panel v2 finished`.
+3. **The phenol barrier benchmark is done** (2026-12-19, at NormalPNO; see requirement 8).
+   Still outstanding: `pr_dlpno` for the phenol reaction energy, and the **`ascorbate` +
+   o-benzosemiquinone control**, the last POSTPONED variant.
 
 Not a gap, but worth stating plainly: the panel's central mechanistic claim — that semilocal
 self-interaction error, not the functional form, is what breaks these barriers — is now
