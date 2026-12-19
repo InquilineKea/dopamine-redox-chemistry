@@ -1,0 +1,22 @@
+{"attempt": 2, "point": 1, "cycle": 0, "shift": 0.0, "elapsed_s": 79.43935126899999, "e_tot": -1698.250778471443, "norm_gorb": 0.0008182797324976178, "norm_ddm": 0.055207631565273446}
+{"attempt": 2, "point": 1, "cycle": 1, "shift": 0.0, "elapsed_s": 114.22612285299999, "e_tot": -1698.2507745725402, "norm_gorb": 0.0025269147058828083, "norm_ddm": 0.1212009104257039}
+{"attempt": 2, "point": 1, "cycle": 2, "shift": 0.0, "elapsed_s": 148.61139067199997, "e_tot": -1698.250778899806, "norm_gorb": 0.000309591924454779, "norm_ddm": 0.09245038219911143}
+{"attempt": 2, "point": 1, "cycle": 3, "shift": 0.0, "elapsed_s": 182.87108029899997, "e_tot": -1698.2507789510514, "norm_gorb": 5.811553638683882e-05, "norm_ddm": 0.009811860194645897}
+{"attempt": 3, "point": 1, "cycle": 0, "shift": 0.0, "elapsed_s": 76.05321067700001, "e_tot": -1698.2507789369906, "norm_gorb": 0.0001764423884895239, "norm_ddm": 0.011609565016509999}
+{"attempt": 3, "point": 1, "cycle": 1, "shift": 0.0, "elapsed_s": 111.41214048500001, "e_tot": -1698.2507787760828, "norm_gorb": 0.0005854228301566835, "norm_ddm": 0.03683957071779058}
+{"attempt": 3, "point": 1, "cycle": 2, "shift": 0.0, "elapsed_s": 146.64648549700001, "e_tot": -1698.2507789521865, "norm_gorb": 4.069887606877152e-05, "norm_ddm": 0.027960960543017232}
+{"attempt": 3, "point": 1, "cycle": 3, "shift": 0.0, "elapsed_s": 181.17067462300002, "e_tot": -1698.2507789530541, "norm_gorb": 7.918653337916644e-06, "norm_ddm": 0.0010613190020864402}
+
+--- final worker log ---
+2026-12-19T11:25:52Z attempt 1 start
+2026-12-19T11:26:03Z attempt 2 start
+
+WARN: 3 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+
+
+2026-12-19T11:46:38Z attempt 3 start
+
+WARN: 3 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+
+
+converged SCF energy = -1698.25077895263  <S^2> = 0.75340363  2S+1 = 2.0034007
