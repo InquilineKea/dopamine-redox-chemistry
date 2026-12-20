@@ -149,7 +149,7 @@ footer p{max-width:70ch}
 .decision-cta:hover,.decision-cta:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px}
 #product-fate-panel{margin-top:1rem;padding-top:.85rem}
 #product-fate-panel .front-cases h3{margin:.15rem 0 .4rem}
-.saddle-preview{max-width:790px;margin:1rem 0}.saddle-preview img{display:block;width:100%;height:auto;border-radius:12px}
+.saddle-preview{max-width:100%;margin:1rem 0}.saddle-preview img{display:block;width:100%;height:auto;border-radius:12px}
 .saddle-preview figcaption{color:var(--muted);margin-top:.45rem}
 #other-motion{margin-top:.8rem;padding:.6rem .8rem;border:1px solid var(--rule);border-radius:.5rem}#other-motion>summary{cursor:pointer}
 #advance-or-hold ol{padding-left:1.3em}#advance-or-hold li{margin-bottom:.65em}
@@ -162,6 +162,11 @@ footer p{max-width:70ch}
 .chem-figures figure{margin-top:0}
 .chem-caveat{color:var(--muted);font-size:.9rem}
 @media(max-width:520px){.chem-figures{grid-template-columns:minmax(0,1fr);gap:0}}
+
+.plot-verdict{padding:1.15rem 1.35rem;border-left:4px solid var(--a,#49c0b0);background:rgba(83,153,149,.09);border-radius:.35rem .75rem .75rem .35rem;max-width:70ch}
+.plot-verdict p{margin:0}.plot-step{font-weight:750;letter-spacing:.06em;text-transform:uppercase;font-size:.76rem;color:var(--muted)}
+.plot-figures{margin-top:1rem}#motion-gallery,#hat-method-benchmark{padding-top:1.4rem}
+details.plot-record{margin-block:1.2rem}details.plot-record>summary{font-size:1.08rem;font-weight:700}
 </style>
 <link rel="stylesheet" href="assets/cell-theme.css">
 </head>
@@ -169,94 +174,86 @@ footer p{max-width:70ch}
 <div class="wrap">
 
 <header id="masthead">
-  <p class="eyebrow">Dopamine redox chemistry · a screening research project</p>
-  <h1>When NQO1 runs low, what can stop aminochrome?</h1>
-  <p class="lede">Dopamine does useful work. One of its oxidation products, aminochrome, can damage dopamine-producing cells in laboratory models. NQO1 gives those cells a way to reduce aminochrome before it releases a free radical. The P187S variant weakens that defense: it binds FAD less tightly and the enzyme is less stable. That raises the question behind this project: <strong>what chemistry could take over when NQO1 activity is low?</strong></p>
-  <p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/25634539/">Aminochrome in a dopamine-producing cell model</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">P187S biochemistry</a></p>
-  <p class="start-decision"><a class="decision-cta" href="judges.html#decision-demo">Try the 20-second decision demo <span aria-hidden="true">→</span></a></p>
-  <nav class="front-nav" aria-label="Research shortcuts">
-    <a href="evidence-map.html">Full evidence map</a>
-    <a href="#nacet-results">Compare the two sulfur compounds</a>
-    <a href="write-up.html">2-page write-up</a>
-    <a href="methods-and-runs.html">Methods and run ledger</a>
-    <a href="reactive-metabolite-screen/benchmark.html">Spectroscopy benchmark</a>
-    <a href="#motion-gallery">Mechanism viewer</a>
-    <a href="start-here.html">Teammate guide</a>
-  </nav>
+<p class="eyebrow">Dopamine redox chemistry</p>
+<h1>What can stop aminochrome when NQO1 runs low?</h1>
+<p class="lede">Aminochrome is a dopamine oxidation product that can damage dopamine-producing cells in laboratory models. A common variant can weaken one of the enzymes that keeps it in check. A published gnomAD v2.1.1 tabulation puts NQO1 P187S at <strong>46.7% of alleles</strong> in the group labeled “Other East Asian,” which implies <strong>about 22% with two copies</strong> under Hardy–Weinberg assumptions. People with two copies can have very low enzyme activity. That estimate applies to this dataset group; it counts genotypes, not disease.</p>
+<div class="plot-verdict"><p><strong>Glutathione capture is the best-backed way around NQO1 in this project.</strong> The enzyme GSTM2 turns aminochrome into an identified product that held up against several oxidants. The donors I modeled look better at repairing the radical after it forms than at reducing intact aminochrome. That makes GSTM2 the experiment to beat, not a treatment to recommend.</p></div>
+<p class="start-decision"><a class="decision-cta" href="#why-sulfur">Start with the reduction test <span aria-hidden="true">↓</span></a></p>
+<details id="screening-findings" class="notebook-notes"><summary>Where the prevalence estimate comes from, and what P187S changes</summary><p>Wild-type NQO1 uses reduced FAD to deliver two electrons to aminochrome, producing leukoaminochrome without releasing a free semiquinone. P187S weakens FAD binding and destabilizes the enzyme. The project asks how to intercept dopamine oxidation products without relying on that enzyme.</p><p><a href="reactive-metabolite-screen/prevention.html">Genotype context</a> · <a href="https://onlinelibrary.wiley.com/doi/10.1002/mgg3.2470">Frequency table</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">P187S biochemistry</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25634539/">Aminochrome in a dopamine-producing cell model</a></p></details>
+<details class="notebook-notes"><summary>Jump to a result or open the companion pages</summary>
+<nav class="front-nav" aria-label="Research shortcuts"><a href="evidence-map.html">Evidence map</a><a href="#nacet-results">NAC and NACET</a><a href="write-up.html">Two-page write-up</a><a href="methods-and-runs.html">Methods and run ledger</a><a href="#motion-gallery">Mechanism viewer</a><a href="start-here.html">Teammate guide</a><a href="judges.html#decision-demo">20-second demo</a></nav></details>
 </header>
-
-
-
+<main>
 <section id="why-sulfur" aria-labelledby="why-sulfur-title">
-  <p class="eyebrow">The result that changed the screen</p>
-  <h2 id="why-sulfur-title">Repairing the radical is easier than stopping it from forming</h2>
-  <p>Normal NQO1 passes two electrons from reduced FAD to aminochrome, returning it to leukoaminochrome without releasing a free semiquinone. Could a small molecule do the same? In our <a href="redox-ladder.html#aminochrome-donor-fork">matched PBE models</a>, the first hydrogen transfer from either ascorbate or cysteine persulfide to intact aminochrome was uphill. Both transfers were downhill when the cyclic radical was already present. That makes them candidates for <em>repair after the fact</em>, not stand-ins for NQO1.</p>
-  <p><strong>That’s why we kept coming back to sulfur.</strong> Some sulfur compounds can donate reducing equivalents. A sulfur group can also attach directly to a quinone, giving us a way to intercept it without having to win the electron-transfer step. The best benchmark for that second route is the product made by GSTM2 and glutathione: the study identified the product and checked what could oxidize it again.</p>
-  <p><strong>What would change our mind?</strong> A candidate that makes leukoaminochrome directly in a low-NQO1 system, or traps aminochrome in an identified product that holds up against reoxidation, would move ahead of a donor that only makes a radical signal disappear.</p>
-  <p class="front-method"><a href="redox-ladder.html#flavin-exchange">Why the voltage comparison leaves the question open</a> &middot; <a href="#product-fate-panel">See the two experimental controls</a></p>
+<p class="plot-step">1 · Try reducing it first</p>
+<h2 id="why-sulfur-title">The donors look better after the radical has formed</h2>
+<p>Normally, NQO1 takes aminochrome all the way to leukoaminochrome with a two-electron reduction. Could another donor do that job? In the <a href="redox-ladder.html#aminochrome-donor-fork">matched PBE calculations</a>, the first transfer of one electron plus one proton to intact aminochrome cost <strong>+10.20 kcal/mol for ascorbate</strong> and <strong>+11.50 for cysteine persulfide</strong>. Once the cyclic semiquinone radical was already present, the corresponding transfers were downhill: <strong>−3.79</strong> and <strong>−2.50 kcal/mol</strong>. <strong>Repairing that radical is not the same job as preventing it.</strong></p>
+<p>Dihydrolipoic acid sharpened the distinction. The modeled overall reduction, which requires <strong>two electrons and two protons</strong>, was downhill in the PBE bookkeeping, yet the tested first hydrogen-transfer endpoints were uphill. The favorable final products are a reason to ask about another route, not a reason to assume this one works.</p>
+<details class="notebook-notes"><summary>DHLA structures, full table, and run settings</summary><section id="case-dhla"><p class="resnum">Technical comparison · computed electronic endpoints</p><h2>Dihydrolipoic acid (DHLA): downhill overall, uphill at the first step</h2>
+<p><strong>Dihydrolipoic acid</strong> is the reduced form of lipoic acid. We tested whether DHLA could supply the two electrons needed to reduce aminochrome to leukoaminochrome, a reaction that also requires two protons.</p>
+<div class="chem-figures"><figure class="chem-figure"><img src="assets/chemistry/dhla.png" alt="Two-dimensional chemical structure of dihydrolipoic acid with two sulfur-containing thiol groups." width="352" height="176" loading="lazy" decoding="async"><figcaption>Neutral dihydrolipoic acid reference; stereochemistry unspecified. <a href="https://pubchem.ncbi.nlm.nih.gov/compound/421">PubChem CID 421</a></figcaption></figure></div><div class="table-scroll"><table><caption>Formal first H to aminochrome · electronic ΔE (kcal/mol)</caption><thead><tr><th scope="col">Donor / surviving S–H</th><th scope="col">GFN2-xTB</th><th scope="col">Matched PBE</th></tr></thead><tbody><tr><th scope="row">Intact DHLA / C6</th><td>+15.06</td><td>Not accepted</td></tr><tr><th scope="row">Intact DHLA / C8</th><td>+14.86</td><td>Not accepted</td></tr><tr><th scope="row">C8 S-methyl cap / C6</th><td>+7.83</td><td>+17.70</td></tr><tr><th scope="row">C6 S-methyl cap / C8</th><td>+14.35</td><td>Not accepted</td></tr></tbody></table></div><p>Archived PBE bookkeeping gives <b>+20.95</b> for the first H and <b>−26.19</b> for the formal second step, net <b>−5.24</b> kcal/mol. Substituting the newer intact donor geometry gives <b>−1.09</b> for that same net comparison. Three encounter seeds were relaxed without a spontaneous H handoff; that observation does not identify a barrier. The two intact radical controls did not meet the PBE convergence gate.</p><p class="front-method">Models: GFN2-xTB/tblite 0.8.0 ALPB water, default quadrature; PySCF PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0. New PBE intact parent: 23,408 XC points, one thread, 580 MB configured, 469 MiB peak RSS, 104 s. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md">Full resource ledger and endpoints</a>.</p><a href="evidence-map.html#dhla_ac_reduction">Open the DHLA comparison in the map</a></section></details>
+<p>That’s why I also looked at sulfur as a way to <em>capture</em> aminochrome. A carbon–sulfur bond gives the quinone somewhere else to go without asking a free donor to reduce it one electron at a time.</p>
 </section>
 
 <section id="product-fate-panel" aria-labelledby="product-fate-title">
-  <p class="eyebrow">Key controls · substrate identity &amp; product fate</p>
-  <h2 id="product-fate-title">What formed after the starting compound disappeared?</h2>
-  <p>A disappearing peak can hide reversible binding or a product that oxidizes even more easily. Two different experimental controls anchor the screen. We also compared a small sulfur compound with its ethyl ester using the same computational model. Start with the <a href="judges.html#decision-demo">20-second decision demo</a> or read the <a href="write-up.html">2-page judge write-up</a>.</p>
-  <div id="case-leads" class="front-cases" aria-label="Product-fate lead controls">
-    <article id="lead-gstm2">
-      <p class="resnum">Experimental control · aminochrome</p>
-      <h3>Glutathione captures aminochrome before it can redox-cycle</h3>
-      <p><strong>GSTM2 is the enzyme; glutathione is what attaches.</strong> Aminochrome has an electron-poor quinone ring. GSTM2 helps glutathione’s sulfur attack a carbon on that ring, forming a new carbon–sulfur bond and a reduced, linked product. This is covalent capture, a different route from donating a free electron.</p>
-      <figure class="chem-figure"><img src="assets/chemistry/gstm2.png" alt="Backbone traces of the two GSTM2 enzyme subunits in blue and green, with bound glutathione in gold." width="352" height="176" loading="lazy" decoding="async"><figcaption>GSTM2 enzyme in blue and green; bound glutathione in gold. Crystal structure: <a href="https://www.rcsb.org/structure/1XW5">PDB 1XW5</a></figcaption></figure>
-      <p><strong>Why that matters:</strong> the identified product resisted oxygen, superoxide, and peroxide in the published assay, and GSTM2 suppressed reactive oxygen formation in the same experimental system. Capturing aminochrome can cut off a source of oxidative damage. A stronger manganese oxidant still oxidized the product.</p>
-      <p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary study</a> &middot; <a href="#case-gstm2">See the reaction and model comparison</a> &middot; <a href="evidence-map.html#gstm2_c4_conjugate">Map branch &rarr;</a></p>
-    </article>
-    <article id="nac-trapping-control">
-      <p class="resnum">Experimental caution · dopamine-o-quinone</p>
-      <h3>A small sulfur compound traps dopamine quinone</h3>
-      <p><strong>N-acetyl-L-cysteine (NAC)</strong> is a small sulfur-containing molecule. It can attach to a dopamine oxidation product.</p>
-      <figure class="chem-figure"><img src="assets/chemistry/nac.png" alt="Two-dimensional chemical structure of N-acetyl-L-cysteine with a free carboxylic acid and a sulfur group." width="352" height="176" loading="lazy" decoding="async"><figcaption>N-acetyl-L-cysteine. <a href="https://pubchem.ncbi.nlm.nih.gov/compound/12035">PubChem CID 12035</a></figcaption></figure>
-      <p>On a different substrate (<em>dopamine-o-quinone</em>, not aminochrome), NAC adducts oxidized more readily than dopamine electrochemically. Capture alone does not prove durable detoxification.</p>
-      <p class="front-method"><a href="reactive-metabolite-screen/adduct-case.html">Trapping vs. stability</a> &middot; <a href="#nacet-results">Compare NAC with its ethyl ester</a> &middot; <a href="https://doi.org/10.1006/bioo.1996.0011">Primary study</a></p>
-    </article>
-    <article id="screening-findings">
-      <p class="resnum">Why test a bypass?</p>
-      <h3>P187S makes the normal NQO1 route less reliable</h3>
-      <p>NQO1 normally uses its bound FAD to reduce aminochrome. P187S weakens FAD binding and destabilizes the enzyme; people with two copies can have very low activity. That’s why we’re testing routes that don’t need NQO1, including glutathione capture.</p>
-      <p class="front-method"><a href="reactive-metabolite-screen/prevention.html">P187S evidence and screening rationale</a></p>
-    </article>
-  </div>
-</section>
-
-<section id="branch-map" aria-labelledby="branch-map-heading">
-  <h2 id="branch-map-heading">Follow a branch, then inspect the evidence</h2>
-  <p>The map separates experiments, computed endpoints, and verified paths. Open <a href="#negative-and-retracted">research notes and revisions</a> for checks that did not hold up. <a href="evidence-map.html">Open full-screen evidence map</a> · <a href="methods-and-runs.html">Look up exact model settings</a>.</p>
-  <details class="notebook-notes"><summary>Open the map here without leaving the page</summary>
-    <iframe src="evidence-map.html?embed=1" title="Interactive dopamine redox evidence map" loading="lazy"></iframe>
-  </details>
-</section>
-<section id="case-gstm2"><p class="resnum">Experimental benchmark · separate endpoint model</p><h2>Glutathione S-transferase Mu 2 (GSTM2)</h2>
-<p><strong>What drives capture?</strong> The sulfur in glutathione is a nucleophile: it can form a bond with an electron-poor carbon on aminochrome. The resulting C4 adduct has a reduced catechol ring. GSTM2 helps the reaction happen faster; faster catalysis alone does not establish the equilibrium free energy. Direct attachment was downhill in the two xTB screens, but an archived COACH comparison gave an uphill GSH endpoint. The <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md">full comparison and model settings</a> show why we don’t assign a settled energy to this step.</p>
-<p><strong>Why is the product less reactive?</strong> The enzyme diverts aminochrome away from the one-electron cycle that generates reactive oxygen. The NMR-identified adduct resisted the tested oxidants, and the enzyme reduced reactive oxygen formation in that assay. That is the experimental basis for calling this route protective; it does not make the product inert under every condition.</p>
+<p class="plot-step">2 · Capture it, then check the product</p>
+<h2 id="product-fate-title">The product mattered more than the disappearing peak</h2>
+<p id="case-leads">Two experiments tell us what to look for. One identified a conjugate that held up against common oxidants. The other found conjugates that oxidized more readily than the parent catechol. Together they give the screen a better target than simply making the starting compound disappear.</p>
+<article id="case-gstm2">
+<h3 id="lead-gstm2">GSTM2 gives glutathione a way to intercept aminochrome</h3>
+<p>GSTM2 is the enzyme; glutathione is what attaches. Glutathione’s sulfur attacks a carbon on aminochrome’s electron-poor quinone ring. The reaction makes a carbon–sulfur bond and leaves a reduced catechol ring. <strong>The identified product held up against oxygen, superoxide, and peroxide</strong> in the published assay. GSTM2 also suppressed reactive oxygen formation in that system; a stronger manganese oxidant still oxidized the conjugate. <a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary experiment</a>.</p>
 <div class="chem-figures">
 <figure class="chem-figure"><img src="assets/chemistry/gstm2.png" alt="Backbone traces of the two GSTM2 enzyme subunits in blue and green, with bound glutathione in gold." width="352" height="176" loading="lazy" decoding="async"><figcaption>Human GSTM2 with bound glutathione: <a href="https://www.rcsb.org/structure/1XW5">PDB 1XW5</a>. This is not an aminochrome-bound structure. Protein record: <a href="https://www.uniprot.org/uniprot/P28161">UniProt P28161</a></figcaption></figure>
 <figure class="chem-figure"><img src="assets/chemistry/gsh.png" alt="Two-dimensional structure of reduced glutathione, a three-amino-acid molecule with a sulfur-containing side chain." width="352" height="176" loading="lazy" decoding="async"><figcaption>Reduced glutathione (GSH). <a href="https://pubchem.ncbi.nlm.nih.gov/compound/124886">PubChem CID 124886</a></figcaption></figure>
-</div><div class="table-scroll"><table><caption>Experimental oxidation and formal computed exchange are different comparisons</caption><thead><tr><th scope="col">Evidence</th><th scope="col">What was observed or computed</th></tr></thead><tbody><tr><th scope="row">Purified GSTM2, product identified by NMR</th><td>Product resisted O₂, O₂•⁻ and H₂O₂ under the published conditions; Mn(III)–pyrophosphate oxidized it.</td></tr><tr><th scope="row">Neutral aminochrome + reduced C4–GS (formal xTB exchange)</th><td>−7.30 kcal/mol electronic ΔE. Relaxed site splits: O20/O7 −1.74 / −5.56; O23/O0 −5.54 / −1.76. Neither is an oxidation assay or a path barrier.</td></tr></tbody></table></div><p>The calculation contains no enzyme, Mn(III), O₂, superoxide, or peroxide. It cannot reverse or reproduce the assay. The authentic oxidized-adduct PBE endpoint is unresolved. The independent static surface check also cannot establish an oxidation rate.</p><p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary experimental study</a> · <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/redox-mechanism-notes/mapped-pathway-pilots/README.md">Enzyme-free exchange pilot</a> · <a href="https://raw.githubusercontent.com/InquilineKea/dopamine-redox-chemistry/main/src/analysis/redox-mechanism-notes/mapped-pathway-pilots/glutathionyl-reoxidation-step-probe.json" target="_blank" rel="noopener noreferrer">Raw exchange inputs and results (JSON, new tab)</a> · <a href="evidence-map.html#gstm2_c4_conjugate">Open this branch in the map</a></p><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li></ul></details></section>
-
-<section id="nacet-results" aria-labelledby="nacet-results-title"><p class="resnum">Completed matched comparison</p><h2 id="nacet-results-title">N-acetylcysteine and its ethyl ester</h2>
+</div>
+<p>This is the benchmark because the researchers identified what formed and tested what could oxidize it again. Formation was downhill in two xTB models, but an archived COACH comparison gave the opposite sign. The assay carries the conclusion, not an assumed equilibrium free energy.</p>
+<details class="notebook-notes"><summary>Compare the enzyme experiment with the enzyme-free calculations</summary><div class="table-scroll"><table><caption>Experimental oxidation and formal computed exchange are different comparisons</caption><thead><tr><th scope="col">Evidence</th><th scope="col">What was observed or computed</th></tr></thead><tbody><tr><th scope="row">Purified GSTM2, product identified by NMR</th><td>Product resisted O₂, O₂•⁻ and H₂O₂ under the published conditions; Mn(III)–pyrophosphate oxidized it.</td></tr><tr><th scope="row">Neutral aminochrome + reduced C4–GS (formal xTB exchange)</th><td>−7.30 kcal/mol electronic ΔE. Relaxed site splits: O20/O7 −1.74 / −5.56; O23/O0 −5.54 / −1.76. Neither is an oxidation assay or a path barrier.</td></tr></tbody></table></div><p>The calculation contains no enzyme, Mn(III), O₂, superoxide, or peroxide. It cannot reverse or reproduce the assay. The authentic oxidized-adduct PBE endpoint is unresolved. The independent static surface check also cannot establish an oxidation rate.</p><p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary experimental study</a> · <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/redox-mechanism-notes/mapped-pathway-pilots/README.md">Enzyme-free exchange pilot</a> · <a href="https://raw.githubusercontent.com/InquilineKea/dopamine-redox-chemistry/main/src/analysis/redox-mechanism-notes/mapped-pathway-pilots/glutathionyl-reoxidation-step-probe.json" target="_blank" rel="noopener noreferrer">Raw exchange inputs and results (JSON, new tab)</a> · <a href="evidence-map.html#gstm2_c4_conjugate">Open this branch in the map</a></p><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li></ul></details><p><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md">Direct trapping calculations and exact settings</a> · <a href="evidence-map.html#gstm2_c4_conjugate">Evidence-map branch</a></p></details>
+</article>
+<article id="nac-trapping-control">
+      
+      <h3>NAC is the counterexample: a trap that still oxidizes</h3>
+      <p><strong>N-acetyl-L-cysteine (NAC)</strong> is a small sulfur-containing molecule. It attaches to the open-chain dopamine-<em>o</em>-quinone, a precursor to aminochrome.</p>
+      <figure class="chem-figure"><img src="assets/chemistry/nac.png" alt="Two-dimensional chemical structure of N-acetyl-L-cysteine with a free carboxylic acid and a sulfur group." width="352" height="176" loading="lazy" decoding="async"><figcaption>N-acetyl-L-cysteine. <a href="https://pubchem.ncbi.nlm.nih.gov/compound/12035">PubChem CID 12035</a></figcaption></figure>
+      <p>The isolated NAC adducts oxidized more readily than dopamine in electrochemical tests. That doesn’t compare NAC head-to-head with GSTM2 on the same quinone. It does show why <strong>capture alone does not prove durable detoxification</strong>.</p>
+      <p class="front-method"><a href="reactive-metabolite-screen/adduct-case.html">Trapping vs. stability</a> &middot; <a href="#nacet-results">Compare NAC with its ethyl ester</a> &middot; <a href="https://doi.org/10.1006/bioo.1996.0011">Primary study</a></p>
+    </article>
+<details class="notebook-notes"><summary>What the side-by-side NAC and NACET models add</summary><section id="nacet-results" aria-labelledby="nacet-results-title"><p class="resnum">Completed matched comparison</p><h2 id="nacet-results-title">N-acetylcysteine and its ethyl ester</h2>
 <p><strong>NACET</strong> is <strong>N-acetyl-L-cysteine ethyl ester</strong>. It changes the acid end of NAC while keeping the sulfur group. The model asks how that change affects trapping and what happens to the resulting product.</p>
 <div class="chem-figures">
 <figure class="chem-figure"><img src="assets/chemistry/nac.png" alt="Two-dimensional chemical structure of N-acetyl-L-cysteine with a free carboxylic acid and a sulfur group." width="352" height="176" loading="lazy" decoding="async"><figcaption>N-acetyl-L-cysteine (NAC). <a href="https://pubchem.ncbi.nlm.nih.gov/compound/12035">PubChem CID 12035</a></figcaption></figure>
 <figure class="chem-figure"><img src="assets/chemistry/nacet.png" alt="Two-dimensional chemical structure of N-acetyl-L-cysteine ethyl ester, with the carboxyl group esterified." width="352" height="176" loading="lazy" decoding="async"><figcaption>N-acetyl-L-cysteine ethyl ester (NACET). <a href="https://pubchem.ncbi.nlm.nih.gov/compound/148861">PubChem CID 148861</a></figcaption></figure>
 </div>
-<p class="chem-caveat">Reference structures are drawn neutral. The calculation used the negatively charged NAC carboxylate and neutral NACET.</p><div class="tbl" style="overflow-x:auto"><table><caption>Fixed-geometry PBE electronic ΔE (kcal/mol). Positive is uphill.</caption><thead><tr><th scope="col">Reaction</th><th scope="col">NAC</th><th scope="col">NACET</th><th scope="col">NACET − NAC</th></tr></thead><tbody><tr><th scope="row">C4 trapping of aminochrome</th><td>−8.85</td><td>−2.36</td><td>+6.49</td></tr><tr><th scope="row">Formal reoxidation by a second aminochrome</th><td>+3.64</td><td>−0.71</td><td>−4.35</td></tr></tbody></table></div><p>NACET trapping is less favorable in PBE and both xTB models. Reoxidation is less clear: the NACET–NAC contrast changes sign across the tested models, and the NACET PBE endpoint is close to zero. This is exchange with aminochrome, not oxygen stability or a reaction rate.</p><p class="amend">PySCF 2.14.0 PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0 on GFN2-xTB geometries. NAC uses the carboxylate and NACET the neutral ester, both with intact S–H. New NACET adduct points: 36,632–37,872 XC points, 3 threads, 1,000 MB configured per point, 104–168 s and 747–750 MiB peak RSS. NAC reference and adduct settings are in the point records. <a href="what-changed-our-minds.html#nacet-pbe">Read the model comparison</a> · <a href="https://raw.githubusercontent.com/InquilineKea/dopamine-redox-chemistry/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/pbe-results.json" target="_blank" rel="noopener noreferrer">Raw point records (JSON, new tab)</a>.</p></section>
+<p class="chem-caveat">Reference structures are drawn neutral. The calculation used the negatively charged NAC carboxylate and neutral NACET.</p><div class="tbl" style="overflow-x:auto"><table><caption>Fixed-geometry PBE electronic ΔE (kcal/mol). Positive is uphill.</caption><thead><tr><th scope="col">Reaction</th><th scope="col">NAC</th><th scope="col">NACET</th><th scope="col">NACET − NAC</th></tr></thead><tbody><tr><th scope="row">C4 trapping of aminochrome</th><td>−8.85</td><td>−2.36</td><td>+6.49</td></tr><tr><th scope="row">Formal reoxidation by a second aminochrome</th><td>+3.64</td><td>−0.71</td><td>−4.35</td></tr></tbody></table></div><p>NACET trapping is less favorable in PBE and both xTB models. Reoxidation is less clear: the NACET–NAC contrast changes sign across the tested models, and the NACET PBE endpoint is close to zero. This is exchange with aminochrome, not oxygen stability or a reaction rate.</p><p class="amend">PySCF 2.14.0 PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0 on GFN2-xTB geometries. NAC uses the carboxylate and NACET the neutral ester, both with intact S–H. New NACET adduct points: 36,632–37,872 XC points, 3 threads, 1,000 MB configured per point, 104–168 s and 747–750 MiB peak RSS. NAC reference and adduct settings are in the point records. <a href="what-changed-our-minds.html#nacet-pbe">Read the model comparison</a> · <a href="https://raw.githubusercontent.com/InquilineKea/dopamine-redox-chemistry/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/pbe-results.json" target="_blank" rel="noopener noreferrer">Raw point records (JSON, new tab)</a>.</p></section></details>
+</section>
 
-<section id="case-dhla"><p class="resnum">Technical comparison · computed electronic endpoints</p><h2>Dihydrolipoic acid (DHLA): downhill overall, uphill at the first step</h2>
-<p><strong>Dihydrolipoic acid</strong> is the reduced form of lipoic acid. We tested whether DHLA could supply the two electrons needed to reduce aminochrome to leukoaminochrome, a reaction that also requires two protons.</p>
-<div class="chem-figures"><figure class="chem-figure"><img src="assets/chemistry/dhla.png" alt="Two-dimensional chemical structure of dihydrolipoic acid with two sulfur-containing thiol groups." width="352" height="176" loading="lazy" decoding="async"><figcaption>Neutral dihydrolipoic acid reference; stereochemistry unspecified. <a href="https://pubchem.ncbi.nlm.nih.gov/compound/421">PubChem CID 421</a></figcaption></figure></div><div class="table-scroll"><table><caption>Formal first H to aminochrome · electronic ΔE (kcal/mol)</caption><thead><tr><th scope="col">Donor / surviving S–H</th><th scope="col">GFN2-xTB</th><th scope="col">Matched PBE</th></tr></thead><tbody><tr><th scope="row">Intact DHLA / C6</th><td>+15.06</td><td>Not accepted</td></tr><tr><th scope="row">Intact DHLA / C8</th><td>+14.86</td><td>Not accepted</td></tr><tr><th scope="row">C8 S-methyl cap / C6</th><td>+7.83</td><td>+17.70</td></tr><tr><th scope="row">C6 S-methyl cap / C8</th><td>+14.35</td><td>Not accepted</td></tr></tbody></table></div><p>Archived PBE bookkeeping gives <b>+20.95</b> for the first H and <b>−26.19</b> for the formal second step, net <b>−5.24</b> kcal/mol. Substituting the newer intact donor geometry gives <b>−1.09</b> for that same net comparison. Three encounter seeds were relaxed without a spontaneous H handoff; that observation does not identify a barrier. The two intact radical controls did not meet the PBE convergence gate.</p><p class="front-method">Models: GFN2-xTB/tblite 0.8.0 ALPB water, default quadrature; PySCF PBE/6-31+G, DF-J/ddCOSMO water, XC grid 0. New PBE intact parent: 23,408 XC points, one thread, 580 MB configured, 469 MiB peak RSS, 104 s. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md">Full resource ledger and endpoints</a>.</p><a href="evidence-map.html#dhla_ac_reduction">Open the DHLA comparison in the map</a></section>
+<section id="hat-method-benchmark" aria-labelledby="method-sensitivity">
+<p class="plot-step">3 · Check whether the method can decide</p>
+<h2 id="method-sensitivity">A one-kcal donor ranking isn’t a decision</h2>
+<p>On the radical-repair endpoints, PBE puts ascorbate ahead by <strong>1.29 kcal/mol</strong>; PBE0 puts cysteine persulfide ahead by <strong>0.58</strong>. The same contrast appears for both acceptors because the calculation subtracts separated-molecule energies: the acceptor terms cancel. The two rows don’t independently confirm a winner. <a href="redox-ladder.html#aminochrome-donor-fork">Donor comparison and model settings</a>.</p>
+<p>A separate barrier check shows what can happen when a screen makes the next decision. For two hydrogen-transfer controls, r²SCAN-3c put the barriers <strong>9.41 and 12.03 kcal/mol lower</strong> than DLPNO-CCSD(T₀) at the same geometries. Those gaps are for the control barriers, not error bars on the donor endpoints. They’re a reason to verify a proposed reaction path before interpreting its energy as a rate.</p>
+<div class="tbl">
+  <table>
+    <caption>Electronic barrier relative to the encounter complex, kcal/mol</caption>
+    <thead><tr><th>donor pair</th><th>r&sup2;SCAN-3c</th><th>DLPNO-CCSD(T0)</th><th>gap</th><th>correlated setting</th></tr></thead>
+    <tbody>
+      <tr><td>catechol self-exchange</td><td>5.47</td><td>14.88</td><td class="flip">+9.41</td><td>TightPNO</td></tr>
+      <tr><td>phenol, stacked conformer</td><td>8.11</td><td>20.14</td><td class="flip">+12.03</td><td>NormalPNO</td></tr>
+    </tbody>
+  </table>
+  </div>
+<details class="notebook-notes"><summary>Barrier benchmark scope, sources, and the separate spectroscopy check</summary>
+<p>Both calculations measure the electronic barrier from the encounter complex. At 310 K, the gaps correspond to roughly 6.6 and 8.5 orders of magnitude in an illustrative Boltzmann factor with all else fixed. That shows the scale, not a predicted rate. The PNO settings differ; the two controls are not replicates. The correlated method is itself approximate: it uses localized pair natural orbitals and semicanonical triples without basis-set extrapolation or a canonical CCSD(T) reference.</p>
+<p><strong>Separate spectroscopy check:</strong> gas-phase PBE/def2-SVPD reproduced the 0.05 eV difference in electron affinity between ortho- and para-benzoquinone (calculated 0.047 eV), while overestimating both absolute values by about 0.36 eV. A relative agreement can hide a shared absolute error. <a href="reactive-metabolite-screen/benchmark.html">Spectroscopy benchmark</a>.</p>
+<p class="out"><a href="methods-and-runs.html">Exact methods and per-run settings</a> · <a href="hat-benchmark.html">Full findings page, charts and limits <span class="arrow">&rarr;</span></a></p>
+  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/FINDINGS.md">FINDINGS.md, the written record <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/src/record/raw_benchmark">Raw correlated outputs <span class="arrow">&rarr;</span></a></p>
+
+</details>
+</section>
 
 <section id="motion-gallery">
   <p class="resnum">Mechanism viewer</p>
-  <h2>What actually moves at the saddle?</h2>
-  <p>A first-order saddle has one downhill curvature direction: the imaginary mode. The animations show that local displacement, not a molecular trajectory, a barrier or a rate. These two animations are built from the Cartesian Hessian matrices and their own saddle geometries, not drawn by hand, and they look nothing alike.</p>
+  <h2>See the difference: closing a ring versus moving a hydrogen</h2>
+  <p>The dopamine pathway and the repair reaction involve different motions. In one, a nitrogen approaches a carbon and closes a ring. In the other, a hydrogen moves between two oxygens. The side-by-side viewer turns the calculated saddle geometries and Hessians into motion you can inspect. Each animation shows a local imaginary mode, not a reaction trajectory.</p>
   <figure class="saddle-preview">
     <a href="saddle-mode-scrubber.html"><img src="assets/saddle-modes-still.svg" alt="Open the saddle scrubber: ring closure and hydrogen transfer beside their bond-distance plots" width="1000" height="668" loading="lazy"></a>
     <figcaption>Still preview at the same signed displacement in each molecule and its plot. <strong>Imaginary mode, not a reaction trajectory.</strong></figcaption>
@@ -278,7 +275,7 @@ footer p{max-width:70ch}
       <p>H38 carries <b>76.7%</b> of the mode. The donor O&middot;&middot;&middot;H distance lengthens by <b>0.377 &Aring;</b> as the acceptor H&middot;&middot;&middot;O shortens by <b>0.371 &Aring;</b>, while the two oxygens move apart by only <b>+0.007 &Aring;</b>. The heavy-atom frame barely moves while the hydrogen nucleus shifts. The animation does not visualize the electronic spin density.</p>
     </div>
   </div>
-  <p class="callout"><b>Why compare both modes?</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark below measures; the left-hand one is fifteen times softer and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
+  <p class="callout"><b>Why compare both modes?</b> They are the clearest picture of what the rest of this record is arguing about. The right-hand mode is the kind of coordinate the barrier benchmark above tests; the left-hand one has about one-fifteenth the absolute imaginary wavenumber and is not a hydrogen transfer at all, which is exactly why a method tuned on one need not work on the other.</p>
   <p>The ring-closure saddle is a <b>GFN2-xTB/ALPB water</b> Hessian, not a hybrid one, and the full proton-transfer route onward to leukoaminochrome was never validated. Matched &omega;B97M-V single points put the rise at 13.07 kcal/mol against xTB&rsquo;s 2.11; neither is a solution free-energy barrier.</p>
   <div class="mode" style="margin-top:1.2rem">
     <h3>Normal modes in motion: watch the 28-second reel</h3>
@@ -294,34 +291,29 @@ footer p{max-width:70ch}
   </details>
 </section>
 
-
-
-<section id="hat-method-benchmark">
-  <p class="resnum">Archived benchmark 2 &middot; method sensitivity</p>
-  <h2>Why we don’t trust a fast score alone</h2>
-  <p>These earlier PC calculations tested the method on chemical controls, not candidate efficacy. Their role is to flag when a quick calculation might steer the screen wrong.</p>
-  <p>Hydrogen-atom transfer between a phenolic donor and a semiquinone radical, screened with r&sup2;SCAN-3c and then re-run against a correlated reference on the same geometries.</p>
-  <div class="tbl">
-  <table>
-    <caption>Electronic barrier relative to the encounter complex, kcal/mol</caption>
-    <thead><tr><th>donor pair</th><th>r&sup2;SCAN-3c</th><th>DLPNO-CCSD(T0)</th><th>gap</th><th>correlated setting</th></tr></thead>
-    <tbody>
-      <tr><td>catechol self-exchange</td><td>5.47</td><td>14.88</td><td class="flip">+9.41</td><td>TightPNO</td></tr>
-      <tr><td>phenol, stacked conformer</td><td>8.11</td><td>20.14</td><td class="flip">+12.03</td><td>NormalPNO</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="callout"><b>Both pairs move the same way, and the second is worse.</b> At 310 K these gaps are roughly 6.6 and 8.5 orders of magnitude in an <em>illustrative</em> Boltzmann factor with everything else held fixed. That is a scale for the size of the error, not a predicted rate. The two pairs ran at different PNO settings, so they are two data points rather than a replicate.</p>
-  <p class="out"><a href="methods-and-runs.html">Exact methods and per-run settings</a> · <a href="hat-benchmark.html">Full findings page, charts and limits <span class="arrow">&rarr;</span></a></p>
-  <p class="out"><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/FINDINGS.md">FINDINGS.md, the written record <span class="arrow">&rarr;</span></a> &middot; <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/src/record/raw_benchmark">Raw correlated outputs <span class="arrow">&rarr;</span></a></p>
+<section id="advance-or-hold" aria-labelledby="advance-title">
+<p class="plot-step">4 · Decide what earns the next experiment</p>
+<h2 id="advance-title">Advance the benchmark. Hold the candidate ranking.</h2>
+<p><strong>I would carry GSTM2 plus glutathione forward as the positive control.</strong> It has the evidence the other candidates need to match: a known product and a direct test of its fate. I would hold the ranking of replacement donors. The endpoint preference flips with the model, and even a clean endpoint would leave open what happens to its product.</p>
+<p>The experiment that would change that decision would compare normal and low-NQO1 conditions and ask whether an alternative product stays less reactive without costing the cell its dopamine signal:</p>
+<ol>
+    <li><strong>Identify the product.</strong> Account for what formed, what merely bound, and what is missing.</li>
+    <li><strong>Challenge it again.</strong> Check for reoxidation and secondary reactive products. Track DOPAL separately so a shift to another harmful branch doesn’t count as a win.</li>
+    <li><strong>Preserve the signal.</strong> Check function and dopamine signaling in human dopamine-producing neurons. Compare normal with low NQO1 activity to learn how the route works, not who needs a treatment.</li>
+  </ol>
 </section>
 
-
-
-<section>
-  <h2>The rest of the record</h2>
-  <p>Everything else in the repository, with what it rests on. Most of it is exploratory and says so.</p>
-  <div class="tbl">
+<section id="record" aria-labelledby="record-title">
+<h2 id="record-title">The full research record</h2>
+<p>Open the calculations, methods, and results that changed the interpretation. Missing or rejected results are retained; a blank is never a zero.</p>
+<details class="notebook-notes plot-record"><summary>Explore the evidence map</summary><section id="branch-map" aria-labelledby="branch-map-heading">
+  <h2 id="branch-map-heading">Follow a branch, then inspect the evidence</h2>
+  <p>The map separates experiments, computed endpoints, and verified paths. Open <a href="#negative-and-retracted">research notes and revisions</a> for checks that did not hold up. <a href="evidence-map.html">Open full-screen evidence map</a> · <a href="methods-and-runs.html">Look up exact model settings</a>.</p>
+  <details class="notebook-notes"><summary>Open the map here without leaving the page</summary>
+    <iframe src="evidence-map.html?embed=1" title="Interactive dopamine redox evidence map" loading="lazy"></iframe>
+  </details>
+</section></details>
+<details class="notebook-notes plot-record"><summary>Browse the twelve repository analyses and their status</summary><div class="tbl">
   <table>
     <thead><tr><th>analysis</th><th>what it is</th><th>status</th></tr></thead>
     <tbody>
@@ -339,12 +331,9 @@ footer p{max-width:70ch}
       <tr><td><a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/allyl-polysulfides/orca-speed-test/README.md">Matched ORCA speed test</a></td><td>Identical input and checksummed geometry for a PC-versus-VM comparison</td><td><span class="chip o">prepared, not measured</span></td></tr>
     </tbody>
   </table>
-  </div>
-</section>
-
-<section>
-  <div class="limits">
-    <h3>What none of this establishes</h3>
+  </div></details>
+<details class="notebook-notes plot-record" id="limits"><summary>Model limits and separate prior work</summary><div class="limits">
+    <h3>How to read the record</h3>
     <ul>
       <li><b>These are electronic energies</b> unless a free energy is named. No entropy, no thermal correction, no tunnelling, and in most cases one conformer rather than an ensemble.</li>
       <li><b>Endpoints are not barriers.</b> The S&#8324; comparison is between products. It does not say which channel is faster, and the H-transfer barrier discrepancy does not transfer to it &mdash; transition states are a harder case for cheap functionals than reaction energies.</li>
@@ -352,21 +341,8 @@ footer p{max-width:70ch}
       <li><b>Nothing here is a biological, dietary or clinical claim.</b> This project ran no cell, animal, or human experiments; published studies are cited separately. A favourable electronic energy is not protection, efficacy or a rate.</li>
       <li><b>Negative and incomplete results are kept</b> rather than pruned, which is why several tables have blanks. A blank is a missing or rejected calculation, never a zero.</li>
     </ul>
-  </div>
-</section>
-
-<section id="external-notebook-notes"><h2>External notebook notes</h2><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li><li><code>md_pilot</code> · <a href="https://nqo1.wordpress.com/2026/12/14/nqo1-p187s-chaperone-campaign-exact-provenance-a-strain-gate-inside-its-own-noise-and-why-no-ligand-is-validated-yet/">NQO1 P187S chaperone campaign: exact provenance, a strain gate inside its own noise, and why no ligand is validated yet</a></li><li><code>casscf_check</code> · <a href="https://nqo1.wordpress.com/2026/12/14/what-the-barrier-re-check-taught-us-r%c2%b2scan-3c-density-errors-and-a-two-state-transition-state-in-chlorogenic-acid-%e2%86%92-dopamine-semiquinone-hydrogen-transfer/">What the Barrier Re-check Taught Us: r²SCAN-3c, Density Errors and a Two-State Transition State in Chlorogenic Acid → Dopamine Semiquinone Hydrogen Transfer</a></li></ul></details></section>
-<section id="advance-or-hold" aria-labelledby="advance-title">
-  <p class="eyebrow">Proposed experimental decision · not yet measured</p>
-  <h2 id="advance-title">Advance or hold?</h2>
-  <ol>
-    <li><strong>Identify the product.</strong> Account for what formed, what merely bound, and what is missing.</li>
-    <li><strong>Challenge it again.</strong> Check for reoxidation and secondary reactive products. Track DOPAL separately so a shift to another harmful branch doesn’t count as a win.</li>
-    <li><strong>Preserve the signal.</strong> Check function and dopamine signaling in human dopamine-producing neurons. Compare normal with low NQO1 activity to learn how the route works, not who needs a treatment.</li>
-  </ol>
-  <p><strong>Hold</strong> if any answer is missing. The campaign has not yet validated a drug lead. <a href="nqo1-pocket-mapping.html">NQO1 pocket mapping</a> is separate prior work, not evidence of detoxification or enzyme rescue.</p>
-</section>
-<section id="negative-and-retracted" aria-labelledby="audit-heading">
+  </div><p><a href="nqo1-pocket-mapping.html">NQO1 pocket mapping</a> is separate prior work. The <a href="redox-ladder.html#flavin-exchange">voltage comparison</a> is an illustration of why the enzyme and electrode data can’t be read as a matched reaction potential.</p></details>
+<details class="notebook-notes plot-record"><summary>Research notes, conformer revisions, and external notebook</summary><section id="negative-and-retracted" aria-labelledby="audit-heading">
   <h2 id="audit-heading">Research notes and revisions</h2>
   <div id="s4-retraction">
     <h3>Diallyl S&#8324;: no robust channel preference</h3>
@@ -421,11 +397,32 @@ footer p{max-width:70ch}
     </ul>
   </details>
 </section>
+<section id="external-notebook-notes"><h2>External notebook notes</h2><details class="notebook-notes"><summary>External notebook notes (not experimental evidence)</summary><ul><li><code>xtb_screen</code> · <a href="https://nqo1.wordpress.com/2026/12/15/gstm2-sulfoxide-sulfone-nqo1-redox-cycling-preliminary-xtb-not-full-dft/">GSTM2 conjugate oxidation, sulfoxide and sulfone fate, and NQO1 redox cycling: preliminary xTB screening, NOT full DFT</a></li><li><code>md_pilot</code> · <a href="https://nqo1.wordpress.com/2026/12/14/nqo1-p187s-chaperone-campaign-exact-provenance-a-strain-gate-inside-its-own-noise-and-why-no-ligand-is-validated-yet/">NQO1 P187S chaperone campaign: exact provenance, a strain gate inside its own noise, and why no ligand is validated yet</a></li><li><code>casscf_check</code> · <a href="https://nqo1.wordpress.com/2026/12/14/what-the-barrier-re-check-taught-us-r%c2%b2scan-3c-density-errors-and-a-two-state-transition-state-in-chlorogenic-acid-%e2%86%92-dopamine-semiquinone-hydrogen-transfer/">What the Barrier Re-check Taught Us: r²SCAN-3c, Density Errors and a Two-State Transition State in Chlorogenic Acid → Dopamine Semiquinone Hydrogen Transfer</a></li></ul></details></section></details>
+</section>
+</main>
+<script>
+(function () {
+  function revealTarget() {
+    if (!location.hash) return;
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+    var target = document.getElementById(id);
+    if (!target) return;
+    var opened = false;
+    for (var el = target; el; el = el.parentElement) {
+      if (el.tagName === "DETAILS" && el !== target && !el.open) { el.open = true; opened = true; }
+    }
+    if (opened) requestAnimationFrame(function () { target.scrollIntoView(); });
+  }
+  revealTarget();
+  window.addEventListener("hashchange", revealTarget);
+})();
+</script>
 <footer>
   <nav class="front-nav" aria-label="Additional research pages">
     <a href="judges.html">Judge guide</a><a href="reactive-metabolite-screen/index.html">Screening project</a><a href="radical-walkthrough.html">Radical handoff walkthrough</a><a href="what-changed-our-minds.html">What changed our minds</a><a href="neuromelanin.html">Neuromelanin</a>
   </nav>
-  <p>Work in progress, published so it can be read and criticised. Numbers are electronic energies unless a free energy is named. No warranty.</p>
+  <p>An open research record, including the results that changed the direction of the project.</p>
 </footer>
 
 </div>
