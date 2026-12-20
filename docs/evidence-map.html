@@ -47,18 +47,18 @@
 "use strict";
 const db=JSON.parse(document.getElementById("data").textContent), pick=document.getElementById("detail"), map=document.getElementById("map"), filters=document.getElementById("filters"), count=document.getElementById("count");
 if(new URLSearchParams(location.search).has("embed"))document.documentElement.classList.add("emb");
-const layers=db.layers.filter(x=>!x.reserved||db.branches.some(b=>b.layers.includes(x.id))), active=new Set(layers.filter(x=>x.active_default).map(x=>x.id)); let showNegative=true, selected=db.branches[0].id;
+const layers=db.layers.filter(x=>!x.reserved||db.branches.some(b=>b.layers.includes(x.id))), active=new Set(layers.filter(x=>x.active_default).map(x=>x.id)); let showNegative=false, selected=db.branches[0].id;
 const layerName=id=>layers.find(l=>l.id===id)?.label||id;
 const add=(parent,tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;parent.append(e);return e};
 const link=(parent,url,label)=>{const e=add(parent,"a",label);e.href=url};
 const negative=b=>!!b.is_negative_or_retracted||b.status==="failed"||b.status==="retracted";
 const match=b=>b.layers.some(l=>active.has(l));
 const visible=b=>showNegative||!negative(b);
-const groups=[["lead","01 · Experimental product benchmark"],["backbone","02 · Dopamine ring and radical routes"],["sidechain","03 · The aldehyde branch"],["interception","04 · Repair, interception and competing fates"],["comparison","05 · Technical comparisons"],["negative","06 · Failed or retracted checks"]];
+const groups=[["lead","01 · Experimental product benchmark"],["backbone","02 · Dopamine ring and radical routes"],["sidechain","03 · The aldehyde branch"],["interception","04 · Repair, interception and competing fates"],["comparison","05 · Technical comparisons"],["negative","06 · Research checks and revisions"]];
 const controls=[];const buttons=new Map();
 function control(label,fn,on){const e=add(filters,"button",label);e.type="button";e.onclick=()=>{fn();refresh()};controls.push([e,on])}
 for(const l of layers)control(l.label,()=>active.has(l.id)?active.delete(l.id):active.add(l.id),()=>active.has(l.id));
-control("Failed & retracted",()=>{showNegative=!showNegative;if(selected&&!visible(db.branches.find(b=>b.id===selected))){selected=db.branches[0].id;history.replaceState(null,"","#"+selected)}},()=>showNegative);
+control("Research checks and revisions",()=>{showNegative=!showNegative;if(selected&&!visible(db.branches.find(b=>b.id===selected))){selected=db.branches[0].id;history.replaceState(null,"","#"+selected)}},()=>showNegative);
 const jump=b=>{selected=b.id;history.replaceState(null,"","#"+b.id);refresh();if(matchMedia("(max-width: 680px)").matches)pick.focus()};
 const sections=new Map();
 for(const [g,title] of groups){const sec=add(map,"section");sections.set(g,sec);add(sec,"h2",title,"grouptitle");for(const b of db.branches.filter(b=>b.group===g)){const e=add(sec,"button",null,"branch "+(negative(b)?"negative":b.layers[0]||""));e.type="button";e.id="card-"+b.id;e.setAttribute("aria-controls","detail");add(e,"strong",b.short_label);add(e,"span",b.layers.map(layerName).join(" / ")||"Literature context only","tier");e.onclick=()=>jump(b);buttons.set(b.id,e)}}
@@ -82,6 +82,6 @@ if(b.id==="cga_verified"||b.id==="doq_cn_closure"){const d=add(pick,"details");a
 function refresh(){for(const [e,on] of controls)e.setAttribute("aria-pressed",String(on()));for(const b of db.branches){const e=buttons.get(b.id);e.hidden=!visible(b);e.classList.toggle("dim",!match(b));e.setAttribute("aria-pressed",String(selected===b.id))}
 for(const e of edges){const b=db.branches.find(b=>b.id===e.dataset.edge);e.hidden=!visible(b);e.classList.toggle("dim",!match(b));e.classList.toggle("chosen",b.id===selected);e.setAttribute("aria-pressed",String(b.id===selected))}
 for(const [g,sec] of sections)sec.hidden=!db.branches.some(b=>b.group===g&&visible(b));
-const n=db.branches.filter(b=>visible(b)&&match(b)).length;count.textContent=n+" of "+db.branches.filter(visible).length+" branches highlighted. Evidence layers combine; failed/retracted visibility is separate. Dimmed branches are still selectable.";detail(db.branches.find(b=>b.id===selected))}
-const fromHash=()=>{const b=db.branches.find(b=>"#"+b.id===location.hash);if(b&&visible(b))selected=b.id;refresh()};window.addEventListener("hashchange",fromHash);fromHash();
+const n=db.branches.filter(b=>visible(b)&&match(b)).length;count.textContent=n+" of "+db.branches.filter(visible).length+" branches highlighted. Evidence layers combine. Research checks and revisions are optional. Dimmed branches are still selectable.";detail(db.branches.find(b=>b.id===selected))}
+const fromHash=()=>{const b=db.branches.find(b=>"#"+b.id===location.hash);if(b){if(negative(b))showNegative=true;selected=b.id}refresh()};window.addEventListener("hashchange",fromHash);fromHash();
 </script></html>
