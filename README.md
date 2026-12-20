@@ -1,85 +1,121 @@
 # Dopamine redox chemistry and sulfur interception
 
-**New to the project? [Start with the visual teammate guide](https://inquilinekea.github.io/dopamine-redox-chemistry/start-here.html) · [GitHub handoff](START_HERE.md).**
+**An open, self-auditing computational workbench testing which sulfur and antioxidant pathways genuinely neutralize reactive dopamine quinones — and which claims fail when you check the model.** All numbers come from archived electronic-structure outputs and stay strictly scoped: an electronic energy ranks specified endpoints, not a cellular rate, drug efficacy, or clinical outcome.
 
-Computational studies of dopamine oxidation, ring closure, semiquinone reactions, and sulfur-donor chemistry. The goal is to find which conclusions survive a change of model, not to infer a treatment, a reaction rate, or a cellular mechanism from an electronic energy alone.
+**Judge fast path (90 seconds):** [Decision demo](docs/judges.html#decision-demo) · [Interactive evidence map](docs/evidence-map.html) · [What changed our minds](docs/what-changed-our-minds.html) · [Saddle-mode scrubber](docs/saddle-mode-scrubber.html) · [Submission write-up](docs/write-up.md) · [Visual teammate guide](docs/start-here.html) · [GitHub handoff](src/START_HERE.md)
 
-**Start here:** [the two product-fate controls](docs/index.html#product-fate-panel) · [interactive decision demo](docs/judges.html#decision-demo) · [model and run provenance](docs/methods-and-runs.html)
+## Headline result: trapping ≠ keeping the adduct reduced
+
+In a matched fixed-geometry **PySCF 2.14.0 PBE/6-31+G** (`DF-J`, `ddCOSMO` water, XC grid 0) comparison of intact **aminochrome**, esterifying **NAC** to **NACET** shifts both steps in the opposite direction of a "cleaner trap":
+
+| Fixed-geometry PBE electronic ΔE (kcal/mol) | NAC *(carboxylate, S–H)* | NACET *(neutral ester, S–H)* | NACET − NAC |
+|---|---:|---:|---:|
+| Aminochrome C4 trapping | **−8.85** | **−2.36** | +6.49 |
+| Formal reoxidation of reduced adduct by a second aminochrome | **+3.64** | **−0.71** | −4.35 |
+
+Esterification weakens the modeled C4 trapping endpoint (same direction as GFN2-xTB `+1.60` and GFN1-xTB `+3.45`) and moves formal adduct reoxidation from uphill (`+3.64`) to near zero (`−0.71`), reversing sign relative to xTB (`NAC`: `−7.16` GFN2 / `−6.31` GFN1). That is why this project separates **capture**, **adduct reoxidation**, and **radical handoff** across independent controls ([full NAC/NACET PBE archive](src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md) · [provenance ledger](docs/methods-and-runs.html)).
 
 ## From screening prototype to a drug lead
 
-**We’re building a screen to find compounds that intercept a reactive dopamine byproduct without blunting dopamine signaling.** The next milestone is a stable, identified product and a protective effect in human dopamine-producing neurons. Start with preformed aminochrome and the known GSTM2 product; check whether a candidate lowers downstream oxidation or protein adducts, and track DOPAL so a shift to a different harmful pathway does not look like success. Compare normal and low NQO1 activity to distinguish enzyme dependence from bypass. No validated candidate, human efficacy, or disease-prevention claim yet.
+We are building a research-use comparison screen to find compounds that intercept reactive dopamine byproducts without blunting dopamine signaling. The next milestone is a stable, identified product and protection in human dopamine-producing neurons — comparing preformed aminochrome and the known GSTM2 C4-glutathionyl control while tracking DOPAL so a shift to another reactive branch does not look like success.
 
-**Why start with Parkinson’s?** [Human-neuron research](https://pubmed.ncbi.nlm.nih.gov/28882997/) links oxidized dopamine with cellular dysfunction; it does not establish aminochrome as the decisive species. **What extends beyond it:** [related catecholamine quinones](https://pubmed.ncbi.nlm.nih.gov/9164836/) and reactive-metabolite screening in drug discovery. Norepinephrine’s [DOPEGAL–tau chemistry](https://pubmed.ncbi.nlm.nih.gov/35332321/) is a separate, preclinical example, not an indication for this approach.
+- **Why start with Parkinson's?** [Human-neuron research](https://pubmed.ncbi.nlm.nih.gov/28882997/) links oxidized dopamine with cellular dysfunction; it does not isolate aminochrome as the sole driver. Related [catecholamine quinones](https://pubmed.ncbi.nlm.nih.gov/9164836/) and [DOPEGAL–tau chemistry](https://pubmed.ncbi.nlm.nih.gov/35332321/) illustrate broader reactive-metabolite interest.
+- **Why there are two research rings:** NQO1 performs obligate two-electron reduction of aminochrome, skipping the free semiquinone in that enzyme step; P187S weakens FAD binding and protein stability ([Pey et al.](https://pubmed.ncbi.nlm.nih.gov/25179580/); [Siegel et al.](https://pubmed.ncbi.nlm.nih.gov/10208650/)). The external [NQO1 notebook](https://nqo1.wordpress.com/nqo1-beginners-guide/) asks how to preserve enzyme function; this repo asks what happens chemically to quinones and radicals when backup routes take over.
 
-**What a partner could buy:** a blinded, research-use comparison to make a better lead decision. A validated compound series, an assay, and a dataset are distinct assets. Negotiate pilot ownership, data access and any license option separately; this repository does not assert exclusive drug rights or freedom to operate.
+## Hackathon submission summary
 
-[Open the plain-language judge guide](https://inquilinekea.github.io/dopamine-redox-chemistry/judges.html) · [Open the experimental decision demo](docs/reactive-metabolite-screen/product-fate.html)
+- **Theme:** `AI for Science`
+- **Team:** `InquilineKea` *(note: add any additional registered teammate names here to match the portal 2–5 team roster before zipping)*
+- **Repository layout:** `README.md`, `requirements.txt`, `.env.example`, `LICENSE`, `docs/` (judge-facing site & write-up), and `src/` (all code, tests, analysis, records, and supplementary technical notes).
+- **Live site (reference mirror):** https://inquilinekea.github.io/dopamine-redox-chemistry/ *(all links below stay local inside `docs/` and `src/` for offline `.zip` judging)*
+
+### Where judges score (`docs/`)
+
+- **3-minute pitch video:** `docs/pitch.mp4` or `docs/pitch-link.txt` *(to be added by team before final upload)*
+- **Presentation slides:** `docs/slides.pptx` *(to be added by team before final upload)*
+- **Written report:** [docs/write-up.md](docs/write-up.md)
+- **Interactive decision demo:** [docs/judges.html#decision-demo](docs/judges.html#decision-demo)
+- **Site homepage & full evidence map:** [docs/index.html](docs/index.html) · [docs/evidence-map.html](docs/evidence-map.html)
+- **What changed our minds & saddle scrubber:** [docs/what-changed-our-minds.html](docs/what-changed-our-minds.html) · [docs/saddle-mode-scrubber.html](docs/saddle-mode-scrubber.html)
+- **Methods, models, and run provenance:** [docs/methods-and-runs.html](docs/methods-and-runs.html) · [docs/reactive-metabolite-screen/index.html](docs/reactive-metabolite-screen/index.html)
+
+### How to run it on a laptop
+
+No ORCA license, GPU, or paid API key is needed to verify the archived data, site integrity, and kinetic model (only `python3` and `node` are required; `numpy>=2.0` is needed for `test_model.py`):
+
+```bash
+pip install -r requirements.txt
+PYTHONDONTWRITEBYTECODE=1 python3 src/scripts/check_site_data.py
+node src/tests/evidence-map-behavior.cjs
+PYTHONDONTWRITEBYTECODE=1 python3 src/comproportionation.py
+PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/nqo1-loss/test_model.py
+PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/model-and-run-provenance/build_inventory.py . /tmp/redox-model-inventory
+```
+
+- `check_site_data.py` validates all **18 HTML pages** under `docs/`, local links, fragments, duplicate IDs, inline branch JSON, notebook provenance exclusions, queue policy, and displayed numeric checks.
+- `evidence-map-behavior.cjs` runs the offline DOM-contract regression suite for `docs/evidence-map.html` from any working directory.
+- `comproportionation.py` runs in laptop-safe mode when workstation-only `monomers/*.out` logs are absent, cross-checking archived BDE and comproportionation values from `src/record/`.
+- `test_model.py` runs the NQO1-loss ODE unit tests (`numpy>=2.0` required for `np.trapezoid`).
+- `build_inventory.py` regenerates the machine-readable provenance ledger (`12` ORCA `.out` files, `135` explicit JSON energy points, `270` tracked artifacts) into `/tmp/redox-model-inventory`.
+
+### Built before the event
+
+Git history strictly before **Saturday, Dec 19, 2026, 9:00 AM ET** contains **194 commits** (Dec 17–19):
+
+- Pre-event ORCA 6.1.1 workstation runs (including catechol `TightPNO` DLPNO-CCSD(T₀), r²SCAN-3c/ωB97M-V HAT panels, S₄ 112-conformer revDSD-PBEP86-D4/2021 single points, and unarchived workstation-only `.gbw`/`monomers/` logs).
+- Pre-event explanatory video [Dopamine_in_Motion_NQO1_and_Radical.mp4](src/analysis/nqo1-loss/media/Dopamine_in_Motion_NQO1_and_Radical.mp4) and bundled [NQO1_Dopamine_Project.zip](src/analysis/nqo1-loss/NQO1_Dopamine_Project.zip).
+- Separate prior structural study: [NQO1 P187S pocket mapping](docs/nqo1-pocket-mapping.html) ([markdown reference](src/NQO1_POCKET_MAPPING.md)).
+- External background notebook (`https://nqo1.wordpress.com`, strictly quarantined in [external_nqo1_wp_manifest.json](src/data/external_nqo1_wp_manifest.json) with `0/9` entries eligible as primary experimental evidence) and external reference repo `cga-dopamine-semiquinone-hat`.
+
+### Built during the event (Sat, Dec 19, ≥9:00 AM ET)
+
+**235+ sprint commits** produced during the hackathon window:
+
+- Interactive multi-page verification site under `docs/` (18 HTML pages, interactive evidence map, `what-changed-our-minds`, `saddle-mode-scrubber`, judge decision demo, redox ladder, reactive-metabolite sub-site, and submission write-up).
+- **Matched `NAC vs. NACET` PBE/6-31+G** aminochrome trapping and formal reoxidation comparison (`−8.85` vs `−2.36`; `+3.64` vs `−0.71` kcal/mol).
+- **`DOPAL` / `DOPAC` / covalent hydrate PBE** endpoints (`−5.19` carboxylate, `+0.02` neutral acid, `−0.83` covalent hydrate vs. neutral DOPAL aldehyde).
+- **`DHLA`** step-split & encounter checks, **`GSTM2` `4-S-GS-LEUCO`** step-exchange & exposure probes, hydrated **`O₂·(H₂O)₃`** 4-point stability pilot, **`AC → 5,6-DHI`** endpoints, **`CysSS•` fate** & non-H-donor diversion analysis, and completed phenol `NormalPNO` DLPNO-CCSD(T₀) reference (`20.143` vs `8.11` `r²SCAN-3c`, gap `+12.03`).
+- Automated provenance inventory (`src/analysis/model-and-run-provenance/`), laptop-safe `src/comproportionation.py` fallback, expanded 18-page `src/scripts/check_site_data.py`, directory-independent `src/tests/evidence-map-behavior.cjs`, and clean `src/` / `docs/` / `requirements.txt` / `.env.example` / `LICENSE` submission packaging.
+
+### AI tools used
+
+- **OpenAI Codex / ChatGPT**, **Anthropic Claude**, **Google Antigravity / Gemini**, and **ScienceClaw** scripts assisted with workflow orchestration, drafting, refactoring, code review, and cross-checking.
+- Every quoted energy, reaction equation, atom/charge/spin balance, link, fragment ID, and archive hash in the site and provenance CSVs is checked deterministically by Python and Node.js verification scripts (`check_site_data.py`, `evidence-map-behavior.cjs`, `build_inventory.py`).
+
+### Credits and licenses
+
+- Original repository code, scripts, text, data summaries, and HTML/SVG documentation are released under the **MIT License** ([LICENSE](LICENSE)).
+- External scientific software retains its own license/EULA (no third-party binaries are redistributed): **PySCF** (Apache-2.0), **ORCA 6.1.1** (ORCA EULA; external workstation runs only), **tblite / GFN2-xTB** (LGPL-3.0), **RDKit** (BSD-3-Clause), **OpenMM** (MIT/LGPL), **NumPy / SciPy / Matplotlib** (BSD-compatible), and **Schrödinger Bunsen/SiteMap** (commercial license for the separate prior pocket-mapping figure).
+- Public data sources & literature: **gnomAD v2.1.1**, **RCSB PDB** (`1D4A`, `1DXO`, `2F1O`), and the primary peer-reviewed studies linked inline throughout `docs/` and `src/`.
+
+---
 
 ## Reactive-metabolite screening: three findings
 
-1. **NAC traps dopamine quinone. The adducts can still oxidize.** An experimental study identified NAC adducts of **dopamine-o-quinone**, not aminochrome, and found those adducts oxidized more readily than dopamine under its electrochemical conditions. NAC is a control for distinguishing capture from durable detoxification. [Adduct case](docs/reactive-metabolite-screen/adduct-case.html) · [Primary study](https://doi.org/10.1006/bioo.1996.0011).
-2. **NQO1 P187S makes a low-activity comparison worth testing.** The variant-allele frequency was **46.7%** in the gnomAD v2.1.1 category reported as “Other East Asian.” That implies **about 22% with two copies under Hardy–Weinberg assumptions**, not an observed genotype count, disease-risk estimate, or market size. Test NQO1 dependence separately from a bypass route. [Prevention & NQO1](docs/reactive-metabolite-screen/prevention.html) · [Frequency table](https://onlinelibrary.wiley.com/doi/10.1002/mgg3.2470).
-3. **DFT matched the small gap but overestimated both values.** For ortho- and para-benzoquinone, the relaxed electronic PBE gap was **0.047 eV**, versus **0.05 eV** in gas-phase spectroscopy. Each absolute result was about **0.36 eV too high**. PySCF 2.15.1/PBE/def2-SVPD, gas phase, XC grid level 1, 2 threads, 700 MB configured LOAD per run; actual point count and measured peak RAM were not recovered. The five-minute cap interrupted the hybrid follow-up. [Benchmark and records](docs/reactive-metabolite-screen/benchmark.html) · [Primary spectroscopy](https://pubmed.ncbi.nlm.nih.gov/21449549/).
+1. **NAC traps dopamine quinone; the adducts can still oxidize.** An experimental study identified NAC adducts of **dopamine-o-quinone** (not aminochrome) that oxidized more readily than dopamine under its electrochemical conditions. [Adduct case](docs/reactive-metabolite-screen/adduct-case.html) · [Primary study](https://doi.org/10.1006/bioo.1996.0011).
+2. **NQO1 P187S makes a low-activity comparison worth testing.** Variant-allele frequency was **46.7%** in the gnomAD v2.1.1 category reported as "Other East Asian" (~22% homozygous under Hardy–Weinberg assumptions, not an observed genotype count or disease-risk estimate). [Prevention & NQO1](docs/reactive-metabolite-screen/prevention.html) · [Frequency table](https://onlinelibrary.wiley.com/doi/10.1002/mgg3.2470).
+3. **DFT matched the small ortho/para gap but overestimated both values.** For ortho- and para-benzoquinone, relaxed electronic PBE gave a **0.047 eV** gap vs. **0.05 eV** in gas-phase spectroscopy, with each absolute value **~0.36 eV too high** (PySCF 2.15.1 PBE/def2-SVPD, gas phase, XC grid 1, 2 threads, 700 MB configured; hybrid follow-up hit its 5-min cap). [Benchmark](docs/reactive-metabolite-screen/benchmark.html) · [Primary spectroscopy](https://pubmed.ncbi.nlm.nih.gov/21449549/).
 
-[Explore all six screening pages](docs/reactive-metabolite-screen/index.html).
-
-> **Why there are two research rings.** NQO1 offers a two-electron route for reducing aminochrome without releasing a free semiquinone in that enzyme step. P187S weakens FAD binding and protein stability in biochemical studies ([Pey et al.](https://pubmed.ncbi.nlm.nih.gov/25179580/)); genotype–phenotype work measured low activity in particular samples ([Siegel et al.](https://pubmed.ncbi.nlm.nih.gov/10208650/)). Neither establishes residual NQO1 activity in dopaminergic neurons or tells us which backup branch carries flux. The [NQO1 notebook](https://nqo1.wordpress.com/nqo1-beginners-guide/) asks how to preserve enzyme function; this repo asks what happens to the chemistry when quinones and radicals are intercepted by other routes.
-
-> **Separate prior work, before the hackathon:** [NQO1 P187S structural pocket mapping](https://inquilinekea.github.io/dopamine-redox-chemistry/nqo1-pocket-mapping.html) ([GitHub reference](NQO1_POCKET_MAPPING.md)) documents an earlier project on the protein’s pockets and nearby structural features. It is not a result of this dopamine-metabolite screening entry.
-
-[ORCA run ledger: methods, grids, and compute load](analysis/orca-run-ledger/README.md) · [Audited gap map and next tests](analysis/redox-mechanism-notes/GAP_MAP.md) · [Repository corrections and checks](analysis/pathway-gap-review/REPOSITORY_REPAIR.md) · [Project cleanup and active scope](analysis/pathway-gap-review/PROJECT_CLEANUP.md)
+[Explore all six screening pages](docs/reactive-metabolite-screen/index.html) · [ORCA run ledger](src/analysis/orca-run-ledger/README.md) · [Audited gap map](src/analysis/redox-mechanism-notes/GAP_MAP.md) · [Repository corrections](src/analysis/pathway-gap-review/REPOSITORY_REPAIR.md) · [Project cleanup & active scope](src/analysis/pathway-gap-review/PROJECT_CLEANUP.md)
 
 ## Two findings that changed a decision
 
-**1. A broader conformer search reversed the S₄ contrast and made the ranking uncertain.** The frozen-geometry revDSD-PBEP86-D4/2021 result of **+2.21 kcal/mol** is historical. On expanding the conformer search and re-scoring 112 selected structures with revDSD-PBEP86-D4/2021/def2-TZVPPD, CPCM water (ORCA 6.1.1; default grid), the contrast became **−1.08 kcal/mol from sampled minima** and **−0.56 from a restricted 310.15 K conformer ensemble**. The first number is a contrast between sampled electronic minima; the second is a restricted conformer-weighted score built from electronic energies, not a full aqueous free energy. The residual is too small to claim a robust preference. [Expanded conformer audit](analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/README.md).
+1. **A broader conformer search reversed the S₄ contrast.** The old frozen-geometry revDSD-PBEP86-D4/2021 result (**+2.21 kcal/mol**) is historical. Re-scoring 112 conformers with revDSD-PBEP86-D4/2021/def2-TZVPPD, CPCM water (ORCA 6.1.1) moved it to **−1.08 kcal/mol** (sampled minima) and **−0.56** (restricted 310.15 K electronic ensemble) — too small to claim a robust preference. [Expanded conformer audit](src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/README.md) · [Five-model comparison](src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md) · [ORCA speed-test kit](src/analysis/sulfur-donor-panel/allyl-polysulfides/orca-speed-test/README.md).
+2. **A cheap H-transfer barrier missed the correlated reference by 9.41 and 12.03 kcal/mol.** Catechol self-exchange: `5.47` (`r²SCAN-3c`) vs. `14.88` (`DLPNO-CCSD(T0)/def2-TZVP`, `TightPNO`), `14.33` (`ωB97M-V`), `14.15` (`r²SCAN@ROHF`). Phenol stacked pair: `8.11` vs. `20.14` (`NormalPNO`, after `TightPNO` failed twice in the open-shell amplitude code). PNO cutoffs are **unmatched** and UHF references carry spin contamination (`⟨S²⟩ ≈ 1.24–1.58`), so treat both as provisional pending a matched spin-appropriate rerun. [Corrected findings](src/FINDINGS.md) · [Raw correlated outputs](src/record/raw_benchmark/) · [Validation record](src/record/requirements_status.md) · [Review brief](src/REVIEW_BRIEF.md).
 
+## Radical handoff, sulfur panels, and reaction tracking
 
-[Five-model table, visual comparison, and reproducibility bundle](analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/README.md)
-
-[Matched ORCA speed-test kit](analysis/sulfur-donor-panel/allyl-polysulfides/orca-speed-test/README.md) · Same frozen lead and same ORCA input on both hosts; timings not yet collected.
-
-**2. A cheap H-transfer barrier missed the correlated reference on both geometry pairs tested, by 9.41 and 12.03 kcal/mol.** In the catechol self-exchange benchmark, self-consistent r²SCAN-3c gave 5.47 kcal/mol against 14.88 at DLPNO-CCSD(T)/def2-TZVP; ωB97M-V/def2-TZVP gave 14.33 and r²SCAN-3c on ROHF orbitals gave 14.15. A second donor, phenol, moves the same way and further: 8.11 against 20.14. The two pairs are **not** at matched correlated settings — catechol ran TightPNO, phenol ran NormalPNO after the TightPNO attempt died in the open-shell amplitude code — so they are two data points, not a replicate. The reference is DLPNO-CCSD(T0): a local approximation with semicanonical rather than iterative triples and no basis-set extrapolation. It is not canonical CCSD(T), and its own truncation error is not measured here. The open-shell UHF references were spin contaminated (raw ⟨S²⟩ about 1.24–1.58 for doublets); treat the comparison as provisional pending a matched, spin-appropriate reference check. These are electronic barriers relative to the encounter complex, not a general correction and not a leukoaminochrome barrier.
-
-[Corrected findings](FINDINGS.md) · [Raw correlated outputs](record/raw_benchmark/) · [Validation record](record/requirements_status.md) · [Review brief](REVIEW_BRIEF.md)
-
-## New: radical handoff is not chain termination
-
-- **Cysteine persulfide and ascorbate** are plausible net hydrogen donors in the matched preliminary endpoints for both neutral semiquinones. The modeled donor difference is small and does not rank rates.
-- **Allyl methyl sulfide** was uphill for both tested C–H donation sites and for separated electron transfer to both targets. **Allyl tetrasulfanide** has smaller but still uphill separated-electron-transfer differences. Its C–H-loss trial changed connectivity, so no clean C–H endpoint is claimed.
-- **[Latest matched repair audit](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/REPAIR_2X2.md):** the separated-species panel resolves one donor contrast and one acceptor contrast, not donor-specific selectivity; PBE and PBE0 reverse the small donor preference. Cysteine perthiyl recombination is downhill at xTB and PBE, but the pathway and kinetics remain open. [The matched contact pilot](analysis/pathway-gap-review/IMPLEMENTATION_LEDGER.md#1-cysteine-perthiyl-post-handoff-chemistry--calculation-started) separates oxygen and thiolate proxy electronic tests from product and rate claims. See the [next-run decisions](analysis/redox-mechanism-notes/GAP_MAP.md#next-repair-decision-finish-the-22-before-adding-donors).
-- **No detoxification or rate is inferred.** Bond-forming stationary points need the correct imaginary mode and both connected endpoints; the new saddle pilot and the separation between handoff and termination are documented with the [full data and computational load](analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md).
-
-## Elemental sulfur and longer polysulfides
-
-[Full results and model settings](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/README.md) · [Reaction table](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/reactions.csv) · [Per-species energies, grid and compute load](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/species.csv) · [Raw inputs, output records and scripts](analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/evidence.json)
-
-- **Hydrogen tetrasulfide (H₂S₄)** gave net H-transfer electronic energies of **−12.3 and −3.1 kcal/mol** against neutral dopamine and leukoaminochrome semiquinones, respectively. The reaction moves the unpaired electron onto sulfur. It does not establish that the radical chain terminates.
-- **Allyl trisulfanide** and **allyl tetrasulfanide** remained uphill for the tested separated, fixed-geometry electron-transfer route. The electronic energies were **+13.2 / +26.5** and **+14.8 / +28.1 kcal/mol**, respectively. These values use PySCF 2.14.0 PBE/6-31+G, DF-J, ddCOSMO water, XC grid 0, one CPU thread and 420 MB configured per job. The linked ledger reports actual quadrature points and measured peak RSS.
-- **Elemental S₈** cannot donate H. In the preliminary spin-polarized GFN2-xTB/ALPB-water calculation, neutral S₈ accepting an electron was uphill for both semiquinones. If sulfur was already reduced, electron transfer from S₈•⁻ to dopamine semiquinone was **+0.5 kcal/mol** with separately optimized sulfur geometries, versus **+19.4** on the same elongated sulfur geometry for both charges. These are different electronic comparisons, not an activation barrier or evidence of quenching. The matched **PySCF PBE/6-31+G, DF-J, ddCOSMO water, XC grid 0, 1 thread, 420 MB configured** checks also remain uphill: **+4.58 / +8.02** against dopamine semiquinone and **+17.91 / +21.35** against the cyclic radical (relaxed sulfur geometries / both charges fixed at the elongated geometry). See the linked table for per-species resource measurements and the rejected perfect-crown point.
-
-## DATS, glutathione, ergothioneine, and sulfoxide comparators
-
-[Reaction map](analysis/sulfur-donor-panel/cell-delivery-chemistry/ROUTE_MAP.md) · [All electronic screens and raw records](analysis/sulfur-donor-panel/cell-delivery-chemistry/README.md) · [Measured speed and timeouts](analysis/sulfur-donor-panel/cell-delivery-chemistry/PERFORMANCE.md)
-
-These screens distinguish DATS activation, glutathione quinone trapping, radical handoff, DMSO/DMS/MSM and modafinil/sulfone oxidation, and formal aminochrome reduction. The deliberately coarse single-point profile, polarized-basis DFT cross-checks, and GFN2-xTB results are separate. Model disagreement and incomplete SCF jobs are retained. None of these endpoint comparisons gives a rate or demonstrates cellular protection.
-
-## Follow the reaction, not just the energy number
+- **Radical handoff is not chain termination:** cysteine persulfide and ascorbate are plausible net H donors in preliminary endpoints, whereas allyl methyl sulfide is uphill and allyl tetrasulfanide stays uphill for separated ET. PBE and PBE0 flip the small donor preference in the [matched 2×2 repair audit](src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/REPAIR_2X2.md). See [full data & load](src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/README.md) and [next-run decisions](src/analysis/redox-mechanism-notes/GAP_MAP.md#next-repair-decision-finish-the-22-before-adding-donors).
+- **Elemental sulfur and longer polysulfides:** [Full results](src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/README.md) · [reactions.csv](src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/reactions.csv) · [species.csv](src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/species.csv) · [evidence.json](src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/evidence.json). H₂S₄ net H transfer is `−12.3` / `−3.1 kcal/mol` (moving spin to sulfur, not terminating the chain); allyl trisulfanide (`+13.2 / +26.5`), allyl tetrasulfanide (`+14.8 / +28.1`), and S₈•⁻ (`+4.58 / +8.02` relaxed, `+17.91 / +21.35` fixed at PBE/6-31+G) stay uphill.
+- **DATS, glutathione, ergothioneine, and sulfoxide comparators:** [Reaction map](src/analysis/sulfur-donor-panel/cell-delivery-chemistry/ROUTE_MAP.md) · [Screens & records](src/analysis/sulfur-donor-panel/cell-delivery-chemistry/README.md) · [Measured speed & timeouts](src/analysis/sulfur-donor-panel/cell-delivery-chemistry/PERFORMANCE.md).
 
 | Question | Start here |
 |---|---|
-| What actually moves during dopamine-o-quinone ring closure? | [Three archived structures and the Skala rescore](analysis/skala-pathway-expansion/robustness/README.md). The N···C gap closes from 3.20 Å to 1.50 Å. The xTB saddle candidate has one −89.48 cm⁻¹ mode; both downhill runs hit their step limits. [Hessian-derived animations](analysis/dopamine-cyclization/mode-gallery/README.md). |
-| Does a better model turn an earlier negative result into a finding? | [Ascorbate scan audit](FINDINGS.md#2-a-screening-decision-that-did-not-survive-re-scoring). The sampled last segment changes sign on hybrid re-scoring. That reopens the search; it does not locate a hybrid saddle. |
-| What separates sulfur speciation from reaction branching? | [Sulfur donor screen](analysis/sulfur-donor-panel/README.md) · [Allium species and controls](analysis/sulfur-donor-panel/allium-rss/README.md) · [Onion proton-bookkeeping comparison](analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/README.md). |
-| What changes in the vibrations and curvatures on oxidation? | [Six matched monomer Hessians](analysis/dopamine-curvature/README.md) · [Hessian ledger](HESSIAN_LEDGER.md) · [Hessian explainer](HESSIAN_EXPLAINER.md) · [Overtones and softness](analysis/redox-mechanism-notes/README.md). |
-| Does the data establish NQO1-dependent cellular rescue or a futile cycle? | **No.** [The pathway model and corrected movie](analysis/nqo1-loss/README.md) distinguish the possible branches. The [design benchmark](analysis/nqo1-loss/DESIGN_BENCHMARK.md) tests measurements against synthetic alternatives and makes no claim about cell flux. |
-| What would distinguish repair from redox cycling? | [Radical assay design](analysis/nqo1-loss/radical-assay/README.md) · [Vibrational gating pilot](analysis/nqo1-loss/vibrational-gating/README.md) · [Comproportionation audit](record/comproportionation.md). The EPR/MS assay is not bench-validated; rare compressed configurations have not been shown to dominate rates. |
+| What moves during dopamine-o-quinone ring closure? | [Three archived structures & Skala rescore](src/analysis/skala-pathway-expansion/robustness/README.md) · [Hessian-derived animations](src/analysis/dopamine-cyclization/mode-gallery/README.md) |
+| Does a better model flip an earlier negative scan? | [Ascorbate scan audit](src/FINDINGS.md#2-a-screening-decision-that-did-not-survive-re-scoring) |
+| What separates sulfur speciation from branching? | [Sulfur donor screen](src/analysis/sulfur-donor-panel/README.md) · [Allium species](src/analysis/sulfur-donor-panel/allium-rss/README.md) · [Hybrid benchmark](src/analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/README.md) |
+| What changes in vibrations and curvatures on oxidation? | [Six monomer Hessians](src/analysis/dopamine-curvature/README.md) · [Hessian ledger](src/HESSIAN_LEDGER.md) · [Hessian explainer](src/HESSIAN_EXPLAINER.md) · [Overtones](src/analysis/redox-mechanism-notes/README.md) |
+| Does the data show NQO1 rescue or a futile cycle? | **No.** [Pathway model & movie](src/analysis/nqo1-loss/README.md) · [Design benchmark](src/analysis/nqo1-loss/DESIGN_BENCHMARK.md) |
+| What separates repair from redox cycling? | [Radical assay design](src/analysis/nqo1-loss/radical-assay/README.md) · [Vibrational gating](src/analysis/nqo1-loss/vibrational-gating/README.md) · [Comproportionation audit](src/record/comproportionation.md) |
 
-## Read the evidence in order
-
-- **[Published index of every finding](https://inquilinekea.github.io/dopamine-redox-chemistry/)** — the site front page, linking both headline results and the rest of the record.
-- [H-transfer benchmark page and charts](https://inquilinekea.github.io/dopamine-redox-chemistry/hat-benchmark.html) · [Follow-up plan](FOLLOW_UP_PLAN.md) · [Pathway gap review, P187S mechanistic synthesis, non-H-donor diversions & MD roadmap](analysis/pathway-gap-review/README.md) · [Steric screening pilot](STERICS_SCREEN.md) · [Ascorbate technical note](ASCORBATE_TECHNICAL_NOTE.md).
-- [NQO1 project video](analysis/nqo1-loss/media/Dopamine_in_Motion_NQO1_and_Radical.mp4) · [NQO1 code and data](analysis/nqo1-loss/NQO1_Dopamine_Project.zip).
-
-The decision rule throughout is the same: **an electronic endpoint ranks specified products; a saddle with verified connections can identify a candidate pathway; neither alone establishes a rate or a biological outcome.** Blank results were not calculated or did not meet acceptance checks.
-
+Further reading: [Site front page](docs/index.html) · [H-transfer benchmark](docs/hat-benchmark.html) · [Follow-up plan](src/FOLLOW_UP_PLAN.md) · [Pathway gap review & MD roadmap](src/analysis/pathway-gap-review/README.md) · [Steric screening pilot](src/STERICS_SCREEN.md) · [Ascorbate technical note](src/ASCORBATE_TECHNICAL_NOTE.md).

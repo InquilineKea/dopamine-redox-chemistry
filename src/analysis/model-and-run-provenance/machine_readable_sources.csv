@@ -1,0 +1,271 @@
+source,format,records,model_and_run_fields,sha256
+src/analysis/coach-metabolite-benchmark/COACH_metabolite_benchmark.zip,zip,not applicable,,3cd9776c7a2d81495bff9d442e828a2e92b5dfda47619adc15d4cfb81ecc202d
+src/analysis/coach-metabolite-benchmark/cga_component_curvatures.csv,csv,8,grid_level,7754a38e73825bb4c40cdc3a46532076a4dcd4e115ff3d3a42fe405d9dca209d
+src/analysis/coach-metabolite-benchmark/donor_connectivity_proxy.json,json,19,not recorded,adc3eaf828946482515b0a7a2e55d48bea6392bb9b7632cb725111a26a79aa93
+src/analysis/coach-metabolite-benchmark/follow-up/CGA_direction.json,json,nested object,not recorded,c6e0f396b323b75e5619d9d024a9ffae9c727f14e7150392c7829c9320945ea9
+src/analysis/coach-metabolite-benchmark/follow-up/COACH_followup.csv,csv,12,status,b3dce154d79b16b6c1ba878335a3077815608eeda332dc33239890df1cfec27a
+src/analysis/coach-metabolite-benchmark/follow-up/continuation/CGA_direction.json,json,nested object,not recorded,c6e0f396b323b75e5619d9d024a9ffae9c727f14e7150392c7829c9320945ea9
+src/analysis/coach-metabolite-benchmark/follow-up/continuation/COACH_followup.csv,csv,12,status,54cd368af329f5a882af4ceff6041c3d2db34ddcc196f739fb9b4dbf3b07416a
+src/analysis/coach-metabolite-benchmark/follow-up/continuation/reproduction.zip,zip,not applicable,,6900579cab3f0dfdcba8154b5b517cbc3df8647fc6ac022f71a6d67804d9a08c
+src/analysis/coach-metabolite-benchmark/follow-up/continuation/state_summary.json,json,nested object,basis; converged; wall_s,eafe64eb702d22fdb63f4ada4cb47157cf6af8494e60d6b28a0e05af4b25ebb7
+src/analysis/coach-metabolite-benchmark/follow-up/derivative_support.json,json,nested object,not recorded,1a0d54e4b334731f45f6b7c9e4806a20984577760f87cbd74a3b1ae67e6e0fc1
+src/analysis/coach-metabolite-benchmark/follow-up/reproduction.zip,zip,not applicable,,5dbaa38d67ea4d6cc7e060fc9a63f350cf81344e4c68c857fa87e9f52464d086
+src/analysis/coach-metabolite-benchmark/follow-up/state_summary.json,json,nested object,basis; converged; wall_s,5d4f227d37bf22eab103f86e5729e4b1264763c6afec79d3abd0f907d1223f16
+src/analysis/coach-metabolite-benchmark/hat_reaction_energies.csv,csv,24,basis; status,4bd53811a06c70f72b8767e3c6721b2fdc0096c8a00b5bf97272bf4f51beab49
+src/analysis/coach-metabolite-benchmark/incomplete.json,json,nested object,status,667da5283de091451dd6f2a6a529e6a83ff313ccd23f94f7c61af68e2351248f
+src/analysis/dopamine-curvature/AC.json,json,nested object,not recorded,4339e0628c91fb14cad6e203519d58d9d891503e1a59f0950f76709c4d0c1161
+src/analysis/dopamine-curvature/DA.json,json,nested object,not recorded,bcde33638f705fa6f862bc539d2cb9e6ca22906f603bd57da9539b2928f79b90
+src/analysis/dopamine-curvature/DAH.json,json,nested object,not recorded,b7107a55165b343695bc4ea916427be7b066489e882213defdd8277c280448a7
+src/analysis/dopamine-curvature/DOQ.json,json,nested object,not recorded,e0add16b3fb6202eaa68f4e340e5478a84d929932bbcd01f2d1a9f2fb04adb54
+src/analysis/dopamine-curvature/DOQH.json,json,nested object,not recorded,598981d63a08b9a4a3e32f136106f7be3a2a02f34c44c421aae155bbf5e29247
+src/analysis/dopamine-curvature/LEUCO.json,json,nested object,not recorded,8b9691b41784c6ef89d0503c1f9f79c9bdf2da59787b3e04b4544a83bb675c29
+src/analysis/dopamine-curvature/summary.csv,csv,6,charge,fb9b0853b49d8b3a010acd6b27adb832db8bcdd301156fea83b9568e27ae0ebd
+src/analysis/dopamine-curvature/xtb-matrices.tar.gz,gz,not applicable,,3878d18ba969b74f705bd8ff0ff8ed21aba051ef975c911300df834af939387c
+src/analysis/dopamine-cyclization/first-closure-hydration/evidence.json,json,nested object,not recorded,c7f1f45f63647fdd7ce8c6755ae3fe66c848db8f7fcf61efc3e48c63d1f29a9a
+src/analysis/dopamine-cyclization/mode-gallery/closure_validation.json,json,nested object,converged,cd0b0a9b34dea265ce6d8e1f396a557fb40821f207025a9b8a370e5bd2d617ba
+src/analysis/dopamine-cyclization/mode-gallery/gallery/cga-hat-vectors.csv,csv,64,not recorded,ad946ff75b65761fcfa3eee1451e8aa1abc1b38d20733220eb1b4821f76c8588
+src/analysis/dopamine-cyclization/mode-gallery/gallery/mode_metadata.json,json,2,not recorded,4cee3afa77e0289c57215b98d3438d0e9f260d25996c731ac235e16618244335
+src/analysis/dopamine-cyclization/mode-gallery/gallery/ring-closure-vectors.csv,csv,20,not recorded,cf628cb5d12fffde8adadf73a6e79e54f23f2ccca48cff39ac053a2c97b95393
+src/analysis/dopamine-cyclization/pathways-and-hessians/eigenmode_falloff_summary.csv,csv,9,not recorded,7e1614d9dabeb466926519c1465a33e4b2181c51cdb67c730b5fdd7e8dc4ab78
+src/analysis/dopamine-cyclization/pathways-and-hessians/eigenmode_spectra.csv,csv,534,not recorded,2a0ffac026074540ba87aca71bc92f1ff1c5044fc97b9209b94dc731a4820e4f
+src/analysis/dopamine-cyclization/pathways-and-hessians/exchange.json,json,nested object,not recorded,83567bd9758276cdad854e9912c4be569a611277e146876d238a1b26ff6c23d4
+src/analysis/dopamine-cyclization/pathways-and-hessians/hessian_conditioning.csv,csv,9,not recorded,856bdc80b9dd1eb4f70c226233e3ff1bfeec6140e8a3129a177098c17832470d
+src/analysis/dopamine-cyclization/pathways-and-hessians/hessian_transfer_scores.csv,csv,18,not recorded,bb2d60754c28e7d78a0db03ef2bcaa38fc0160bf1bde21e608eeeb05f9ecfadf
+src/analysis/dopamine-cyclization/pathways-and-hessians/hybrid-exchange.json,json,nested object,converged; memory_MiB; method,7ea7d1cc8780ef8b84506c773a32cf6321b218c936fa9e0dbf6458fa9a53e200
+src/analysis/dopamine-cyclization/pathways-and-hessians/reproducibility.zip,zip,not applicable,,604bb9240f996972df52cb239ffcecd708b8aa03b575faa196679b66a9f1716d
+src/analysis/dopamine-cyclization/pathways-and-hessians/second-transfer.json,json,nested object,not recorded,b86ecdbfed858097926a8159b57c02e3476e812df4110edbb7c604a9decc4bd1
+src/analysis/dopamine-cyclization/pathways-and-hessians/surface.csv,csv,961,not recorded,2c17147d9fbb4de2837638ebdc92137f06ae8d63f8393ac5023ebcc2a3407870
+src/analysis/dopamine-cyclization/primary-mode-atlas/hinge-modes/selection.json,json,4,not recorded,df229ecc59280cc22b207ae926a24c7602fceb5105a0dc5186571be8caec0cd5
+src/analysis/dopamine-cyclization/primary-mode-atlas/movies/mode-provenance.json,json,7,not recorded,583318978c539dfbf522c93b2fef088c9a42e949fb24fac12f92a6b9148408b5
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/all_overtone_levels.csv,csv,36,not recorded,d9914f8d001f0e13db497e13c01fa5d42d2ab691d6c80032f6dc6b38922edce1
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/corrected_et.csv,csv,2,method,9c1fa41d632777e0c82ee60cfe2b5ce38097a68e6ba25bccdd1afa4ad4389a27
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/dry_contact_probe.csv,csv,32,converged,88f8b45bf7d62f87d575c0ab16e10824c3b0b7ae2198da53687e260a77af5e0d
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/hinge_resonance.json,json,nested object,basis; grid,d127be98958da758dfa3a1557b8ab536e517aec4a418ef1dac9c236b34432e06
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/legacy-lda-reaction-scores.csv,csv,13,status,a9d6dd383f3e09a7f90109bef7ef212f825632d8eb5ae96dbe2d2e4e0a06861d
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/legacy-lda-reproduction.zip,zip,not applicable,,1b5c813377595638ba5b3e495558f6a1d311a7b6997f483a2172bb4b876824ac
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/overtone-reproduction.zip,zip,not applicable,,4f7968d946051be5873684fecfbc820112841f6ba75ea09581b9ff47b618eb9b
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/reaction_comparison.csv,csv,12,method; status,748c8622ae5f1d9ce774f2081a3fa575e973f15aca7b076b824b0562766e952b
+src/analysis/dopamine-cyclization/primary-mode-atlas/overtones-and-ergothioneine/relaxed-hybrid-reproduction.zip,zip,not applicable,,ca24b292d61e2ecb73c162b08aeb8acfda4ccf5fbf362433e297bc10ffb2c45d
+src/analysis/dopamine-cyclization/primary-mode-atlas/primary_modes.csv,csv,40,not recorded,bc43f76d87b38d8a0385f551561680ed5d69f2680c9543aa2794aecf0c78c43a
+src/analysis/dopamine-cyclization/primary-mode-atlas/spectral-gaps/closure_hybrid_curv.json,json,nested object,not recorded,1e379008c9f4aee4c7bdad5822176c5878fcd6b20627028718672fd749ff0a44
+src/analysis/dopamine-cyclization/primary-mode-atlas/spectral-gaps/dopamine-vibrational-spectral-gaps.csv,csv,9,not recorded,c5be78d07dbe35d224d460966ab111fc0e4d6e35cb0f8576d31e6a7fc9a81de4
+src/analysis/dopamine-cyclization/primary-mode-atlas/spectral-gaps/eigenmode_spectra.csv,csv,534,not recorded,1652e6b7e41c2e598178487a90c9f7dff768f5a3996cd91ab14427b8f946eeda
+src/analysis/dopamine-cyclization/primary-mode-atlas/spectral-gaps/hybrid_partial.json,json,3,converged,5af0e605ce85cb3624b17bd461a1831749212b83da3c9f7bb35790fa71e9374e
+src/analysis/nqo1-loss/NQO1_Dopamine_Project.zip,zip,not applicable,,54d9b8883403f7088c4ac7b5f3abeda64590f1815a8dde83b8d2b459b7f7280c
+src/analysis/nqo1-loss/flavin-one-electron/hybrid-results.json,json,nested object,basis; configured_memory_MB_per_point; geometry_source; measured_wall_seconds; model; peak_RSS_MiB; solvent; status; wall_cap_seconds_per_point; xc_grid_points; xc_grid_preset,7e962077b61b041f33bfb88cba138befba6b5418616f7e9a3cf5d20f8eb783d3
+src/analysis/nqo1-loss/flavin-one-electron/inputs-and-scripts.json,json,nested object,not recorded,3bc94ca116daaef7fe46eed4ee110f7f39471d58ccad5d913e249ee8eccf594e
+src/analysis/nqo1-loss/flavin-one-electron/semiempirical-results.json,json,nested object,charge; grid; memory_load; method; multiplicity; peak_RSS_MiB; solvent; threads; wall_s,b5287fae9e4f24aa7a7b9c8caad04e9a15c975a4e17380ebb7fdc941c78de543
+src/analysis/nqo1-loss/one-electron-pilot/compact_results.json,json,9,charge; geometry; method; scf_cycles,949ac17a28683102859d3b505dfacbb653114891038dff2fb894cdd3471ffcc9
+src/analysis/nqo1-loss/one-electron-pilot/summary.csv,csv,4,not recorded,4445f50859d6297379d29dddb036f964609769cdd4fa86e7095dcc7c132c736c
+src/analysis/nqo1-loss/radical-assay/Radical_Assay_Development_Kit.zip,zip,not applicable,,9318216108dfe3136f2ecd40dafd91c55d3472fff4d49c20e7601eb7f36621c7
+src/analysis/nqo1-loss/results/assumptions.csv,csv,12,status,553a5a5914d135c93454caeba9e2a34db3155bf5b476c18340ac7a4fbd65ece5
+src/analysis/nqo1-loss/results/design_summary.json,json,nested object,converged,b98b684116c4c8677248ab4028b8177061269b0f7cab26b19fe5df5417cefb9a
+src/analysis/nqo1-loss/results/design_trials.csv,csv,192,converged,7516f7fba03c6d1103b6e40e8f0612f1a9f2881196e3da36497ceca3adcb7d59
+src/analysis/nqo1-loss/results/noise_2x/design_summary.json,json,nested object,converged,a3d00d84e8c5e03fc226ddb4564f158d00ee87c7be72f920823fd7e75cd64b1a
+src/analysis/nqo1-loss/results/noise_2x/design_trials.csv,csv,192,converged,98421cc2084cdaf08e2a8637614264b0417cd4f65abb562913ce37ca17438e81
+src/analysis/nqo1-loss/results/radical_route_sweep.csv,csv,961,not recorded,3eb67268c9b843c9d6d8be42a6f00d2faa0108eb5df5dcab5b98664485efe2f6
+src/analysis/nqo1-loss/results/summary.json,json,nested object,not recorded,171cc0d4f23935b85f36405b5c4e721e3b8256fb9900466af1824a43aea05766
+src/analysis/nqo1-loss/results/sweep.csv,csv,245,not recorded,29e1cc2e278eaaeeb8249530e9acc3c0f55b4cd0fbb691371aecc70ce7e213f7
+src/analysis/nqo1-loss/results/trajectories.csv,csv,3249,not recorded,6e32a8e4342586005008fd8e436aaa36dbd3808ee2f27591c8043d080ee3cc0c
+src/analysis/nqo1-loss/vibrational-gating/HAT_Gating_Reproducibility.zip,zip,not applicable,,e94fa137e1f592ca1cadd3ef6eb076b1ffe99182c2cf1d6bb42141528a5f7e24
+src/analysis/nqo1-loss/vibrational-gating/follow-up/Gating_Followup_Input_Kit.zip,zip,not applicable,,e75705315930dd4b303fce4e119c4ace73cdfce3936b3fd785ae25b9bc61e9b7
+src/analysis/nqo1-loss/vibrational-gating/follow-up/attempts.csv,csv,6,converged,6341360c1818f8996f72182feda885b28931bd5b0acbfb04065a74a6c91c4a5e
+src/analysis/nqo1-loss/vibrational-gating/follow-up/dot-vm-pilot/basis-check/basis_comparison.csv,csv,8,charge; basis; converged; peak_rss_MiB,77f616aca020d3aca86a7aea746b9b6c0f8f37f093f8115d0844e3eb840c480d
+src/analysis/nqo1-loss/vibrational-gating/follow-up/dot-vm-pilot/complex_attempts.tsv,tsv,5,basis; solvent,07afc4a5fc060e2ab1cf0fdba42c0feb09862e4e815f9bc2d955de2df4a08293
+src/analysis/nqo1-loss/vibrational-gating/follow-up/dot-vm-pilot/fragment.jsonl,jsonl,2,charge; converged; peak_rss_kib; spin,2762d13c803d21ba7eaa8e4b24766907741bb1a33e0f18ef8ebbb3c8292f2568
+src/analysis/nqo1-loss/vibrational-gating/follow-up/dot-vm-pilot/matched-cuts/matched_results.csv,csv,4,charge; basis; converged; peak_rss_MiB,5c59b683e369047e51c2a4a0c3964b3f1ba8ac5beaa8e259b1bf0d4123ac9bf0
+src/analysis/nqo1-loss/vibrational-gating/follow-up/microstate_population_sensitivity.csv,csv,3,method,3fce249f2222238ec7873c0bfafbe91e343dfc7c4bd294fdea372e4e64e8851d
+src/analysis/nqo1-loss/vibrational-gating/follow-up/microstate_recalculation.csv,csv,12,method,f270b74394279724625f67d4792ae6898a1ea6f859970a5262b16a16a1b1d6b5
+src/analysis/nqo1-loss/vibrational-gating/irc-softness/irc_frame_index.csv,csv,50,not recorded,70118270e5edb306492aa6e88363c2d8d30a366b8680856985c2c318e86d1213
+src/analysis/nqo1-loss/vibrational-gating/irc-softness/softness_irc_pilot.zip,zip,not applicable,,ba5812a7e0aa1a74f715af4d8efc281c7fb3e00ff12446270ab28168f392bea3
+src/analysis/nqo1-loss/vibrational-gating/meta/component_curvatures.json,json,nested object,method,4ee628de6994aa1fe9cd1f9006d7283bc86f48e5b8d71cfa18f160cb0676b96c
+src/analysis/nqo1-loss/vibrational-gating/meta/curvature_ROHF.json,json,nested object,converged; method,3dab5926c3051e4d1efa1503a90f7635a17ec8b801bbe0a0ccf942b4bd66bb3a
+src/analysis/nqo1-loss/vibrational-gating/results/CGA_irc.csv,csv,50,not recorded,3f3b202c76e64cbbfaffe5d17459dac150217f89137854921ed6d9259a2ae1d9
+src/analysis/nqo1-loss/vibrational-gating/results/CGA_quadratic_distance.csv,csv,17,not recorded,215b8d44c4b92c96098e0ef17f1316e4986a9297e553bb9339ea6601f7ebbcf2
+src/analysis/nqo1-loss/vibrational-gating/results/SQA_quadratic_distance.csv,csv,17,not recorded,a628e0d9c8cb343c0797f056066914883fcafda5f335540d801113fa75882058
+src/analysis/nqo1-loss/vibrational-gating/results/finite_window_summary.csv,csv,2,not recorded,11124e081eafc16576ebb87ea00193216a39bef810f9a3718841be010d44f4a6
+src/analysis/nqo1-loss/vibrational-gating/results/results.json,json,nested object,not recorded,15b00cf46f2cd30560fab004041645604a3fabbaf8e7f1938e82cdb3721302d5
+src/analysis/orca-run-ledger/instrumentation-smoke-monitor.json,json,nested object,peak_job_scratch_mib; peak_process_rss_mib; status; wall_seconds,b85f2273f8f34c6df74e4f5a5ea814df9b466f1f22a6aaa8197ceca9295c6c90
+src/analysis/orca-run-ledger/matched-correlated-reference/workstation-inputs.json,json,nested object,not recorded,de085f62f9a33491282042f736f1b509a0282e5211a125b6d51dc80126f39513
+src/analysis/orca-run-ledger/orca_run_ledger.csv,csv,147,status; method; solvent; configured_grid; orca_reported_wall_seconds; watchdog_wall_seconds; peak_process_RSS_MiB; peak_job_scratch_MiB; scf_cycles,efa4eb2ad2c5bc04b08547c3f7ccbf4f6695f965f5050a192d2e1352a69e947e
+src/analysis/orca-run-ledger/summary.json,json,nested object,not recorded,423316e6611915a4a4049b3f68e957100692bedb232f263c5c5f51299087a510
+src/analysis/pathway-gap-review/QUEUE_POLICY.json,json,nested object,status,aa276b225b1b5b19954d4bff0403355c34845c9ef04d021f6d5587c1c6112e1b
+src/analysis/pathway-gap-review/cysteine-perthiyl-contact-pilot.json,json,nested object,converged; method; peak_RSS_MiB; threads; wall_s,5fbde3ab1b27709b8a664bfae6ca6586d203c8f5a4fbe26a8ba766e6c40c8c53
+src/analysis/pathway-gap-review/diversion-gate-reanalysis.json,json,nested object,not recorded,068445f659682f5cfbf73795015740acef91b984b3727ee048e23caead31bfd0
+src/analysis/pathway-gap-review/gst-phenol-exposure-baseline.json,json,nested object,not recorded,643c54637785b79f8262c22a784ec9899d3625c3efd41f84694644332278f286
+src/analysis/pathway-gap-review/gst-phenol-probe-radius-sensitivity.json,json,nested object,method; peak_rss_MiB; wall_s,921d8c0b526f25bff89fe805cdf822fddd6f536b69a4a099e9871f328fab132f
+src/analysis/pathway-gap-review/radical-handoff-or-termination/reproducibility.json,json,nested object,not recorded,e48685bf354a28b6a8eb63387a0193857656eebdf4372835848383e6d4b866b7
+src/analysis/pathway-gap-review/report-08-md-addendum/computed-results.json,json,nested object,charge; engine; method; peak_RSS_MiB; threads; wall_s,047532ecdfe18dea98514105045d013bb590ee462c29e873d3d09a73a046dd00
+src/analysis/pathway-gap-review/report-08-md-addendum/run-metrics.json,json,nested object,not recorded,b5f28eb43006000c221e6ba96f1c849ce7ed7f7ee26f84747f8ff422b23c1a66
+src/analysis/pathway-gap-review/report-08-md-addendum/scripts-and-inputs.json,json,nested object,not recorded,157ea25d5c2202ab21533b2e02b0ca566903eb68d55ffd2b0534471cdadf1c93
+src/analysis/reactive-metabolite-screen/ortho-results.json,json,nested object,basis; charge; multiplicity; peak_RSS_MiB; solvent; threads; xc_grid_level; xc_grid_points,13f9b60a6f9834119725006911f43e6ab83228880b55799a711c6a4ed94bbe99
+src/analysis/reactive-metabolite-screen/para-results.json,json,nested object,basis; charge; multiplicity; peak_RSS_MiB; solvent; threads; xc_grid_level; xc_grid_points,d6859cd3cc96cf32b7004b6c0c64b1d7e71c733f2a6e000dd695302baaa590cb
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/evidence.json,json,nested object,not recorded,05fcf0c0612d7504f95d35620581d3d8d8a20351b28ebaa867990f233419d48b
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/first-hop-matched-pbe-endpoints.json,json,nested object,not recorded,646dc8e417ba5fc632bf1b148dc6f5bd40c2285ea27e1d7573ccd499f0e4668a
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/first-hop-sensitivity.json,json,nested object,not recorded,2050494e3d63fcf4f8b33300e62419a52f0128b8ce5a14c4a0168211e98884a5
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/first-hop-stationary-point.json,json,nested object,wall_s,67c8197fe93b413ac251a91667ad7b8dc849693b2fd402ed0e75f033011a1f8c
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/native-water-relays.json,json,nested object,not recorded,34016b74bfadb3da25e1af00fe37bd8bc82319a8b42fe7b78e33d99a9b2a240c
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/pbe-evidence.json,json,nested object,not recorded,8617c03a9f38a5f4e1ab8092368dee9594b2c21e1a8e3efeab3f4c57bbfd90a4
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/preorganized-water-and-pbe-force.json,json,nested object,not recorded,50d61b9051e598b452190d0e816d6e8820f4d9b3a10ac2d5bfdc55adb946fbd3
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/quinone-methide-evidence.json,json,nested object,not recorded,140991e9564ee68b34732045a39f219a4f004a091c7799fdd8925e2fc1e2b76e
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/waterbound-pbe-second-step.json,json,nested object,not recorded,dbe9428c4a07673a8af94d8cbe605b9257bd6a8b0ea32ffce858eee6c68ac560
+src/analysis/redox-mechanism-notes/aminochrome-dhi-endpoints/waterbound-pbe-small-step.json,json,nested object,not recorded,c6d0241ca3ef44c44397db3f4c9df8b2aaa6dbd20fdf7cff0e27a7df36a9afd6
+src/analysis/redox-mechanism-notes/archived-orca-manifest.json,json,nested object,not recorded,dc43ad315d469af2d14f1642c63a65e5a25ccb61d49fe82e0d320e656d269712
+src/analysis/redox-mechanism-notes/dopal-branch-evidence.json,json,nested object,not recorded,b40f82ca1f053da69aa34a61f4ec60138edcde503a2a89cd17de66101dbdebed
+src/analysis/redox-mechanism-notes/dopal-covalent-hydrate-pbe.json,json,nested object,charge; converged; method; peak_RSS_MiB; spin; threads; wall_s,95665876d591836bf9eedd414f3177f2dedfb4b8ab12d2586bb53f0d3ce1f82f
+src/analysis/redox-mechanism-notes/dopal-one-water-pilot.json,json,nested object,charge; method; peak_RSS_MiB; threads,3cc6ea28e8084c9d90ef58f1bdb32dedad9a9a9bbf7969c8c392af2fd1adbe43
+src/analysis/redox-mechanism-notes/dopal-pbe-endpoints.json,json,nested object,charge; converged; method; peak_RSS_MiB; spin; threads; wall_s,dfb49dae0819febf66208c3a817c4fd5b65044544ddf5194afe1a64cf476428c
+src/analysis/redox-mechanism-notes/mapped-pathway-pilots/ascorbate-encounter-frame.json,json,nested object,not recorded,0c8be2fcd084a6bddf27707b36f8499a4e0cdb30ab4b8ed551da8e90a256811d
+src/analysis/redox-mechanism-notes/mapped-pathway-pilots/ascorbate-matched-frames.json,json,nested object,not recorded,984155e33b49ea23b9672feaa563204f13e20fe13fcab6065c6ffe84f8483a96
+src/analysis/redox-mechanism-notes/mapped-pathway-pilots/evidence.json,json,nested object,not recorded,8a2a8aa2c1452b7c26fe990dd438b778782c969dbde387161982e0d4f9e02be4
+src/analysis/redox-mechanism-notes/mapped-pathway-pilots/exchange-checkpoint.json,json,nested object,not recorded,4d12cbd92784d591c4beab02564c74d8d0e3ddf936b30ff0a53cfa58cdf765d2
+src/analysis/redox-mechanism-notes/mapped-pathway-pilots/glutathionyl-reoxidation-step-probe.json,json,nested object,not recorded,6e8737ac053eb22e40af9dc44196db0092980a50bba60b1399314af9d5a3d3c9
+src/analysis/redox-mechanism-notes/oxygen-repair-benchmark/benzoquinone-fourpoint.json,json,nested object,not recorded,6dcdc1c4eda70ba397dfac1b96dece7c5599bc63bccd53af31ae9280570c2ef0
+src/analysis/redox-mechanism-notes/oxygen-repair-benchmark/hydrated-oxygen-evidence.json,json,nested object,not recorded,c994be85860c58c68bc22384969ac4bcb2602091e8df4b13b85cb2f7dd480e9d
+src/analysis/redox-mechanism-notes/oxygen-repair-benchmark/initial-checkpoint.json,json,nested object,not recorded,5bceef28f14e347977f7e836f95515b56858eac061569aff16f2d5441466eb3d
+src/analysis/redox-mechanism-notes/oxygen-repair-benchmark/matched-cluster-cycles.json,json,nested object,not recorded,7545cb27c9b402138389e3cf3d95ab6f3a6da1270795b7a2fa922119d775076e
+src/analysis/redox-mechanism-notes/oxygen-repair-benchmark/quinone-vertical-evidence.json,json,nested object,not recorded,afa7ebeaf6e9b86d89551d48fcdf28402a3d52eade33dcf3072016b9203a267c
+src/analysis/skala-pathway-expansion/contrasts.csv,csv,1,not recorded,ac5f0cb0f16750d4f48db6a4987f33a99f9acc59c912c0f7ee73af34648ed438
+src/analysis/skala-pathway-expansion/robustness/CLOSE_XTB_water_compact.json,json,nested object,basis; charge; converged; model,f7c15caa1a8b158fc3ab5321dbbb9709062505fa21d76b6a718f06da356f1ad0
+src/analysis/skala-pathway-expansion/robustness/DOQ_water_compact.json,json,nested object,basis; charge; converged; model,5e339ba892e17112628ebdc2ec9cd70a3413eeac2442bd771773c92c12793deb
+src/analysis/skala-pathway-expansion/robustness/balanced_contrasts.csv,csv,1,model,d761aca2841bdb5c3fd7df2ecd345640c31a3b5841b868ad0f7c9e751d0cd39d
+src/analysis/skala-pathway-expansion/robustness/verified_energies.csv,csv,2,model; basis; solvent; converged; charge; multiplicity,98276f362f6b094b26481a4312449c9f37829d046036043d81dcf8847520ea7a
+src/analysis/skala-pathway-expansion/scores.csv,csv,4,charge; multiplicity; converged,f6c92e7e0ef9dbf52664850adbde27f00e5a644f6a4741563499273e77930e94
+src/analysis/skala-pathway-expansion/skala_expansion_inputs.zip,zip,not applicable,,1c4990d8c3cea97e18ad15b3c765ea2bcf03776bcba354f17acd4a2283b03a1b
+src/analysis/sulfur-donor-panel/allium-rss/Allium_RSS_reproducibility.zip,zip,not applicable,,1c497c3dda452717ba338af1dd0f6ac09332f51b8ba29ad07443145d3a536dfd
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/Allium_glutathione_reproducibility.zip,zip,not applicable,,151b33144cc5390d50b7bfcd858353ee4c9fb471cce13812fad77bf14719a4b1
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/branches.csv,csv,36,not recorded,daadbf7cccfbfea448ac6806925387fec8de06be2255cf64132efaf5ec96ea66
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/contrast.csv,csv,12,not recorded,01d273a933a52c59ce298e483b7bb2d8aee00bea4ebad6d869f05fa4ae7042eb
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/exchange_comparison.csv,csv,6,functional,5ba302eee9a023019ddbc357ce9d5e11fbd7bb0e51833e9e694ce22950acaa8e
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/exchange_with_skala.csv,csv,8,functional,4831764d3495c7abe44e8a5f88ce5b9ed3395b9116fec6586ed36e55315ac627
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/onion_COACH_DFT_reproducibility.zip,zip,not applicable,,4167817d4eb21466c4ee8bcc9b1385dbd061ef6d99df4ed14a6f254acf75c3cd
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/hybrid-benchmark/skala_cpu_reproducibility.zip,zip,not applicable,,f185171c2eaee6cfa95578c18c5d1a37216793e6bc3eb04f40568f232a62d425
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/path_points.csv,csv,125,model,598aac2619b0c13089224c0603127e4138e8cffc46fa14cf4c897917e95739b9
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/pbe_contrasts.csv,csv,10,not recorded,a52bd8d1a73773cf423aa9b1edee537af95eee1f5f65d621cca8b29fb1b2c242
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/released.csv,csv,17,converged,1959fdff62c11ef6fb8c7f449a2c6fea30b7c63b28ba572f5f3f2969bf0ed4bf
+src/analysis/sulfur-donor-panel/allium-rss/glutathione/released_product_graph_audit.json,json,2,model,ceb492782a19fd1baf5e9a0070024d0a5a6c3d1ccf0ccee0b480b4f56006f0bf
+src/analysis/sulfur-donor-panel/allium-rss/path_contrasts.csv,csv,30,not recorded,ce6e93242d7acfab06b6f3e1b4d086aa636d8eb746bb39756e402f774285b6db
+src/analysis/sulfur-donor-panel/allium-rss/pbe_contrasts.json,json,8,not recorded,4d1d0529b4f39b1feced44099ce77403cd1901c7a2bd253e4b1b289330239509
+src/analysis/sulfur-donor-panel/allium-rss/pbe_reactions.json,json,14,not recorded,71a32be901ac1c740fcf4bf4893cdd46011c8837db0d4fc6a614eaac8d933389
+src/analysis/sulfur-donor-panel/allium-rss/reaction_energies.csv,csv,52,not recorded,0e75dabe6f26273b6f6eb28894802c65424df1001f4fa5ec55c2a9e01fbe260a
+src/analysis/sulfur-donor-panel/allyl-polysulfides/Allyl_polysulfides_reproducible.zip,zip,not applicable,,932ab35ec042420c55ff7fc927a0aa58d14df71741ba8baef2e154a2a82eff48
+src/analysis/sulfur-donor-panel/allyl-polysulfides/alkene_matched_endpoints.csv,csv,47,not recorded,dc3e324d14476cf88ae3b69b499c11670c1f06325e195382a81ea0212d9ab123
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/band/band_analysis.json,json,nested object,not recorded,e18c8a9afde96ae2196f3067a66ebe05148bce898194e831b15788fc8724ac7a
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/band/run.log,log,not applicable,,adb4dbb1697766d757c99fd0c8b5125816fc4787cd13acee5912c781b4fb4cf0
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/band/wide.log,log,not applicable,,1feb54fbbb2ff5b31e627848a55dd0c100848000fe6d570d5bc1942f9c578ba1
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/xtb-search/AA_Me1.json,json,nested object,charge,06e3a248c8d6bb1f49c3208cf5499ac3af65f1d178674d7a3ca7aa92b2e7aeea
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/xtb-search/AA_Me2.json,json,nested object,charge,6ae0efef4dce0653474bf2661b6783336d35e895c4ea7725ad392f6b4f4b040e
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/xtb-search/AA_tail3.json,json,nested object,charge,17ac7b8014ba168dcc7fbd11ab8aafc2f130b979168c4d5f80c557e282c43895
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/xtb-search/AA_tail4.json,json,nested object,charge,69435b41906dfe3fd2c5ef27873960838af0c2b5afc0cec8204fd959e884d2d8
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/xtb-search/contrast.json,json,nested object,not recorded,da9e763a8eb0d2c01617174d96bbdbbfbe9ee46bdaab3ca7226992c9246385b2
+src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer_sensitivity.csv,csv,6,not recorded,97e813805e2a3b4779a3dfb6e17a87ff4ca883cb6be8784e97a623fce6a8b28f
+src/analysis/sulfur-donor-panel/allyl-polysulfides/four-species-basis-ladder/four_species_basis_ladder.zip,zip,not applicable,,36c817cd8bea6db59cd2f1912e5a5225950d4e14496c3e59e6e91b3212653fbc
+src/analysis/sulfur-donor-panel/allyl-polysulfides/four-species-basis-ladder/ladder.csv,csv,3,model; basis,995b45f046cb8ee5be20d6082e7e85f1483f6f8db39967a59ce6c1ac8e240269
+src/analysis/sulfur-donor-panel/allyl-polysulfides/four-species-basis-ladder/species.csv,csv,4,model; basis; peak_rss_kib,b9fdbd54d92cfbe89885dce6f3307450d3e460171919550e6b9986c6464037fa
+src/analysis/sulfur-donor-panel/allyl-polysulfides/local-conformer-ts-pilot/conformers.csv,csv,102,charge; spin; status; peak_rss_mib; wall_s,926ce1df6973e6b0640adcbaea9f0c3fa2e556bff0219db455865f51166af655
+src/analysis/sulfur-donor-panel/allyl-polysulfides/local-conformer-ts-pilot/ensemble_contrasts.csv,csv,4,not recorded,f94a6efad4b91c13506754cf0e9ebacf1b45c2d062e009c5835a5363c255f791
+src/analysis/sulfur-donor-panel/allyl-polysulfides/local-conformer-ts-pilot/inventory.json,json,nested object,charge; method; spin,0302aa014cb9bebddfa86d0e6d7bb20aa778f82c9d6fb2279c3670707090735c
+src/analysis/sulfur-donor-panel/allyl-polysulfides/local-conformer-ts-pilot/local_conformer_reproduction.zip,zip,not applicable,,000e6637d1c3019b5c276004a3a9a2a8a3b094a1018db669554ba3f784f286e7
+src/analysis/sulfur-donor-panel/allyl-polysulfides/local-conformer-ts-pilot/ts-monitor.json,json,nested object,peak_job_scratch_mib; peak_process_rss_mib; status; wall_seconds,9c93bdd98ce55968d7de4bc89536a9cd79f610716bbdf8d4e26e94f1c293eeb0
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/accepted_electronic_energies.csv,csv,138,model; charge,51a218df5f9b7e04f222c0d0c0fdc590ab7d292ce6870479191a89b4555ad3d3
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/allyl_minus_propyl.csv,csv,6,not recorded,59d8facc21c44f8da9cdce02498a10d968c2cf5f4c214d8306520bb9bd291a55
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/branch_contrast_comparison.csv,csv,24,not recorded,55b988c7e10d5577b5a9a95fdaf8212d1f073b14488435d27427ca4c52fb7544
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/cys_hybrid_attempt_status.csv,csv,5,not recorded,8e8cae102fd356853b440cffbec0969fd168fcd32801ac581714a49bb1cc3a71
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/cys_skala_attempt_status.csv,csv,3,not recorded,94a6cc270570cd2f1ade91c0da871f362e41099d364a2d727b159b354b1562f6
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/pbe0_attempt_status.csv,csv,2,not recorded,eaf686eb6bca287f45ff9283fe6f150883e3cd67dc2f9821d19846bceaa18323
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/polysulfide_reproduction.zip,zip,not applicable,,83f94eca30ec8c04921e763a73012ee912a8cf08347d2be93d9ba1204638bc60
+src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/reaction_energies_comparison.csv,csv,46,not recorded,fc040821f7fd93065f4e11ad43d7470e1187527fdb945548f2a97efd671cfcd2
+src/analysis/sulfur-donor-panel/allyl-polysulfides/orca-s4-validation/orca-tz-checkpoint.json,json,nested object,status; version,0d851a94582a255692dc9f622460571a913dca689294f2f046a4726362e00045
+src/analysis/sulfur-donor-panel/allyl-polysulfides/orca-s4-validation/orca_s4_validation.zip,zip,not applicable,,f9f5a4e892498401def1f654b4b53a7119e56c3ad7780cd05ee557cedd0eddd5
+src/analysis/sulfur-donor-panel/allyl-polysulfides/orca-speed-test/orca_speed_test.zip,zip,not applicable,,e9f273c9ebc35e70ecec0b0d44b0d769dbc10c67bb7a803e5e0b534463c13817
+src/analysis/sulfur-donor-panel/allyl-polysulfides/paired_contrasts.csv,csv,24,method,c78ac52315005241b1c6467458b238ffb088136e37940abfd03bd4aeee7eebe0
+src/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid/AA_Me1.out,out,not applicable,,192eac57a6ae48a313b8f0f7080941a03679d9a355ac87e0eafb623823f64d07
+src/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid/AA_Me2.out,out,not applicable,,458cf6dd3fde6b1c9dc3a4f3082e041e857254e434e282b0228644faf7e26d50
+src/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid/AA_tail3.out,out,not applicable,,9af6a3a523708b54da94be740e792e3692225b7c222cdc86c9f869d1492322f9
+src/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid/AA_tail4.out,out,not applicable,,98dce9531d97f979151eb54b48b14b4a79e3a8cd9158dd48edbc35fb438ea0fe
+src/analysis/sulfur-donor-panel/allyl-polysulfides/revdsd-double-hybrid/run.log,log,not applicable,,e9b2457a6eedb3373f108f618483e34670744f27ec3bacc3b9acc3c06d358bf3
+src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/adduct-results.json,json,nested object,charge; converged; grid_points; load; model; multiplicity; peak_rss_MiB; threads; wall_s,c63d87cab05a0b18841eed2a18e121cb9dbf60f5814f150d52568e9fc3ef641d
+src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/pbe-results.json,json,nested object,charge; converged; grid_points; model; multiplicity; peak_rss_MiB; per_point_wall_cap_s; status; threads; wall_s,92398e4d18c795fb6ccb7c57158ac0695f748e2fb54e2d5ee11e8aa2aa194867
+src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/reproducibility.json,json,nested object,not recorded,40844df55b426728461afebaa710b88c4b7f07369d0ffc38467692408919aeb2
+src/analysis/sulfur-donor-panel/aminochrome-radical-fork/pbe-reconstruction.json,json,nested object,charge; converged; grid_points; max_memory_MB; model; multiplicity; peak_RSS_MiB; threads; wall_s,1713edf290e13d3a2038c1b7b8abe15935a80743be7df04f780e4c080ce20cc3
+src/analysis/sulfur-donor-panel/aminochrome-radical-fork/reproducibility.json,json,nested object,not recorded,86f4991fde28970c20d633430608952e3a22fe0bdfcfb11645f68b35aca38f72
+src/analysis/sulfur-donor-panel/aminochrome-radical-fork/semiempirical-results.json,json,2,charge; converged; load; model; multiplicity; peak_RSS_MiB; threads; wall_s,4c80fe1890198d7ba37b3dc4fc623cbfc272286953c2d854a2265705829f7c06
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/allyl_saddles_allylSSH_DA_SQ.json,json,nested object,charge; geometry; model; multiplicity; peak_RSS_MiB; status; wall_s,bd067ab420fcffe7cdeaf0d1c7229ba6bc3b2998da04d2526f9e7fc7a7c7c358
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/allyl_saddles_allylSSH_LAC_SQ.json,json,nested object,charge; geometry; model; multiplicity; peak_RSS_MiB; status; wall_s,5c0d9196985fac7f1dd1e812091f64c7652e7e8a8c99c9df1368185d7f07a9b0
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/allyl_saddles_compressed_allylSSH_DA_SQ.json,json,nested object,charge; converged; geometry; model; multiplicity; peak_RSS_MiB; status; wall_s,37573d93c19fc43e2eff47e0984c2cab79708237a2ba9606d6ab223bca070b52
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/allyl_saddles_compressed_allylSSH_LAC_SQ.json,json,nested object,charge; geometry; model; multiplicity; peak_RSS_MiB; status; wall_s,75e33ffa28d258aaec6c8f14ed22998a3ac710b5bde6c560b8cd62671ccee1ad
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/ascorbyl-second-step/evidence.json,json,nested object,not recorded,3584cab2c321821a2659c562930338792843ec80de1a1e2a871e78d54fd82742
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/ascorbyl-second-step/hydration-evidence.json,json,nested object,not recorded,5420b38f1d3b13da40c24d85e6aa5d3792911ca37fba731ab09948b7fa47a69e
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/contrasts.csv,csv,42,not recorded,329fd7f0d3f339c18b08b2be84231dc5bf43279ac75a6a5db562108e82028539
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/double-ended-h-transfer/evidence.json,json,nested object,charge; converged; multiplicity; peak_RSS_MiB; status; wall_s,27fc7f930e6a4efa9ca7b0a06c09662fc704ef2e88fa69eaec6422d33a22e08e
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-1.json,json,nested object,charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s,a0ceba90e468aca5a559c143b83fdf54ae18105042164375b4f57e7127a67193
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-2.json,json,nested object,not recorded,5214a71ebe7399ef77b42c62afba736bd62ea6c837abcaeedc45236169d2840a
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-3.json,json,nested object,not recorded,96179e57a77bfa5236bdb652422d7afc81ae511bb253409aefc7f64908b0fe3a
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-4.json,json,nested object,charge,fe8302a5bc11ffe4606b39b0558fe18937a67e2b0bbd54b00ca7ca0d80b7ddcd
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-5.json,json,nested object,not recorded,eb60ed15338ab77a51041d0ffbdd402d01dd9b932c91c83b0b18c0c8fce45313
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-6.json,json,nested object,basis; charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s; xc_grid,0b64dee6d290bb5217532c406f3b52ee75a0f47cef3040ecc25192cf98413211
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/evidence-7.json,json,nested object,basis; charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s; xc_grid,4bd7523b3e50c4fb8bc710bf1619e53c26051ff6cd677b71e08788fa13302f95
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/fate-dft-final.json,json,nested object,charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s,a3e3c725328f2795267e86aa7676435035b7d24a6ce663bc99457049ecbfa22b
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/modafinil-evidence.json,json,nested object,not recorded,30c98734da4b58122784eff213e26149e783b90d0dad1aec3bcc34e6a2350397
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/evidence.json,json,nested object,not recorded,5ad6b464bc9b25f645edf1ef9d912a413a6006d45c822fb94b2e35f4c8fe4ced
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/extended-force-scf-iterations.jsonl,jsonl,29,not recorded,18a68861b8272830c9f0909f4840e03b09400fe7dcd0d04b8e2d5dc57b367312
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/force_grid_response.json,json,nested object,grid_points; model; peak_RSS_MiB; threads; wall_s,b086b8b3cf8360ca3f2415c63deff3343b7f0a3879f8f7984f5c25404f585ac6
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/force_only.json,json,nested object,grid_points; model; peak_RSS_MiB; threads; wall_s,011b6696fea65859ab037f9289004d1f499bb69f33a0096e50e6436a93f22daa
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/heavy-relaxation-interrupted.json,json,nested object,not recorded,314cca1671642a1ec489d1578dd7317d4427eb1b184e4549b385ab37fa3e3399
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/modafinil-path/uncapped-search/resumed-force-check.log,log,not applicable,,f93ad5c675329d5f02eb2104fbb9690f13fdd2454d7a81c5a4d47e955a572153
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/nitroxide-controls/evidence.json,json,nested object,not recorded,835c5acb1fb4c88d11e90337953036a70af68a52c3e15df34f2aa39a662394fb
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/polarized-basis/evidence.json,json,nested object,charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s,0764bd0decce9696ea6be135932f1e3ac217124500c0249ec3f1a3d2c11f12d3
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/radical-fate-scripts.json,json,nested object,not recorded,222130ae21e76f3fba08055ebb5d0eea136e700b6f272e9b11536298e4b87714
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/recombination-path/evidence.json,json,nested object,not recorded,bb721fad949b923f1370d2843d9d8a377193d9c8d0860b6c5dad6e5c8d96adfa
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/relaxed-h-transfer/evidence.json,json,nested object,converged; model; peak_RSS_MiB; threads; wall_s,c910d64146a3f62a6fd072c9341f126c31b35b6faaf65a5693612f4e384aea49
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/relaxed-h-transfer/points.csv,csv,80,grid; converged; wall_s; peak_RSS_MiB,319d710b61e6faeb41d11431f41b7e110b7849ae3d3f9ec5ae35b44df5c63181
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/species.csv,csv,22,charge; converged; max_memory_MB; threads; peak_RSS_MiB; wall_s,9a1a76f0a7ff86ec13ef3a6c5ded8bac14e54a3c1b5ad2087b1d507c1d00e8ce
+src/analysis/sulfur-donor-panel/cell-delivery-chemistry/standard-controls/evidence.json,json,nested object,charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s,178bfe9ea6cf427d80e8bfb697fa5719ab9049b1ee72beee451321ead2017420
+src/analysis/sulfur-donor-panel/dhla-aminochrome-encounters.json,json,nested object,not recorded,f2f4b38b542158b4515af0952ca465efc075ab257812bf1eea2669cbee5999ea
+src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/evidence.json,json,nested object,charge; converged; max_memory_MB; peak_RSS_MiB; threads; wall_s,20db8490705ba314611c5a17b734874bb57864795929b9d50d1f1eebf6714880
+src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/reactions.csv,csv,14,status,18b2e74ec7c44851a11b345af7eed434b2636cd339cc4ae7eb07076b1e89be64
+src/analysis/sulfur-donor-panel/elemental-sulfur-polysulfide/species.csv,csv,17,charge; converged; max_memory_MB; threads; peak_RSS_MiB; wall_s,c2e62b5bcf16a9076f12b4ae90c7aaf81ddf1ab56130e1a83e14a94712defc81
+src/analysis/sulfur-donor-panel/lipoate-thiol-controls-evidence.json,json,nested object,not recorded,4e43ae4fab35a677351a469c1f911141e4cebede6a2473268cc5d411ba76435c
+src/analysis/sulfur-donor-panel/reaction_matrix.csv,csv,54,status,8e4d14f414199df8aeaf62e138d6780ce435530f86a8d95360df01982ff47d12
+src/analysis/sulfur-donor-panel/reproduction.zip,zip,not applicable,,7424b679c0f2941887349ec784d1bdbcd098b3ed4d7d10b55acd6f8af36d3fa5
+src/analysis/sulfur-donor-panel/selenium-followup/followup.csv,csv,116,method; status,5d7f23f7c8cfb64fd4db61cc91c6e6d5a129d5f400b238be8dac53979bc36a47
+src/analysis/sulfur-donor-panel/selenium-followup/o2_levels_dz.json,json,8,grid,b54cb7316ca2920bf2906796e832ac42c6416bb6f394cbbc3873ac8f29b8a33b
+src/analysis/sulfur-donor-panel/selenium-followup/o2_points_dz.json,json,24,converged,06c56dda4009fdef672c4f7b4092e4a9f7b40258c4fb0e0fcdb92307d5b020a1
+src/analysis/sulfur-donor-panel/selenium-followup/reproduction.zip,zip,not applicable,,45d958b1df9f91e8d142a29170a5fd2867b2aae591896829e9ac63cac365e409
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/allyl-and-t0/archived_xtb_c4_capture.csv,csv,12,not recorded,78713ae4b18242134f74ef88519ede4fb52dfd68d0fdec761d5fafe4cae6d4b4
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/allyl-and-t0/dlpno_pilot_resource_record.json,json,nested object,status; wall_seconds,53cc7d2cc81104fea815c8d8bdaa3349f830530279fd9684d0cd1969202d5a80
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/allyl-and-t0/manifest.json,json,nested object,charge; method; spin,3b4ee88852022f1a8def6913eacf10ba03583fe939c5110d3e754ba855a86cc8
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/allyl-and-t0/orca-allyl-comparison.json,json,nested object,version,e84e21c52f270ef71d2139ed7c7cd850367d55a6b9762580506ef6f516338ba7
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/low-disk-pass/allyl-initial-checkpoint.json,json,nested object,version,b2ebcfd55590112a835686bc2e73d1734345805be4c4f9d9dff7a5d0ced0c662
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/low-disk-pass/aminochrome-run-monitor.json,json,nested object,status; wall_seconds,37d2908198ee4d84b47e1e071c5f41b8f0b6c372e16a601753705586959d6fb5
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/low-disk-pass/lowdisk_status_checkpoint.jsonl,jsonl,3,peak_job_scratch_mib; peak_process_rss_mib; status; wall_seconds,957c07954e029056955e050d48bef6fa0ad3cdd4c33f704611eb56c7b5c3bd48
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/conformer_summary.csv,csv,4,not recorded,b333e86708a554502ec0526025e846e630764f03e8e16a56fb510bfacd4611a5
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/cys-mass-weighted-trace.json,json,nested object,model; peak_RSS_MiB; threads; wall_s,6f05480f86294bed65c35e041d175b3f84b3f33ed3b7adfe486f4eb46fc6e3c6
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/cys-saddle-continuation-evidence.json,json,nested object,not recorded,4591c8a842e987315a0eb7e5ee8153b05a470128b720abc93b95f4f5d185e61b
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/matched_endpoints.csv,csv,21,status,3c22430080d6a522144d7fc33d523b6566a63a502649c8826880eab216a811c1
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/repair-2x2-evidence.json,json,nested object,not recorded,cf28a549679f7ad86956683f4b000c6b49ca897fdba1444305445843c7203721
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/repair-hybrid-basin-evidence.json,json,nested object,not recorded,cde49818475e85e08ca177888bad4cfe72b4113ba90e1ea7f2494b82e0a70a1f
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/reproduction.zip,zip,not applicable,,00b0e03dbbb83f0f3a8773dd1d3b6c320a53f1d40c190fc9fa2fb9bf0ea667ef
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/saddle-evidence.json,json,nested object,charge; converged; geometry; model; multiplicity; peak_RSS_MiB; status; wall_s,4d7eda5b5d147b0c9a0e3d02452b99ee930f6787c77b9c2c1658d1a86e583daf
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/species.csv,csv,25,charge; converged; max_memory_MB; threads; peak_RSS_MiB; wall_s,4612ddf7f56b1cf2464ccab8a6e888bf037d6834d21dd169449c640953cacdc6
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/new-pbe/DHLA_adduct.json,json,nested object,charge; converged; geometry; method; spin,e2463c2a31597ea0d149af36b480195ef516264efd8c73fd8fd88dca7f688151
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/new-pbe/H2S3_adduct.json,json,nested object,charge; converged; geometry; method; spin,3eb3fbabf8e530ff39702ae29ab7828698e84b226f2dec96d1269ea74ea1f971
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/orca-rss-checkpoint.json,json,nested object,version,547aa8f6bf660287480700bf7f6f607f2c305a7c7dd408389d570f765bd4d51d
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/orca_rss_manifest.json,json,nested object,charge; grid; model; spin; threads,5c6650121168b56776a1f1d3b0e6f770544bc2d9c831492d4dc24491aaa8877d
+src/analysis/sulfur-donor-panel/semquinone-radical-termination/radical_quench_comparison.csv,csv,90,model; status,62d4a905946f4284ea2a868d6b891c43bf8a4499e07e146d886acfeb17b82d4c
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/ester-fragment-controls/evidence.json,json,nested object,not recorded,505d9e4863ab45a574a5faf94d292859a7fc2ce96b100d160ef8b72bc4b0a221
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/prelim_dft_comparison.csv,csv,14,method; status,d13fb8c936c7969c332728b047ee490ad121a404acef5f3eb430d79cdb15023a
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/prelim_dft_reproducibility.zip,zip,not applicable,,741d45b6e4e918b25d35027534f2cba3ed91f6524cb0ade8d4a0362f5e5b49d1
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/prelim_dft_species.csv,csv,2,method; xc_grid; configured_max_memory_MB; wall_seconds; peak_rss_MiB,905d501a02001a87d99a9be63e769a4cf619c6472445a45ad6c0d962add32d8d
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/thiol_control_comparison.csv,csv,14,status,6fde2e4522c33f3c2a814f849a08001abd85977c2874a2428d4eec484f585dee
+src/analysis/sulfur-donor-panel/thiol-reduction-vs-trapping/thiol_controls_reproducibility.zip,zip,not applicable,,a471ea7ab1607646eba860ebe2fecd1d8735ed0a41a37d833ce014ce1a81c9cf
+src/data/external_nqo1_wp_manifest.json,json,nested object,method_tag,24882012e77e22796610c5eb940d07cde762910e7a13d1aa700a73b60f4fa2fb
+src/record/kie_hessians/ascorbate__sqa/r2_re_freq.out,out,not applicable,,8af240b37c97d7f5a552079b9a3e56e7bc52360f2740a2e6f5f29fb4e48726aa
+src/record/kie_hessians/ascorbate__sqa/r2_ts_freq.out,out,not applicable,,613105ca758a8eec450f0ef12148b7a2ea2a8180cba99d5f8ab2b73d12c8fb4c
+src/record/raw_benchmark/catechol_dlpno.out,out,not applicable,,3f45394fc1ad236b92d6aafe32daa627d7caece6d18827f6c79bd13739f7f2f0
+src/record/raw_benchmark/phenol_pair/re_dlpno_npno.out,out,not applicable,,2af3eac797426671cdb593d8d8b57a6ef24d0bfe05c63a57eb21e98a74e6b267
+src/record/raw_benchmark/phenol_pair/ts_dlpno_npno.out,out,not applicable,,dc5d8f92f1afd61a281290d4ac73f1a3112462acb65faf3bea7062e96958598b
+src/record/raw_benchmark/re_dlpno.out,out,not applicable,,aefb1f5a89d66626b4cdd7efbe35bd609cd00d0fa717bbed48f5158b9eec40c3
+src/record/raw_benchmark/sq_dlpno.out,out,not applicable,,64f09e3696dd40c1cf8225ba32d59c52ae134dfe41cfade225f196cea857bf5f
+src/record/raw_benchmark/ts_dlpno.out,out,not applicable,,72bf9aa5301b1713f5d50698f17b23cbbcccb53c9e7cf200bd3ef53ddf78ebda
+src/record/run_panel.log,log,not applicable,,f18b897bc9e1685039125b1b356b1b3db1a6b63e3dcb9b6e115024d64b2accc4

@@ -1,0 +1,18 @@
+# Core Python dependencies for analysis, plotting, and model scripts under src/
+numpy>=2.0
+scipy>=1.11
+matplotlib>=3.8
+
+# Notes:
+# - Site verification (src/scripts/check_site_data.py), provenance inventory
+#   (src/analysis/model-and-run-provenance/build_inventory.py), and the laptop-safe
+#   comproportionation summary (src/comproportionation.py) use the Python standard
+#   library only.
+# - The interactive site test (src/tests/evidence-map-behavior.cjs) requires Node.js.
+#
+# Optional quantum-chemistry / modeling engines (not required to verify archived results):
+#   pyscf
+#   tblite
+#   rdkit
+#   openmm
+#   orca (external binary with separate EULA; see ORCA_BIN in .env.example)

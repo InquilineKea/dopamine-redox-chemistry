@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/start-here.html</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/nqo1-pocket-mapping.html</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/redox-ladder.html</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/neuromelanin.html</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/</loc></url>
-  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/prevention.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/evidence-map.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/hat-benchmark.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/judges.html</loc></url>
   <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/methods-and-runs.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/neuromelanin.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/nqo1-pocket-mapping.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/radical-walkthrough.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/redox-ladder.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/saddle-mode-scrubber.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/start-here.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/what-changed-our-minds.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/adduct-case.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/benchmark.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/drug-precedents.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/prevention.html</loc></url>
+  <url><loc>https://inquilinekea.github.io/dopamine-redox-chemistry/reactive-metabolite-screen/product-fate.html</loc></url>
 </urlset>
