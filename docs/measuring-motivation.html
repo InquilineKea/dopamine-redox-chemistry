@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What would we measure in people? | Effort, vigor and age</title>
+<meta name="description" content="If dopamine decline costs people drive with age, which part goes first? A decomposition of motivation into measurable components, the dopamine-manipulation evidence that separates wanting from liking, and a study design that would link the oxidation chemistry to the phenotype.">
+<link rel="canonical" href="https://inquilinekea.github.io/dopamine-redox-chemistry/measuring-motivation.html">
+<style>
+:root{color-scheme:light dark;--paper:#f0f4ed;--panel:#fffef9;--ink:#162a22;--sub:#435c52;--line:#a9c0b3;--accent:#14634f;--tag:#e1efe5;--warn:#8a5a12;--warnbg:#fbf2e0}
+@media(prefers-color-scheme:dark){:root{--paper:#13231c;--panel:#1e2d26;--ink:#f4f4e9;--sub:#bfd1c8;--line:#526d61;--accent:#92e4c5;--tag:#284538;--warn:#ffd79a;--warnbg:#2f2515}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+main{max-width:65rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap;font-size:.88rem}
+a{color:var(--accent);text-underline-offset:.17em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header{padding:clamp(1.5rem,7vw,4rem) 0 1rem}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);max-width:17ch;letter-spacing:-.034em;margin:.2em 0}
+h2{font-size:clamp(1.55rem,4.3vw,2.3rem);margin-top:1.55em}
+h3{font-size:1.16rem;margin:1.4em 0 .3em}
+p,li{max-width:74ch}li{margin-bottom:.55em}
+.tag{font:700 .76rem ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--sub)}
+.lede{font-size:1.14rem}
+.scroll{overflow-x:auto;margin:1.2rem 0}
+table{border-collapse:collapse;min-width:34rem;background:var(--panel)}
+th,td{text-align:left;border:1px solid var(--line);padding:.55rem .7rem;vertical-align:top}
+thead th{font-size:.9rem}
+.key{padding:1.05rem 1.25rem;border-left:4px solid var(--accent);background:var(--tag);border-radius:.3rem .6rem .6rem .3rem;margin:1.3rem 0}
+.key p{margin:0}
+.caveat{padding:1.05rem 1.25rem;border-left:4px solid var(--warn);background:var(--warnbg);border-radius:.3rem .6rem .6rem .3rem;margin:1.3rem 0}
+.caveat p{margin:0 0 .6em}.caveat p:last-child{margin-bottom:0}
+ol.design{padding-left:1.25em}ol.design>li{margin-bottom:1.1em}
+footer{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1rem;font-size:.86rem;color:var(--sub)}
+footer p{max-width:74ch}
+</style></head><body><main>
+<nav aria-label="Research navigation"><a href="./">Research home</a><a href="neuromelanin.html">From aminochrome to neuromelanin</a><a href="judges.html">Judge guide</a><a href="reactive-metabolite-screen/prevention.html">Prevention &amp; NQO1</a></nav>
+
+<header>
+<p class="tag">Literature branch · phenotype and measurement</p>
+<h1>Less pleasure, or a higher price on effort?</h1>
+<p class="lede">This project assumes that protecting dopamine neurons would help people keep their drive as they age. That assumption names an outcome nobody here has measured. This page sets out which part of “motivation” the aging evidence actually implicates, and what study would test the link rather than assert it.</p>
+</header>
+
+<section aria-labelledby="decompose">
+<h2 id="decompose">“Energy” is at least five separable things</h2>
+<p>Everyday descriptions of age-related decline — less drive, less enjoyment, slower to get out of bed — bundle together components that come apart in the laboratory and that respond differently to dopamine. Treating them as one quantity is the main reason this question stays unresolved.</p>
+<div class="scroll"><table>
+<caption class="tag">Components, and whether dopamine manipulation moves them</caption>
+<thead><tr><th>Everyday term</th><th>Measurable component</th><th>Evidence on dopamine sensitivity</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hedonic feeling</th><td>Consummatory pleasure, “liking”</td><td>Not shown to be the dopamine-sensitive part in the work cited here. Used below as a control, not as an outcome.</td></tr>
+<tr><th scope="row">Motivation</th><td>Willingness to accept an effort cost for reward</td><td>Dopamine state raised acceptance of high-effort, high-reward offers in Parkinson’s disease.</td></tr>
+<tr><th scope="row">Energy</th><td>Vigor — force or speed produced beyond what the task requires</td><td>Dopamine raised force production <em>independently of the reward offered</em>.</td></tr>
+<tr><th scope="row">Quick out of bed</th><td>Initiation latency, behavioral activation</td><td>Not isolated in these studies. Confounded by sleep and circadian timing; weakest link in the chain.</td></tr>
+<tr><th scope="row">(unnamed)</th><td>Reward prediction error, learning rate</td><td>Blunted in older adults; L-DOPA restored it in some of them.</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section aria-labelledby="dissociation">
+<h2 id="dissociation">The dopamine-specific loss is effort and vigor, not enjoyment</h2>
+<p>The most direct evidence comes from manipulating dopamine within the same people. <a href="https://doi.org/10.1093/brain/awy110">Le Heron et al.</a> gave 39 Parkinson’s patients, with and without clinical apathy, a grip-dynamometer task in which they accepted or declined monetary offers at varying effort levels, tested both on and off their normal dopaminergic medication, alongside 32 age-matched controls. Apathy and dopamine depletion both reduced offer acceptance — but through different patterns:</p>
+<ul>
+<li><strong>Dopamine</strong> increased responding to high-effort, high-reward offers, and raised motor vigor (force above the level the offer required) regardless of the reward on the table.</li>
+<li><strong>Apathy</strong> looked different: rejection of predominantly <em>low-reward</em> offers, meaning reduced incentivization by outcomes. Dopamine state did not alter that pattern, and apathy did not affect vigor.</li>
+</ul>
+<div class="key"><p><strong>Read against the folk description, this says the dopaminergic part of aging decline is not “nothing feels good anymore.”</strong> It is closer to <em>the price of effort went up, and the engine idles lower</em>. That is a testable claim with a clear negative prediction, and it is the claim this project implicitly depends on.</p></div>
+<p>The authors drew the opposite-facing conclusion too, which matters here: because apathy in Parkinson’s was <em>not</em> simply explained by dopamine depletion, they argued for non-dopaminergic therapeutic strategies for apathy. A compound that protects dopamine neurons would not, on this evidence, be expected to fix every motivational complaint.</p>
+<p>On the learning component, <a href="https://doi.org/10.1038/nn.3364">Chowdhury et al.</a> found that healthy older adults showed an incomplete reward prediction error signal in nucleus accumbens, that structural connectivity between SN/VTA and striatum tracked individual differences in the expected-value signal, and that L-DOPA raised learning rate and task performance in some older adults to the level of young adults, linked to restoration of a canonical prediction error. That is evidence the deficit is dopaminergically <em>rescuable</em> — a weaker and different claim than that preventing oxidation would prevent it.</p>
+</section>
+
+<section aria-labelledby="supply">
+<h2 id="supply">The target is receptors and terminals, not dopamine supply</h2>
+<p>In a meta-analysis of 95 PET and SPECT studies covering 2,611 healthy adults, <a href="https://doi.org/10.1016/j.neurobiolaging.2017.05.006">Karrer et al.</a> found moderate-to-large negative effects of age on dopamine transporters and receptors, with a significantly larger effect on D1-like than D2-like receptors, and <strong>no significant effect of age on dopamine synthesis capacity</strong>. Average reductions ran 3.7–14.0% per decade.</p>
+<p>Two consequences for this project. First, the deficit looks like degraded signal at the target rather than a shortage of transmitter, which is consistent with protecting the neuron rather than boosting synthesis — and is a reason to be wary of reading “low dopamine” as the problem. Second, those figures are cross-sectional, so cohort differences, vascular change and partial-volume effects contribute; they should not be used as a within-person slope.</p>
+</section>
+
+<section aria-labelledby="reallocation">
+<h2 id="reallocation">Part of the effect is reallocation, not loss</h2>
+<p>Older adults are not uniformly less willing to work. Using the Effort Expenditure for Rewards Task, <a href="https://doi.org/10.1093/geronb/gbz136">Byrne and Ghaiumy Anaraky</a> found older adults chose more high-effort options in loss frames than in gain frames, and chose more low-effort options than younger adults in gain contexts while not differing from them in loss contexts. <a href="https://doi.org/10.1093/scan/nsab101">Soutschek et al.</a>, combining anodal transcranial direct current stimulation with effort-reward trade-offs, reported that frontopolar cortex appears to shift from supporting reward-seeking toward supporting cost avoidance with age, with an exploratory structural analysis pointing the same way.</p>
+<p>A gain-framed task run on its own will therefore overstate the decline, and will confuse a change in what people are working <em>for</em> with a change in how much they can work at all. Any serious design has to include both frames.</p>
+</section>
+
+<section aria-labelledby="study">
+<h2 id="study">The study: three measurements in the same people</h2>
+<p>A cross-sectional sample spanning roughly ages 25 to 80, with each participant giving a behavioral measure, a control measure, and an imaging measure. The point of running all three together is that each one alone is uninformative about this project’s claim.</p>
+<ol class="design">
+<li><strong>Effort-reward decisions with a calibrated grip dynamometer.</strong> Effort levels set as a fraction of each person’s own maximum voluntary contraction, so the measure is willingness rather than strength. Fit the four-parameter computational decomposition validated by <a href="https://doi.org/10.1017/S0033291725101967">Valton et al.</a> — overall bias to accept effort challenges, reward sensitivity, and linear and quadratic effort sensitivity. Its value is separating “effort costs more” from “rewards matter less,” which raw acceptance rates cannot do: in depression, the same analysis showed lower willingness was driven by acceptance bias rather than by altered effort or reward sensitivity. Record vigor (force above requirement) and initiation latency as separate outcomes. Run gain and loss frames.</li>
+<li><strong>A hedonic measure that should <em>not</em> decline.</strong> Consummatory pleasure ratings, independent of any effort requirement. This is the discriminating comparison and the reason the study is worth running. If effort-acceptance bias and vigor fall while hedonic ratings hold, the pattern matches a dopaminergic account. If all three fall together, something non-dopaminergic — depression, inflammation, vascular disease, deconditioning — is doing the work and the mechanism modeled in this repository is not the explanation.</li>
+<li><strong>Neuromelanin-sensitive MRI of the substantia nigra.</strong> The bridge to the chemistry on this site, since neuromelanin is the pigmented endpoint of the oxidation branch mapped in <a href="neuromelanin.html">from aminochrome to neuromelanin</a>. <a href="https://doi.org/10.1073/pnas.1807983116">Cassidy et al.</a> reported that midbrain NM-MRI signal tracked regional pigment concentration in postmortem specimens without neurodegeneration, and related to dopamine release in dorsal striatum and resting blood flow in the substantia nigra. The acquisition requirements and the limits on chemical specificity are set out on that page and are not restated here.</li>
+</ol>
+<h3>Primary prediction</h3>
+<p>Effort-acceptance bias and vigor decline with age; hedonic ratings do not; and nigral NM-MRI signal accounts for variance in the first two after age is partialled out. The third clause is the one that implicates this project’s chemistry specifically. If that partial association is absent, the oxidation pathway modeled here may still be real and still be worth intercepting, but its connection to age-related loss of drive would be unsupported.</p>
+<h3>Controls that cannot be skipped</h3>
+<p>Maximum grip strength and fatigue curves, time of day, previous night’s sleep, depression and apathy screening measured separately from each other, medication including dopaminergic and antihypertensive agents, and physical activity level. Apathy and dopamine depletion produce different response patterns, so a single motivation questionnaire cannot stand in for the task.</p>
+</section>
+
+<section aria-labelledby="complications">
+<h2 id="complications">Two findings that complicate the project’s own framing</h2>
+<div class="caveat">
+<p><strong>Age-related nigral loss may not be the same process as Parkinson’s.</strong> <a href="https://doi.org/10.1093/brain/114.5.2283">Fearnley and Lees</a> measured a linear loss of pigmented neurons of about 4.7% per decade across 36 control cases — but found the regional pattern of aging to be <em>opposite</em> to that of Parkinson’s disease. Aging relatively spared the lateral ventral tier (2.1% per decade), which is the region most severely depleted in Parkinson’s (around 91%). They concluded that age-related attrition of pigmented nigral cells is not an important factor in the pathogenesis of Parkinson’s disease. Describing Parkinson’s as simply the far end of normal aging is therefore not supported by this measurement, and arguments on this site should not lean on it.</p>
+<p><strong>Pigment is not straightforwardly damage.</strong> <a href="https://doi.org/10.1111/j.1600-0749.2004.00201.x">Zucca et al.</a> reported that neuromelanin binds metals, lipids, drugs and pesticides, which may make it protective by sequestering reactive species, while also noting that in cell culture it can activate microglia and elicit release of cytotoxic factors. More pigment is not automatically a worse outcome, and an intervention that lowers pigment is not automatically beneficial. The outcome measure has to be neuronal function, not pigment quantity.</p>
+</div>
+</section>
+
+<footer>
+<p><strong>What this page does not establish.</strong> No study described here has been run by this project. The decline figures come from cross-sectional human imaging and postmortem counts in other laboratories and are reproduced as published. The causal chain this project is interested in — reactive dopamine byproducts to neuronal loss to loss of drive — is a hypothesis with a proposed test, not a result. No clinical, diagnostic or treatment claim is made, and no personal health or genetic data is used.</p>
+<p><a href="./">Research home</a> · <a href="write-up.html">Submission write-up</a> · <a href="evidence-map.html">Interactive evidence map</a> · <a href="https://github.com/InquilineKea/dopamine-redox-chemistry">Repository</a></p>
+</footer>
+</main></body></html>

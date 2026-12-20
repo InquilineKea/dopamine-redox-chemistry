@@ -64,7 +64,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/nqo1-loss/test_model.py
 PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/model-and-run-provenance/build_inventory.py . /tmp/redox-model-inventory
 ```
 
-- `check_site_data.py` validates all **18 HTML pages** under `docs/`, local links, fragments, duplicate IDs, inline branch JSON, notebook provenance exclusions, queue policy, and displayed numeric checks.
+- `check_site_data.py` validates all **20 HTML pages** under `docs/`, local links, fragments, duplicate IDs, inline branch JSON, notebook provenance exclusions, queue policy, and displayed numeric checks.
 - `evidence-map-behavior.cjs` runs the offline DOM-contract regression suite for `docs/evidence-map.html` from any working directory.
 - `comproportionation.py` runs in laptop-safe mode when workstation-only `monomers/*.out` logs are absent, cross-checking archived BDE and comproportionation values from `src/record/`.
 - `test_model.py` runs the NQO1-loss ODE unit tests (`numpy>=2.0` required for `np.trapezoid`).
@@ -83,11 +83,11 @@ Git history strictly before **Saturday, Dec 19, 2026, 9:00 AM ET** contains **19
 
 **235+ sprint commits** produced during the hackathon window:
 
-- Interactive multi-page verification site under `docs/` (18 HTML pages, interactive evidence map, `what-changed-our-minds`, `saddle-mode-scrubber`, judge decision demo, redox ladder, reactive-metabolite sub-site, and submission write-up).
+- Interactive multi-page verification site under `docs/` (20 HTML pages, interactive evidence map, `what-changed-our-minds`, `saddle-mode-scrubber`, judge decision demo, redox ladder, reactive-metabolite sub-site, and submission write-up).
 - **Matched `NAC vs. NACET` PBE/6-31+G** aminochrome trapping and formal reoxidation comparison (`−8.85` vs `−2.36`; `+3.64` vs `−0.71` kcal/mol).
 - **`DOPAL` / `DOPAC` / covalent hydrate PBE** endpoints (`−5.19` carboxylate, `+0.02` neutral acid, `−0.83` covalent hydrate vs. neutral DOPAL aldehyde).
 - **`DHLA`** step-split & encounter checks, **`GSTM2` `4-S-GS-LEUCO`** step-exchange & exposure probes, hydrated **`O₂·(H₂O)₃`** 4-point stability pilot, **`AC → 5,6-DHI`** endpoints, **`CysSS•` fate** & non-H-donor diversion analysis, and completed phenol `NormalPNO` DLPNO-CCSD(T₀) reference (`20.143` vs `8.11` `r²SCAN-3c`, gap `+12.03`).
-- Automated provenance inventory (`src/analysis/model-and-run-provenance/`), laptop-safe `src/comproportionation.py` fallback, expanded 18-page `src/scripts/check_site_data.py`, directory-independent `src/tests/evidence-map-behavior.cjs`, and clean `src/` / `docs/` / `requirements.txt` / `.env.example` / `LICENSE` submission packaging.
+- Automated provenance inventory (`src/analysis/model-and-run-provenance/`), laptop-safe `src/comproportionation.py` fallback, expanded 20-page `src/scripts/check_site_data.py`, directory-independent `src/tests/evidence-map-behavior.cjs`, and clean `src/` / `docs/` / `requirements.txt` / `.env.example` / `LICENSE` submission packaging.
 
 ### AI tools used
 
