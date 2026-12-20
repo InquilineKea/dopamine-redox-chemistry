@@ -5,8 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Making dopamine less toxic so the dopamine system, and people’s drive, hold up better with age. A judge’s guide: can we intercept a reactive dopamine byproduct without moving the problem downstream?">
 <title>Keep the signal. Follow the byproduct.</title>
+<link rel="stylesheet" href="assets/system.css">
 <style>
-:root{color-scheme:dark;--bg:#101a20;--panel:#17262b;--text:#eff7f3;--muted:#b7cbc5;--line:#36504e;--mint:#8de9be;--amber:#ffcc84;--blue:#92b8d0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 95% 4%,#22423d 0%,var(--bg) 49%);color:var(--text);font:17px/1.55 system-ui,sans-serif}a{color:var(--mint);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:5px}.wrap{width:min(1080px,calc(100% - 42px));margin:auto}nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid var(--line)}nav a{font-size:.86rem}nav span,.eyebrow{color:var(--mint);font-size:.74rem;letter-spacing:.14em;font-weight:750;text-transform:uppercase}.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center;gap:30px;padding:55px 0 35px}h1{font-size:clamp(2.65rem,6.6vw,5.2rem);line-height:.98;letter-spacing:-.065em;margin:.2em 0 .25em}h1 em{font-style:normal;color:var(--mint)}h2{font-size:clamp(1.55rem,3.6vw,2.5rem);letter-spacing:-.045em;line-height:1.12;margin:.25em 0 .55em}h3{line-height:1.24;margin:.4em 0}.lede{font-size:clamp(1rem,2vw,1.23rem);max-width:51ch;color:var(--muted)}.main-link{display:inline-block;padding:.62rem .92rem;border:1px solid var(--mint);border-radius:5px;font-weight:720;text-decoration:none}.caption,.small{font-size:.85rem;color:var(--muted)}figure{margin:0}figure svg{display:block;width:100%;height:auto;overflow:visible}main section{padding:33px 0;border-top:1px solid var(--line)}.panels,.outcomes,.evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.outcomes{grid-template-columns:1fr 1fr}.pane{background:var(--panel);padding:18px 19px;border-left:2px solid var(--line);border-radius:4px}.pane:first-child{border-color:var(--mint)}.pane p:last-child{margin-bottom:0}.num{color:var(--mint);font-weight:780;font-size:1.42rem}.meter{height:16px;display:flex;overflow:hidden;border-radius:3px;background:#344746}.m1{background:var(--mint)}.m2{background:var(--amber)}.m3{background:var(--blue)}.m4{background:#647775}.outcome-label{min-height:2.6em;font-size:.85rem;color:var(--muted)}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.controls button{cursor:pointer;border:1px solid var(--line);border-radius:4px;font:inherit;font-size:.9rem;padding:.4em .7em;background:var(--panel);color:var(--text)}.controls button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}.decision{padding:.8em 1em;background:#243934;border-left:3px solid var(--mint);max-width:72ch}.highlight{color:var(--amber)}footer{padding:20px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}@media(max-width:700px){.hero,.panels,.evidence{grid-template-columns:1fr}.hero{padding-top:33px;gap:20px}.hero figure{max-width:440px}.wrap{width:calc(100% - 32px)}}@media(max-width:430px){.outcomes{grid-template-columns:1fr}.outcome-label{min-height:0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+body{font-size:17px}
+.wrap{width:min(1080px,calc(100% - 42px));margin:auto}
+nav{align-items:center;justify-content:space-between;gap:10px;padding:24px 0;border-bottom:1px solid var(--line)}
+nav a{font-size:.86rem}
+nav span,.eyebrow{color:var(--accent);font-size:.74rem;letter-spacing:.14em;font-weight:750;text-transform:uppercase;font-family:var(--mono)}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center;gap:30px;padding:55px 0 35px}
+h1{font-size:clamp(2.65rem,6.6vw,5.2rem);line-height:.98;letter-spacing:-.06em;margin:.2em 0 .25em}
+h1 em{font-style:normal;color:var(--accent)}
+h2{letter-spacing:-.04em;margin:.25em 0 .55em}
+h3{line-height:1.24;margin:.4em 0}
+.lede{font-size:clamp(1rem,2vw,1.23rem);max-width:51ch;color:var(--muted)}
+.main-link{display:inline-block;padding:.62rem .92rem;border:1px solid var(--accent);border-radius:5px;font-weight:720;text-decoration:none}
+.caption,.small{font-size:.85rem;color:var(--muted)}
+figure{margin:0}figure svg{display:block;width:100%;height:auto;overflow:visible}
+main section{padding:33px 0;border-top:1px solid var(--line)}
+.panels,.evidence{grid-template-columns:repeat(3,1fr);gap:13px}
+.outcomes{grid-template-columns:1fr 1fr;gap:13px}
+.pane{background:var(--panel);padding:18px 19px;border:0;border-left:2px solid var(--line);border-radius:4px}
+.pane:first-child{border-left-color:var(--accent)}
+.pane p:last-child{margin-bottom:0}
+.num{color:var(--accent);font-weight:780;font-size:1.42rem}
+.meter{height:16px;display:flex;overflow:hidden;border-radius:3px;background:var(--field)}
+.m1{background:var(--a)}.m2{background:var(--b)}.m3{background:var(--blue)}.m4{background:var(--sub)}
+.outcome-label{min-height:2.6em;font-size:.85rem;color:var(--muted)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+.controls button{cursor:pointer;border:1px solid var(--line);border-radius:4px;font:inherit;font-size:.9rem;padding:.4em .7em;background:var(--panel);color:var(--ink)}
+.controls button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.decision{padding:.8em 1em;max-width:72ch}
+.highlight{color:var(--warn)}
+footer{padding:20px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;width:auto}
+@media(max-width:700px){.hero,.panels,.evidence{grid-template-columns:1fr}.hero{padding-top:33px;gap:20px}.hero figure{max-width:440px}.wrap{width:calc(100% - 32px)}}
+@media(max-width:430px){.outcomes{grid-template-columns:1fr}.outcome-label{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body><div class="wrap">
@@ -16,14 +50,14 @@
 <figure aria-labelledby="schematic-caption">
 <svg viewBox="0 0 420 295" role="img" aria-labelledby="svg-title svg-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="svg-title">Dopamine and the harmful-byproduct branch</title><desc id="svg-desc">Dopamine is useful for signaling. An oxidation branch can produce aminochrome, which may react further. The candidate strategy is to capture aminochrome and verify a stable product.</desc>
-<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6" fill="none" stroke="#92b8ad"/></marker></defs>
-<path d="M12 90C34 6 171 4 244 27S403 61 406 140 316 264 220 281 39 278 14 218 0 143 12 90Z" fill="#1a332f" stroke="#426760" stroke-width="1.2"/>
-<path d="M91 100H227M91 124V184H150M252 208H281" fill="none" stroke="#92b8ad" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="29" y="77" width="110" height="46" rx="8" fill="#2a5045"/><text x="84" y="105" fill="#fff" text-anchor="middle" font-size="17" font-weight="680">Dopamine</text>
-<rect x="230" y="77" width="154" height="46" rx="8" fill="#8de9be"/><text x="307" y="105" fill="#112d24" text-anchor="middle" font-size="17" font-weight="680">Useful signal</text>
-<text x="105" y="165" fill="#b7cbc5" font-size="13">oxidation</text>
-<rect x="151" y="180" width="108" height="50" rx="8" fill="#584734"/><text x="205" y="200" fill="#ffe0ac" text-anchor="middle" font-size="14" font-weight="700">Aminochrome</text><text x="205" y="218" fill="#ffe0ac" text-anchor="middle" font-size="11">reactive byproduct</text>
-<rect x="284" y="180" width="107" height="50" rx="8" fill="#274740" stroke="#8de9be" stroke-dasharray="4 3"/><text x="337" y="200" fill="#bbf1d8" text-anchor="middle" font-size="14" font-weight="700">Stable product?</text><text x="337" y="218" fill="#bbf1d8" text-anchor="middle" font-size="10">measure what forms</text>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6" fill="none" stroke="var(--sub)"/></marker></defs>
+<path d="M12 90C34 6 171 4 244 27S403 61 406 140 316 264 220 281 39 278 14 218 0 143 12 90Z" fill="var(--panel)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M91 100H227M91 124V184H150M252 208H281" fill="none" stroke="var(--sub)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="29" y="77" width="110" height="46" rx="8" fill="var(--tag)" stroke="var(--line)"/><text x="84" y="105" fill="var(--ink)" text-anchor="middle" font-size="17" font-weight="680">Dopamine</text>
+<rect x="230" y="77" width="154" height="46" rx="8" fill="var(--accent)"/><text x="307" y="105" fill="var(--paper)" text-anchor="middle" font-size="17" font-weight="680">Useful signal</text>
+<text x="105" y="165" fill="var(--sub)" font-size="13">oxidation</text>
+<rect x="151" y="180" width="108" height="50" rx="8" fill="var(--warnbg)" stroke="var(--warn)"/><text x="205" y="200" fill="var(--warn)" text-anchor="middle" font-size="14" font-weight="700">Aminochrome</text><text x="205" y="218" fill="var(--warn)" text-anchor="middle" font-size="11">reactive byproduct</text>
+<rect x="284" y="180" width="107" height="50" rx="8" fill="var(--tag)" stroke="var(--accent)" stroke-dasharray="4 3"/><text x="337" y="200" fill="var(--accent)" text-anchor="middle" font-size="14" font-weight="700">Stable product?</text><text x="337" y="218" fill="var(--accent)" text-anchor="middle" font-size="10">measure what forms</text>
 </svg><figcaption class="caption" id="schematic-caption">Conceptual diagram. The dashed box is the goal, not a demonstrated outcome for a drug.</figcaption></figure>
 </header>
 <main>

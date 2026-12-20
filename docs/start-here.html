@@ -1,7 +1,41 @@
 <!doctype html><html lang="en" class="cell-onboarding"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A visual teammate guide to the ScienceClaw dopamine redox project: two research rings, real molecular animations, evidence, and a first contribution."><title>Follow the radical · ScienceClaw teammate guide</title>
+<link rel="stylesheet" href="assets/system.css">
 <style>
-:root{color-scheme:dark;--bg:#0b1519;--panel:#14272d;--text:#eff8f5;--muted:#bbd0cb;--mint:#86efd3;--amber:#ffd18c;--rule:#385059}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 4%,#20413b,transparent 43rem),var(--bg);color:var(--text);font:1rem/1.55 system-ui,sans-serif}main,nav,footer{max-width:73rem;margin:auto;padding-inline:clamp(1rem,4vw,3rem)}nav{display:flex;flex-wrap:wrap;gap:1rem;padding-block:1.3rem;border-bottom:1px solid var(--rule)}a{color:var(--mint);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:4px}header{padding:3.4rem 0 2.2rem}.k{color:var(--mint);font:700 .77rem/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}h1,h2,h3,p{margin:0 0 .7em}h1{font:normal clamp(3rem,8vw,6.8rem)/.94 Georgia,serif;letter-spacing:-.045em;max-width:12ch;margin:.18em 0 .23em}h2{font:normal clamp(1.85rem,4vw,2.8rem)/1.15 Georgia,serif}h3{line-height:1.2}.lede{font-size:clamp(1.15rem,2vw,1.43rem);max-width:54ch}.note,figcaption{color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}.btn{display:inline-block;padding:.5rem .8rem;border:1px solid var(--rule);border-radius:.55rem;background:var(--panel)}.hot{background:var(--mint);color:#09231e;font-weight:750}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}.card,figure,details{margin:0;padding:1.15rem;background:var(--panel);border:1px solid var(--rule);border-radius:.85rem}.card p:last-child,figcaption p:last-child{margin:0}.ring1{border-top:4px solid var(--mint)}.ring2{border-top:4px solid var(--amber)}.ring2 .k{color:var(--amber)}section{margin-bottom:2.8rem}.flow{margin:1rem 0;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem;counter-reset:step}.fork{margin-bottom:1rem}.flow li{padding:.8rem;border:1px solid var(--rule);border-radius:.6rem;background:#102126;counter-increment:step}.flow li::before{content:"0" counter(step);display:block;color:var(--amber);font:700 .8rem ui-monospace,monospace;margin-bottom:.4rem}figure>svg,figure img{display:block;width:100%;height:auto;border-radius:.48rem;margin-bottom:.8rem}figure img{object-fit:contain;background:#fff}details{margin-top:.7rem}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}footer{padding-block:1rem 2rem;border-top:1px solid var(--rule);color:var(--muted)}.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}.legend b{color:var(--mint)}.tag{display:inline-block;font-size:.78rem;border:1px solid var(--rule);border-radius:2rem;padding:.17rem .52rem;margin-bottom:.75rem}.tag.good{color:var(--mint)}.tag.pending{color:var(--amber)}
+main,nav,footer{max-width:73rem;width:auto;margin:auto;padding-inline:clamp(1rem,4vw,3rem)}
+nav{gap:1rem;padding-block:1.3rem;border-bottom:1px solid var(--rule)}
+header{padding:3.4rem 0 2.2rem}
+.k{color:var(--accent)}
+h1,h2,h3,p{margin:0 0 .7em}
+h1{font-size:clamp(3rem,8vw,6.8rem);line-height:.94;letter-spacing:-.045em;max-width:12ch;margin:.18em 0 .23em;font-weight:400}
+h2{font-size:clamp(1.85rem,4vw,2.8rem);line-height:1.15;font-weight:400}
+h3{line-height:1.2}
+.lede{font-size:clamp(1.15rem,2vw,1.43rem);max-width:54ch}
+.note,figcaption{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.5rem .8rem;border:1px solid var(--rule);border-radius:.55rem;background:var(--panel)}
+.hot{background:var(--accent);color:var(--paper);font-weight:750}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.card,figure,details{margin:0;padding:1.15rem;background:var(--panel);border:1px solid var(--rule);border-radius:.85rem}
+.card p:last-child,figcaption p:last-child{margin:0}
+.ring1{border-top:4px solid var(--accent)}
+.ring2{border-top:4px solid var(--warn)}
+.ring2 .k{color:var(--warn)}
+section{margin-bottom:2.8rem}
+.flow{margin:1rem 0;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem;counter-reset:step}
+.fork{margin-bottom:1rem}
+.flow li{padding:.8rem;border:1px solid var(--rule);border-radius:.6rem;background:var(--field);counter-increment:step;max-width:none}
+.flow li::before{content:"0" counter(step);display:block;color:var(--warn);font:700 .8rem var(--mono);margin-bottom:.4rem}
+figure>svg,figure img{display:block;width:100%;height:auto;border-radius:.48rem;margin-bottom:.8rem}
+figure img{object-fit:contain;background:#fff}
+details{margin-top:.7rem}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.6rem 0 0}
+footer{padding-block:1rem 2rem;border-top:1px solid var(--rule);color:var(--muted)}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.legend b{color:var(--accent)}
+.tag{display:inline-block;font-size:.78rem;border:1px solid var(--rule);border-radius:2rem;padding:.17rem .52rem;margin-bottom:.75rem;text-transform:none;letter-spacing:0;font-family:inherit;font-weight:400;color:inherit}
+.tag.good{color:var(--accent)}
+.tag.pending{color:var(--warn)}
 </style>
 <link rel="stylesheet" href="assets/cell-theme.css"></head><body><nav aria-label="Project navigation"><a href="./">Project home</a><a href="#science">The science</a><a href="#visuals">Watch &amp; compare</a><a href="#join">Pick a task</a><a href="https://github.com/InquilineKea/dopamine-redox-chemistry">GitHub</a></nav><main>
 <header><div class="k">ScienceClaw / teammate field guide</div><h1>Follow the radical.</h1><p class="lede">If a dopamine-derived radical disappears, did the reaction stop the damage, or just move the unpaired electron somewhere else?</p><p class="note">A five-minute tour of what we modeled, what experiments actually show, and where a teammate can help today.</p><div class="links"><a class="btn hot" href="evidence-map.html">Explore the evidence map</a><a class="btn" href="redox-ladder.html">Open the redox ladder</a><a class="btn" href="#join">Start contributing</a></div></header>

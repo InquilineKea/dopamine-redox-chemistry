@@ -1,0 +1,241 @@
+/* Shared design system for the dopamine redox site.
+   One palette, exposed under every custom-property name the pages already use,
+   so page-specific component rules keep working unchanged.
+   Adaptive: light by default, dark when the reader's system asks for it.
+   No layout or data dependencies; carries no scientific meaning. */
+
+:root {
+  color-scheme: light dark;
+
+  /* --- canonical palette (light) --- */
+  --surface:        #f3f6f1;
+  --surface-raised: #fdfdf8;
+  --surface-sunk:   #e8eee7;
+  --ink-strong:     #0f2019;
+  --ink-base:       #15271f;
+  --ink-muted:      #465a51;
+  --hairline:       #b7c8bc;
+  --brand:          #14634f;
+  --brand-quiet:    #e2efe6;
+  --attention:      #8a5a12;
+  --attention-bg:   #fbf2e0;
+  --affirm:         #1a6b50;
+  --affirm-bg:      #e2efe6;
+  --alarm:          #9a3b1f;
+  --alarm-bg:       #f9e7df;
+
+  /* --- surfaces, under each name in use --- */
+  --bg: var(--surface);
+  --paper: var(--surface);
+  --panel: var(--surface-raised);
+  --card: var(--surface-raised);
+  --sheet: var(--surface-raised);
+  --field: var(--surface-sunk);
+
+  /* --- text --- */
+  --ink: var(--ink-base);
+  --text: var(--ink-base);
+  --fg: var(--ink-base);
+  --sub: var(--ink-muted);
+  --muted: var(--ink-muted);
+  --dim: var(--ink-muted);
+  --quiet: var(--ink-muted);
+
+  /* --- rules --- */
+  --line: var(--hairline);
+  --rule: var(--hairline);
+
+  /* --- accents --- */
+  --accent: var(--brand);
+  --mint: var(--brand);
+  --tag: var(--brand-quiet);
+  --warn: var(--attention);
+  --warm: var(--attention);
+  --amber: var(--attention);
+  --warnbg: var(--attention-bg);
+  --good: var(--affirm);
+  --green: var(--affirm);
+  --greenbg: var(--affirm-bg);
+  --bad: var(--alarm);
+  --rust: var(--alarm);
+  --rustbg: var(--alarm-bg);
+
+  /* --- data series, shared so charts agree across pages --- */
+  --a: #1f7a6b;
+  --b: #b4761b;
+  --c: #5b4fc0;
+  --blue: #1c4f7c;
+
+  /* --- evidence layers; hues stay distinguishable in both modes --- */
+  --exp: #1f7a6b;
+  --compute: #5b4fc0;
+  --path: #1c4f7c;
+  --end: #9a3b1f;
+
+  /* --- type and measure --- */
+  --display: "IBM Plex Serif", Georgia, "Iowan Old Style", serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --measure: 74ch;
+  --page-width: min(65rem, 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface:        #101f1a;
+    --surface-raised: #1b2d26;
+    --surface-sunk:   #0c1813;
+    --ink-strong:     #f7faf5;
+    --ink-base:       #eff5ef;
+    --ink-muted:      #bbcec5;
+    --hairline:       #4e665c;
+    --brand:          #8fe6c4;
+    --brand-quiet:    #264138;
+    --attention:      #ffd79a;
+    --attention-bg:   #2e2415;
+    --affirm:         #8fe6c4;
+    --affirm-bg:      #264138;
+    --alarm:          #ffa184;
+    --alarm-bg:       #38201a;
+
+    --a: #5ecbb6;
+    --b: #e9b45f;
+    --c: #a79af0;
+    --w: #93a69c;
+    --blue: #7fb7e8;
+
+    --exp: #5ecbb6;
+    --compute: #a79af0;
+    --path: #7fb7e8;
+    --end: #ffa184;
+  }
+}
+
+/* ---------- base ---------- */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink-base);
+  font: 1rem/1.62 var(--body);
+  -webkit-text-size-adjust: 100%;
+}
+
+main, nav, header, footer { margin-inline: auto; }
+main { width: var(--page-width); padding: clamp(1rem, 5vw, 3rem); }
+
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  color: var(--ink-strong);
+  line-height: 1.1;
+  text-wrap: balance;
+  font-weight: 600;
+}
+h1 { font-size: clamp(2.3rem, 6.5vw, 4.2rem); letter-spacing: -.032em; margin: .25em 0; }
+h2 { font-size: clamp(1.5rem, 4.2vw, 2.25rem); margin-top: 1.5em; margin-bottom: .4em; }
+h3 { font-size: 1.16rem; margin: 1.35em 0 .3em; }
+
+p, li { max-width: var(--measure); }
+li { margin-bottom: .5em; }
+
+a { color: var(--brand); text-underline-offset: .18em; }
+a:focus-visible, summary:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--attention);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+strong { color: var(--ink-strong); }
+code, kbd, samp { font-family: var(--mono); font-size: .93em; }
+
+/* ---------- shared chrome ---------- */
+
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; font-size: .89rem; }
+
+.eyebrow, .tag, .label, .k, .plot-step {
+  font-family: var(--mono);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 .35em;
+}
+
+.lede, .lead { font-size: 1.14rem; color: var(--ink-base); }
+
+/* ---------- tables ---------- */
+
+.scroll { overflow-x: auto; margin: 1.2rem 0; }
+table { border-collapse: collapse; background: var(--surface-raised); }
+th, td { text-align: left; border: 1px solid var(--hairline); padding: .55rem .7rem; vertical-align: top; }
+caption { text-align: left; }
+
+/* ---------- figures ---------- */
+
+figure { margin: 1.6rem 0; }
+figure img, figure svg { display: block; max-width: 100%; height: auto; }
+figcaption { color: var(--ink-muted); margin-top: .5rem; font-size: .92rem; max-width: var(--measure); }
+
+/* ---------- callouts ---------- */
+
+.key, .caveat, .plot-verdict, .mission, .decision {
+  padding: 1.05rem 1.25rem;
+  border-left: 4px solid var(--brand);
+  background: var(--brand-quiet);
+  border-radius: .3rem .6rem .6rem .3rem;
+  margin: 1.25rem 0;
+  max-width: var(--measure);
+}
+.caveat, .mission { border-left-color: var(--attention); background: var(--attention-bg); }
+.key > :last-child, .caveat > :last-child, .plot-verdict > :last-child,
+.mission > :last-child, .decision > :last-child { margin-bottom: 0; }
+
+/* ---------- cards ---------- */
+
+.panels, .grid, .evidence, .outcomes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: clamp(.6rem, 2vw, 1.3rem);
+}
+.pane, .panels > article, .grid > article, .evidence > article {
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--surface-raised);
+  padding: 1rem 1.1rem;
+}
+.pane h3, .pane p { margin: .3rem 0; }
+
+/* ---------- disclosure ---------- */
+
+details { margin-block: 1rem; }
+summary { cursor: pointer; }
+.notebook-notes, details.plot-record {
+  border: 1px solid var(--hairline);
+  border-radius: .5rem;
+  padding: .6rem .85rem;
+  background: var(--surface-raised);
+}
+
+/* ---------- footer ---------- */
+
+footer {
+  width: var(--page-width);
+  border-top: 1px solid var(--hairline);
+  margin-top: 2.4rem;
+  padding: 1rem clamp(1rem, 5vw, 3rem) 2.5rem;
+  font-size: .88rem;
+  color: var(--ink-muted);
+}
+footer p { max-width: var(--measure); }
+
+/* ---------- motion and contrast ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+@media (forced-colors: active) {
+  .pane, table, th, td, .key, .caveat { border-color: CanvasText; }
+}
