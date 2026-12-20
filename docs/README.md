@@ -6,11 +6,11 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 
 - **`pitch.mp4` / `pitch-link.txt`** — mandatory 3-minute video pitch *(to be added by team before upload)*
 - **`slides.pptx`** — presentation deck *(to be added by team before upload)*
-- **[`write-up.md`](write-up.md)** — concise 2-page non-technical judge summary
+- **[`write-up.html`](write-up.html)** — formatted non-technical judge summary; [Markdown source](write-up.md) stays in the bundle
 - **[`judges.html`](judges.html)** — 20-second interactive product-fate decision demo (`#decision-demo`)
 - **[`index.html`](index.html)** — main research hub with embedded evidence map and offline mode-atlas reel
 
-## Full 18-page HTML suite
+## Project pages
 
 ### Core hub & judge guide
 1. [`index.html`](index.html) — Dopamine redox chemistry and sulfur interception (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, embedded map, offline motion reel, and optional research notes)

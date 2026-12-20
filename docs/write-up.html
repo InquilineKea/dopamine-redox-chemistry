@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judge write-up | Dopamine redox chemistry</title>
+<meta name="description" content="The judge write-up for Dopamine Detox’ers: controls, computational results and the next product-fate test.">
+<link rel="canonical" href="https://inquilinekea.github.io/dopamine-redox-chemistry/write-up.html">
+<style>
+:root{color-scheme:dark;--bg:#10221e;--sheet:#182e28;--fg:#edf4eb;--muted:#bed2c7;--mint:#a2ebc6;--line:#46665a}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.25rem}
+body{margin:0;background-color:var(--bg);color:var(--fg);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--mint);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+.wrap{width:min(100%,76rem);margin:auto;padding:clamp(1rem,4vw,3.75rem)}
+.hero{padding:clamp(1.15rem,4vw,3.2rem);background:#10221ef2;border:1px solid var(--line);border-radius:1.25rem}
+.eyebrow{font-size:.84rem;letter-spacing:.1em;font-weight:760;color:var(--mint);margin:1.6rem 0 .6rem;text-transform:uppercase}
+h1{font-size:clamp(2.05rem,6vw,4.15rem);letter-spacing:-.036em;line-height:1.04;margin:.2rem 0 1.1rem;max-width:17ch;text-wrap:balance}
+h2,h3{line-height:1.24;letter-spacing:-.022em}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+h3{font-size:1.16rem}
+.back{font-size:.95rem}
+.lede{color:var(--muted);margin-bottom:0;max-width:58ch}
+.grid{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:clamp(1.1rem,4vw,3rem);align-items:start;margin-top:clamp(1.1rem,3vw,2.4rem)}
+.toc{position:sticky;top:1.35rem;display:grid;gap:.4rem;padding:1.15rem 1rem;background:#182e28f2;border:1px solid var(--line);border-radius:.85rem}
+.toc strong{margin-bottom:.25rem}
+.toc a{font-size:.93rem;padding:.18rem 0}
+article{min-width:0;max-width:78ch}
+article>p:first-child strong{font-size:1.15rem}
+article section{padding:.7rem 0 1.1rem}
+article section h2:first-child{margin-top:.45rem}
+article p,article li{max-width:76ch}
+article li+li{margin-top:.55rem}
+article li p{margin:.45rem 0}
+article ul,article ol{padding-left:1.4rem}
+article code{font: .92em ui-monospace,monospace;background:#203a32;color:#cef2df;border-radius:.22rem;padding:.09em .23em;overflow-wrap:anywhere}
+hr{border:none;border-top:1px solid var(--line);margin:1.3rem 0}
+footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.3rem 0;color:var(--muted)}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}.toc{position:static;display:flex;flex-wrap:wrap;column-gap:1rem;row-gap:.25rem}.toc strong{width:100%}.hero{border-radius:.85rem}}
+@media print{:root{color-scheme:light;--fg:#151914;--mint:#165540;--muted:#3d4b40;--line:#b6c2b5}.wrap{width:100%;padding:0}.hero{background:none;border:0;padding:0}.grid{display:block}.toc,.back{display:none}body{background:white;color:#151914;font:10pt/1.4 system-ui}article code{background:none;color:#161c16}h1{font-size:28pt}article h2,article h3{break-after:avoid}footer{margin-top:1rem}}
+</style>
+<link rel="stylesheet" href="assets/cell-theme.css">
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <a class="back" href="index.html">← Project homepage</a>
+  <p class="eyebrow">Dopamine Detox’ers · Judge write-up</p>
+  <h1>Did We Stop the Damage, or Just Move It?</h1>
+  <p class="lede">What happens to a reactive dopamine byproduct after its signal disappears?</p>
+</header>
+<main class="grid">
+  <nav class="toc" aria-label="In this write-up"><strong>In this write-up</strong><a href="#problem">The problem</a><a href="#enzyme-context">Enzyme context</a><a href="#controls">The evidence</a><a href="#prior-work">Prior work</a><a href="#next-steps">Next steps</a><a href="#research-notes">Research notes</a></nav>
+  <article aria-label="Project report">
+<p><strong>Dopamine Redox Chemistry &amp; Reactive-Metabolite Product-Fate Verification</strong><br />
+<em>Theme: AI for Science · Offline interactive hub: <a href="index.html"><code>index.html</code></a> · 20-second demo: <a href="judges.html#decision-demo"><code>judges.html#decision-demo</code></a></em></p>
+<hr />
+<section id="problem" class="level2">
+<h2>1. The Problem: A Disappearing Signal Is Not a Solution</h2>
+<p>In Parkinson’s disease research and early drug discovery, screening for molecules that “remove” a reactive dopamine byproduct often stops at one readout: <strong>did the starting quinone peak disappear?</strong> That single measurement cannot tell three very different outcomes apart:</p>
+<ol type="1">
+<li><strong>Durable conversion</strong> — the byproduct became an identified, stable molecule that resists reoxidation.</li>
+<li><strong>Reversible trapping</strong> — the reactive molecule is merely stuck and can come back unchanged on rechallenge.</li>
+<li><strong>Shifted liability</strong> — the candidate stopped one reactive species only to produce another oxidant-sensitive adduct or redirect flux into a parallel harmful branch (such as DOPAL).</li>
+</ol>
+<p>We built an <strong>interactive, provenance-locked verification suite</strong> (<a href="evidence-map.html"><code>evidence-map.html</code></a>) and ran targeted quantum-chemistry checks to separate <em>what disappeared</em>, <em>what actually formed</em>, and <em>what stayed unproven</em>. Try the synthetic 20-second comparison directly in <a href="judges.html#decision-demo"><code>judges.html#decision-demo</code></a> or the sub-site overview in <a href="reactive-metabolite-screen/index.html"><code>reactive-metabolite-screen/index.html</code></a>.</p>
+<hr />
+</section>
+<section id="enzyme-context" class="level2">
+<h2>2. Why Enzyme Context Matters (<code>NQO1 P187S</code>)</h2>
+<p>Cells normally clear dopamine quinones through two-electron enzymes such as <strong>NQO1</strong>. However, the common <code>NQO1 P187S</code> (<code>rs1800566</code>, <code>NQO1*2</code>) variant reduces FAD binding, stability, and enzyme activity in biochemical studies. In gnomAD v2.1.1, it appears at a <strong>46.7% allele frequency</strong> in the category labeled “Other East Asian” (corresponding to an estimated <strong>~22%</strong> Hardy–Weinberg two-copy proportion—a population-genetics calculation, <em>not</em> observed disease prevalence or a clinical risk claim).</p>
+<p>That motivates testing <strong>both</strong> prevention and preformed-quinone clearance under normal versus low NQO1 activity rather than assuming a single route handles every cellular background. Our separate prior structural work mapping candidate NQO1 dimer pockets is clearly quarantined in <a href="nqo1-pocket-mapping.html"><code>nqo1-pocket-mapping.html</code></a>.</p>
+<hr />
+</section>
+<section id="controls" class="level2">
+<h2>3. Core Controls &amp; What Actually Changed Our Minds</h2>
+<p>Every claim in our site stays paired with a substrate-matched control and a negative-result check. Full model settings and resource logs live in <a href="methods-and-runs.html"><code>methods-and-runs.html</code></a>:</p>
+<ul>
+<li><strong>GSTM2 + aminochrome (experimental anchor):</strong> Published NMR work showed GSTM2 produces a C4 glutathione conjugate that resisted O₂, O₂•⁻, and H₂O₂ under the reported conditions, yet Mn(III)–pyrophosphate oxidized it. Our separate enzyme-free GFN2-xTB formal exchange against aminochrome (<code>−7.30 kcal/mol</code> electronic ΔE) is explicitly labeled as a different reaction, not a replication of those oxidant assays.</li>
+<li><strong>NAC vs. NACET (matched PBE comparison):</strong> On <em>dopamine-o-quinone</em> (a distinct substrate), published NAC adducts oxidized more readily than dopamine electrochemically. In our matched aminochrome PBE/6-31+G (<code>ddCOSMO</code> water) comparison, <strong>NACET trapped aminochrome less favorably</strong> than NAC (<code>−2.36</code> vs. <code>−8.85 kcal/mol</code>, <code>+6.49</code> shift), while formal reoxidation by a second aminochrome flipped sign across methods (<code>−0.71</code> vs. <code>+3.64 kcal/mol</code> at PBE, <code>−4.35</code> shift). Trapping energy alone does not establish product durability.</li>
+<li><strong>DHLA (net downhill hides an uphill first step):</strong> Dihydrolipoate looks favorable over the full two-H reduction of aminochrome (<code>−5.24 kcal/mol</code> archived PBE; <code>−1.09 kcal/mol</code> using the updated intact donor geometry), yet every tested first-H transfer is strongly uphill (<code>+14.86</code> to <code>+15.06 kcal/mol</code> xTB; <code>+17.70 kcal/mol</code> matched PBE on the C8 S-methyl cap).</li>
+<li><strong>PBE quinone spectroscopy gap:</strong> Gas-phase <code>PBE/def2-SVPD</code> reproduced the measured ortho–para benzoquinone electron-affinity gap (<code>+0.047</code> vs. <code>+0.05 eV</code>) while shifting both absolute values <code>+0.36 eV</code> high—a reminder that pairwise accuracy can hide systematic offsets.</li>
+<li><strong>Correlated <code>DLPNO-CCSD(T0)</code> barrier check:</strong> Against <code>DLPNO-CCSD(T0)/def2-TZVP</code>, fast <code>r²SCAN-3c</code> underestimated H-transfer barriers by <strong><code>9.41 kcal/mol</code></strong> on catechol (<code>TightPNO</code>: <code>14.88</code> vs. <code>5.47</code>) and <strong><code>12.03 kcal/mol</code></strong> on stacked phenol (<code>NormalPNO</code>, completed 2026-12-19: <code>20.14</code> vs. <code>8.11</code>). Because PNO cutoffs differ and UHF references are spin-contaminated (<code>⟨S²⟩ ≈ 1.24–1.58</code>), both are flagged as provisional diagnostics rather than replicates. See <a href="hat-benchmark.html"><code>hat-benchmark.html</code></a> and the split-screen normal-mode animation in <a href="saddle-mode-scrubber.html"><code>saddle-mode-scrubber.html</code></a>.</li>
+</ul>
+<hr />
+</section>
+<section id="prior-work" class="level2">
+<h2>4. Built Before vs. During the Event (Transparency)</h2>
+<ul>
+<li><strong>Built before the event (prior work, Dec 17–19 pre-9:00 AM ET):</strong> 194 earlier commits, pre-event ORCA 6.1.1 workstation runs (some large <code>.gbw</code>/logs remain workstation-local), the separate NQO1 P187S pocket-mapping study (<a href="nqo1-pocket-mapping.html"><code>nqo1-pocket-mapping.html</code></a>), external research notebook posts (<code>nqo1.wordpress.com</code>, flagged non-experimental), and the external <code>cga-dopamine-semiquinone-hat</code> reference repo.</li>
+<li><strong>Built during the event (Sat, Dec 19, ≥9:00 AM ET):</strong> 235+ sprint commits adding the 18-page offline interactive verification site, matched <code>NAC vs. NACET</code> PBE calculations, <code>DOPAL</code>/<code>DOPAC</code>/covalent-hydrate PBE endpoints, <code>DHLA</code> step-split and encounter probes, <code>GSTM2</code> step-exchange and exposure checks, the stability-cleared hydrated <code>[O₂·(H₂O)₃]•⁻</code> 4-point pilot (with bare <code>O₂•⁻</code> quarantined separately), <code>AC → 5,6-DHI</code> endpoint audits, automated provenance/DOM tests, and the reorganized <code>src/</code> + offline <code>docs/</code> submission bundle.</li>
+</ul>
+<hr />
+</section>
+<section id="next-steps" class="level2">
+<h2>5. AI-for-Science Safeguards &amp; Next Steps</h2>
+<p>LLMs and coding agents accelerated exploration, scripting, and presentation, <strong>never</strong> final arithmetic or truth labels:</p>
+<ul>
+<li><strong>Hard tier separation:</strong> <a href="evidence-map.html"><code>evidence-map.html</code></a> enforces distinct layers (<code>Experimental Evidence</code>, <code>Computed Endpoints</code>, <code>Verified Paths</code>, reserved <code>MD Ensembles</code>) plus an optional <strong>Research checks and revisions</strong> toggle for failed, incomplete, and superseded results. Direct links open those records. The hydrated oxygen pilot remains in the main evidence layers.</li>
+<li><strong>Deterministic checks:</strong> Automated stdlib Python and Node regression checks validate HTML IDs, local links, JSON provenance, numeric parity against committed result JSONs, and mobile/keyboard behavior—catching contradictions (including our own stale <code>hat-benchmark.html</code> prose and the <code>S₄</code> conformer artifact).</li>
+<li><strong>Clear non-claims &amp; next steps:</strong> This project ran <strong>no wet-lab, cell, animal, or clinical experiments</strong>. Electronic ΔE values are not reaction rates or therapeutic efficacy. The concrete next milestone is an experimental blinded advance/hold pilot that separates prevention from preformed-quinone interception, identifies soluble <em>and</em> bound products on rechallenge, tracks DOPAL separately, and compares normal versus low NQO1 activity in human dopamine-producing neurons.</li>
+</ul>
+<section id="research-notes" class="level3">
+<h3>Research notes</h3>
+<p>The expanded conformer comparison does not support a robust S₄ channel preference. See <a href="what-changed-our-minds.html#s4">the S₄ figures and revision history</a> for the frozen-geometry result, the rescored minima, and the restricted electronic-energy ensemble.</p>
+</section>
+</section>
+  </article>
+</main>
+<footer><a href="judges.html">Judge guide</a> · <a href="evidence-map.html">Evidence map</a> · <a href="write-up.md" download>Download Markdown</a></footer>
+</div>
+</body>
+</html>
