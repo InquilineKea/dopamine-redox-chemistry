@@ -179,6 +179,7 @@ footer p{max-width:70ch}
     <a href="#nacet-results">Compare the two sulfur compounds</a>
     <a href="write-up.html">2-page write-up</a>
     <a href="methods-and-runs.html">Methods and run ledger</a>
+    <a href="reactive-metabolite-screen/benchmark.html">Spectroscopy benchmark</a>
     <a href="#motion-gallery">Mechanism viewer</a>
     <a href="start-here.html">Teammate guide</a>
   </nav>
@@ -202,11 +203,11 @@ footer p{max-width:70ch}
   <div id="case-leads" class="front-cases" aria-label="Product-fate lead controls">
     <article id="lead-gstm2">
       <p class="resnum">Experimental control · aminochrome</p>
-      <h3>An enzyme helps trap aminochrome</h3>
-      <p><strong>Glutathione S-transferase Mu 2 (GSTM2)</strong> is a human enzyme. It helps attach <a href="https://pubchem.ncbi.nlm.nih.gov/compound/124886">glutathione</a>, a small molecule made of three amino acids, to aminochrome.</p>
+      <h3>Glutathione captures aminochrome before it can redox-cycle</h3>
+      <p><strong>GSTM2 is the enzyme; glutathione is what attaches.</strong> Aminochrome has an electron-poor quinone ring. GSTM2 helps glutathione’s sulfur attack a carbon on that ring, forming a new carbon–sulfur bond and a reduced, linked product. This is covalent capture, a different route from donating a free electron.</p>
       <figure class="chem-figure"><img src="assets/chemistry/gstm2.png" alt="Backbone traces of the two GSTM2 enzyme subunits in blue and green, with bound glutathione in gold." width="352" height="176" loading="lazy" decoding="async"><figcaption>GSTM2 enzyme in blue and green; bound glutathione in gold. Crystal structure: <a href="https://www.rcsb.org/structure/1XW5">PDB 1XW5</a></figcaption></figure>
-      <p>The C4 glutathione conjugate resisted O₂, O₂•⁻, and H₂O₂ under published conditions, while Mn(III)–pyrophosphate oxidized it to a quinone. Our separate enzyme-free xTB calculation tests formal exchange with aminochrome—not those oxidant assays.</p>
-      <p class="front-method"><a href="#case-gstm2">See the enzyme study and benchmark</a> &middot; <a href="evidence-map.html#gstm2_c4_conjugate">Map branch &rarr;</a></p>
+      <p><strong>Why that matters:</strong> the identified product resisted oxygen, superoxide, and peroxide in the published assay, and GSTM2 suppressed reactive oxygen formation in the same experimental system. Capturing aminochrome can cut off a source of oxidative damage. A stronger manganese oxidant still oxidized the product.</p>
+      <p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/9038184/">Primary study</a> &middot; <a href="#case-gstm2">See the reaction and model comparison</a> &middot; <a href="evidence-map.html#gstm2_c4_conjugate">Map branch &rarr;</a></p>
     </article>
     <article id="nac-trapping-control">
       <p class="resnum">Experimental caution · dopamine-o-quinone</p>
@@ -217,10 +218,10 @@ footer p{max-width:70ch}
       <p class="front-method"><a href="reactive-metabolite-screen/adduct-case.html">Trapping vs. stability</a> &middot; <a href="#nacet-results">Compare NAC with its ethyl ester</a> &middot; <a href="https://doi.org/10.1006/bioo.1996.0011">Primary study</a></p>
     </article>
     <article id="screening-findings">
-      <p class="resnum">Context &amp; calibration</p>
-      <h3>NQO1 P187S &amp; quinone spectroscopy gap</h3>
-      <p>P187S has a 46.7% allele frequency in gnomAD’s “Other East Asian” group (~22% Hardy–Weinberg two-copy estimate, not disease prevalence). Gas-phase PBE/def2-SVPD matched the 0.05 eV ortho–para gap (+0.047 eV) while shifting both absolutes +0.36 eV high.</p>
-      <p class="front-method"><a href="reactive-metabolite-screen/prevention.html">Prevention &amp; NQO1</a> &middot; <a href="reactive-metabolite-screen/benchmark.html">Spectroscopy benchmark</a></p>
+      <p class="resnum">Why test a bypass?</p>
+      <h3>P187S makes the normal NQO1 route less reliable</h3>
+      <p>NQO1 normally uses its bound FAD to reduce aminochrome. P187S weakens FAD binding and destabilizes the enzyme; people with two copies can have very low activity. That’s why we’re testing routes that don’t need NQO1, including glutathione capture.</p>
+      <p class="front-method"><a href="reactive-metabolite-screen/prevention.html">P187S evidence and screening rationale</a></p>
     </article>
   </div>
 </section>
@@ -233,7 +234,8 @@ footer p{max-width:70ch}
   </details>
 </section>
 <section id="case-gstm2"><p class="resnum">Experimental benchmark · separate endpoint model</p><h2>Glutathione S-transferase Mu 2 (GSTM2)</h2>
-<p>GSTM2 is the human enzyme. Glutathione (GSH) is the small molecule it attaches to aminochrome. The study identified the combined product.</p>
+<p><strong>What drives capture?</strong> The sulfur in glutathione is a nucleophile: it can form a bond with an electron-poor carbon on aminochrome. The resulting C4 adduct has a reduced catechol ring. GSTM2 helps the reaction happen faster; faster catalysis alone does not establish the equilibrium free energy. Direct attachment was downhill in the two xTB screens, but an archived COACH comparison gave an uphill GSH endpoint. The <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md">full comparison and model settings</a> show why we don’t assign a settled energy to this step.</p>
+<p><strong>Why is the product less reactive?</strong> The enzyme diverts aminochrome away from the one-electron cycle that generates reactive oxygen. The NMR-identified adduct resisted the tested oxidants, and the enzyme reduced reactive oxygen formation in that assay. That is the experimental basis for calling this route protective; it does not make the product inert under every condition.</p>
 <div class="chem-figures">
 <figure class="chem-figure"><img src="assets/chemistry/gstm2.png" alt="Backbone traces of the two GSTM2 enzyme subunits in blue and green, with bound glutathione in gold." width="352" height="176" loading="lazy" decoding="async"><figcaption>Human GSTM2 with bound glutathione: <a href="https://www.rcsb.org/structure/1XW5">PDB 1XW5</a>. This is not an aminochrome-bound structure. Protein record: <a href="https://www.uniprot.org/uniprot/P28161">UniProt P28161</a></figcaption></figure>
 <figure class="chem-figure"><img src="assets/chemistry/gsh.png" alt="Two-dimensional structure of reduced glutathione, a three-amino-acid molecule with a sulfur-containing side chain." width="352" height="176" loading="lazy" decoding="async"><figcaption>Reduced glutathione (GSH). <a href="https://pubchem.ncbi.nlm.nih.gov/compound/124886">PubChem CID 124886</a></figcaption></figure>
