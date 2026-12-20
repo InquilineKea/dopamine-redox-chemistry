@@ -170,9 +170,9 @@ footer p{max-width:70ch}
 
 <header id="masthead">
   <p class="eyebrow">Dopamine redox chemistry · a screening research project</p>
-  <h1>What can take over when NQO1 can’t do its job?</h1>
-  <p class="lede">This project starts with <a href="reactive-metabolite-screen/prevention.html">NQO1 P187S</a>, a variant that can leave people with very low NQO1 activity when they inherit two copies. We’re looking for other ways to detoxify dopamine’s reactive byproducts, starting with aminochrome, <strong>without relying on NQO1</strong>.</p>
-  <p>Normally, NQO1 uses reduced FAD to deliver two electrons to aminochrome, returning it to leukoaminochrome without releasing a free semiquinone radical. P187S weakens FAD binding and makes the enzyme less stable. So we’re testing two workarounds: can another reaction reduce aminochrome, or can it trap the quinone in a product that resists further oxidation? <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">P187S biochemistry</a></p>
+  <h1>When NQO1 runs low, what can stop aminochrome?</h1>
+  <p class="lede">Dopamine does useful work. One of its oxidation products, aminochrome, can damage dopamine-producing cells in laboratory models. NQO1 gives those cells a way to reduce aminochrome before it releases a free radical. The P187S variant weakens that defense: it binds FAD less tightly and the enzyme is less stable. That raises the question behind this project: <strong>what chemistry could take over when NQO1 activity is low?</strong></p>
+  <p class="front-method"><a href="https://pubmed.ncbi.nlm.nih.gov/25634539/">Aminochrome in a dopamine-producing cell model</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">P187S biochemistry</a></p>
   <p class="start-decision"><a class="decision-cta" href="judges.html#decision-demo">Try the 20-second decision demo <span aria-hidden="true">→</span></a></p>
   <nav class="front-nav" aria-label="Research shortcuts">
     <a href="evidence-map.html">Full evidence map</a>
@@ -187,11 +187,12 @@ footer p{max-width:70ch}
 
 
 <section id="why-sulfur" aria-labelledby="why-sulfur-title">
-  <p class="eyebrow">Project motivation · reduction vs. capture</p>
-  <h2 id="why-sulfur-title">Why a good antioxidant can fail, and why we tried sulfur</h2>
-  <p><strong>Giving up an electron is only half the reaction.</strong> Whether the transfer is favorable depends on both partners: what it costs the donor to give up an electron and what aminochrome gains by taking it. In our <a href="redox-ladder.html#aminochrome-donor-fork">matched PBE endpoint calculations</a>, electron-only transfer to intact aminochrome was uphill for ascorbate and deprotonated cysteine persulfide; delivering the first hydrogen equivalent was uphill for both, too. Both donors had downhill hydrogen-transfer endpoints to the cyclic semiquinone <em>once it already existed</em>. Repairing that radical is not the same job as preventing it.</p>
-  <p><strong>Sulfur gives us two things to test.</strong> Some sulfur compounds can donate reducing equivalents. Others can capture the quinone by forming a carbon–sulfur bond, without needing to leave a free semiquinone behind. That’s why we explored thiols, disulfides, and persulfides: changing how the sulfur atoms are connected can change which reaction happens and what it leaves behind. An S–S bond alone doesn’t prove that. The best experimental example below uses glutathione’s free sulfur group: GSTM2 attaches it to aminochrome, and the identified product resisted several tested oxidants.</p>
-  <p class="front-method"><a href="redox-ladder.html#flavin-exchange">See how NQO1 uses reduced FAD</a> &middot; <a href="#product-fate-panel">Compare what the reactions leave behind</a></p>
+  <p class="eyebrow">The result that changed the screen</p>
+  <h2 id="why-sulfur-title">Repairing the radical is easier than stopping it from forming</h2>
+  <p>Normal NQO1 passes two electrons from reduced FAD to aminochrome, returning it to leukoaminochrome without releasing a free semiquinone. Could a small molecule do the same? In our <a href="redox-ladder.html#aminochrome-donor-fork">matched PBE models</a>, the first hydrogen transfer from either ascorbate or cysteine persulfide to intact aminochrome was uphill. Both transfers were downhill when the cyclic radical was already present. That makes them candidates for <em>repair after the fact</em>, not stand-ins for NQO1.</p>
+  <p><strong>That’s why we kept coming back to sulfur.</strong> Some sulfur compounds can donate reducing equivalents. A sulfur group can also attach directly to a quinone, giving us a way to intercept it without having to win the electron-transfer step. The best benchmark for that second route is the product made by GSTM2 and glutathione: the study identified the product and checked what could oxidize it again.</p>
+  <p><strong>What would change our mind?</strong> A candidate that makes leukoaminochrome directly in a low-NQO1 system, or traps aminochrome in an identified product that holds up against reoxidation, would move ahead of a donor that only makes a radical signal disappear.</p>
+  <p class="front-method"><a href="redox-ladder.html#flavin-exchange">Why the voltage comparison leaves the question open</a> &middot; <a href="#product-fate-panel">See the two experimental controls</a></p>
 </section>
 
 <section id="product-fate-panel" aria-labelledby="product-fate-title">
