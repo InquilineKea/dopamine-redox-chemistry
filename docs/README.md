@@ -13,11 +13,11 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 ## Full 18-page HTML suite
 
 ### Core hub & judge guide
-1. [`index.html`](index.html) — Dopamine redox chemistry and sulfur interception (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, `S₄` retraction, embedded map, offline motion reel)
+1. [`index.html`](index.html) — Dopamine redox chemistry and sulfur interception (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, embedded map, offline motion reel, and optional research notes)
 2. [`judges.html`](judges.html) — Keep the signal. Follow the byproduct. (interactive `#decision-demo`, broader relevance, partner pilot)
 3. [`start-here.html`](start-here.html) — Follow the radical (ScienceClaw teammate onboarding guide)
 4. [`evidence-map.html`](evidence-map.html) — Interactive dopamine redox evidence map (15 branch records including separate `bare_superoxide_rejected`, 9 clickable SVG arrows, evidence-layer toggles)
-5. [`what-changed-our-minds.html`](what-changed-our-minds.html) — What changed our minds? (`S₄` conformer torsion retraction + `NAC vs. NACET` PBE comparison)
+5. [`what-changed-our-minds.html`](what-changed-our-minds.html) — What changed our minds? (`S₄` conformer sensitivity and `NAC vs. NACET` PBE comparison)
 
 ### Mechanism, benchmarks & provenance
 6. [`hat-benchmark.html`](hat-benchmark.html) — H-transfer barrier benchmark: two matched donor pairs (`catechol` TightPNO vs `phenol` NormalPNO `DLPNO-CCSD(T0)`)
