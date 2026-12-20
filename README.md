@@ -25,7 +25,8 @@ We are building a research-use comparison screen to find compounds that intercep
 ## Hackathon submission summary
 
 - **Theme:** `AI for Science`
-- **Team:** `InquilineKea` *(note: add any additional registered teammate names here to match the portal 2–5 team roster before zipping)*
+- **Team:** Dopamine Detox'ers
+- **Roster:** Alex K. Chen
 - **Repository layout:** `README.md`, `requirements.txt`, `.env.example`, `LICENSE`, `docs/` (judge-facing site & write-up), and `src/` (all code, tests, analysis, records, and supplementary technical notes).
 - **Live site (reference mirror):** https://inquilinekea.github.io/dopamine-redox-chemistry/ *(all links below stay local inside `docs/` and `src/` for offline `.zip` judging)*
 
