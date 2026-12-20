@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dopamine redox chemistry and sulfur interception</title>
 <link rel="canonical" href="https://inquilinekea.github.io/dopamine-redox-chemistry/">
-<meta name="description" content="A computational research record on dopamine oxidation and sulfur chemistry, with a visual evidence map, normal modes, redox references, a revised S4 conformer benchmark, and electronic H-transfer comparisons.">
+<meta name="description" content="Making dopamine less toxic to the neurons that make it, so drive and motivation last longer with age. A computational research record on dopamine oxidation and sulfur chemistry, with a visual evidence map, normal modes, redox references, a revised S4 conformer benchmark, and electronic H-transfer comparisons.">
 
 
 
@@ -167,6 +167,8 @@ footer p{max-width:70ch}
 .plot-verdict p{margin:0}.plot-step{font-weight:750;letter-spacing:.06em;text-transform:uppercase;font-size:.76rem;color:var(--muted)}
 .plot-figures{margin-top:1rem}#motion-gallery,#hat-method-benchmark{padding-top:1.4rem}
 details.plot-record{margin-block:1.2rem}details.plot-record>summary{font-size:1.08rem;font-weight:700}
+.mission{margin:1.1rem 0 1.3rem;padding:1.15rem 1.35rem;border-left:4px solid var(--amber,#ffd18c);background:rgba(255,209,140,.08);border-radius:.35rem .75rem .75rem .35rem;max-width:70ch}
+.mission p{margin:0 0 .6em}.mission ul{margin:.2em 0 .6em;padding-left:1.2em}.mission li{margin-bottom:.35em}.mission .mission-goal{font-size:1.12rem}
 </style>
 <link rel="stylesheet" href="assets/cell-theme.css">
 </head>
@@ -175,8 +177,18 @@ details.plot-record{margin-block:1.2rem}details.plot-record>summary{font-size:1.
 
 <header id="masthead">
 <p class="eyebrow">Dopamine redox chemistry</p>
-<h1>Repairing a radical is not the same job as preventing one</h1>
-<p class="lede">I’m building a screen for compounds that intercept reactive dopamine byproducts without getting in the way of dopamine itself. I started with aminochrome to ask what could take over when the enzyme that normally reduces it, NQO1, runs low.</p>
+<h1>Make dopamine less toxic, so drive lasts a lifetime</h1>
+<p class="lede">Dopamine slowly damages the neurons that make it. I’m using DFT to find compounds that intercept dopamine’s reactive byproducts without getting in the way of dopamine itself, so that less of the dopamine system is lost with age and people keep their motivation and energy. This is for everyone who ages, not only people with low NQO1.</p>
+<div class="mission" id="why-it-matters">
+<p class="mission-goal"><strong>Many older people say it is harder to get started on things than it used to be.</strong> Part of that is a dopamine system that wears down with age.</p>
+<ul>
+<li>Pigmented dopamine neurons fall by <a href="https://doi.org/10.1093/brain/114.5.2283">about 4.7% per decade</a> in people without Parkinson’s.</li>
+<li>Dopamine receptors and transporters fall by <a href="https://doi.org/10.1016/j.neurobiolaging.2017.05.006">3.7–14% per decade</a> on PET.</li>
+<li>Neuromelanin, the end product of dopamine oxidation, <a href="https://doi.org/10.1111/j.1600-0749.2004.00201.x">builds up with age in everyone</a>.</li>
+<li>Older adults show a blunted reward-learning signal, which <a href="https://doi.org/10.1038/nn.3364">L-DOPA restored in some of them</a>.</li>
+</ul>
+<p><strong>The bet:</strong> make dopamine’s oxidation chemistry less damaging, and the decline is slower. DFT ranks which molecules can intercept the reactive byproducts and keep them from coming back, so lab tests start with the best leads. Whether this preserves drive with age is the hypothesis to test, not a result yet.</p>
+</div>
 <p class="start-decision"><a class="decision-cta" href="start-here.html">Start here: the project guide <span aria-hidden="true">→</span></a></p>
 <div class="plot-verdict"><p><strong>The two donors I tested look better at repairing a radical than preventing it.</strong> The strongest evidence for getting there first comes from a different reaction: GSTM2 attaches glutathione to intact aminochrome, and the identified product held up against several oxidants.</p></div>
 <div class="pathway-summary" aria-label="Net dopamine pathway and protective branches">
@@ -186,8 +198,8 @@ details.plot-record{margin-block:1.2rem}details.plot-record>summary{font-size:1.
 <p class="front-method"><strong>Pathway review:</strong> <a href="https://onlinelibrary.wiley.com/doi/full/10.1111%2Fjnc.12686">Segura-Aguilar et al., <em>Protective and toxic roles of dopamine in Parkinson’s disease</em> (2014)</a>. Start with Figure 3 for aminochrome formation and Figure 5 for the two glutathione conjugation routes.</p>
 </div>
 <p class="start-decision"><a class="decision-cta" href="#why-sulfur">See what the screen found <span aria-hidden="true">↓</span></a></p>
-<p><strong>Why low NQO1 matters:</strong> About one in five people in gnomAD’s “Other East Asian” group are estimated to carry two copies of P187S, which can leave them with very low NQO1 activity. That’s a genotype estimate for this dataset group, not a disease rate. What happens to dopamine’s reactive byproducts when this defense is weak is the question worth testing.</p>
-<p>In <a href="https://pubmed.ncbi.nlm.nih.gov/28882997/">human stem-cell-derived dopamine neurons</a>, oxidized dopamine was linked to mitochondrial and lysosomal dysfunction. That provides a Parkinson’s-relevant place to test the idea. It leaves open which oxidation product matters most.</p>
+<p><strong>Why low NQO1 is the stress test, not the target:</strong> Every dopamine neuron needs these defenses; low NQO1 is where they are thinnest. A compound that still protects when NQO1 is weak is doing real work for everyone. About one in five people in gnomAD’s “Other East Asian” group are estimated to carry two copies of P187S, which can leave them with very low NQO1 activity. That’s a genotype estimate for this dataset group, not a disease rate. What happens to dopamine’s reactive byproducts when this defense is weak is the hardest version of the question.</p>
+<p>In <a href="https://pubmed.ncbi.nlm.nih.gov/28882997/">human stem-cell-derived dopamine neurons</a>, oxidized dopamine was linked to mitochondrial and lysosomal dysfunction. Parkinson’s is the fast, measurable extreme of the slow loss everyone has with age, which makes it a practical place to test the idea. It leaves open which oxidation product matters most.</p>
 <details id="screening-findings" class="notebook-notes"><summary>Where the estimate comes from, and what P187S changes</summary><p>The 46.7% allele frequency in a published gnomAD v2.1.1 tabulation gives about 22% with two copies under Hardy–Weinberg assumptions.</p><p>Wild-type NQO1 uses reduced FAD to deliver two electrons to aminochrome, producing leukoaminochrome without releasing a free semiquinone. P187S weakens FAD binding and destabilizes the enzyme. The project asks how to intercept dopamine oxidation products without relying on that enzyme.</p><p><a href="reactive-metabolite-screen/prevention.html">Genotype context</a> · <a href="https://onlinelibrary.wiley.com/doi/10.1002/mgg3.2470">Frequency table</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">P187S biochemistry</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25634539/">Aminochrome in a dopamine-producing cell model</a></p></details>
 <details class="notebook-notes"><summary>Jump to a result or open the companion pages</summary>
 <nav class="front-nav" aria-label="Research shortcuts"><a href="evidence-map.html">Evidence map</a><a href="#nacet-results">NAC and NACET</a><a href="write-up.html">Two-page write-up</a><a href="methods-and-runs.html">Methods and run ledger</a><a href="#motion-gallery">Mechanism viewer</a><a href="start-here.html">Teammate guide</a></nav></details>

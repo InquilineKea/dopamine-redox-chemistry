@@ -4,6 +4,17 @@
 
 **Judge fast path (90 seconds):** [Decision demo](docs/judges.html#decision-demo) · [Interactive evidence map](docs/evidence-map.html) · [What changed our minds](docs/what-changed-our-minds.html) · [Saddle-mode scrubber](docs/saddle-mode-scrubber.html) · [Submission write-up](docs/write-up.md) · [Visual teammate guide](docs/start-here.html) · [GitHub handoff](src/START_HERE.md)
 
+## Why this matters: keep dopamine from wearing down the neurons that make it
+
+**The goal is to make dopamine less neurotoxic, for everyone, so that less of the dopamine system is lost with age and people keep their drive, motivation and energy for longer.** This is not only a project for NQO1 variant carriers.
+
+- **Dopamine slowly damages its own neurons.** Some dopamine oxidizes inside the cell into reactive quinones such as aminochrome. Their dark end product, neuromelanin, [builds up with age in everyone's substantia nigra](https://doi.org/10.1111/j.1600-0749.2004.00201.x).
+- **The dopamine system shrinks with normal aging.** Pigmented nigral neurons fall by [about 4.7% per decade in people without Parkinson's](https://doi.org/10.1093/brain/114.5.2283). Dopamine receptors and transporters fall by [3.7–14% per decade on PET](https://doi.org/10.1016/j.neurobiolaging.2017.05.006).
+- **That loss is felt as lower drive.** Many older people say it is harder to get started on things than it used to be. In older adults the brain's reward-learning signal is blunted, and [L-DOPA restored it in some of them](https://doi.org/10.1038/nn.3364).
+- **DFT tells us which molecules to test first.** The calculations here rank which donors and conjugation routes can intercept dopamine's reactive byproducts without the danger coming back, so lab work starts with the strongest leads rather than guesses.
+
+Low NQO1 activity (the common P187S variant) is a **stress test**, not the target population: a compound that still protects when that enzyme is weak is doing real work for every dopamine neuron. Parkinson's disease is the extreme end of the same chemistry, and the place it is easiest to measure. That slowing dopamine oxidation preserves motivation with age is the hypothesis this screen exists to test; it is not yet shown.
+
 ## Headline result: trapping ≠ keeping the adduct reduced
 
 In a matched fixed-geometry **PySCF 2.14.0 PBE/6-31+G** (`DF-J`, `ddCOSMO` water, XC grid 0) comparison of intact **aminochrome**, esterifying **NAC** to **NACET** shifts both steps in the opposite direction of a "cleaner trap":
@@ -19,8 +30,8 @@ Esterification weakens the modeled C4 trapping endpoint (same direction as GFN2-
 
 We are building a research-use comparison screen to find compounds that intercept reactive dopamine byproducts without blunting dopamine signaling. The next milestone is a stable, identified product and protection in human dopamine-producing neurons — comparing preformed aminochrome and the known GSTM2 C4-glutathionyl control while tracking DOPAL so a shift to another reactive branch does not look like success.
 
-- **Why start with Parkinson's?** [Human-neuron research](https://pubmed.ncbi.nlm.nih.gov/28882997/) links oxidized dopamine with cellular dysfunction; it does not isolate aminochrome as the sole driver. Related [catecholamine quinones](https://pubmed.ncbi.nlm.nih.gov/9164836/) and [DOPEGAL–tau chemistry](https://pubmed.ncbi.nlm.nih.gov/35332321/) illustrate broader reactive-metabolite interest.
-- **Why there are two research rings:** NQO1 performs obligate two-electron reduction of aminochrome, skipping the free semiquinone in that enzyme step; P187S weakens FAD binding and protein stability ([Pey et al.](https://pubmed.ncbi.nlm.nih.gov/25179580/); [Siegel et al.](https://pubmed.ncbi.nlm.nih.gov/10208650/)). The external [NQO1 notebook](https://nqo1.wordpress.com/nqo1-beginners-guide/) asks how to preserve enzyme function; this repo asks what happens chemically to quinones and radicals when backup routes take over.
+- **Why measure in Parkinson's models first?** Parkinson's is where dopamine-neuron loss is fastest and easiest to measure, but the target is the slower loss everyone has with age. [Human-neuron research](https://pubmed.ncbi.nlm.nih.gov/28882997/) links oxidized dopamine with cellular dysfunction; it does not isolate aminochrome as the sole driver. Related [catecholamine quinones](https://pubmed.ncbi.nlm.nih.gov/9164836/) and [DOPEGAL–tau chemistry](https://pubmed.ncbi.nlm.nih.gov/35332321/) illustrate broader reactive-metabolite interest.
+- **Why there are two research rings:** NQO1 performs obligate two-electron reduction of aminochrome, skipping the free semiquinone in that enzyme step; P187S weakens FAD binding and protein stability ([Pey et al.](https://pubmed.ncbi.nlm.nih.gov/25179580/); [Siegel et al.](https://pubmed.ncbi.nlm.nih.gov/10208650/)). The external [NQO1 notebook](https://nqo1.wordpress.com/nqo1-beginners-guide/) asks how to preserve enzyme function; this repo asks what happens chemically to quinones and radicals when backup routes take over. Low NQO1 is used as a hard test case; the interceptors themselves are meant for normal NQO1 too.
 
 ## Hackathon submission summary
 

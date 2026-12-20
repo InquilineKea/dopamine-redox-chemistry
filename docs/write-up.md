@@ -3,11 +3,13 @@
 **Dopamine Redox Chemistry & Reactive-Metabolite Product-Fate Verification**  
 *Theme: AI for Science · Offline interactive hub: [`index.html`](index.html) · 20-second demo: [`judges.html#decision-demo`](judges.html#decision-demo)*
 
+**Why this matters.** Dopamine slowly damages the neurons that make it. Normal aging costs [about 4.7% of pigmented nigral neurons per decade](https://doi.org/10.1093/brain/114.5.2283) and [3.7–14% of dopamine receptors and transporters per decade](https://doi.org/10.1016/j.neurobiolaging.2017.05.006), and many older people say it is harder to get started on things than it used to be. **Our goal is to make dopamine less neurotoxic, for everyone and not only NQO1 variant carriers, so the dopamine system and people's drive, motivation and energy hold up better with age.** DFT ranks which molecules can intercept dopamine's reactive byproducts without the danger coming back, so lab tests start with the strongest leads. Whether this preserves motivation with age is the hypothesis to test, not a result.
+
 ---
 
 ## 1. The Problem: A Disappearing Signal Is Not a Solution
 
-In Parkinson’s disease research and early drug discovery, screening for molecules that “remove” a reactive dopamine byproduct often stops at one readout: **did the starting quinone peak disappear?** That single measurement cannot tell three very different outcomes apart:
+In dopamine-neuron protection research (Parkinson’s disease is its sharpest test case) and early drug discovery, screening for molecules that “remove” a reactive dopamine byproduct often stops at one readout: **did the starting quinone peak disappear?** That single measurement cannot tell three very different outcomes apart:
 
 1. **Durable conversion** — the byproduct became an identified, stable molecule that resists reoxidation.
 2. **Reversible trapping** — the reactive molecule is merely stuck and can come back unchanged on rechallenge.
@@ -17,11 +19,11 @@ We built an **interactive, provenance-locked verification suite** ([`evidence-ma
 
 ---
 
-## 2. Why Enzyme Context Matters (`NQO1 P187S`)
+## 2. Why Enzyme Context Matters (`NQO1 P187S` as a stress test)
 
 Cells normally clear dopamine quinones through two-electron enzymes such as **NQO1**. However, the common `NQO1 P187S` (`rs1800566`, `NQO1*2`) variant reduces FAD binding, stability, and enzyme activity in biochemical studies. In gnomAD v2.1.1, it appears at a **46.7% allele frequency** in the category labeled “Other East Asian” (corresponding to an estimated **~22%** Hardy–Weinberg two-copy proportion—a population-genetics calculation, *not* observed disease prevalence or a clinical risk claim).
 
-That motivates testing **both** prevention and preformed-quinone clearance under normal versus low NQO1 activity rather than assuming a single route handles every cellular background. Our separate prior structural work mapping candidate NQO1 dimer pockets is clearly quarantined in [`nqo1-pocket-mapping.html`](nqo1-pocket-mapping.html).
+Low NQO1 is a **stress test, not the target population**: every dopamine neuron needs these defenses, and a compound that still protects when NQO1 is weak is doing real work. That motivates testing **both** prevention and preformed-quinone clearance under normal versus low NQO1 activity rather than assuming a single route handles every cellular background. Our separate prior structural work mapping candidate NQO1 dimer pockets is clearly quarantined in [`nqo1-pocket-mapping.html`](nqo1-pocket-mapping.html).
 
 ---
 
