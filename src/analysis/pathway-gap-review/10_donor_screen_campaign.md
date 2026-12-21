@@ -1,0 +1,146 @@
+# 10. Donor screening campaign and the scavenger-selectivity criterion
+
+*Plan, not results. No calculation in this document has been run. Structures are verified; every barrier, rate and ranking it refers to is prospective.*
+
+---
+Built 2026-12-21. Every structure here was parsed with RDKit and its
+molecular formula checked against the named compound; nothing is shipped unverified.
+BPDE was dropped because the SMILES I wrote did not reproduce C20H14O3.
+
+## What is in the set
+
+| file | rows | contents |
+|---|---:|---|
+| `donor_screen_set.csv` | 63 | H/e- donors across 11 structural classes, with donor site and rationale |
+| `electrophile_set.csv` | 17 | exposome- and endogenously-derived electrophiles, with reactive site and chemistry |
+| `nucleophile_target_set.csv` | 9 | DNA and protein nucleophile model fragments, with the adduct each forms |
+| `reactivity_matrix_pairs.csv` | 103 | the mechanistically relevant electrophile x nucleophile cells |
+
+Donor classes: catechol (11), monophenol (9), thiol (9), RSS (7), selenium (5), carbonyl-trap (5), nitroxide (4), indolic (4), hydroquinone (3), enediol (3), control (3).
+
+## Cost, scaled from this repository's own measured runs
+
+The cost model is fitted to three completed wB97M-V/def2-SVP single points in
+`orca_run_ledger.csv` (12,756 / 49,015 / 88,610 XC points at 1.909 / 29.785 / 133.619 s
+on one core), giving t ~ pts^2.17, with 4,252 XC points per atom. Hessian cost is
+scaled from the two completed r2SCAN-3c frequency jobs (1539.5 s on 8 processes = 3.42
+core-hours at 37 atoms).
+
+| arm | work | cost |
+|---|---|---:|
+| A | r2SCAN-3c opt + Hessian, both redox states, 63 donors | 212 core-h |
+| A | wB97M-V/def2-TZVPD single points on those geometries | 15 core-h |
+| B | r2SCAN-3c reactant complex + saddle + product, 103 pairs | 701 core-h |
+| | **total** | **928 core-h** |
+
+That is 1.2 days of wall time on 32 cores. The campaign is not
+compute-limited.
+
+## What the campaign is actually testing
+
+A scavenger only protects a target if it out-competes that target for the electrophile
+at achievable concentrations. At 310 K a 10 uM drug competing against a 1 mM protein
+cysteine needs a 100-fold rate advantage, which is 2.84 kcal/mol of barrier;
+against 5 mM glutathione it needs 3.83 kcal/mol.
+
+So the decisive window is roughly 2.8-4.3 kcal/mol. The method error measured in this
+repository against DLPNO-CCSD(T) is 9.4 and 12.0 kcal/mol. The criterion sits two to four
+times inside the current error bar, which is why the correlated-reference arm is
+load-bearing rather than decorative: without it the screen cannot resolve the quantity
+it exists to measure.
+
+## Known limits
+
+**The protein columns are intrinsic reactivity only, and that is not a marginal caveat.**
+Whether a given residue actually gets adducted decomposes into three additive terms, and
+quantum chemistry in continuum water supplies only the first:
+
+| term | size | what computes it |
+|---|---:|---|
+| intrinsic barrier of the functional group | the computed quantity | QM (this campaign) |
+| protonation state in situ (Cys pKa 5 -> 10 at pH 7.4) | 0 - 3.69 kcal/mol | Poisson-Boltzmann / constant-pH MD |
+| accessibility and electrophile residence time (10x - 1000x local conc.) | 1.42 - 4.26 kcal/mol | MD |
+
+For reference, free cysteine at pKa 8.3 is only 11% thiolate at pH 7.4, worth
+1.35 kcal/mol on its own. The scavenger-selectivity decision window this
+campaign exists to resolve is 2.84 - 3.83 kcal/mol. **Each of the two terms QM
+cannot compute is the same size as, or larger than, the entire window.** A barrier for
+methylglyoxal attacking a capped arginine in water is therefore one additive term out of
+three, and not the dominant one; it does not predict which sites are adducted, and should
+not be reported as if it did. The 5 protein rows in `nucleophile_target_set.csv` and the
+75 matrix cells that use them are marked accordingly.
+
+The cheapest way to make those columns interpretable is **not** more QM. Run pKa prediction
+on the structures first (seconds per site); a site predicted near pKa 10 is unreactive
+whatever its intrinsic barrier says, and can be deleted before any barrier is computed.
+Accessibility needs MD, which in this project is the reserved and currently empty
+`md_ensemble` layer, not an extension of the QM stack.
+
+**Where the QM is sound.** Arm A compares small molecules against small molecules in bulk
+water - candidate donor against glutathione against free cysteine. All three carry the same
+solvation treatment, so the two terms above either vanish or cancel. That is the one place
+in this campaign where quantum chemistry is both necessary and sufficient, and it is the
+part that should carry the conclusions.
+
+**Other limits.**
+
+- Arm B saddles are carbonyl additions and Michael additions, not hydrogen atom transfer.
+  The eight validated saddles in `HESSIAN_LEDGER.md` are clean because HAT is a stiff,
+  localised coordinate (-854 to -1346 cm-1, 96-98% H participation). Arm B saddles will be
+  softer, more solvent-coupled and far more likely to fail validation. The real cost of
+  Arm B is its failure rate, not its core-hours.
+- DNA rows are free bases, not nucleosides in duplex DNA. Closer to the computed model than
+  the protein rows, but still without stacking, backbone or sequence context.
+- Nitroxides act by radical trapping, not H donation; MNAH acts by hydride transfer. They
+  are in the donor set as mechanism discriminators and should not be ranked on BDE.
+- The method error measured in this repository against DLPNO-CCSD(T) is 9.4 and 12.0
+  kcal/mol, which is 2.5x to 4.2x the decision window. Extending the correlated
+  reference set from two anchors to six or eight across the structural classes is a
+  precondition for the screen, not a refinement of it.
+
+
+## Amendment: the existing correlated anchors are not clean
+
+Written after reading `01_repo_full_audit.md`, which documents problems with the two
+DLPNO-CCSD(T0) reference barriers this campaign was going to calibrate against. They are
+recorded here because they change what the correlated arm has to do, not merely how much
+of it to run.
+
+The two anchors are catechol (`5.47` r2SCAN-3c vs `14.88` DLPNO, TightPNO, `+9.41`) and
+phenol stacked (`8.11` vs `20.143`, NormalPNO, `+12.03`). Three problems:
+
+1. **Severe UHF spin contamination, and it does not cancel.** All six open-shell DLPNO runs
+   sit at UHF `<S^2> = 1.238-1.580` against a pure-doublet `0.750`. Worse than the absolute
+   value is the *difference across each barrier*: `0.114` between reactant and saddle for
+   catechol, `0.235` for phenol. A contamination error that differed by nothing would cancel
+   in the subtraction; one that moves by `0.1-0.2` does not. No ROHF check exists.
+2. **The two anchors use different PNO settings.** Catechol is TightPNO, phenol stacked is
+   NormalPNO. They are not a matched pair and should not be averaged or quoted as a single
+   method error.
+3. **`T1 = 0.02320` in `sq_dlpno.out`, above the 0.02 single-reference threshold.** The
+   species flagged is exactly the one where multireference character would be expected.
+
+On top of that, the DFT side of the comparison is not a single well-defined number.
+At the symmetric catechol saddle `r2SCAN-3c` delocalises the spin (`0.5054 : 0.5059`) while
+`wB97M-V` breaks symmetry (`0.9962 : 0.0072`), and that difference alone flips the CPCM
+solvation contribution by `7.7 kcal/mol` (`+2.6` vs `-5.1`). Phenol has two stable
+`wB97M-V` SCF solutions `3.734 kcal/mol` apart.
+
+**What this means for the campaign.** The selectivity criterion needs roughly
+2.8-3.8 kcal/mol of resolution. The SCF-solution ambiguity on phenol alone is
+`3.734` kcal/mol, which consumes the entire window before any method error is counted. So
+the correlated arm is not a matter of adding more DLPNO points to a sound baseline - the
+baseline itself has to be rebuilt:
+
+- match PNO settings across every reference pair, and state which;
+- add an ROHF or broken-symmetry-corrected reference and report `<S^2>` before and after;
+- report `T1` and `D1` per run and treat anything above 0.02 as requiring a multireference
+  check rather than a footnote;
+- for every DFT comparison at a symmetric saddle, converge and report *both* SCF solutions,
+  since a single reported number conceals a `3.7 kcal/mol` choice.
+
+Until that is done, `+9.41` and `+12.03` should be described as the spread between two
+method families with unresolved spin treatment, not as a calibrated method error. The
+campaign can still run Arm A on relative BDEs within a consistent method, which is much
+less exposed to this problem than absolute barriers are; what it cannot yet do is convert
+those into absolute competition rates against glutathione.

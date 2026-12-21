@@ -1,0 +1,104 @@
+electrophile,nucleophile,complex_atoms,interpretation
+methylglyoxal,guanine (N7/N2),25,comparable to model
+methylglyoxal,8-oxoguanine,26,comparable to model
+methylglyoxal,adenine (N1/N6),24,comparable to model
+methylglyoxal,cytosine (N3/N4),22,comparable to model
+methylglyoxal,cysteine thiolate,31,intrinsic-only (needs pKa pass first)
+methylglyoxal,lysine amine,42,intrinsic-only (needs pKa pass first)
+methylglyoxal,arginine guanidinium,44,intrinsic-only (needs pKa pass first)
+methylglyoxal,histidine imidazole,38,intrinsic-only (needs pKa pass first)
+methylglyoxal,N-terminal valine,32,intrinsic-only (needs pKa pass first)
+glyoxal,guanine (N7/N2),22,comparable to model
+glyoxal,8-oxoguanine,23,comparable to model
+glyoxal,adenine (N1/N6),21,comparable to model
+glyoxal,cytosine (N3/N4),19,comparable to model
+glyoxal,cysteine thiolate,28,intrinsic-only (needs pKa pass first)
+glyoxal,lysine amine,39,intrinsic-only (needs pKa pass first)
+glyoxal,arginine guanidinium,41,intrinsic-only (needs pKa pass first)
+glyoxal,histidine imidazole,35,intrinsic-only (needs pKa pass first)
+glyoxal,N-terminal valine,29,intrinsic-only (needs pKa pass first)
+3-deoxyglucosone,guanine (N7/N2),37,comparable to model
+3-deoxyglucosone,8-oxoguanine,38,comparable to model
+3-deoxyglucosone,adenine (N1/N6),36,comparable to model
+3-deoxyglucosone,cytosine (N3/N4),34,comparable to model
+3-deoxyglucosone,cysteine thiolate,43,intrinsic-only (needs pKa pass first)
+3-deoxyglucosone,lysine amine,54,intrinsic-only (needs pKa pass first)
+3-deoxyglucosone,arginine guanidinium,56,intrinsic-only (needs pKa pass first)
+3-deoxyglucosone,histidine imidazole,50,intrinsic-only (needs pKa pass first)
+3-deoxyglucosone,N-terminal valine,44,intrinsic-only (needs pKa pass first)
+4-hydroxynonenal,cysteine thiolate,49,intrinsic-only (needs pKa pass first)
+4-hydroxynonenal,lysine amine,60,intrinsic-only (needs pKa pass first)
+4-hydroxynonenal,arginine guanidinium,62,intrinsic-only (needs pKa pass first)
+4-hydroxynonenal,histidine imidazole,56,intrinsic-only (needs pKa pass first)
+4-hydroxynonenal,N-terminal valine,50,intrinsic-only (needs pKa pass first)
+acrolein,cysteine thiolate,30,intrinsic-only (needs pKa pass first)
+acrolein,lysine amine,41,intrinsic-only (needs pKa pass first)
+acrolein,arginine guanidinium,43,intrinsic-only (needs pKa pass first)
+acrolein,histidine imidazole,37,intrinsic-only (needs pKa pass first)
+acrolein,N-terminal valine,31,intrinsic-only (needs pKa pass first)
+4-oxononenal,guanine (N7/N2),41,comparable to model
+4-oxononenal,8-oxoguanine,42,comparable to model
+4-oxononenal,adenine (N1/N6),40,comparable to model
+4-oxononenal,cytosine (N3/N4),38,comparable to model
+4-oxononenal,cysteine thiolate,47,intrinsic-only (needs pKa pass first)
+4-oxononenal,lysine amine,58,intrinsic-only (needs pKa pass first)
+4-oxononenal,arginine guanidinium,60,intrinsic-only (needs pKa pass first)
+4-oxononenal,histidine imidazole,54,intrinsic-only (needs pKa pass first)
+4-oxononenal,N-terminal valine,48,intrinsic-only (needs pKa pass first)
+malondialdehyde,cysteine thiolate,31,intrinsic-only (needs pKa pass first)
+malondialdehyde,lysine amine,42,intrinsic-only (needs pKa pass first)
+malondialdehyde,arginine guanidinium,44,intrinsic-only (needs pKa pass first)
+malondialdehyde,histidine imidazole,38,intrinsic-only (needs pKa pass first)
+malondialdehyde,N-terminal valine,32,intrinsic-only (needs pKa pass first)
+dopamine-o-quinone,cysteine thiolate,42,intrinsic-only (needs pKa pass first)
+dopamine-o-quinone,lysine amine,53,intrinsic-only (needs pKa pass first)
+dopamine-o-quinone,arginine guanidinium,55,intrinsic-only (needs pKa pass first)
+dopamine-o-quinone,histidine imidazole,49,intrinsic-only (needs pKa pass first)
+dopamine-o-quinone,N-terminal valine,43,intrinsic-only (needs pKa pass first)
+aminochrome,cysteine thiolate,40,intrinsic-only (needs pKa pass first)
+aminochrome,lysine amine,51,intrinsic-only (needs pKa pass first)
+aminochrome,arginine guanidinium,53,intrinsic-only (needs pKa pass first)
+aminochrome,histidine imidazole,47,intrinsic-only (needs pKa pass first)
+aminochrome,N-terminal valine,41,intrinsic-only (needs pKa pass first)
+"1,2-naphthoquinone",cysteine thiolate,40,intrinsic-only (needs pKa pass first)
+"1,2-naphthoquinone",lysine amine,51,intrinsic-only (needs pKa pass first)
+"1,2-naphthoquinone",arginine guanidinium,53,intrinsic-only (needs pKa pass first)
+"1,2-naphthoquinone",histidine imidazole,47,intrinsic-only (needs pKa pass first)
+"1,2-naphthoquinone",N-terminal valine,41,intrinsic-only (needs pKa pass first)
+"9,10-phenanthrenequinone",cysteine thiolate,46,intrinsic-only (needs pKa pass first)
+"9,10-phenanthrenequinone",lysine amine,57,intrinsic-only (needs pKa pass first)
+"9,10-phenanthrenequinone",arginine guanidinium,59,intrinsic-only (needs pKa pass first)
+"9,10-phenanthrenequinone",histidine imidazole,53,intrinsic-only (needs pKa pass first)
+"9,10-phenanthrenequinone",N-terminal valine,47,intrinsic-only (needs pKa pass first)
+"1,4-benzoquinone",cysteine thiolate,34,intrinsic-only (needs pKa pass first)
+"1,4-benzoquinone",lysine amine,45,intrinsic-only (needs pKa pass first)
+"1,4-benzoquinone",arginine guanidinium,47,intrinsic-only (needs pKa pass first)
+"1,4-benzoquinone",histidine imidazole,41,intrinsic-only (needs pKa pass first)
+"1,4-benzoquinone",N-terminal valine,35,intrinsic-only (needs pKa pass first)
+NAPQI,cysteine thiolate,40,intrinsic-only (needs pKa pass first)
+NAPQI,lysine amine,51,intrinsic-only (needs pKa pass first)
+NAPQI,arginine guanidinium,53,intrinsic-only (needs pKa pass first)
+NAPQI,histidine imidazole,47,intrinsic-only (needs pKa pass first)
+NAPQI,N-terminal valine,41,intrinsic-only (needs pKa pass first)
+formaldehyde,guanine (N7/N2),20,comparable to model
+formaldehyde,8-oxoguanine,21,comparable to model
+formaldehyde,adenine (N1/N6),19,comparable to model
+formaldehyde,cytosine (N3/N4),17,comparable to model
+formaldehyde,cysteine thiolate,26,intrinsic-only (needs pKa pass first)
+formaldehyde,lysine amine,37,intrinsic-only (needs pKa pass first)
+formaldehyde,arginine guanidinium,39,intrinsic-only (needs pKa pass first)
+formaldehyde,histidine imidazole,33,intrinsic-only (needs pKa pass first)
+formaldehyde,N-terminal valine,27,intrinsic-only (needs pKa pass first)
+acetaldehyde,cysteine thiolate,29,intrinsic-only (needs pKa pass first)
+acetaldehyde,lysine amine,40,intrinsic-only (needs pKa pass first)
+acetaldehyde,arginine guanidinium,42,intrinsic-only (needs pKa pass first)
+acetaldehyde,histidine imidazole,36,intrinsic-only (needs pKa pass first)
+acetaldehyde,N-terminal valine,30,intrinsic-only (needs pKa pass first)
+glycidamide,guanine (N7/N2),27,comparable to model
+glycidamide,8-oxoguanine,28,comparable to model
+glycidamide,adenine (N1/N6),26,comparable to model
+glycidamide,cytosine (N3/N4),24,comparable to model
+styrene oxide,guanine (N7/N2),33,comparable to model
+styrene oxide,8-oxoguanine,34,comparable to model
+styrene oxide,adenine (N1/N6),32,comparable to model
+styrene oxide,cytosine (N3/N4),30,comparable to model

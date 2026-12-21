@@ -1,0 +1,18 @@
+electrophile,class,smiles,site,chemistry,exposome_source,formula,total_atoms
+methylglyoxal,dicarbonyl,CC(=O)C=O,C1 aldehyde,2e- carbonyl addition -> hydroimidazolone,glycolysis / high glucose,C3H4O2,9
+glyoxal,dicarbonyl,O=CC=O,both carbonyls,2e- carbonyl addition,lipid peroxidation / autoxidation,C2H2O2,6
+3-deoxyglucosone,dicarbonyl,OC[C@@H](O)[C@H](O)CC(=O)C=O,C2 keto,2e- carbonyl addition,Maillard / fructose,C6H10O5,21
+4-hydroxynonenal,enal,CCCCC[C@@H](O)/C=C/C=O,C3 (Michael),"1,4-Michael addition",omega-6 lipid peroxidation,C9H16O2,27
+acrolein,enal,C=CC=O,C3 (Michael),"1,4-Michael addition","smoke, frying, polyamine catabolism",C3H4O,8
+4-oxononenal,enal,CCCCCC(=O)/C=C/C=O,C3 (Michael),"Michael + Schiff, forms etheno adducts",lipid peroxidation,C9H14O2,25
+malondialdehyde,enal,O=C/C=C/O,C1/C3,Schiff -> M1dG pyrimidopurinone,lipid peroxidation,C3H4O2,9
+dopamine-o-quinone,quinone,O=C1C=CC(=O)C(CCN)=C1,C6 / C4,"1,4-Michael (repo's own arm)",endogenous dopamine oxidation,C8H9NO2,20
+aminochrome,quinone,O=C1C=C2NCCC2=CC1=O,C4,Michael at C4 (GSTM2 route),endogenous dopamine oxidation,C8H7NO2,18
+"1,2-naphthoquinone",quinone,O=C1C(=O)c2ccccc2C=C1,C3,Michael + redox cycling,diesel exhaust particulate,C10H6O2,18
+"9,10-phenanthrenequinone",quinone,O=C1C(=O)c2ccccc2-c2ccccc21,C ring,"redox cycling, weak Michael",diesel exhaust particulate,C14H8O2,24
+"1,4-benzoquinone",quinone,O=C1C=CC(=O)C=C1,C2,Michael addition,benzene metabolism,C6H4O2,12
+NAPQI,quinone imine,O=C1C=CC(=NC(C)=O)C=C1,C3,Michael addition,acetaminophen overdose,C8H7NO2,18
+formaldehyde,aldehyde,C=O,C,Schiff / DNA-protein crosslink,"endogenous demethylation, exposure",CH2O,4
+acetaldehyde,aldehyde,CC=O,C,Schiff -> N2-ethylidene-dG,ethanol metabolism,C2H4O,7
+glycidamide,epoxide,NC(=O)C1CO1,epoxide C,SN2 ring opening at N7/N3,acrylamide metabolism,C3H5NO2,11
+styrene oxide,epoxide,C1OC1c1ccccc1,benzylic C,SN2 ring opening,industrial / styrene exposure,C8H8O,17
