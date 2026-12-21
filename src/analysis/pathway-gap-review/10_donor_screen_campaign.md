@@ -271,3 +271,34 @@ What still stands between this and the ORCA ledger: PySCF with DF-J and a PySCF 
 phase, no CPCM. Given that symmetry breaking is worth a 7.7 kcal/mol CPCM swing on
 catechol, a solvated check is the next thing that could move this number, in either
 direction.
+
+
+## Fifth amendment: the hybrid was the candidate all along
+
+Four amendments chased a density correction. The method this campaign would actually screen
+with was in `FINDINGS.md` from the start and did not get examined.
+
+| method, catechol | barrier | vs DLPNO 14.88 |
+|---|---:|---:|
+| wB97M-V/def2-TZVP | 14.33 | **-0.55** |
+| wB97M-V/def2-SVP | 14.49 | **-0.39** |
+| r2SCAN-3c@ROHF | 14.15 | -0.73 |
+| r2SCAN-3c, self-consistent | 5.47 | -9.41 |
+
+The hybrid is inside the 2.84-3.83 kcal/mol decision window with roughly sevenfold margin,
+and the `0.16 kcal/mol` spread between its two basis sets says it is basis-insensitive here,
+so def2-SVP is a usable proxy. Priced from this repository's own measured timings,
+`wB97M-V/def2-TZVPD` single points over 63 donors in both redox states come to about **15
+core-hours** - a rounding error against Arm A's 212.
+
+The hybrid also has the same weakness the density route turned out to have: **it rests on
+catechol alone**. `phenol_stacked` has a correlated reference at 20.143 and its hybrid
+barrier has never been computed against it. That one calculation is binary. Inside about
+1 kcal/mol on both benchmarked systems and the screen runs on the hybrid, cheaply, and the
+whole density investigation in the amendments above becomes a mechanistic footnote rather
+than a critical path. A miss comparable to the density route's -5.17 and neither cheap
+method is screen-grade, in which case the cost model in this document is wrong and the
+campaign needs repricing around a correlated or double-hybrid tier.
+
+Two self-consistent single points on geometries already deposited. It should have been the
+first thing asked today, before any density work.
