@@ -255,8 +255,19 @@ This matters directly for the campaign. A residual near 5 kcal/mol sits outside 
 the density fix, and the second amendment's claim that it is should be read as holding for
 catechol only.
 
-Two assumptions remain in the phenol residual: it uses catechol's basis offset rather than
-a computed 3c value, and it comes from PySCF with DF-J and a PySCF grid in the gas phase,
-not ORCA with RIJCOSX, DEFGRID2 and CPCM. A triple-zeta `@ROHF` evaluation removes the
-first and is cheap, because the ROHF-plus-one-evaluation path cost 92-109 s against
-824-850 s for the self-consistent SCF at def2-SVP.
+**Triple-zeta check, computed.** The first of those assumptions is now removed. At
+def2-TZVPP (619 basis functions against 265) the ROHF-orbital barrier is **14.216**
+kcal/mol, only `+0.93` above the def2-SVP value, so the residual is not a basis-set
+artifact. With D4+gCP it is **14.977** against the DLPNO reference of 20.143, a residual of
+**-5.17 kcal/mol**. The earlier estimate of -5.40 agreed within 0.23.
+
+The only borrow left is phenol's own D4+gCP contribution, taken as catechol's `+0.761`,
+and the conclusion does not depend on it: at 0.0 the residual is -5.93, at 2.0 it is -3.93.
+The selectivity window is 2.84-3.83 kcal/mol, so the residual sits 1.3x to 1.8x outside it
+across that whole range. The density fix closes about **57 percent** of phenol's 12.03
+kcal/mol gap against about **92 percent** of catechol's 9.41.
+
+What still stands between this and the ORCA ledger: PySCF with DF-J and a PySCF grid, gas
+phase, no CPCM. Given that symmetry breaking is worth a 7.7 kcal/mol CPCM swing on
+catechol, a solvated check is the next thing that could move this number, in either
+direction.

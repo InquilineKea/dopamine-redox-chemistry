@@ -5,7 +5,9 @@
   "barrier_kcal_per_mol": {
     "self_consistent_UKS": 6.907,
     "r2SCAN_on_ROHF_density": 13.291,
-    "lift_from_orbital_choice": 6.383
+    "lift_from_orbital_choice": 6.383,
+    "r2SCAN_on_ROHF_density_def2TZVPP": 14.216,
+    "basis_effect_SVP_to_TZVPP": 0.926
   },
   "spin": {
     "S2_reactant": 0.7737,
@@ -19,7 +21,8 @@
     "phenol_stacked_def2SVP_lift": 6.383,
     "catechol_residual_after_fix": -0.73,
     "phenol_stacked_residual_estimated": -5.4,
-    "caveat": "the phenol residual uses catechol's basis offset as an estimate; a triple-zeta @ROHF check is the way to remove that assumption"
+    "caveat": "Superseded: the residual is now computed at def2-TZVPP (619 basis functions) rather than estimated from catechol's basis offset. The earlier estimate of -5.40 agreed within 0.23. The only remaining borrow is phenol's own D4+gCP contribution, taken as catechol's +0.761; at 0.0 or 2.0 the residual is -5.93 or -3.93, outside the 2.84-3.83 kcal/mol selectivity window either way.",
+    "phenol_stacked_residual_computed": -5.166
   },
-  "conclusion": "The density effect is confirmed on a second variant in sign and order of magnitude, but it is not a transferable constant and does not rescue phenol_stacked. It closes about 92 percent of catechol's gap and about 55 percent of phenol's."
+  "conclusion": "The density effect is confirmed on a second variant and is not a transferable correction. At def2-TZVPP the ROHF-orbital barrier is 14.216, and 14.977 with D4+gCP, against a DLPNO-CCSD(T0) reference of 20.143: a residual of -5.17 kcal/mol. The basis moved it by only +0.93 from def2-SVP, so the residual is not a basis-set artifact. The fix closes about 57 percent of phenol's gap against about 92 percent of catechol's, and the residual is 1.3x to 1.8x outside the selectivity window the screen has to resolve."
 }
