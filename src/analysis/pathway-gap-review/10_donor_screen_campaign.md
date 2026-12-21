@@ -144,3 +144,49 @@ method families with unresolved spin treatment, not as a calibrated method error
 campaign can still run Arm A on relative BDEs within a consistent method, which is much
 less exposed to this problem than absolute barriers are; what it cannot yet do is convert
 those into absolute competition rates against glutathione.
+
+
+## Second amendment: the first amendment overstated the problem
+
+Correcting the section above, after reading `FINDINGS.md` and `requirements_status.md`
+rather than the audit alone. The spin contamination is real and already documented
+repository-wide; what the audit's "no ROHF check exists" line reflects is the state at
+`4c14a15`, and it is now stale. Requirement 6 in `requirements_status.md` is marked **met**.
+
+The catechol comparison, all at the same geometry:
+
+| method | barrier (kcal/mol) | vs DLPNO-CCSD(T0) |
+|---|---:|---:|
+| r2SCAN-3c, self-consistent | 5.47 | -9.41 |
+| wB97M-V, matched basis | 14.33 | -0.55 |
+| **r2SCAN-3c on ROHF orbitals** | **14.15** | **-0.73** |
+| DLPNO-CCSD(T0)/def2-TZVP, TightPNO | 14.88 | - |
+
+Changing the orbitals at fixed functional and fixed geometry moves the barrier by
+**8.68 kcal/mol**. The 9.41 figure is therefore a density-driven self-interaction error,
+not a functional error, and `FINDINGS.md` already names density sensitivity as the
+strongest explanation tested.
+
+**This reverses the conclusion of the first amendment, and it is the most consequential
+number for this campaign.** The selectivity criterion needs 2.84-3.83 kcal/mol of
+resolution. A self-consistent semilocal barrier misses by 9.41 and cannot resolve it. The
+same functional on ROHF orbitals misses by 0.73, and a matched-basis hybrid by 0.55 - both
+comfortably inside the window, with roughly fourfold margin. The screen is not blocked on
+an expensive correlated campaign. It is blocked on an orbital choice that costs nothing.
+
+So the critical path is neither more DLPNO points nor a rebuilt baseline:
+
+1. Settle the composite-terms question `REVIEW_BRIEF.md` raises about the ROHF evaluation -
+   whether dispersion and gCP were applied consistently, since an earlier pass gave 13.39
+   against 14.15. Until that is closed the 0.73 figure is not safe to build on.
+2. Reproduce the density fix on a second independent system, ideally one of the sulfur or
+   selenium donors rather than another phenol, to show it is not catechol-specific.
+3. Only then screen, with the validated protocol, and keep correlated points for spot
+   checks rather than calibration.
+
+`FINDINGS.md` is right to be cautious that ROHF is a practical alternative density and not
+the exact one, and that agreement does not cleanly separate functional error from density
+error. That caution is about mechanism. It does not weaken the practical point: a protocol
+that lands within 0.73 kcal/mol of the reference at semilocal cost is what makes this
+campaign affordable, and establishing it is worth more than any other calculation listed
+in this document.
