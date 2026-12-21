@@ -190,3 +190,35 @@ error. That caution is about mechanism. It does not weaken the practical point: 
 that lands within 0.73 kcal/mol of the reference at semilocal cost is what makes this
 campaign affordable, and establishing it is worth more than any other calculation listed
 in this document.
+
+
+## Third amendment: the critical path in the second amendment was already walked
+
+Both steps the second amendment called the critical path were done before it was written.
+
+1. The composite-terms question is closed, in `requirements_status.md` dated 2026-12-17.
+   `13.39` was the iteration-1 SCF energy of `*_dc3c`, i.e. bare r2SCAN; the self-consistent
+   rows came from `FINAL SINGLE POINT ENERGY`, which carries D4 and gCP. Those are
+   geometry-dependent and do not cancel between reactant and saddle - `dD4 +0.205`,
+   `dgCP +0.556`, `+0.761` together, and `13.39 + 0.761 = 14.15`. The `0.73` figure is sound.
+2. The density fix is reproduced across two donor classes, not one. `panel_summary.md` and
+   `requirements_status.md` carry `@ROHF` for `catechol` (+8.7), `catechol_coplanar` (+8.7),
+   `ascorbate__daz` (+10.0) and `ascorbate__sqa` (+7.4 kcal/mol) - a catechol and an enediol,
+   consistent in sign and magnitude.
+
+What is actually open, in cost order:
+
+- **Cheap.** `catechol_stacked` and `phenol_stacked` have no `@ROHF` row. Two single points
+  on existing geometries; takes the protocol to six variants across two classes.
+- **Not cheap.** No sulfur or selenium saddle exists in this repository. `record/validation/`
+  holds exactly the eight phenol/catechol/ascorbate files; the sulfur material is scans and
+  landscapes, one of them named `sulfur_paths_not_saddles.png`, and
+  `cys-saddle-continuation-evidence.json` is a continuation rather than a validated saddle.
+  A third donor class therefore needs a transition-state search first, which is the expensive
+  and failure-prone step, not a cheap confirmation.
+
+Noted for whoever reads this next: three successive amendments in this document each
+corrected the one before it, and in each case the correction came from reading further into
+this repository rather than from any new calculation. The repository was ahead of the
+analysis every time. Check `requirements_status.md` and `panel_summary.md` before concluding
+that something has not been done.
