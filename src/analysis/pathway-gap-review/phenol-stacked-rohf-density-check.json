@@ -1,0 +1,25 @@
+{
+  "what": "Density-swap check on the phenol stacked pair: r2SCAN evaluated on ROHF orbitals vs self-consistently, at fixed geometry, to test whether catechol's density-driven barrier gap transfers.",
+  "geometries": "src/record/raw_benchmark/phenol_pair/{re,ts}.xyz, confirmed to be the phenol_stacked variant by matching record/validation/phenol_stacked.txt descriptors: O...O 2.402057 vs 2.4020574, O-H 1.1219/1.2913 vs 1.1218784/1.2912802, O-H-O 168.977 vs 168.97699",
+  "software": "PySCF 2.15.1, NOT ORCA. def2-SVP, DF-J, PySCF grid level 4, gas phase, no CPCM, no D4, no gCP. Absolute values are therefore not comparable to the ORCA ledger; the lift is.",
+  "barrier_kcal_per_mol": {
+    "self_consistent_UKS": 6.907,
+    "r2SCAN_on_ROHF_density": 13.291,
+    "lift_from_orbital_choice": 6.383
+  },
+  "spin": {
+    "S2_reactant": 0.7737,
+    "S2_saddle": 0.7711,
+    "pure_doublet": 0.75,
+    "note": "near-clean doublets, so the self-consistent r2SCAN solution is the delocalised one, as for catechol at 0.7577"
+  },
+  "setup_validation": "self-consistent def2-SVP 6.907 + catechol's (3c - def2-SVP) offset of +1.45 = 8.36 against the published r2SCAN-3c value of 8.11, agreeing within 0.25 kcal/mol",
+  "comparison": {
+    "catechol_def2SVP_lift": 9.55,
+    "phenol_stacked_def2SVP_lift": 6.383,
+    "catechol_residual_after_fix": -0.73,
+    "phenol_stacked_residual_estimated": -5.4,
+    "caveat": "the phenol residual uses catechol's basis offset as an estimate; a triple-zeta @ROHF check is the way to remove that assumption"
+  },
+  "conclusion": "The density effect is confirmed on a second variant in sign and order of magnitude, but it is not a transferable constant and does not rescue phenol_stacked. It closes about 92 percent of catechol's gap and about 55 percent of phenol's."
+}

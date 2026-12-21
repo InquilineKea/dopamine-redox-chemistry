@@ -222,3 +222,41 @@ corrected the one before it, and in each case the correction came from reading f
 this repository rather than from any new calculation. The repository was ahead of the
 analysis every time. Check `requirements_status.md` and `panel_summary.md` before concluding
 that something has not been done.
+
+
+## Fourth amendment: the density fix does not transfer to phenol stacked
+
+Computed, not inferred. Details and provenance in
+[`phenol-stacked-rohf-density-check.json`](phenol-stacked-rohf-density-check.json).
+
+`raw_benchmark/phenol_pair/{re,ts}.xyz` is the `phenol_stacked` variant - its H-transfer
+descriptors match `validation/phenol_stacked.txt` to seven significant figures. Repeating
+the density swap there, in PySCF at def2-SVP where neither D4 nor gCP applies:
+
+| variant | self-consistent | on ROHF orbitals | lift | residual vs DLPNO |
+|---|---:|---:|---:|---:|
+| catechol (their numbers) | 4.02 | 13.57 | +9.55 | -0.73 at 3c |
+| phenol_stacked (computed here) | 6.91 | 13.29 | **+6.38** | **about -5.4, estimated** |
+
+Setup check: self-consistent def2-SVP 6.907 plus catechol's basis offset of +1.45 gives
+8.36 against the published r2SCAN-3c 8.11, within 0.25 kcal/mol. `<S^2>` came out 0.774
+and 0.771, near-clean doublets, so the self-consistent solution is the delocalised one,
+matching catechol at 0.7577. The mechanism is the same; the magnitude is not.
+
+**The density effect is real and confirmed on a second variant, and it is not a method.**
+The lift differs by 3.17 kcal/mol between the two systems, and it closes about 92 percent
+of catechol's gap against about 55 percent of phenol's. Of the four variants carrying an
+`@ROHF` row, only catechol has a correlated reference at all - both ascorbate rows have
+none - so the 0.73 agreement rests on one system, and the second system with a benchmark
+is not rescued.
+
+This matters directly for the campaign. A residual near 5 kcal/mol sits outside the
+2.84-3.83 kcal/mol selectivity window. On this evidence the screen is **not** unlocked by
+the density fix, and the second amendment's claim that it is should be read as holding for
+catechol only.
+
+Two assumptions remain in the phenol residual: it uses catechol's basis offset rather than
+a computed 3c value, and it comes from PySCF with DF-J and a PySCF grid in the gas phase,
+not ORCA with RIJCOSX, DEFGRID2 and CPCM. A triple-zeta `@ROHF` evaluation removes the
+first and is cheap, because the ROHF-plus-one-evaluation path cost 92-109 s against
+824-850 s for the self-consistent SCF at def2-SVP.
