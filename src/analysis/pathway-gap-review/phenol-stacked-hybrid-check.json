@@ -1,0 +1,23 @@
+{
+  "what": "wB97M-V on the phenol stacked pair, testing whether the hybrid that recovers catechol also recovers the second benchmarked system. It does not.",
+  "geometries": "src/record/raw_benchmark/phenol_pair/{re,ts}.xyz",
+  "software": "PySCF 2.15.1, NOT ORCA. wB97M-V/def2-SVP with VV10 applied explicitly (PySCF leaves mf.nlc empty even though libxc declares the coefficients ((6.0,0.01),1); without setting it the result would not be wB97M-V). DF, grid level 3, VV10 grid level 1, gas phase, no CPCM.",
+  "basis_justification": "def2-SVP is used as a proxy because the catechol hybrid differs by only 0.16 kcal/mol between def2-SVP (14.49) and def2-TZVP (14.33).",
+  "result": {
+    "barrier_kcal_per_mol": 15.65,
+    "residual_vs_dlpno_20143": -4.493,
+    "S2_reactant": 0.7813,
+    "S2_saddle": 0.7785
+  },
+  "the_pattern": {
+    "catechol": "wB97M-V 14.49 and r2SCAN-3c@ROHF 14.15 agree within 0.34 and both sit within 0.73 of DLPNO 14.88 - methods and reference all consistent",
+    "phenol_stacked": "wB97M-V 15.65 and r2SCAN@ROHF 14.98 agree within 0.67 and both sit about 4.8 BELOW DLPNO 20.143 - the two methods agree with each other and not with the reference"
+  },
+  "hypotheses": {
+    "H_reference_unreliable": "plausible, perhaps the leading reading. Two methods of very different construction - a range-separated hybrid with nonlocal correlation, and a semilocal functional on ROHF orbitals - converging within 0.67 while the reference sits 4.8 away is the signature of a bad reference rather than two correlated failures. The phenol DLPNO reference has the worst defects in the set: NormalPNO as a fallback after TightPNO failed twice in the open-shell amplitude code, the largest UHF <S^2> (1.580/1.345), and the largest non-cancelling shift across the barrier (0.235).",
+    "H_both_methods_fail": "plausible. phenol_stacked is a pi-stacked pair and may carry genuine multireference character that both single-reference DFT routes miss.",
+    "H_setup_artifact": "possible but less likely. The r2SCAN pipeline cross-checked to 0.25 kcal/mol against the published self-consistent value, but the hybrid has NO internal control, because no catechol geometry is deposited anywhere in this repository to reproduce 14.49 against."
+  },
+  "what_would_distinguish_them": "A TightPNO or ROHF-reference DLPNO-CCSD(T) rerun on the phenol pair. If 20.143 falls toward 15.5 the reference was the problem; if it holds, both cheap methods genuinely fail here. This is already listed as remaining P0 work in FOLLOW_UP_PLAN.md.",
+  "consequence": "Neither cheap method is validated as screen-grade. Both recover catechol and both miss phenol by 4.5 to 5.2 kcal/mol, outside the 2.84-3.83 kcal/mol selectivity window. Until the phenol reference is re-established, report 10's cost model cannot be relied on."
+}

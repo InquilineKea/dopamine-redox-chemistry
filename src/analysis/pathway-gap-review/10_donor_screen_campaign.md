@@ -302,3 +302,43 @@ campaign needs repricing around a correlated or double-hybrid tier.
 
 Two self-consistent single points on geometries already deposited. It should have been the
 first thing asked today, before any density work.
+
+
+## Sixth amendment: the hybrid misses too, and that implicates the reference
+
+Computed. Record in [`phenol-stacked-hybrid-check.json`](phenol-stacked-hybrid-check.json).
+
+| variant | wB97M-V | r2SCAN@ROHF | agree within | DLPNO | both methods vs reference |
+|---|---:|---:|---:|---:|---:|
+| catechol | 14.49 | 14.15 | 0.34 | 14.88 | **-0.56** |
+| phenol_stacked | **15.65** | 14.98 | 0.67 | 20.14 | **-4.83** |
+
+The binary test came back negative: the hybrid misses phenol by **-4.49**, barely better than
+the density route's -5.17. Neither cheap method is screen-grade on the evidence of two systems.
+
+But look at the shape of it rather than the size. A range-separated hybrid with nonlocal
+correlation and a semilocal functional evaluated on ROHF orbitals are about as
+differently-constructed as two DFT routes get. On catechol they agree within 0.34 **and**
+agree with the reference. On phenol they agree within 0.67 **and the reference does not**.
+Two independent methods converging while the benchmark sits 4.8 away is more easily read as
+one bad benchmark than as two correlated failures - and the phenol reference carries the
+worst defects in the set: `NormalPNO` as a fallback after `TightPNO` failed twice in the
+open-shell amplitude code, the largest UHF `<S^2>` at 1.580/1.345, and the largest
+non-cancelling shift across the barrier at 0.235.
+
+That is a hypothesis, not a finding. It competes with the reading that `phenol_stacked` is a
+pi-stacked pair with genuine multireference character that both single-reference routes
+miss, which the `T1 = 0.0232` flag on the related monomer would support. A third reading is
+that something in the PySCF setup is wrong; the r2SCAN pipeline cross-checked to 0.25
+kcal/mol against the published self-consistent value, but **the hybrid has no internal
+control at all**, because no catechol geometry is deposited anywhere in this repository to
+reproduce 14.49 against.
+
+**One calculation separates them.** A `TightPNO` or ROHF-reference `DLPNO-CCSD(T)` rerun on
+the phenol pair. If 20.143 falls toward 15.5 the reference was the problem and both cheap
+methods are fine. If it holds, both genuinely fail and the campaign needs repricing around a
+correlated or double-hybrid tier.
+
+It is already listed as remaining P0 work in `FOLLOW_UP_PLAN.md`, and this document spent
+five amendments arguing it was unnecessary. The day's calculations have made it the
+critical path.
