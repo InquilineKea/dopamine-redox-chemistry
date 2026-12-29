@@ -1,4 +1,4 @@
-# After the Catch
+# Dopamine Quantum Chemistry
 
 What happens to a reactive dopamine quinone once something traps it? Formerly
 "Dopamine redox chemistry and sulfur interception".

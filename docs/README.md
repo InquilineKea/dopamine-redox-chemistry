@@ -13,7 +13,7 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 ## Project pages
 
 ### Core hub & judge guide
-1. [`index.html`](index.html) — After the Catch: dopamine redox chemistry and sulfur interception (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, embedded map, offline motion reel, and optional research notes)
+1. [`index.html`](index.html) — Dopamine Quantum Chemistry: what happens to a trapped dopamine quinone (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, embedded map, offline motion reel, and optional research notes)
 2. [`judges.html`](judges.html) — Keep the signal. Follow the byproduct. (interactive `#decision-demo`, broader relevance, partner pilot)
 3. [`start-here.html`](start-here.html) — Follow the radical (ScienceClaw teammate onboarding guide)
 4. [`evidence-map.html`](evidence-map.html) — Interactive dopamine redox evidence map (15 branch records including separate `bare_superoxide_rejected`, 9 clickable SVG arrows, evidence-layer toggles)
