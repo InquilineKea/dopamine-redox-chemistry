@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dopamine Quantum Chemistry, explained</title>
+<meta name="description" content="A plain-language guide to Dopamine Quantum Chemistry: how dopamine turns into reactive molecules, what the calculations ask, what they found, and how sure any of it is.">
+<link rel="canonical" href="https://inquilinekea.github.io/dopamine-redox-chemistry/explainer.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dopamine Quantum Chemistry, explained">
+<meta property="og:description" content="Some dopamine turns into reactive molecules. Which helpers could catch them, and do they stay caught?">
+<meta property="og:url" content="https://inquilinekea.github.io/dopamine-redox-chemistry/explainer.html">
+<meta property="og:image" content="https://thealexkchen.github.io/img/share/dopamine-redox-chemistry.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/system.css">
+<style>
+/* Reading page: one text column, with figures allowed to run wider. */
+nav.top{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;max-width:62rem;padding:1rem clamp(1rem,5vw,3rem);border-bottom:1px solid var(--rule);font-size:.95rem}
+nav.top a:first-child{font-weight:700;margin-right:auto}
+main{max-width:62rem;padding-top:clamp(1.5rem,5vw,3.5rem)}
+main>*,main section>*{max-width:42rem;margin-inline:auto}
+main .wide,main section.wide-section,main section{max-width:none}
+h1{font-size:clamp(2.2rem,7vw,3.7rem);margin:0 auto .5em}
+h2{margin-top:2.4em}
+.lede{font-size:clamp(1.15rem,2.6vw,1.35rem);line-height:1.5}
+.origin{margin:1.6rem auto;padding:1rem 1.2rem;background:var(--warnbg);border:1px solid var(--rule);border-radius:.6rem}
+.origin p{margin:0}
+.short{padding-left:1.15em}
+.short li::marker{color:var(--accent)}
+/* the four molecules */
+.steps{list-style:none;padding:0;margin:1.6rem auto .8rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+main section>.steps{max-width:none}
+.steps li{margin:0;padding:.9rem;background:var(--panel);border:1px solid var(--rule);border-radius:.6rem;position:relative;max-width:none}
+.steps li+li::before{content:"";position:absolute;left:-.62rem;top:4.2rem;width:.5rem;height:.5rem;border:solid var(--muted);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.steps svg{display:block;width:100%;height:auto}
+.steps path{fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round}
+.steps path.hot{stroke:var(--bad);stroke-width:2.4}
+.steps text{font:600 14px var(--body);fill:var(--ink)}
+.steps text.hot{fill:var(--bad)}
+.steps h3{margin:.5rem 0 .2rem;font-size:1.05rem}
+.steps p{margin:0;font-size:.95rem;line-height:1.5}
+.cap{font-size:.92rem;color:var(--muted)}
+/* the try-it panel */
+.try{max-width:52rem;margin:1.6rem auto;padding:clamp(1rem,3vw,1.6rem);background:var(--panel);border:1px solid var(--rule);border-radius:.8rem}
+main section>.try{max-width:52rem}
+.try fieldset{border:0;padding:0;margin:0 0 1.2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.try legend{font-weight:700;padding:0;margin-bottom:.5rem}
+.try label{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:.5rem;cursor:pointer;background:var(--paper)}
+.try label:has(:checked){border-color:var(--accent);background:var(--tag);font-weight:700}
+.try label:has(:focus-visible){outline:3px solid var(--warn);outline-offset:2px}
+.try input{accent-color:var(--accent);margin:0}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.panels h3{margin:0 0 .15rem}
+.panels .q{margin:0 0 .7rem;font-size:.95rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:4rem minmax(0,1fr) 4rem;align-items:center;gap:.6rem;margin:.5rem 0}
+.who{font-weight:700}
+.row output{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.track{position:relative;height:1.35rem;background:var(--field);border-radius:.2rem}
+.track.c{border-right:2px solid var(--ink)}
+.track.u::after{content:"";position:absolute;left:50%;top:-.25rem;bottom:-.25rem;border-left:2px solid var(--ink)}
+.track i{position:absolute;top:0;bottom:0;transition:left .35s,width .35s}
+.nac{background:var(--a)}.nacet{background:var(--b)}
+.ends{display:flex;justify-content:space-between;margin:0 4.6rem;font-size:.82rem;color:var(--muted)}
+.say{margin:.8rem 0 0;font-weight:600}
+#lesson{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+/* the hill */
+.hill{margin:1.4rem auto}
+.hill svg{display:block;width:100%;height:auto;background:var(--panel);border:1px solid var(--rule);border-radius:.6rem}
+.hill text{font:15px var(--body);fill:var(--ink)}
+.hill .n{font:700 19px var(--mono)}
+.hill .m{fill:var(--muted)}
+.hill figcaption{margin-top:.6rem}
+/* how sure */
+.sure{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin:1.4rem auto}
+main section>.sure{max-width:none}
+.sure>div{border-top:4px solid var(--c1);padding-top:.7rem}
+.sure h3{margin:0 0 .5rem}
+.sure ul{margin:0;padding-left:1.1em;font-size:.97rem}
+.next li{margin-bottom:.7em}
+.sources{font-size:.92rem}
+.big{display:inline-block;padding:.75rem 1.2rem;border-radius:.5rem;background:var(--accent);color:var(--paper);font-weight:700;text-decoration:none}
+.big:hover{text-decoration:underline}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.steps li+li::before{display:none}.sure{grid-template-columns:1fr}}
+@media(max-width:640px){.panels{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}.steps li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.8rem;align-items:center}.steps h3{margin-top:0}
+.try label{flex:1 1 100%}
+.hill text{font-size:19px}.hill .n{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.track i{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Project"><a href="./">Dopamine Quantum Chemistry</a><a href="evidence-map.html">Evidence map</a><a href="https://github.com/InquilineKea/dopamine-redox-chemistry">Code</a></nav>
+<main>
+<h1>Dopamine Quantum Chemistry, explained</h1>
+<p class="lede">Dopamine helps you move, learn and want things. Some of it also turns into reactive molecules that can harm the cells that made it. This project uses quantum physics to ask which helper molecules could catch them, and whether they stay caught.</p>
+<aside class="origin" aria-label="Where this came from"><p><strong>This is a hackathon project.</strong> I built most of it at the Christmas Final Hack at Light House in Boston on December 19 and 20, 2026, after some groundwork in the days just before. I intend to extend it later.</p></aside>
+
+<h2>The short version</h2>
+<ul class="short">
+<li><strong>The question:</strong> if something catches a reactive dopamine byproduct, is the danger over?</li>
+<li><strong>The method:</strong> calculate, molecule by molecule, whether each step runs downhill or uphill in energy.</li>
+<li><strong>The lesson so far:</strong> catching it and keeping it caught are two different jobs. A helper has to do both.</li>
+<li><strong>The limit:</strong> these are calculations on single molecules. Nothing here was tested in cells, animals or people.</li>
+</ul>
+
+<section aria-labelledby="how">
+<h2 id="how">How dopamine turns reactive</h2>
+<p>If you take electrons and hydrogen away from dopamine, you get a <strong>quinone</strong>: a ring that tends to grab onto whatever is near it. A cut apple goes brown through the same kind of chemistry.</p>
+<ol class="steps"><li><svg viewBox="0 -8 190 128" role="img" aria-label="Structure of dopamine: a six-sided ring with two OH groups and a tail ending in NH2"><path d="M152.9 65.0L152.9 85.5"/><path d="M152.9 65.0L127.0 50.0"/><path d="M127.0 50.0L101.0 65.0"/><path d="M101.0 65.0L75.0 50.0"/><path d="M95.0 67.3L76.0 56.3"/><path d="M75.0 50.0L49.0 65.0"/><path d="M49.0 65.0L31.3 54.8"/><path d="M49.0 65.0L49.0 95.0"/><path d="M54.0 69.0L54.0 91.0"/><path d="M49.0 95.0L31.3 105.2"/><path d="M49.0 95.0L75.0 110.0"/><path d="M75.0 110.0L101.0 95.0"/><path d="M76.0 103.7L95.0 92.7"/><path d="M101.0 95.0L101.0 65.0"/><text x="147.4" y="100.0" text-anchor="start">NH₂</text><text x="28.5" y="55.0" text-anchor="end">HO</text><text x="28.5" y="115.0" text-anchor="end">HO</text></svg><div><h3>Dopamine</h3><p>Two OH groups on a ring, plus a loose tail.</p></div></li><li><svg viewBox="0 -8 190 128" role="img" aria-label="Structure of dopamine quinone: the two OH groups are now double-bonded oxygens"><path d="M152.9 65.0L152.9 85.5"/><path d="M152.9 65.0L127.0 50.0"/><path d="M127.0 50.0L101.0 65.0"/><path d="M101.0 65.0L75.0 50.0"/><path d="M95.0 67.3L76.0 56.3"/><path d="M75.0 50.0L49.0 65.0"/><path class="hot" d="M48.1 66.6L30.3 56.4"/><path class="hot" d="M50.0 63.4L32.2 53.1"/><path class="hot" d="M49.0 65.0L49.0 95.0"/><path class="hot" d="M50.0 96.6L32.2 106.9"/><path class="hot" d="M48.1 93.4L30.3 103.6"/><path d="M49.0 95.0L75.0 110.0"/><path d="M75.0 110.0L101.0 95.0"/><path d="M76.0 103.7L95.0 92.7"/><path d="M101.0 95.0L101.0 65.0"/><text x="147.4" y="100.0" text-anchor="start">NH₂</text><text class="hot" x="28.5" y="55.0" text-anchor="end">O</text><text class="hot" x="28.5" y="115.0" text-anchor="end">O</text></svg><div><h3>Dopamine quinone</h3><p>It loses electrons and hydrogen. Both OH groups become double-bonded oxygens, and now the ring is reactive.</p></div></li><li><svg viewBox="0 -8 190 128" role="img" aria-label="Structure of aminochrome: the nitrogen in the tail has joined the ring, making a second ring"><path d="M32.2 53.1L50.0 63.4"/><path d="M30.3 56.4L48.1 66.6"/><path d="M49.0 65.0L75.0 50.0"/><path d="M75.0 50.0L101.0 65.0"/><path d="M76.0 56.3L95.0 67.3"/><path d="M101.0 65.0L129.5 55.7"/><path d="M129.5 55.7L147.1 80.0"/><path d="M147.1 80.0L135.1 96.6"/><path class="hot" d="M120.5 101.3L101.0 95.0"/><path d="M101.0 95.0L75.0 110.0"/><path d="M95.0 92.7L76.0 103.7"/><path d="M75.0 110.0L49.0 95.0"/><path d="M50.0 96.6L32.2 106.9"/><path d="M48.1 93.4L30.3 103.6"/><path d="M49.0 95.0L49.0 65.0"/><path d="M101.0 95.0L101.0 65.0"/><text x="28.5" y="55.0" text-anchor="end">O</text><text class="hot" x="124.0" y="109.3" text-anchor="start">NH</text><text x="28.5" y="115.0" text-anchor="end">O</text></svg><div><h3>Aminochrome</h3><p>The tail swings around, closes a second ring, and the molecule gets oxidized again. Most of this project is about this one.</p></div></li><li><svg viewBox="0 -8 190 128" role="img" aria-label="Structure of caught aminochrome: a helper molecule is attached to the ring through sulfur, and the OH groups are back"><path d="M31.3 54.8L49.0 65.0"/><path d="M49.0 65.0L75.0 50.0"/><path class="hot" d="M75.0 50.0L75.0 29.5"/><path class="hot" d="M83.2 15.3L92.9 9.7"/><path d="M75.0 50.0L101.0 65.0"/><path d="M76.0 56.3L95.0 67.3"/><path d="M101.0 65.0L129.5 55.7"/><path d="M129.5 55.7L147.1 80.0"/><path d="M147.1 80.0L135.1 96.6"/><path d="M120.5 101.3L101.0 95.0"/><path d="M101.0 95.0L75.0 110.0"/><path d="M95.0 92.7L76.0 103.7"/><path d="M75.0 110.0L49.0 95.0"/><path d="M49.0 95.0L31.3 105.2"/><path d="M49.0 95.0L49.0 65.0"/><path d="M54.0 91.0L54.0 69.0"/><path d="M101.0 95.0L101.0 65.0"/><text x="28.5" y="55.0" text-anchor="end">HO</text><text class="hot" x="75.0" y="25.0" text-anchor="middle">S</text><text class="hot" x="95.1" y="10.0" text-anchor="start">helper</text><text x="124.0" y="109.3" text-anchor="start">NH</text><text x="28.5" y="115.0" text-anchor="end">HO</text></svg><div><h3>Caught aminochrome</h3><p>A helper molecule latches on through a sulfur atom, and the ring gets its OH groups back.</p></div></li></ol>
+<p class="cap">Red shows what changed at each step. Each corner is a carbon atom, and most hydrogens are left out.</p>
+<p>In the brain, the dark end product is called neuromelanin. It <a href="https://doi.org/10.1111/j.1600-0749.2004.00201.x">builds up with age in everyone’s substantia nigra</a>, a region full of dopamine cells. In dopamine neurons grown from human stem cells, <a href="https://pubmed.ncbi.nlm.nih.gov/28882997/">oxidized dopamine was linked to trouble with the cells’ power supply and waste disposal</a>. That study doesn’t say which byproduct matters most.</p>
+</section>
+
+<section aria-labelledby="body">
+<h2 id="body">Your cells already have two ways to handle it</h2>
+<p><strong>Undo it.</strong> An enzyme called NQO1 hands aminochrome two electrons at once and turns it back into its reduced form. That helps, though the reduced form can get oxidized all over again. Some people carry a version of the NQO1 gene, P187S, that makes the enzyme weaker. The project treats low NQO1 as the hard test, but the aim is a helper that would work for anyone.</p>
+<p><strong>Catch it.</strong> Another enzyme, GSTM2, clips a small sulfur molecule called glutathione onto aminochrome. In <a href="https://doi.org/10.1074/jbc.272.9.5727">a 1997 lab study</a>, the caught product held up against oxygen, superoxide and hydrogen peroxide. A stronger oxidant, made with manganese, could still turn it back into a quinone.</p>
+<p>So nature has a catch that mostly holds. The project asks what else could do that.</p>
+</section>
+
+<section aria-labelledby="quantum">
+<h2 id="quantum">Where the quantum part comes in</h2>
+<p>Molecules are held together by electrons, and electrons follow quantum rules. A computer can work out the energy of all the electrons before a reaction and after it, then compare the two.</p>
+<p>If the energy drops, the reaction is <strong>downhill</strong>, so nature allows it. If it rises, the reaction is <strong>uphill</strong>, so it resists. The unit is kcal/mol. At body temperature, and with everything else equal, each 1.4 kcal/mol shifts the odds about tenfold.</p>
+<p>Downhill doesn’t mean fast, though. These numbers tell you where a reaction wants to go, not how long it takes.</p>
+</section>
+
+<section aria-labelledby="try">
+<h2 id="try">Try it: does it stay caught?</h2>
+<p>Here are two possible helpers. <strong>NAC</strong> is a small sulfur molecule. <strong>NACET</strong> is NAC with its acid end capped by a small ethyl group. I ran both through three ways of calculating. Switch between them and see which answer survives.</p>
+<div class="try">
+<fieldset><legend>Way of calculating</legend>
+<label><input type="radio" name="m" value="pbe" checked>Slower, more detailed (PBE)</label>
+<label><input type="radio" name="m" value="g2">Fast shortcut 1 (GFN2-xTB)</label>
+<label><input type="radio" name="m" value="g1">Fast shortcut 2 (GFN1-xTB)</label>
+</fieldset>
+<div class="panels">
+<div><h3>Catching it</h3><p class="q">The helper grabs aminochrome.</p><div class="row"><span class="who">NAC</span><span class="track c"><i class="nac" data-k="c0" style="left:82.30%;width:17.70%"></i></span><output data-v="c0">−8.85</output></div><div class="row"><span class="who">NACET</span><span class="track c"><i class="nacet" data-k="c1" style="left:95.28%;width:4.72%"></i></span><output data-v="c1">−2.36</output></div><div class="ends"><span>downhill</span><span>level</span></div><p class="say" id="sayc">Downhill for both. NAC catches harder than NACET.</p></div>
+<div><h3>Coming undone</h3><p class="q">A second aminochrome pulls electrons off the caught product, which makes it a quinone again.</p><div class="row"><span class="who">NAC</span><span class="track u"><i class="nac" data-k="u0" style="left:50.00%;width:18.20%"></i></span><output data-v="u0">+3.64</output></div><div class="row"><span class="who">NACET</span><span class="track u"><i class="nacet" data-k="u1" style="left:46.45%;width:3.55%"></i></span><output data-v="u1">−0.71</output></div><div class="ends"><span>downhill</span><span>uphill</span></div><p class="say" id="sayu">Uphill for NAC, so its product resists. Nearly level for NACET.</p></div>
+</div>
+<p id="lesson"><strong>What survives:</strong> the catch runs downhill in all three, and NAC always catches harder. Whether the product <em>stays</em> caught flips with the method, so that question is still open.</p>
+</div>
+<p class="cap">Electronic energies in kcal/mol, on fixed molecular shapes in simulated water. The two panels use different scales. NAC was modeled with its acid end charged and NACET without a charge, so this compares two whole molecules and not only the cap. None of the three methods is the final word.</p>
+</section>
+
+<section aria-labelledby="found">
+<h2 id="found">What turned up</h2>
+<h3>A good catch can still go bad</h3>
+<p>In <a href="https://doi.org/10.1006/bioo.1996.0011">an earlier lab experiment</a>, NAC did catch dopamine quinone, the step before aminochrome. But the caught products lost electrons more easily than dopamine itself. If you only checked whether the quinone was gone, you’d have called that a win. That’s why this project keeps following the product.</p>
+<h3>Small changes to a helper matter</h3>
+<p>Capping NAC’s acid end to make NACET weakened the catch in all three methods. In the most detailed one it went from −8.85 to −2.36 kcal/mol.</p>
+<h3>A reaction can look great overall and still be stuck at the start</h3>
+<p>DHLA is the active, reduced form of lipoic acid. On paper it can turn aminochrome back into its reduced form, and the whole trip runs downhill. But the first step, handing over one hydrogen, was uphill in every version tested.</p>
+<figure class="hill">
+<svg viewBox="0 0 640 300" role="img" aria-label="Energy steps for DHLA and aminochrome: start at zero, up to plus 20.95 after the first hydrogen, then down to minus 5.24 after the second">
+<path d="M40 215H600" stroke="var(--rule)" stroke-dasharray="4 6" fill="none"/>
+<path d="M190 215L250 65M390 65L450 252" stroke="var(--muted)" stroke-width="2" stroke-dasharray="3 5" fill="none"/>
+<path d="M50 215H190" stroke="var(--ink)" stroke-width="6"/><path d="M250 65H390" stroke="var(--bad)" stroke-width="6"/><path d="M450 252H590" stroke="var(--good)" stroke-width="6"/>
+<g text-anchor="middle"><text class="n" x="120" y="200">0</text><text x="120" y="240" class="m">start</text><text class="n" x="320" y="50">+20.95</text><text x="320" y="92" class="m">one hydrogen over</text><text class="n" x="520" y="237">−5.24</text><text x="520" y="280" class="m">both over</text></g>
+</svg>
+<figcaption class="cap">Energy at each stop, in kcal/mol, from one matched set of PBE calculations. With a better shape for DHLA the overall drop shrinks to −1.09. The dashed lines only join the stops; the paths between them weren’t calculated, and a route that moves both hydrogens together isn’t ruled out.</figcaption>
+</figure>
+<h3>Two of my own answers fell apart when I checked them</h3>
+<p>One was about a garlic-type sulfur compound, diallyl tetrasulfide, that can react at two different spots. My first numbers favored one spot by 2.21 kcal/mol. Then I scored 112 shapes of the molecules instead of a handful, and the answer moved to −1.08. That’s the other side of zero and too close to call, so I withdrew the claim.</p>
+<p>The other was about speed. For one hydrogen jump, a popular quick method put the energy barrier at 5.47 kcal/mol, and a much more careful one said 14.88. All else equal, a gap that big makes a reaction look millions of times faster than it should. So the quick method can’t be trusted alone to pick a winner. I ran a second test pair too, but the careful number there is now in doubt itself, so I’m not leaning on it.</p>
+</section>
+
+<section aria-labelledby="sure">
+<h2 id="sure">How sure is any of this?</h2>
+<div class="sure">
+<div style="--c1:var(--exp)"><h3>Seen in labs, by other people</h3><ul><li>GSTM2’s caught product resists common oxidants.</li><li>NAC’s caught products, from the earlier quinone, oxidize easily.</li><li>Neuromelanin builds up with age.</li></ul></div>
+<div style="--c1:var(--compute)"><h3>Calculated here</h3><ul><li>NAC and NACET both catch aminochrome downhill, and NAC does it harder.</li><li>DHLA’s first step is uphill.</li><li>One quick method lands far below a careful one on a hydrogen-jump barrier. Provisional until the careful one is rerun.</li></ul></div>
+<div style="--c1:var(--end)"><h3>Not known</h3><ul><li>Whether NAC’s or NACET’s product stays caught.</li><li>How fast any of these reactions go in a cell.</li><li>Whether any helper protects a neuron.</li><li>Whether slowing this chemistry would help people keep their drive as they age. That’s the hope behind the project, not a result.</li></ul></div>
+</div>
+<p>None of this is advice to take NAC, NACET, lipoic acid or anything else.</p>
+</section>
+
+<section aria-labelledby="next">
+<h2 id="next">Where it goes next</h2>
+<p>This came out of a hackathon, and I intend to extend it later. These are plans, not results.</p>
+<ol class="next">
+<li><strong>Settle the doubtful number.</strong> Rerun the careful calculation on the second hydrogen-jump test, so there’s a solid yardstick for the quicker methods.</li>
+<li><strong>Test more helpers.</strong> A list of 63 candidate molecules is ready. None of that screen has been run.</li>
+<li><strong>Take it to the lab.</strong> Identify exactly what forms when aminochrome is caught, check that it stays that way, and see whether that protects human dopamine neurons without dulling their dopamine signal.</li>
+</ol>
+</section>
+
+<section aria-labelledby="deeper">
+<h2 id="deeper">Go deeper</h2>
+<p><a class="big" href="./">Open Dopamine Quantum Chemistry</a></p>
+<ul>
+<li><a href="evidence-map.html">Evidence map</a>: every branch of the chemistry, with experiments and calculations kept apart.</li>
+<li><a href="judges.html#decision-demo">20-second demo</a>: two tests both show 80% gone. Which would you trust?</li>
+<li><a href="what-changed-our-minds.html">What changed our minds</a>: the garlic compound, and NAC against NACET, in detail.</li>
+<li><a href="hat-benchmark.html">Hydrogen-jump benchmark</a>: the quick method against the careful one.</li>
+<li><a href="measuring-motivation.html">Measuring motivation</a>: the study that would test the aging idea in people.</li>
+<li><a href="methods-and-runs.html">Methods and runs</a>: exact settings for every calculation.</li>
+<li><a href="https://thealexkchen.github.io/dopamine-workbenches.html">My other dopamine tools</a>, from one spike down to one electron.</li>
+</ul>
+<p class="sources cap">Lab studies: <a href="https://doi.org/10.1074/jbc.272.9.5727">GSTM2 and aminochrome</a> (Segura-Aguilar et al., 1997), <a href="https://doi.org/10.1006/bioo.1996.0011">NAC and dopamine quinone</a> (1996), <a href="https://pubmed.ncbi.nlm.nih.gov/28882997/">oxidized dopamine in human neurons</a> (2017), <a href="https://doi.org/10.1111/j.1600-0749.2004.00201.x">neuromelanin and age</a> (2004), <a href="https://pubmed.ncbi.nlm.nih.gov/25179580/">NQO1 P187S</a>. Calculated numbers: <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/aminochrome-adduct-fate/README.md">NAC and NACET</a>, <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/LIPOATE_AND_ANTIOXIDANTS.md">DHLA</a>, <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/sulfur-donor-panel/allyl-polysulfides/conformer-resolved-s4/README.md">diallyl tetrasulfide</a>, <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/FINDINGS.md">hydrogen-jump barriers</a>.</p>
+</section>
+</main>
+<script>
+(function(){
+var D={"pbe":{"c":[-8.85,-2.36],"u":[3.64,-0.71]},"g2":{"c":[-38.04,-36.44],"u":[-7.16,-7.65]},"g1":{"c":[-45.27,-41.82],"u":[-6.31,-5.68]}};
+var say={pbe:["Downhill for both. NAC catches harder than NACET.","Uphill for NAC, so its product resists. Nearly level for NACET."],
+g2:["Downhill for both, by a lot more. NAC still catches harder.","Downhill for both. Now neither product resists."],
+g1:["Downhill for both, by a lot more. NAC still catches harder.","Downhill for both. Now neither product resists."]};
+function show(m){
+["c","u"].forEach(function(k,j){
+D[m][k].forEach(function(v,i){
+var b=document.querySelector('[data-k="'+k+i+'"]');
+b.style.left=(k==="c"?100+v*2:50+Math.min(v,0)*5)+"%";
+b.style.width=(k==="c"?-v*2:Math.abs(v)*5)+"%";
+document.querySelector('[data-v="'+k+i+'"]').textContent=(v>0?"+":"−")+Math.abs(v).toFixed(2);
+});
+document.getElementById("say"+k).textContent=say[m][j];
+});}
+document.querySelectorAll('input[name="m"]').forEach(function(r){r.addEventListener("change",function(){show(r.value)});if(r.checked)show(r.value)});
+})();
+</script>
+</body>
+</html>
