@@ -50,7 +50,7 @@ We are building a research-use comparison screen to find compounds that intercep
 
 ### Where judges score (`docs/`)
 
-- **Presentation slides:** [docs/slides.pptx](docs/slides.pptx) (9 slides from December 19; slides 5 to 8 corrected December 29, marked with an asterisk) · [original deck](docs/slides-original-2026-12-19.pptx)
+- **Presentation slides:** [docs/slides.pptx](docs/slides.pptx) (9 slides from December 19; slides 1 and 5 to 8 corrected December 29, marked with an asterisk) · [original deck](docs/slides-original-2026-12-19.pptx)
 - **3-minute pitch video:** not in this repository; the planned `docs/pitch.mp4` and `docs/pitch-link.txt` were never added
 - **Written report:** [docs/write-up.md](docs/write-up.md)
 - **Interactive decision demo:** [docs/judges.html#decision-demo](docs/judges.html#decision-demo)

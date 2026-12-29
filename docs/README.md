@@ -4,7 +4,7 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 
 ## Submission artifacts
 
-- **[`slides.pptx`](slides.pptx)** — presentation deck, 9 slides; slides 5 to 8 carry corrections dated December 29
+- **[`slides.pptx`](slides.pptx)** — presentation deck, 9 slides; slides 1 and 5 to 8 carry corrections dated December 29
 - **[`slides-original-2026-12-19.pptx`](slides-original-2026-12-19.pptx)** — the deck as first added, unchanged
 - **`pitch.mp4` / `pitch-link.txt`** — 3-minute video pitch: not in this repository, never added
 - **[`write-up.html`](write-up.html)** — formatted non-technical judge summary; [Markdown source](write-up.md) stays in the bundle
