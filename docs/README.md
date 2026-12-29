@@ -12,6 +12,9 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 
 ## Project pages
 
+### For newcomers
+- [`explainer.html`](explainer.html) — Dopamine Quantum Chemistry, explained (plain-language guide)
+
 ### Core hub & judge guide
 1. [`index.html`](index.html) — Dopamine Quantum Chemistry: what happens to a trapped dopamine quinone (main hub, `NAC vs. NACET`, `GSTM2`, `DHLA`, embedded map, offline motion reel, and optional research notes)
 2. [`judges.html`](judges.html) — Keep the signal. Follow the byproduct. (interactive `#decision-demo`, broader relevance, partner pilot)

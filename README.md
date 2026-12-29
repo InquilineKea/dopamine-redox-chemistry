@@ -5,6 +5,8 @@ What happens to a reactive dopamine quinone once something traps it? Formerly
 
 **An open, self-auditing computational workbench testing hypotheses for intercepting reactive dopamine quinones and examining which conclusions survive model checks.** All numbers come from archived electronic-structure outputs and stay strictly scoped: an electronic energy ranks specified endpoints, not a cellular rate, drug efficacy, or clinical outcome.
 
+**New here?** Read the [plain-language explainer](https://inquilinekea.github.io/dopamine-redox-chemistry/explainer.html) first ([offline copy](docs/explainer.html)).
+
 **Reviewer fast path (90 seconds):** [Decision demo](docs/judges.html#decision-demo) · [Interactive evidence map](docs/evidence-map.html) · [What changed our minds](docs/what-changed-our-minds.html) · [Saddle-mode scrubber](docs/saddle-mode-scrubber.html) · [Submission write-up](docs/write-up.md) · [Visual teammate guide](docs/start-here.html) · [GitHub handoff](src/START_HERE.md)
 
 ## Why this matters: keep dopamine from wearing down the neurons that make it
@@ -69,7 +71,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/nqo1-loss/test_model.py
 PYTHONDONTWRITEBYTECODE=1 python3 src/analysis/model-and-run-provenance/build_inventory.py . /tmp/redox-model-inventory
 ```
 
-- `check_site_data.py` validates all **20 HTML pages** under `docs/`, local links, fragments, duplicate IDs, inline branch JSON, notebook provenance exclusions, queue policy, and displayed numeric checks.
+- `check_site_data.py` validates all **21 HTML pages** under `docs/`, local links, fragments, duplicate IDs, inline branch JSON, notebook provenance exclusions, queue policy, and displayed numeric checks.
 - `evidence-map-behavior.cjs` runs the offline DOM-contract regression suite for `docs/evidence-map.html` from any working directory.
 - `comproportionation.py` runs in laptop-safe mode when workstation-only `monomers/*.out` logs are absent, cross-checking archived BDE and comproportionation values from `src/record/`.
 - `test_model.py` runs the NQO1-loss ODE unit tests (`numpy>=2.0` required for `np.trapezoid`).
