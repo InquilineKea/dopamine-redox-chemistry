@@ -11,6 +11,13 @@ ts   E(CCSD(T)) = -688.339446091 Eh
 r²SCAN-3c on the same two geometries gives **8.11** kcal/mol, so the error is
 **+12.03 kcal/mol** — larger than the catechol pair's +9.41.
 
+**Added after December 21: the correlated number above is now in doubt.** Two
+other methods, ωB97M-V and r²SCAN on ROHF orbitals, put this barrier at 15.65
+and 14.98 kcal/mol, 4.5 and 5.2 below the 20.14 reference. Those two checks ran
+in the gas phase and the reference used implicit water, so they aren't a clean
+match. The size of the +12.03 gap is unsettled until the reference is rerun. See
+[the check](../../../analysis/pathway-gap-review/phenol-stacked-hybrid-check.json).
+
 ## What this is not
 
 **It is not a full CCSD(T).** It is DLPNO-CCSD(T0)/def2-TZVP. The local
