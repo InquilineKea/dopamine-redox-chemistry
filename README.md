@@ -1,4 +1,7 @@
-# Dopamine redox chemistry and sulfur interception
+# After the Catch
+
+What happens to a reactive dopamine quinone once something traps it? Formerly
+"Dopamine redox chemistry and sulfur interception".
 
 **An open, self-auditing computational workbench testing hypotheses for intercepting reactive dopamine quinones and examining which conclusions survive model checks.** All numbers come from archived electronic-structure outputs and stay strictly scoped: an electronic energy ranks specified endpoints, not a cellular rate, drug efficacy, or clinical outcome.
 
@@ -15,7 +18,7 @@
 
 Low NQO1 activity is modeled as a **stress test**, not the target population: an alternative interception route independent of this enzyme is a mechanistic hypothesis, not established protection. Parkinson's is where the human dopamine-neuron models and assays are, which is why the work starts there — not because it is aging further along. [Fearnley and Lees](https://doi.org/10.1093/brain/114.5.2283) found the regional pattern of aging in the substantia nigra to be the *opposite* of Parkinson's, and concluded that age-related attrition is not an important factor in its pathogenesis. What the two share is dopamine's oxidation chemistry, not one trajectory ([how we would test the link](docs/measuring-motivation.html)). That slowing dopamine oxidation preserves motivation with age is the hypothesis this screen exists to test; it is not yet shown.
 
-**Companion workbenches:** [spatial Dopamine Lab](https://inquilinekea.github.io/dopamine-lab/) · [NQO1 molecular rescue](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/) · [Bioadductomics Atlas](https://inquilinekea.github.io/bioadductomics-atlas/). Different modeling scales, not independent experimental corroboration.
+**Companion workbenches:** [Dopamine Rust, the spatial model](https://inquilinekea.github.io/dopamine-lab/) · [NQO1 molecular rescue](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/) · [Adductome Atlas](https://inquilinekea.github.io/bioadductomics-atlas/). Different modeling scales, not independent experimental corroboration.
 
 ## Headline result: trapping ≠ keeping the adduct reduced
 
