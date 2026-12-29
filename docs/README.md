@@ -4,8 +4,8 @@ Everything judges evaluate in the offline `.zip` lives here under `docs/`. Open 
 
 ## Submission artifacts
 
-- **`pitch.mp4` / `pitch-link.txt`** — mandatory 3-minute video pitch *(to be added by team before upload)*
-- **`slides.pptx`** — presentation deck *(to be added by team before upload)*
+- **[`slides.pptx`](slides.pptx)** — presentation deck, 9 slides
+- **`pitch.mp4` / `pitch-link.txt`** — 3-minute video pitch: not in this repository, never added
 - **[`write-up.html`](write-up.html)** — formatted non-technical judge summary; [Markdown source](write-up.md) stays in the bundle
 - **[`judges.html`](judges.html)** — 20-second interactive product-fate decision demo (`#decision-demo`)
 - **[`index.html`](index.html)** — main research hub with embedded evidence map and offline mode-atlas reel

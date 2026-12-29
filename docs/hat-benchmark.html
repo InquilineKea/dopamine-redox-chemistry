@@ -103,7 +103,7 @@ footer p{max-width:70ch}
 <header>
   <p class="eyebrow"><a href="./" style="border:0">&larr; All findings</a> &middot; Computational study &middot; ORCA 6.1.1 &middot; December 2026</p>
   <h1>A cheap H-transfer barrier failed both matched benchmarks</h1>
-  <p class="lede">On both matched H-transfer geometry pairs tested, r&sup2;SCAN-3c put the electronic barrier below DLPNO-CCSD(T) &mdash; by <span class="num">9.41</span> kcal/mol on catechol and <span class="num">12.03</span> on phenol. In a separate ascorbate/leukoaminochrome model, re-scoring three geometries reversed the slope of the last sampled segment. That reopens the screen; it does not locate a transition state.</p>
+  <p class="lede">On both matched H-transfer geometry pairs tested, r&sup2;SCAN-3c put the electronic barrier below DLPNO-CCSD(T) &mdash; by <span class="num">9.41</span> kcal/mol on catechol and <span class="num">12.03</span> on phenol, where <a href="#phenol-doubt">the reference itself is now in doubt</a>. In a separate ascorbate/leukoaminochrome model, re-scoring three geometries reversed the slope of the last sampled segment. That reopens the screen; it does not locate a transition state.</p>
   <p class="lede" style="font-size:0.94em">The tested phenolic H-donation channels are uphill in the models; ascorbate remains unresolved. Tests of particular reactions do not establish whether a cellular redox cycle runs.</p>
   <div class="meta">
     <span>39 systems</span><span>162 &omega;B97M-V jobs</span><span>DLPNO-CCSD(T) benchmark</span><span>one 24-core workstation</span>
@@ -132,17 +132,18 @@ footer p{max-width:70ch}
     <div class="fig"><div id="chart-barrier"></div></div>
     <figcaption>The catechol pair only. All CPCM(water), same geometries. The dashed line is the correlated reference at 14.88 kcal/mol. The phenol pair is in the table below; it is not plotted here because it ran at a different PNO setting.</figcaption>
   </figure>
-  <p class="callout"><b>How large are 9.41 and 12.03 kcal/mol?</b> At 310 K they represent about 6.6 and 8.5 orders of magnitude in an <em>illustrative</em> Boltzmann factor with all else held equal. The calculation compares electronic energies from an encounter complex, not activation free energies or actual timescales.</p>
+  <p class="callout"><b>How large are 9.41 and 12.03 kcal/mol?</b> At 310 K they represent about 6.6 and 8.5 orders of magnitude in an <em>illustrative</em> Boltzmann factor with all else held equal. The second figure holds only if the phenol reference does. The calculation compares electronic energies from an encounter complex, not activation free energies or actual timescales.</p>
   <div class="tbl">
   <table>
     <thead><tr><th>donor pair</th><th>r&sup2;SCAN-3c</th><th>DLPNO-CCSD(T0)</th><th>gap</th><th>correlated setting</th></tr></thead>
     <tbody>
       <tr><td>catechol self-exchange</td><td>5.47</td><td>14.88</td><td>+9.41</td><td>TightPNO</td></tr>
-      <tr><td>phenol, stacked conformer</td><td>8.11</td><td>20.14</td><td>+12.03</td><td>NormalPNO</td></tr>
+      <tr><td>phenol, stacked conformer (<a href="#phenol-doubt">reference in doubt</a>)</td><td>8.11</td><td>20.14</td><td>+12.03</td><td>NormalPNO</td></tr>
     </tbody>
   </table>
   </div>
   <p><b>These two pairs are not a replicate.</b> The phenol legs ran at NormalPNO because the TightPNO attempt died in the open-shell amplitude code, so the two donors are not at the same correlated setting and belong side by side as two data points. Both references are DLPNO-CCSD(T0), a local approximation with semicanonical rather than iterative triples and no basis-set extrapolation. Canonical CCSD(T) was not run here; local truncation error is not measured. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/src/record/raw_benchmark/phenol_pair">Raw outputs for the second pair &rarr;</a></p>
+  <p class="callout" id="phenol-doubt"><b>The phenol reference is now in doubt (December 21).</b> Two methods built very differently, &omega;B97M-V and r&sup2;SCAN on ROHF orbitals, put this barrier at 15.65 and 14.98 kcal/mol. They agree within 0.67 of each other and sit 4.5 and 5.2 below the 20.14 reference. That reference is the one that fell back to NormalPNO, and it carries the set&rsquo;s largest spin contamination. Either the reference is off, or both of the other methods miss here. Self-consistent r&sup2;SCAN-3c, at 8.11, is well below all three, so its direction holds while the size of the +12.03 gap is unsettled. The two checks ran in the gas phase and the reference used implicit water, so that mismatch is part of the uncertainty. A matched rerun of the reference would decide it. <a href="https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/pathway-gap-review/phenol-stacked-hybrid-check.json">The check, with its settings and limits</a>.</p>
   <p><b>This barrier is strongly density-sensitive.</b> Evaluating the same functional on ROHF orbitals raises the barrier from 5.47 to 14.15 kcal/mol. Fragment spin populations diagnose different electronic solutions; they do not establish the exact density or a unique decomposition of the error.</p>
   <p>The matched-basis comparison is the cleanest. For the separate scan in Figure 1, the qualitative slope disagreement persists when the bare semilocal SCF energy is used rather than the composite total.</p>
 </section>
@@ -173,8 +174,8 @@ footer p{max-width:70ch}
     <figcaption>O&ndash;H bond dissociation energies at &omega;B97M-V/def2-SVP, CPCM(water), electronic only. A bar left of the line favors donation by this electronic bond-energy comparison alone; it does not establish a rate. Ascorbate is drawn in grey because it falls left on these raw numbers but by less than the methods can resolve; see below.</figcaption>
   </figure>
   <p>The tested phenolic donors were uphill for the modeled transfer. The conclusion applies to these specific microstates, solvent model and channels, not to all polyphenol chemistry.</p>
-  <p>For ascorbate the calculated free energies are near zero and depend on microstate and the energy cycle. An illustrative correction transferred from a different couple moves one neutral-target estimate from &minus;0.7 to +4.3 kcal/mol. Its transfer is not independently validated.</p>
-  <p>But that correction is <em>measured on a different reaction</em> &mdash; a cross-reaction with a known experimental value &mdash; and then transferred. Transferability is the assumption, not the finding, and it is the same assumption this page declines to make for the barrier correction in Result 1. Applying it here and not there would be having it both ways. <b>So ascorbate is unresolved: not shown to repair the radical, and not ruled out either.</b></p>
+  <p id="ascorbate">For ascorbate the calculated free energies are near zero and depend on microstate and the energy cycle. An illustrative correction transferred from a different couple moves one neutral-target estimate from &minus;0.7 to +4.3 kcal/mol. Its transfer is not independently validated.</p>
+  <p>But that correction is <em>measured on a different reaction</em> &mdash; a cross-reaction with a known experimental value &mdash; and then transferred. Transferability is the assumption, not the finding, and it is the same assumption this page declines to make for the barrier correction in Result 1. Applying it here and not there would be having it both ways. <b>So ascorbate is unresolved: not shown to repair the radical, and not ruled out either.</b> The separate <a href="redox-ladder.html#aminochrome-donor-fork">PBE and PBE0 comparison</a> puts the same step downhill, at &minus;3.79 and &minus;4.30 kcal/mol in electronic energy. That is a different kind of number from a different method, so it adds to the disagreement and doesn&rsquo;t settle it.</p>
   <p>Bond strengths and thermal free energies reuse electronic energies; the electrochemical anchor adds external information but shares assumptions. Computational agreement is a consistency check, not three independent validations.</p>
   <div class="tbl">
   <table>
@@ -270,7 +271,7 @@ footer p{max-width:70ch}
   <table>
     <thead><tr><th>finding</th><th>rests on</th><th>strength</th></tr></thead>
     <tbody>
-      <tr><td>Self-consistent semilocal barrier sits 9.41 and 12.03 kcal/mol below the correlated reference</td><td>two geometry pairs at unmatched PNO settings, spin-contaminated UHF references; the same functional on ROHF orbitals closes catechol to 0.73</td><td><span class="chip m">moderate</span></td></tr>
+      <tr><td>Self-consistent semilocal barrier sits 9.41 and 12.03 kcal/mol below the correlated reference</td><td>two geometry pairs at unmatched PNO settings, spin-contaminated UHF references; the same functional on ROHF orbitals closes catechol to 0.73; the phenol reference is in doubt, so the size of the 12.03 gap is unsettled</td><td><span class="chip m">moderate</span></td></tr>
       <tr><td>The last sampled slope reverses</td><td>three fixed-geometry re-scores; saddle unresolved</td><td><span class="chip s">strong</span></td></tr>
       <tr><td>Tested phenolic transfers are uphill</td><td>modeled donor and acceptor states only</td><td><span class="chip s">strong</span></td></tr>
       <tr><td>Ascorbate repair</td><td>near-zero raw values; correction transfer unvalidated</td><td><span class="chip o">unresolved</span></td></tr>
@@ -283,7 +284,7 @@ footer p{max-width:70ch}
   <div class="limits">
     <h3>Gaps, stated plainly</h3>
     <ul>
-      <li><b>Scope.</b> Two geometry pairs have <code>DLPNO-CCSD(T0)/def2-TZVP</code> references, at unmatched PNO settings (catechol <code>TightPNO</code>: 14.88 vs 5.47 r&sup2;SCAN-3c, +9.41 kcal/mol; phenol stacked <code>NormalPNO</code>, completed 2026-12-19: 20.14 vs 8.11, +12.03 kcal/mol). Both UHF references are spin-contaminated (&#x27E8;S&sup2;&#x27E9; &approx; 1.24&ndash;1.58), so these remain provisional pending a matched spin-appropriate check. The scan and comproportionation also show method disagreement; neither has an independent correlated reference.</li>
+      <li><b>Scope.</b> Two geometry pairs have <code>DLPNO-CCSD(T0)/def2-TZVP</code> references, at unmatched PNO settings (catechol <code>TightPNO</code>: 14.88 vs 5.47 r&sup2;SCAN-3c, +9.41 kcal/mol; phenol stacked <code>NormalPNO</code>, completed 2026-12-19: 20.14 vs 8.11, +12.03 kcal/mol). Both UHF references are spin-contaminated (&#x27E8;S&sup2;&#x27E9; &approx; 1.24&ndash;1.58), so these remain provisional pending a matched spin-appropriate check, and <a href="#phenol-doubt">the phenol reference is now in doubt</a>. The scan and comproportionation also show method disagreement; neither has an independent correlated reference.</li>
       <li><b>No correlated reference for leukoaminochrome itself.</b> Every statement about its bond strength is hybrid DFT. The only CCSD anchor is on catechol, and its triples stage ran out of memory, so it lacks (T).</li>
       <li><b>Aminochrome is newly built</b> (18 December) and has no correlated or experimental comparison here. Its structure was verified as a genuine <em>ortho</em>-quinone &mdash; C=O at 1.2262 and 1.2425 &Aring;, clear quinoid alternation, no imaginary modes &mdash; but that is an internal check, not a validation.</li>
       <li><b>Ascorbate is the open case.</b> Settling it needs either explicit solvation or a correlated reference on this reaction, not a correction carried over from another one. The balanced microstates and reference reactions should be checked first.</li>
