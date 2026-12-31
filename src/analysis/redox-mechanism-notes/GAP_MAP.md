@@ -2,7 +2,44 @@
 
 December 19, 2026. This reconciles a snapshot audit with the public methods and raw records. A finished program is not necessarily a verified chemical pathway. The separate evidence levels are literature observation, computed endpoint, path candidate, verified saddle/connected endpoints, and tested kinetic model.
 
-## Start here: next runs, in order
+## Prioritized next campaigns — December 30, 2026 (follow-up plan)
+
+This dated follow-up is an AI-assisted research plan, not original hackathon results and not a claim of novelty. Review the newest archived artifacts before running anything. No new calculations were submitted. [Standalone interactive TS reuse and validation plan](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html) · [Extended computation roadmap](https://thealexkchen.github.io/dopamine-quinone-computation-roadmap.html#elementary-ts-priorities) · [Cross-project audit](https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/CROSS_PROJECT.md).
+
+### Campaign 0 — finish and reuse what exists
+
+- Preserve the three validated cyclization/C5/C2 methanethiolate saddles, the two methylamine paths (reverse IRC incomplete; endpoint minimizations available), and the independent CGA H-transfer saddle. Reuse matched geometries, Hessian modes, atom mappings and electronic-state data; avoid counting the same TS refined by multiple methods as new.
+- Complete the full Hessian, intended imaginary mode and endpoint verification for ascorbate → dopamine semiquinone. Only search afresh if the candidate fails. Reconcile the CGA lower/higher SCF solutions on the same geometries. Neither is allocated a fresh search by default.
+- Recover partial/capped jobs and newest archived results first. A finished workflow or favorable endpoint is not proof of a reaction rate.
+
+### Campaign 1 — actual cysteine regioselectivity and product conversion (first priority)
+
+The earlier C2 methanethiolate contact barrier is lower than C5 (4.0 vs 5.8 kcal/mol at the higher hybrid level), yet the experimentally reported product distribution favors C5. This is one of the project's failed experimental comparisons. The [Jameson et al. 2004 primary kinetics study](https://pubmed.ncbi.nlm.nih.gov/14985818/) identifies a reversible cysteine–dopaminoquinone complex followed by conversion to product; the reported decomposition rates for cysteine and mercaptoacetate were 1830 ± 50 and 69.3 ± 0.02 s⁻¹ respectively in that assay. The authors propose an effect of cysteine's positively charged amino group. This is a stronger anchor than simply modeling another thiolate.
+
+- Candidate searches: actual cysteine C5 and C2, conditional C6 if it has a resolvable barrier (2–3), plus the subsequent product-forming conversion (1–2). Verify actual atom mapping, species, encounter/reference conventions and exact product.
+- A monotone C6 scan is not a barrier or a reason to force a saddle. Test a shared reaction model where justified and reconcile measured products/kinetics separately.
+
+### Campaign 2 — complete the radical repair comparison
+
+- Ascorbate → dopamine semiquinone: existing partial-Hessian stationary point, 3.3 versus 8.8 kcal/mol electronic barrier on existing geometries; full Hessian and endpoint verification required before reusing it as a reference.
+- Caffeate → dopamine semiquinone: endpoints exist; unsuccessful saddle search, no reported barrier. Allocate one new reference-state search only after confirming distinct endpoints and electronic-state control.
+- Ascorbate → cyclic aminochrome semiquinone: separate acceptor, mapped preliminary scans but not a completed DFT saddle in the inspected artifacts. One conditional search after the preceding validation.
+- CGA → dopamine semiquinone: electronic states, not just solvent. Resolve on matched archive geometries; do not duplicate searches without diagnostic reason.
+
+### Campaign 3 — capture versus fate for NAC, NACET and authentic glutathionyl aminochrome
+
+- NAC carboxylate vs NACET neutral ester: matched endpoint energetics for aminochrome C4 trapping and reoxidation are already recorded. They are not kinetic rankings. Two conditional reference paths for the capture comparison; product-fate step allocated only if a source-validated endpoint is established.
+- Independent falsification: [GSTM2 primary study](https://pubmed.ncbi.nlm.nih.gov/9038184/) identifies 4-S-glutathionyl-5,6-dihydroxyindoline and reports resistance to oxygen, superoxide and peroxide under its test conditions. Existing computed favorable oxidation does not establish reaction kinetics. Confirm authentic product identity, complete matched four-state cycle and compare redox-state-specific kinetics. Outer-sphere electron transfer may need reorganization/coupling analysis and measurements rather than a conventional adiabatic TS.
+- Persulfide → cyclic SQ: only proceed after distinct mapped donor-H/acceptor-H basins are verified (one conditional search).
+- One exact adduct maturation or termination branch (1–2) and hydrated closure/proton relay alternative (1–2) only if they resolve remaining ranking/validation ambiguity.
+
+### Workload and decision gates
+
+**First tranche: 4–6 fresh reference-state TS search candidates** (cysteine capture 2–3 + post-addition conversion 1–2 + caffeate 1), after existing ascorbate validation. **Broader conditional list: 10–14** (first tranche + cyclic SQ ascorbate 1 + NAC/NACET 2 + persulfide 1 + adduct maturation 1–2 + hydrated closure/relay 1–2). These are estimates of candidate searches, not confirmed elementary mechanisms, run counts, credits, or completed simulations. The count excludes repeat methods, alternative microstate/solvent motifs, verification and independent refinements; reduce it when reused paths, barriers absent at the relevant level, or new evidence make a search unnecessary. Not every oxidation requires TS search.
+
+For each accepted route retain exact reactant, product, TS guess/refined structure, relevant imaginary mode, complete endpoint evidence, charge/multiplicity, state-specific density guesses, solvation and standard-state convention, method, basis, grid, and cost. Use literature kinetics where measured. No blanket repeated calculations and no paid submissions without approval. Read the [standalone plan](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html) for the workload model and reuse criteria.
+
+## Historical December 19 snapshot: next runs, in order
 
 | Order | Where | Calculation | Decision / stop rule |
 |---|---|---|---|
