@@ -1,5 +1,7 @@
 # Follow-up plan: test an aminochrome bypass, then test method transfer
 
+**December 30 Rowan update:** [Interactive roadmap](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html) and [dated addendum](analysis/pathway-gap-review/04_uninvestigated_dft_pathways_roadmap.md#december-30-2026--rowan-workflow-update). The original GSTM2 bypass, method-transfer test and P0–P8 roadmap remain the controlling scientific objectives; later Quinone Catchers evidence is a companion reference, not a new original-hackathon result.
+
 **Current execution:** [Swarm gap tracker](analysis/pathway-gap-review/SWARM_EXECUTION_TRACKER.md) · [Queue dispositions and reopening gates](analysis/pathway-gap-review/QUEUE_POLICY.json) · [Implementation ledger](analysis/pathway-gap-review/IMPLEMENTATION_LEDGER.md). “Prune” and “freeze” remove work from the default queue; they do not delete evidence or cancel checks already running.
 
 **Implementation status:** [Evidence map, ordered chemistry checks, and explicit blockers](analysis/pathway-gap-review/IMPLEMENTATION_LEDGER.md). The ledger distinguishes checks that actually ran from proposed simulations and wet-lab assays.

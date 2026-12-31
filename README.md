@@ -9,6 +9,8 @@ What happens to a reactive dopamine quinone once something traps it? Formerly
 
 **Reviewer fast path (90 seconds):** [Decision demo](docs/judges.html#decision-demo) · [Interactive evidence map](docs/evidence-map.html) · [What changed our minds](docs/what-changed-our-minds.html) · [Saddle-mode scrubber](docs/saddle-mode-scrubber.html) · [Submission write-up](docs/write-up.md) · [Visual teammate guide](docs/start-here.html) · [GitHub handoff](src/START_HERE.md)
 
+**Post-hackathon research continuation:** [Rowan follow-up roadmap](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html) · [Original P0–P8 plan](src/analysis/pathway-gap-review/04_uninvestigated_dft_pathways_roadmap.md) · [Current execution tracker](src/analysis/pathway-gap-review/SWARM_EXECUTION_TRACKER.md). Distinguishes the original hackathon's planned extensions from the later Quinone Catchers companion; no new calculations submitted.
+
 ## Why this matters: keep dopamine from wearing down the neurons that make it
 
 **The research hypothesis is that limiting damaging dopamine-oxidation chemistry could help preserve dopaminergic function; effects on motivation and aging are not established.** This is not only a project for NQO1 variant carriers.

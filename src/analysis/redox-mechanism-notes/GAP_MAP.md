@@ -2,7 +2,9 @@
 
 December 19, 2026. This reconciles a snapshot audit with the public methods and raw records. A finished program is not necessarily a verified chemical pathway. The separate evidence levels are literature observation, computed endpoint, path candidate, verified saddle/connected endpoints, and tested kinetic model.
 
-## Prioritized next campaigns — December 30, 2026 (follow-up plan)
+## Companion-project reference paths — December 30, 2026 (follow-up plan)
+
+**Scope correction:** the cyclization/C2/C5/amine calculations and regioselectivity discrepancy below come from the later Quinone Catchers companion archive, not the original Lighthaven hackathon. The original P0–P8 and ongoing implementation priorities remain primary. See the [Rowan update](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html) for the integrated original-project roadmap.
 
 This dated follow-up is an AI-assisted research plan, not original hackathon results and not a claim of novelty. Review the newest archived artifacts before running anything. No new calculations were submitted. [Standalone interactive TS reuse and validation plan](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html) · [Extended computation roadmap](https://thealexkchen.github.io/dopamine-quinone-computation-roadmap.html#elementary-ts-priorities) · [Cross-project audit](https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/CROSS_PROJECT.md).
 
@@ -14,7 +16,7 @@ This dated follow-up is an AI-assisted research plan, not original hackathon res
 
 ### Campaign 1 — actual cysteine regioselectivity and product conversion (first priority)
 
-The earlier C2 methanethiolate contact barrier is lower than C5 (4.0 vs 5.8 kcal/mol at the higher hybrid level), yet the experimentally reported product distribution favors C5. This is one of the project's failed experimental comparisons. The [Jameson et al. 2004 primary kinetics study](https://pubmed.ncbi.nlm.nih.gov/14985818/) identifies a reversible cysteine–dopaminoquinone complex followed by conversion to product; the reported decomposition rates for cysteine and mercaptoacetate were 1830 ± 50 and 69.3 ± 0.02 s⁻¹ respectively in that assay. The authors propose an effect of cysteine's positively charged amino group. This is a stronger anchor than simply modeling another thiolate.
+The earlier C2 methanethiolate contact barrier is lower than C5 (4.0 vs 5.8 kcal/mol at the higher hybrid level), yet the experimentally reported product distribution favors C5. This is one of the later Quinone Catchers project's failed experimental comparisons. The [Jameson et al. 2004 primary kinetics study](https://pubmed.ncbi.nlm.nih.gov/14985818/) identifies a reversible cysteine–dopaminoquinone complex followed by conversion to product; the reported decomposition rates for cysteine and mercaptoacetate were 1830 ± 50 and 69.3 ± 0.02 s⁻¹ respectively in that assay. The authors propose an effect of cysteine's positively charged amino group. This is a stronger anchor than simply modeling another thiolate.
 
 - Candidate searches: actual cysteine C5 and C2, conditional C6 if it has a resolvable barrier (2–3), plus the subsequent product-forming conversion (1–2). Verify actual atom mapping, species, encounter/reference conventions and exact product.
 - A monotone C6 scan is not a barrier or a reason to force a saddle. Test a shared reaction model where justified and reconcile measured products/kinetics separately.
