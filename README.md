@@ -13,7 +13,9 @@ What happens to a reactive dopamine quinone once something traps it? Formerly
 
 ## Why this matters: keep dopamine from wearing down the neurons that make it
 
-**The research hypothesis is that limiting damaging dopamine-oxidation chemistry could help preserve dopaminergic function; effects on motivation and aging are not established.** This is not only a project for NQO1 variant carriers.
+**The goal is to make dopamine less neurotoxic, for everyone, so that less of the dopamine system is lost with age and people keep their drive, motivation and energy for longer.** This is not only a project for NQO1 variant carriers.
+
+The research hypothesis is that limiting damaging dopamine-oxidation chemistry could help preserve dopaminergic function; effects on motivation and aging are not established.
 
 - **Oxidized dopamine can generate reactive products.** Some dopamine oxidizes inside cells into reactive quinones such as aminochrome. Their dark end product, neuromelanin, [builds up with age in everyone's substantia nigra](https://doi.org/10.1111/j.1600-0749.2004.00201.x).
 - **The dopamine system shrinks with normal aging.** Pigmented nigral neurons fall by [about 4.7% per decade in people without Parkinson's](https://doi.org/10.1093/brain/114.5.2283). Dopamine receptors and transporters fall by [3.7–14% per decade on PET](https://doi.org/10.1016/j.neurobiolaging.2017.05.006).
