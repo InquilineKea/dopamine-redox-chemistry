@@ -322,7 +322,7 @@
 
 ## December 30, 2026 — Rowan workflow update
 
-**Original Lighthaven campaign continuation.** [Interactive Rowan roadmap](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html). The earlier P0–P8 text remains a historical record of proposed pathways; use the [current execution tracker](SWARM_EXECUTION_TRACKER.md) for later partial results, [queue policy](QUEUE_POLICY.json) for preserved prune/freeze decisions and [original follow-up plan](../../FOLLOW_UP_PLAN.md) for GSTM2 bypass/method-transfer and assay design. The later [Quinone Catchers project](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/) contributes separate neutral closure/thiolate/amine and radical-route references; do not count those as original Lighthaven results or repeat them automatically.
+**Original Lighthouse campaign continuation.** [Interactive Rowan roadmap](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html). The earlier P0–P8 text remains a historical record of proposed pathways; use the [current execution tracker](SWARM_EXECUTION_TRACKER.md) for later partial results, [queue policy](QUEUE_POLICY.json) for preserved prune/freeze decisions and [original follow-up plan](../../FOLLOW_UP_PLAN.md) for GSTM2 bypass/method-transfer and assay design. The later [Quinone Catchers project](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/) contributes separate neutral closure/thiolate/amine and radical-route references; do not count those as original Lighthouse results or repeat them automatically.
 
 | Path | Current status | Rowan contribution | Boundary and next decision |
 |---|---|---|---|

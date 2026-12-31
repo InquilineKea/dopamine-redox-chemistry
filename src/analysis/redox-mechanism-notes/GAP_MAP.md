@@ -4,7 +4,7 @@ December 19, 2026. This reconciles a snapshot audit with the public methods and 
 
 ## Companion-project reference paths — December 30, 2026 (follow-up plan)
 
-**Scope correction:** the cyclization/C2/C5/amine calculations and regioselectivity discrepancy below come from the later Quinone Catchers companion archive, not the original Lighthaven hackathon. The original P0–P8 and ongoing implementation priorities remain primary. See the [Rowan update](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html) for the integrated original-project roadmap.
+**Scope correction:** the cyclization/C2/C5/amine calculations and regioselectivity discrepancy below come from the later Quinone Catchers companion archive, not the original Lighthouse hackathon. The original P0–P8 and ongoing implementation priorities remain primary. See the [Rowan update](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html) for the integrated original-project roadmap.
 
 This dated follow-up is an AI-assisted research plan, not original hackathon results and not a claim of novelty. Review the newest archived artifacts before running anything. No new calculations were submitted. [Standalone interactive TS reuse and validation plan](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html) · [Extended computation roadmap](https://thealexkchen.github.io/dopamine-quinone-computation-roadmap.html#elementary-ts-priorities) · [Cross-project audit](https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/CROSS_PROJECT.md).
 
