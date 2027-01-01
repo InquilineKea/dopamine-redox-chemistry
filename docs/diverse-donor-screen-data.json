@@ -3947,6 +3947,150 @@
         "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
         "charge": -1,
         "multiplicity": 2
+      },
+      {
+        "name": "Sesamol",
+        "role": "parent",
+        "source_sha256": "f97c3d9334c7b6100cb2e1141be6568e2ad2d9c46cf16f823e727f71e4fff9e8",
+        "energy_Eh": -495.1217150750849,
+        "converged": true,
+        "S2": null,
+        "wall_s": 34.3,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 1
+      },
+      {
+        "name": "Sesamol",
+        "role": "radical",
+        "source_sha256": "be5b2d8d8062b5f2c9b11e14e006699d5ef62938a3684d4c6cbc357fea3ad88d",
+        "energy_Eh": -494.4755607845919,
+        "converged": true,
+        "S2": 0.7829932986822925,
+        "wall_s": 53.77,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 2
+      },
+      {
+        "name": "Hydroxytyrosol",
+        "role": "parent",
+        "source_sha256": "bc049f3193e2d02634e370b44eb5749026e40aaa015e90d282dcacf1f3577cfc",
+        "energy_Eh": -535.5924846699102,
+        "converged": true,
+        "S2": null,
+        "wall_s": 58.21,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 1
+      },
+      {
+        "name": "Hydroxytyrosol",
+        "role": "radical",
+        "source_sha256": "03c317c68437058200287c7aaf75f3a3e7cc981730ce836746c9bee7966ba2b8",
+        "energy_Eh": -534.940327852204,
+        "converged": true,
+        "S2": 0.7839462323904414,
+        "wall_s": 124.23,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 2
+      },
+      {
+        "name": "Tyrosol",
+        "role": "parent",
+        "source_sha256": "e037dd4b8505a4674766da9a25b6b461fa4c641c3e533d21010d5377f28b4d60",
+        "energy_Eh": -460.4929230708025,
+        "converged": true,
+        "S2": null,
+        "wall_s": 48.18,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 1
+      },
+      {
+        "name": "Tyrosol",
+        "role": "radical",
+        "source_sha256": "fe04aeb0ba7beee48d86516f82ce0f00602e5ac828bc9611d82192de8cabee42",
+        "energy_Eh": -459.8381646441652,
+        "converged": true,
+        "S2": 0.789615732820053,
+        "wall_s": 76.55,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 2
+      },
+      {
+        "name": "L-Ergothioneine",
+        "role": "parent",
+        "source_sha256": "fde4cafea0eddd2a0efd76799f7752f481c88b26a77d7c324f1d66db0757fe80",
+        "energy_Eh": -1063.4530231579424,
+        "converged": true,
+        "S2": null,
+        "wall_s": 183.73,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 1
+      },
+      {
+        "name": "L-Ergothioneine",
+        "role": "radical",
+        "source_sha256": "d5bec4e560ae6fc51444d72a040da6312d00f9c1129c6bb5c1d6ce57407d3080",
+        "energy_Eh": -1062.8037897724457,
+        "converged": true,
+        "S2": 0.7653682495199803,
+        "wall_s": 229.61,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": 0,
+        "multiplicity": 2
+      },
+      {
+        "name": "Uric acid",
+        "role": "parent",
+        "source_sha256": "6312e2e2cb669c2ffdf398cbf16025dd6fe90d7cf302c5ed7d72b46cdc5d3e97",
+        "energy_Eh": -636.1423661052918,
+        "converged": true,
+        "S2": null,
+        "wall_s": 53.2,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": -1,
+        "multiplicity": 1
+      },
+      {
+        "name": "Uric acid",
+        "role": "radical",
+        "source_sha256": "d0730e96cff689c0301e3d88d47c0c78715aa50e6e4aaa487eeda6f02d74b0d1",
+        "energy_Eh": -635.4962472358588,
+        "converged": true,
+        "S2": 0.7595592525121901,
+        "wall_s": 51.94,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": -1,
+        "multiplicity": 2
+      },
+      {
+        "name": "Dihydrolipoic acid",
+        "role": "parent",
+        "source_sha256": "bf9eeb12567f65a47c8f18030fdc12b47cd846be77eb465359e96319b8fd049f",
+        "energy_Eh": -1259.5230441455378,
+        "converged": true,
+        "S2": null,
+        "wall_s": 104.33,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": -1,
+        "multiplicity": 1
+      },
+      {
+        "name": "Dihydrolipoic acid",
+        "role": "radical",
+        "source_sha256": "eb582db52afa9cba7bcfffd0e7448c9b4aef4833fd3f0b609f668b77c3c5ec7d",
+        "energy_Eh": -1258.885031889178,
+        "converged": true,
+        "S2": 0.7543031374142117,
+        "wall_s": 204.93,
+        "method": "PBE0/def2-SVPD density-fit ddCOSMO eps78.4; grid2; fixed coordinates, no nuclear relaxation",
+        "charge": -1,
+        "multiplicity": 2
       }
     ],
     "pairs": [
@@ -3955,10 +4099,46 @@
         "delta_excluding_common_H_kcalmol": 395.5681075981449,
         "radical_S2": 0.7597509167930525,
         "relative_to_ascorbate_kcalmol": 0.0
+      },
+      {
+        "name": "Sesamol",
+        "delta_excluding_common_H_kcalmol": 405.4679389501243,
+        "radical_S2": 0.7829932986822925,
+        "relative_to_ascorbate_kcalmol": 9.899831351979401
+      },
+      {
+        "name": "Hydroxytyrosol",
+        "delta_excluding_common_H_kcalmol": 409.2345816443399,
+        "radical_S2": 0.7839462323904414,
+        "relative_to_ascorbate_kcalmol": 13.666474046195049
+      },
+      {
+        "name": "Tyrosol",
+        "delta_excluding_common_H_kcalmol": 410.86711589622234,
+        "radical_S2": 0.789615732820053,
+        "relative_to_ascorbate_kcalmol": 15.299008298077467
+      },
+      {
+        "name": "L-Ergothioneine",
+        "delta_excluding_common_H_kcalmol": 407.40010023627343,
+        "radical_S2": 0.7653682495199803,
+        "relative_to_ascorbate_kcalmol": 11.831992638128554
+      },
+      {
+        "name": "Uric acid",
+        "delta_excluding_common_H_kcalmol": 405.44571189933845,
+        "radical_S2": 0.7595592525121901,
+        "relative_to_ascorbate_kcalmol": 9.877604301193571
+      },
+      {
+        "name": "Dihydrolipoic acid",
+        "delta_excluding_common_H_kcalmol": 400.35873539391844,
+        "radical_S2": 0.7543031374142117,
+        "relative_to_ascorbate_kcalmol": 4.79062779577356
       }
     ],
     "planned_points": 14,
-    "converged_points": 2,
+    "converged_points": 14,
     "method": "PBE0/def2-SVPD density-fit ddCOSMO water, fixed parent conformers; vertical H removal only. No absolute BDE, no rate."
   }
 }
