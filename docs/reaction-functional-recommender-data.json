@@ -1,0 +1,1421 @@
+{
+  "cases": [
+    {
+      "id": "N1",
+      "path": "Caffeate → aminochrome-SQ O10",
+      "prior": "model gate passed; independent fixed-coordinate DFT stationarity rejected in gas and continuum",
+      "route": "hat",
+      "observable": "HAT / open-shell",
+      "gate": "First fix stationarity",
+      "recommend": "M06-2X + ωB97M-V for matched R/candidate/P and gradients. Keep PBE0/ddCOSMO as archived failed-preflight baseline, not as validated TS.",
+      "evidence": "Gas/water candidate fmax 1.578/1.381 eV/Å; aqueous directional curvature −0.002 kcal/mol, product above candidate. Cannot launch an IRC at this geometry.",
+      "next": "Recover precise O10 atom mapping, optimize one microstate and water pose, compare two SCF initializations per point, then full frequency and both paths.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/quantum-validation-protocol.html",
+      "group": "paired HAT diagnostic"
+    },
+    {
+      "id": "N2",
+      "path": "Chlorogenate → oxygen-deprotonated dopamine-SQ",
+      "prior": "two matched fixed electronic ΔE; lowest selected midpoint",
+      "route": "hat",
+      "observable": "HAT / open-shell",
+      "gate": "Matched state before ranking",
+      "recommend": "M06-2X + ωB97M-V, identical basis/solvent and density protocol to N3. Archive r²SCAN-3c only as a geometry scout.",
+      "evidence": "Distinct oxygen-deprotonated acceptor; prior fixed midpoint energies are not the original neutral/doublet CGA reaction's IRC.",
+      "next": "Verify total charge and proton accounting; paired water orientations; compare DFT gradient and both roots before saddle.",
+      "link": "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/irc-comparisons/",
+      "group": "N2/N3 shared contrast"
+    },
+    {
+      "id": "N3",
+      "path": "Caffeate → oxygen-deprotonated dopamine-SQ",
+      "prior": "conditional comparison reverses ordering",
+      "route": "hat",
+      "observable": "HAT / open-shell",
+      "gate": "Matched state before ranking",
+      "recommend": "Same M06-2X + ωB97M-V protocol as N2, no donor-specific functional switching.",
+      "evidence": "Caffeate/DAQ-SQ earlier DFT saddle optimization failed. A different acceptor protonation is a new path, not a repeat.",
+      "next": "Use N2 geometry/state policy and matched exact atom maps; if rank changes with SCF or hydration, abstain.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/irc-archive/",
+      "group": "N2/N3 shared contrast"
+    },
+    {
+      "id": "N4",
+      "path": "Gallate → DOPAL-SQ",
+      "prior": "two tautomer branches, selected fixed electronic differences",
+      "route": "hat",
+      "observable": "HAT / open-shell",
+      "gate": "Tautomer gate",
+      "recommend": "M06-2X + ωB97M-V for the HAT comparison; use a separate ωB97M-V/B97M-V solvent-conformer reference for tautomer populations.",
+      "evidence": "Two DOPAL-SQ oxygen-proton tautomers; aldehyde addition and radical repair are different mechanisms.",
+      "next": "Compare separately matched tautomer pairs, donor-radical fate, and aldehyde adduct side path; no pooling of unlike proton counts.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/coffee-tea-dopamine-metabolites.html",
+      "group": "radical rescue"
+    },
+    {
+      "id": "N5",
+      "path": "DOPAL + lysine analogue → aldehyde adduction",
+      "prior": "measured NAL rate; no validated TS",
+      "route": "carbonyl",
+      "observable": "C–N addition + proton relay",
+      "gate": "Mechanism unresolved",
+      "recommend": "PBE0-D3(BJ) matched geometry baseline; range-separated ωB97X-D3(BJ) or ωB97M-V comparison; for explicit water relay compare B97M-V/ωB97M-V separately.",
+      "evidence": "Measured NAL rate anchors overall chemistry; no validated carbinolamine/dehydration TS. Distinguish steps and avoid setting a barrier from endpoint energy.",
+      "next": "Freeze proton-balanced carbinolamine, dehydration and possible subsequent products; reference aqueous clusters; independent correlated small-fragment check if single-reference.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/quantum-validation-protocol.html",
+      "group": "aldehyde capture"
+    },
+    {
+      "id": "N6",
+      "path": "DAQ + cysteine C5 capture/product conversion",
+      "prior": "earlier candidate and fixed aqueous comparison",
+      "route": "capture",
+      "observable": "C–S first addition",
+      "gate": "Model path; DFT test needed",
+      "recommend": "Preserve PBE0-D3(BJ)/SMD and ωB97X-D3(BJ) precedent, compare with ωB97M-V or ωB97X-V (not interchangeable with D3BJ). Same protocol as N7.",
+      "evidence": "Actual Cys C5 gas model has only three IRC points; endpoint relaxation differs substantially from supplied reactant. Methylthiolate quantum C5 is a surrogate, not Cys.",
+      "next": "Matched ion pair, S–C angle and charge; use an independently stationary aqueous TS, product identity and reoxidation; compare actual cysteine experiment.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/",
+      "group": "N6/N7 shared contrast"
+    },
+    {
+      "id": "N7",
+      "path": "DAQ + cysteine C2 capture/product conversion",
+      "prior": "earlier candidate; C2/C5 discrepancy",
+      "route": "capture",
+      "observable": "C–S first addition",
+      "gate": "Model path; DFT test needed",
+      "recommend": "Same PBE0-D3(BJ) baseline and range-separated comparison as N6, same basis and solvent.",
+      "evidence": "Cys C2 gas model 28 path samples; constrained product and conformer effects distort barriers. C2 methylthiolate DFT converged on both branches but distinct molecule.",
+      "next": "Common entrance complex and explicit microstates, then same-level Hessian/IRC and validated endpoints; compare conformers not two unrelated pose minima.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/irc-archive/",
+      "group": "N6/N7 shared contrast"
+    },
+    {
+      "id": "N8",
+      "path": "DAQ intramolecular cyclization",
+      "prior": "archived saddle candidate and measured anchor",
+      "route": "closure",
+      "observable": "Intramolecular C–N closure",
+      "gate": "Reuse validated seed; capped path",
+      "recommend": "Use archived PBE0-D3(BJ)/def2-SVPD/SMD geometry and ωB97X-D3(BJ)/def2-TZVPD rescore as historical contrast. Reoptimize selected hybrid only after gate.",
+      "evidence": "Working ΔG‡ 9.8 vs hybrid composite 15.9 kcal/mol; DFT two legs capped, endpoints 3.67 vs 1.50 Å. Assumed amine pKa correction not established.",
+      "next": "Recover neutral and ammonium states separately; inspect terminal gradients, continue validated branches if necessary, do not rerun complete xTB.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/irc-archive/",
+      "group": "ring closure"
+    },
+    {
+      "id": "N9",
+      "path": "Aminochrome-SQ + O2 redox cycling",
+      "prior": "experimental mechanism; no rate for this model",
+      "route": "redox",
+      "observable": "ET / PCET / spin crossing",
+      "gate": "Abstain on rate and barrier",
+      "recommend": "ωB97M-V/M06-2X for matched ΔSCF node energies only; constrained DFT or equivalent localized states, explicit solvent and electronic coupling for ET.",
+      "evidence": "Partial four-point nodes; oxygen anion SCF instability and aminochrome missing relaxed anion. No accepted full donor–acceptor Marcus pair.",
+      "next": "Validate spin states and atom/proton balance; both directional λ, solvent ensemble, ΔG° and H_DA. Use PCET/MECP when appropriate.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/irc-archive/#marcus",
+      "group": "electron transfer"
+    },
+    {
+      "id": "N10",
+      "path": "Donor radical → quinone / coupling / reoxidation",
+      "prior": "balanced endpoints only; no rate",
+      "route": "radical",
+      "observable": "Radical endpoints / coupling",
+      "gate": "Abstain on fate ranking",
+      "recommend": "ωB97M-V + M06-2X matched total energies; add ωB97X-V for sulfur-heavy contrasts and local high-level fragment reference where suitable.",
+      "evidence": "Balanced endpoint energies do not establish coupling or reoxidation kinetics; old AMK trapping favorable results involved unintended chemistry.",
+      "next": "Separate donor radical sites, O2 reoxidation, coupling, quinone rebound. Require correct spin, identity and competing product flux.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/coffee-tea-dopamine-metabolites.html#rate-plan",
+      "group": "radical fate"
+    },
+    {
+      "id": "N11",
+      "path": "GSTM2 authentic aminochrome–GSH conjugate fate",
+      "prior": "specific activity and product stability anchor",
+      "route": "redox",
+      "observable": "GSH-conjugate redox and hydration",
+      "gate": "Endpoint reference before TS",
+      "recommend": "ωB97M-V with independent M06-2X or ωB97X-V comparison for redox energies; B97M-V for exploratory hydration motifs only.",
+      "evidence": "Authentic GSTM2 product is the chemical benchmark, not a docking pose or enzymatic rate derived from DFT. Full matched oxidized adduct set incomplete.",
+      "next": "Use product validated by NMR, exact protonation and oxidized/reduced four-state set. Compare oxidative stability with experimental assays, not generic antioxidant rank.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html",
+      "group": "durable capture"
+    },
+    {
+      "id": "N12",
+      "path": "Ferulate negative comparator / DAQ–ascorbate control",
+      "prior": "distinct assay behavior, ascorbate k2 measured",
+      "route": "hat",
+      "observable": "Control: ET vs HAT",
+      "gate": "Abstain on mechanism",
+      "recommend": "Use matched M06-2X/ωB97M-V HAT protocol if elementary HAT is chemically demonstrated; separate ΔSCF/Marcus test for direct DAQ reduction.",
+      "evidence": "Ascorbate overall DAQ reduction k2 is measured; no unique microscopic HAT mechanism. Ferulate negative comparator requires the same assay conditions.",
+      "next": "Use same DAQ target and pH, monitor product and radical fate. Test control before comparing leads.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/quantum-validation-protocol.html",
+      "group": "experimental anchor"
+    },
+    {
+      "id": "E1",
+      "path": "Ascorbate → o-benzosemiquinone (−2 channel)",
+      "route": "hat",
+      "observable": "HAT / doublet",
+      "gate": "Exact Hessian seed; IRC missing",
+      "recommend": "M06-2X / ωB97M-V rescore/optimization pair; archived r²SCAN-3c full Hessian can initialize same-level IRC.",
+      "evidence": "−1042.53 cm⁻¹ and 31-atom Hessian; ΔE‡ r²SCAN-3c 3.17 vs ωB97M-V fixed 11.50. Not dopamine.",
+      "next": "Start original-level two-way IRC without new blind saddle; higher-level geometry/Hessian is separate, not reuse as final.",
+      "link": "https://github.com/InquilineKea/dopamine-redox-chemistry/tree/main/src/record/kie_hessians/ascorbate__sqa",
+      "group": "continuation"
+    },
+    {
+      "id": "E2",
+      "path": "Ascorbate → cyclic aminochrome/leuko semiquinone",
+      "route": "hat",
+      "observable": "HAT / doublet",
+      "gate": "State/geometry gate",
+      "recommend": "M06-2X + ωB97M-V; reuse xTB candidate only as seed; independent PBE0 fixed gradient where archived.",
+      "evidence": "xTB candidate −1342.86 cm⁻¹ plus reported tiny secondary mode depending threshold; nominal −1 doublet channel not the −2 model.",
+      "next": "Check both endpoints, hydration and radical identity; full same-level Hessian only after TS optimization.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html",
+      "group": "continuation"
+    },
+    {
+      "id": "E3",
+      "path": "Hydrated DAQ closure / post-closure proton relay",
+      "route": "relay",
+      "observable": "Water-assisted proton relay",
+      "gate": "Reject invalid band",
+      "recommend": "B97M-V and ωB97M-V for proton/tautomer proxy; compare ωB97X-V and original closure PBE0-D3(BJ) baseline only on matched geometry.",
+      "evidence": "Prior two-water NEB had unphysically detached H19 and wrong water-H imaginary mode. Endpoints do not validate barrier.",
+      "next": "Split closure into mapped relay steps and explicit hydration motifs; avoid interpolating H across disconnected space.",
+      "link": "https://github.com/InquilineKea/dopamine-redox-chemistry/blob/main/src/analysis/dopamine-cyclization/pathways-and-hessians/README.md",
+      "group": "continuation"
+    },
+    {
+      "id": "E4",
+      "path": "Aminochrome → dihydroxyindole rearrangement",
+      "route": "relay",
+      "observable": "Tautomer / proton relay",
+      "gate": "Distinct minima gate",
+      "recommend": "ωB97M-V + B97M-V with controlled water counts, diffuse basis and thermal corrections; M06-2X if HAT branch.",
+      "evidence": "Previous capped relay searches; endpoint or conformer merging may remove need for a TS.",
+      "next": "Verify identity and atom-balanced intermediate, then compare actual relay steps; no repeat of capped jobs by default.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html",
+      "group": "continuation"
+    },
+    {
+      "id": "E5",
+      "path": "NAC/NACET → aminochrome C4 capture",
+      "route": "capture",
+      "observable": "C–S addition",
+      "gate": "State-specific comparison",
+      "recommend": "Range-separated ωB97X-V / ωB97M-V proxy; retain exact PBE baseline for historic matched contrasts; separate dianionic NAC from neutral/thiolate NACET.",
+      "evidence": "NACET thiolate has 50 Vitrify model frames; neutral SH path is torsional/off-target; NAC SH failed. Prior PBE electronic capture −8.85 vs −2.36 kcal/mol.",
+      "next": "Use existing models as seeds, match aqueous microstates and identical target, verify capture and product fate separately.",
+      "link": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/nac-nacet-capture/",
+      "group": "continuation"
+    },
+    {
+      "id": "E6",
+      "path": "NAC/NACET C4 adduct → formal reoxidation",
+      "route": "redox",
+      "observable": "Adduct redox endpoints",
+      "gate": "No blanket ranking",
+      "recommend": "ωB97M-V and M06-2X fixed-point matched charged states with diffuse basis; compare original aqueous PBE and gas-only separate controls.",
+      "evidence": "Prior aqueous PBE electronic reoxidation +3.64 vs −0.71 kcal/mol; no kinetic ranking.",
+      "next": "Recover eight exact states and gas-vs-water same-method contrast; SCF stability, products and solvent response.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html",
+      "group": "continuation"
+    },
+    {
+      "id": "E7",
+      "path": "Allyl sulfur, DHLA, persulfide and S₄ exchange",
+      "route": "sulfur",
+      "observable": "Sulfur reaction / radical fate",
+      "gate": "Reference on small fragments",
+      "recommend": "ωB97X-V / ωB97M-V initial shortlist; local appropriate MP2/DLPNO for small single-reference fragments; do not equate model chemical endpoints with rates.",
+      "evidence": "Conformer sampling reversed one S₄ contrast; sulfur transfer, thiol addition and radical repair are distinct channels.",
+      "next": "Use exact composition, water and redox labels, rerank conformers only where sign changes.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/sulfur-donor-campaign.html",
+      "group": "continuation"
+    },
+    {
+      "id": "E8",
+      "path": "Hydroxyproline/Pro conformational transfer",
+      "route": "hyp",
+      "observable": "Conformer energy & NMR",
+      "gate": "Task-specific external benchmark",
+      "recommend": "M06 for independent puckering energy check, M06-2X for stereoelectronics, MP2/DLPNO reference. B3LYP-D3(BJ) historical baseline.",
+      "evidence": "Published optimized SMD 4R-Hyp: MP2 1.7, DLPNO 1.8, M06 1.4, M06-2X 1.1 kcal/mol; our constrained isolated molecule not same observable.",
+      "next": "Frozen NMR trans/cis solvent reversal holdout; compare water/chloroform ensembles, then peptides, not collagen-scale claims.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/functional-next-campaign.html",
+      "group": "continuation"
+    },
+    {
+      "id": "E9",
+      "path": "Melatonin and related conformers",
+      "route": "conformer",
+      "observable": "Conformational thermodynamics",
+      "gate": "Scaffold-specific calibration",
+      "recommend": "ωB97M-V general conformer proxy; retain B3LYP for MCONF melatonin benchmark where specifically better; compare actual MCONF reference data.",
+      "evidence": "Generic proxy average and MCONF subset can select different functionals; neither directly measures aqueous microstate ensembles.",
+      "next": "Use public exact conformer benchmark and held-out scaffold, not random conformer leakage.",
+      "link": "https://inquilinekea.github.io/dopamine-redox-chemistry/functional-selection-protocol.html",
+      "group": "continuation"
+    }
+  ],
+  "routeSummary": {
+    "hat": {
+      "weights": {
+        "BH76": 2,
+        "RSE43": 1,
+        "BH76RC": 1
+      },
+      "nominal": [
+        {
+          "method": "M06-2X",
+          "score": 1.0025
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.075
+        },
+        {
+          "method": "Skala",
+          "score": 1.265
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.4674999999999998
+        },
+        {
+          "method": "B97M-V",
+          "score": 3.1075
+        },
+        {
+          "method": "B3LYP",
+          "score": 3.475
+        },
+        {
+          "method": "r²SCAN",
+          "score": 4.6274999999999995
+        },
+        {
+          "method": "revPBE",
+          "score": 5.2
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 4053,
+        "ωB97X-V": 0,
+        "ωB97M-V": 0,
+        "Skala": 43
+      },
+      "loo": [
+        {
+          "omitted": "BH76",
+          "winner": "Skala"
+        },
+        {
+          "omitted": "RSE43",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "BH76RC",
+          "winner": "M06-2X"
+        }
+      ],
+      "margin": 0.07250000000000001
+    },
+    "redox": {
+      "weights": {
+        "G21EA": 1,
+        "G21IP": 1,
+        "RSE43": 1
+      },
+      "nominal": [
+        {
+          "method": "ωB97M-V",
+          "score": 1.6966666666666665
+        },
+        {
+          "method": "M06-2X",
+          "score": 1.7066666666666668
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.9833333333333332
+        },
+        {
+          "method": "Skala",
+          "score": 1.9866666666666666
+        },
+        {
+          "method": "B3LYP",
+          "score": 2.42
+        },
+        {
+          "method": "B97M-V",
+          "score": 2.7399999999999998
+        },
+        {
+          "method": "revPBE",
+          "score": 3.1166666666666667
+        },
+        {
+          "method": "r²SCAN",
+          "score": 3.266666666666667
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 1902,
+        "ωB97X-V": 0,
+        "ωB97M-V": 2194,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "G21EA",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "G21IP",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "RSE43",
+          "winner": "ωB97M-V"
+        }
+      ],
+      "margin": 0.010000000000000231
+    },
+    "carbonyl": {
+      "weights": {
+        "BH76": 2,
+        "BHDIV10": 2,
+        "PX13": 1,
+        "WCPT18": 1
+      },
+      "nominal": [
+        {
+          "method": "ωB97M-V",
+          "score": 1.4183333333333332
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.5650000000000002
+        },
+        {
+          "method": "Skala",
+          "score": 1.6833333333333333
+        },
+        {
+          "method": "M06-2X",
+          "score": 1.9500000000000002
+        },
+        {
+          "method": "B97M-V",
+          "score": 2.78
+        },
+        {
+          "method": "B3LYP",
+          "score": 3.8766666666666665
+        },
+        {
+          "method": "r²SCAN",
+          "score": 6.8983333333333325
+        },
+        {
+          "method": "revPBE",
+          "score": 7.883333333333333
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 202,
+        "ωB97M-V": 3894,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "BH76",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "BHDIV10",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "PX13",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "WCPT18",
+          "winner": "ωB97M-V"
+        }
+      ],
+      "margin": 0.14666666666666694
+    },
+    "capture": {
+      "weights": {
+        "BH76": 2,
+        "BHDIV10": 2,
+        "HEAVYSB11": 0.5,
+        "IL16": 0.5
+      },
+      "nominal": [
+        {
+          "method": "ωB97X-V",
+          "score": 1.275
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.408
+        },
+        {
+          "method": "Skala",
+          "score": 1.7009999999999998
+        },
+        {
+          "method": "M06-2X",
+          "score": 1.7700000000000002
+        },
+        {
+          "method": "B97M-V",
+          "score": 3.0890000000000004
+        },
+        {
+          "method": "B3LYP",
+          "score": 3.7449999999999997
+        },
+        {
+          "method": "r²SCAN",
+          "score": 5.616
+        },
+        {
+          "method": "revPBE",
+          "score": 6.626
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 3721,
+        "ωB97M-V": 375,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "BH76",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "BHDIV10",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "HEAVYSB11",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "IL16",
+          "winner": "ωB97X-V"
+        }
+      ],
+      "margin": 0.133
+    },
+    "closure": {
+      "weights": {
+        "BH76": 2,
+        "BHDIV10": 2,
+        "BH76RC": 1
+      },
+      "nominal": [
+        {
+          "method": "M06-2X",
+          "score": 1.084
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.2180000000000002
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.326
+        },
+        {
+          "method": "Skala",
+          "score": 1.454
+        },
+        {
+          "method": "B97M-V",
+          "score": 3.224
+        },
+        {
+          "method": "B3LYP",
+          "score": 3.7199999999999998
+        },
+        {
+          "method": "r²SCAN",
+          "score": 5.845999999999999
+        },
+        {
+          "method": "revPBE",
+          "score": 6.8199999999999985
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 4096,
+        "ωB97X-V": 0,
+        "ωB97M-V": 0,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "BH76",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "BHDIV10",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "BH76RC",
+          "winner": "M06-2X"
+        }
+      ],
+      "margin": 0.13400000000000012
+    },
+    "relay": {
+      "weights": {
+        "PX13": 1,
+        "WCPT18": 2,
+        "TAUT15": 1
+      },
+      "nominal": [
+        {
+          "method": "B97M-V",
+          "score": 1.24
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.2574999999999998
+        },
+        {
+          "method": "Skala",
+          "score": 1.2725
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.68
+        },
+        {
+          "method": "M06-2X",
+          "score": 2.47
+        },
+        {
+          "method": "B3LYP",
+          "score": 2.525
+        },
+        {
+          "method": "r²SCAN",
+          "score": 5.72
+        },
+        {
+          "method": "revPBE",
+          "score": 6.2
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 1794,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 0,
+        "ωB97M-V": 877,
+        "Skala": 1425
+      },
+      "loo": [
+        {
+          "omitted": "PX13",
+          "winner": "Skala"
+        },
+        {
+          "omitted": "WCPT18",
+          "winner": "B97M-V"
+        },
+        {
+          "omitted": "TAUT15",
+          "winner": "B97M-V"
+        }
+      ],
+      "margin": 0.01749999999999985
+    },
+    "radical": {
+      "weights": {
+        "RSE43": 2,
+        "BH76RC": 1,
+        "HEAVYSB11": 1
+      },
+      "nominal": [
+        {
+          "method": "Skala",
+          "score": 1.085
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.2325
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.2775
+        },
+        {
+          "method": "B97M-V",
+          "score": 2.1025
+        },
+        {
+          "method": "B3LYP",
+          "score": 2.1975
+        },
+        {
+          "method": "r²SCAN",
+          "score": 2.27
+        },
+        {
+          "method": "revPBE",
+          "score": 2.5575
+        },
+        {
+          "method": "M06-2X",
+          "score": 2.6025
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 941,
+        "ωB97M-V": 0,
+        "Skala": 3155
+      },
+      "loo": [
+        {
+          "omitted": "RSE43",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "BH76RC",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "HEAVYSB11",
+          "winner": "Skala"
+        }
+      ],
+      "margin": 0.14749999999999996
+    },
+    "sulfur": {
+      "weights": {
+        "HEAVYSB11": 2,
+        "RSE43": 1,
+        "BH76": 1,
+        "BHDIV10": 1
+      },
+      "nominal": [
+        {
+          "method": "ωB97X-V",
+          "score": 1.292
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 1.7559999999999998
+        },
+        {
+          "method": "Skala",
+          "score": 1.8960000000000001
+        },
+        {
+          "method": "B97M-V",
+          "score": 2.7
+        },
+        {
+          "method": "B3LYP",
+          "score": 3.354
+        },
+        {
+          "method": "M06-2X",
+          "score": 3.8579999999999997
+        },
+        {
+          "method": "r²SCAN",
+          "score": 4.1579999999999995
+        },
+        {
+          "method": "revPBE",
+          "score": 4.71
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 4096,
+        "ωB97M-V": 0,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "HEAVYSB11",
+          "winner": "M06-2X"
+        },
+        {
+          "omitted": "RSE43",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "BH76",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "BHDIV10",
+          "winner": "ωB97X-V"
+        }
+      ],
+      "margin": 0.46399999999999975
+    },
+    "hyp": {
+      "weights": {
+        "PCONF21": 2,
+        "AMINO20x4": 1,
+        "BHROT27": 1
+      },
+      "nominal": [
+        {
+          "method": "ωB97X-V",
+          "score": 0.28500000000000003
+        },
+        {
+          "method": "B3LYP",
+          "score": 0.415
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 0.4175
+        },
+        {
+          "method": "r²SCAN",
+          "score": 0.47000000000000003
+        },
+        {
+          "method": "revPBE",
+          "score": 0.6125
+        },
+        {
+          "method": "Skala",
+          "score": 0.6325000000000001
+        },
+        {
+          "method": "B97M-V",
+          "score": 0.6399999999999999
+        },
+        {
+          "method": "M06-2X",
+          "score": 0.7125
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 4096,
+        "ωB97M-V": 0,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "PCONF21",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "AMINO20x4",
+          "winner": "ωB97X-V"
+        },
+        {
+          "omitted": "BHROT27",
+          "winner": "ωB97X-V"
+        }
+      ],
+      "margin": 0.12999999999999995
+    },
+    "conformer": {
+      "weights": {
+        "MCONF": 1,
+        "BUT14DIOL": 1,
+        "SCONF": 1,
+        "IDISP": 1
+      },
+      "nominal": [
+        {
+          "method": "ωB97M-V",
+          "score": 0.5575
+        },
+        {
+          "method": "M06-2X",
+          "score": 0.7575
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 0.7575
+        },
+        {
+          "method": "r²SCAN",
+          "score": 0.9325
+        },
+        {
+          "method": "B97M-V",
+          "score": 0.9600000000000001
+        },
+        {
+          "method": "Skala",
+          "score": 1.0125
+        },
+        {
+          "method": "revPBE",
+          "score": 1.08
+        },
+        {
+          "method": "B3LYP",
+          "score": 1.1025
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 0,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 0,
+        "ωB97M-V": 4096,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "MCONF",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "BUT14DIOL",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "SCONF",
+          "winner": "ωB97M-V"
+        },
+        {
+          "omitted": "IDISP",
+          "winner": "ωB97X-V"
+        }
+      ],
+      "margin": 0.19999999999999996
+    },
+    "hydration": {
+      "weights": {
+        "WATER27": 2,
+        "AHB21": 1,
+        "CHB6": 1,
+        "IL16": 1
+      },
+      "nominal": [
+        {
+          "method": "B97M-V",
+          "score": 0.6659999999999999
+        },
+        {
+          "method": "ωB97M-V",
+          "score": 0.8760000000000001
+        },
+        {
+          "method": "ωB97X-V",
+          "score": 1.074
+        },
+        {
+          "method": "Skala",
+          "score": 1.474
+        },
+        {
+          "method": "revPBE",
+          "score": 1.9099999999999997
+        },
+        {
+          "method": "M06-2X",
+          "score": 2.1159999999999997
+        },
+        {
+          "method": "B3LYP",
+          "score": 2.152
+        },
+        {
+          "method": "r²SCAN",
+          "score": 3.348
+        }
+      ],
+      "wins": {
+        "revPBE": 0,
+        "r²SCAN": 0,
+        "B97M-V": 4096,
+        "B3LYP": 0,
+        "M06-2X": 0,
+        "ωB97X-V": 0,
+        "ωB97M-V": 0,
+        "Skala": 0
+      },
+      "loo": [
+        {
+          "omitted": "WATER27",
+          "winner": "B97M-V"
+        },
+        {
+          "omitted": "AHB21",
+          "winner": "B97M-V"
+        },
+        {
+          "omitted": "CHB6",
+          "winner": "B97M-V"
+        },
+        {
+          "omitted": "IL16",
+          "winner": "B97M-V"
+        }
+      ],
+      "margin": 0.2100000000000002
+    }
+  },
+  "methods": [
+    "revPBE",
+    "r²SCAN",
+    "B97M-V",
+    "B3LYP",
+    "M06-2X",
+    "ωB97X-V",
+    "ωB97M-V",
+    "Skala"
+  ],
+  "rows": [
+    {
+      "id": "G21EA",
+      "property": "Adiabatic electron affinities",
+      "mae": {
+        "revPBE": 2.84,
+        "r²SCAN": 3.59,
+        "B97M-V": 3.09,
+        "B3LYP": 1.99,
+        "M06-2X": 1.86,
+        "ωB97X-V": 1.93,
+        "ωB97M-V": 1.44,
+        "Skala": 1.89
+      }
+    },
+    {
+      "id": "G21IP",
+      "property": "Adiabatic ionization potentials",
+      "mae": {
+        "revPBE": 4.19,
+        "r²SCAN": 4.69,
+        "B97M-V": 3.02,
+        "B3LYP": 3.55,
+        "M06-2X": 2.63,
+        "ωB97X-V": 3.04,
+        "ωB97M-V": 2.88,
+        "Skala": 3.6
+      }
+    },
+    {
+      "id": "SIE4x4",
+      "property": "Self-interaction sensitivity",
+      "mae": {
+        "revPBE": 23.42,
+        "r²SCAN": 18.17,
+        "B97M-V": 16.27,
+        "B3LYP": 18.05,
+        "M06-2X": 8.67,
+        "ωB97X-V": 11.48,
+        "ωB97M-V": 10.75,
+        "Skala": 13.6
+      }
+    },
+    {
+      "id": "TAUT15",
+      "property": "Tautomerization",
+      "mae": {
+        "revPBE": 1.55,
+        "r²SCAN": 1.57,
+        "B97M-V": 0.89,
+        "B3LYP": 1.16,
+        "M06-2X": 0.76,
+        "ωB97X-V": 0.72,
+        "ωB97M-V": 0.33,
+        "Skala": 0.76
+      }
+    },
+    {
+      "id": "BH76RC",
+      "property": "Reaction energies behind BH76",
+      "mae": {
+        "revPBE": 2.8,
+        "r²SCAN": 2.97,
+        "B97M-V": 2.02,
+        "B3LYP": 1.98,
+        "M06-2X": 0.94,
+        "ωB97X-V": 1.51,
+        "ωB97M-V": 0.87,
+        "Skala": 0.57
+      }
+    },
+    {
+      "id": "RSE43",
+      "property": "Radical stabilization energies",
+      "mae": {
+        "revPBE": 2.32,
+        "r²SCAN": 1.52,
+        "B97M-V": 2.11,
+        "B3LYP": 1.72,
+        "M06-2X": 0.63,
+        "ωB97X-V": 0.98,
+        "ωB97M-V": 0.77,
+        "Skala": 0.47
+      }
+    },
+    {
+      "id": "BH76",
+      "property": "Reaction barriers (H-transfer + non-H-transfer)",
+      "mae": {
+        "revPBE": 7.84,
+        "r²SCAN": 7.01,
+        "B97M-V": 4.15,
+        "B3LYP": 5.1,
+        "M06-2X": 1.22,
+        "ωB97X-V": 1.69,
+        "ωB97M-V": 1.33,
+        "Skala": 2.01
+      }
+    },
+    {
+      "id": "BHDIV10",
+      "property": "Diverse barrier heights",
+      "mae": {
+        "revPBE": 7.81,
+        "r²SCAN": 6.12,
+        "B97M-V": 2.9,
+        "B3LYP": 3.21,
+        "M06-2X": 1.02,
+        "ωB97X-V": 0.87,
+        "ωB97M-V": 1.28,
+        "Skala": 1.34
+      }
+    },
+    {
+      "id": "BHROT27",
+      "property": "Rotation barriers",
+      "mae": {
+        "revPBE": 0.37,
+        "r²SCAN": 0.76,
+        "B97M-V": 0.69,
+        "B3LYP": 0.41,
+        "M06-2X": 0.36,
+        "ωB97X-V": 0.31,
+        "ωB97M-V": 0.22,
+        "Skala": 0.33
+      }
+    },
+    {
+      "id": "PX13",
+      "property": "Proton-exchange barriers",
+      "mae": {
+        "revPBE": 8.75,
+        "r²SCAN": 8.95,
+        "B97M-V": 1.09,
+        "B3LYP": 4.34,
+        "M06-2X": 5.32,
+        "ωB97X-V": 2.54,
+        "ωB97M-V": 1.88,
+        "Skala": 2.47
+      }
+    },
+    {
+      "id": "WCPT18",
+      "property": "Water-catalyzed proton-transfer barriers",
+      "mae": {
+        "revPBE": 7.25,
+        "r²SCAN": 6.18,
+        "B97M-V": 1.49,
+        "B3LYP": 2.3,
+        "M06-2X": 1.9,
+        "ωB97X-V": 1.73,
+        "ωB97M-V": 1.41,
+        "Skala": 0.93
+      }
+    },
+    {
+      "id": "AHB21",
+      "property": "Anion–neutral hydrogen bonds",
+      "mae": {
+        "revPBE": 1.07,
+        "r²SCAN": 1.23,
+        "B97M-V": 0.47,
+        "B3LYP": 0.3,
+        "M06-2X": 0.94,
+        "ωB97X-V": 0.34,
+        "ωB97M-V": 0.28,
+        "Skala": 0.35
+      }
+    },
+    {
+      "id": "CHB6",
+      "property": "Cation–neutral hydrogen bonds",
+      "mae": {
+        "revPBE": 0.87,
+        "r²SCAN": 0.4,
+        "B97M-V": 0.8,
+        "B3LYP": 1.42,
+        "M06-2X": 1.45,
+        "ωB97X-V": 0.86,
+        "ωB97M-V": 0.96,
+        "Skala": 1.3
+      }
+    },
+    {
+      "id": "IL16",
+      "property": "Ion pairs / ionic dimers",
+      "mae": {
+        "revPBE": 0.87,
+        "r²SCAN": 0.57,
+        "B97M-V": 0.52,
+        "B3LYP": 0.84,
+        "M06-2X": 0.53,
+        "ωB97X-V": 1.05,
+        "ωB97M-V": 0.94,
+        "Skala": 0.78
+      }
+    },
+    {
+      "id": "S66",
+      "property": "Noncovalent dimers",
+      "mae": {
+        "revPBE": 0.28,
+        "r²SCAN": 0.31,
+        "B97M-V": 0.13,
+        "B3LYP": 0.27,
+        "M06-2X": 0.24,
+        "ωB97X-V": 0.12,
+        "ωB97M-V": 0.14,
+        "Skala": 0.13
+      }
+    },
+    {
+      "id": "WATER27",
+      "property": "Water and ionic water clusters",
+      "mae": {
+        "revPBE": 3.37,
+        "r²SCAN": 7.27,
+        "B97M-V": 0.77,
+        "B3LYP": 4.1,
+        "M06-2X": 3.83,
+        "ωB97X-V": 1.56,
+        "ωB97M-V": 1.1,
+        "Skala": 2.47
+      }
+    },
+    {
+      "id": "AMINO20x4",
+      "property": "Amino acid conformers",
+      "mae": {
+        "revPBE": 0.36,
+        "r²SCAN": 0.2,
+        "B97M-V": 0.23,
+        "B3LYP": 0.21,
+        "M06-2X": 0.29,
+        "ωB97X-V": 0.19,
+        "ωB97M-V": 0.19,
+        "Skala": 0.28
+      }
+    },
+    {
+      "id": "BUT14DIOL",
+      "property": "Diol conformers",
+      "mae": {
+        "revPBE": 0.31,
+        "r²SCAN": 0.25,
+        "B97M-V": 0.14,
+        "B3LYP": 0.3,
+        "M06-2X": 0.13,
+        "ωB97X-V": 0.04,
+        "ωB97M-V": 0.05,
+        "Skala": 0.19
+      }
+    },
+    {
+      "id": "IDISP",
+      "property": "Intramolecular dispersion",
+      "mae": {
+        "revPBE": 3.03,
+        "r²SCAN": 2.48,
+        "B97M-V": 3.18,
+        "B3LYP": 3.59,
+        "M06-2X": 2.07,
+        "ωB97X-V": 2.59,
+        "ωB97M-V": 1.63,
+        "Skala": 3.46
+      }
+    },
+    {
+      "id": "MCONF",
+      "property": "Melatonin conformers",
+      "mae": {
+        "revPBE": 0.44,
+        "r²SCAN": 0.46,
+        "B97M-V": 0.34,
+        "B3LYP": 0.22,
+        "M06-2X": 0.56,
+        "ωB97X-V": 0.25,
+        "ωB97M-V": 0.38,
+        "Skala": 0.24
+      }
+    },
+    {
+      "id": "PCONF21",
+      "property": "Tri- and tetrapeptide conformers",
+      "mae": {
+        "revPBE": 0.86,
+        "r²SCAN": 0.46,
+        "B97M-V": 0.82,
+        "B3LYP": 0.52,
+        "M06-2X": 1.1,
+        "ωB97X-V": 0.32,
+        "ωB97M-V": 0.63,
+        "Skala": 0.96
+      }
+    },
+    {
+      "id": "SCONF",
+      "property": "Sugar conformers",
+      "mae": {
+        "revPBE": 0.54,
+        "r²SCAN": 0.54,
+        "B97M-V": 0.18,
+        "B3LYP": 0.3,
+        "M06-2X": 0.27,
+        "ωB97X-V": 0.15,
+        "ωB97M-V": 0.17,
+        "Skala": 0.16
+      }
+    },
+    {
+      "id": "HEAVYSB11",
+      "property": "Homolytic heavy-element dimer cleavage (incl. SH, SeH)",
+      "mae": {
+        "revPBE": 2.79,
+        "r²SCAN": 3.07,
+        "B97M-V": 2.17,
+        "B3LYP": 3.37,
+        "M06-2X": 8.21,
+        "ωB97X-V": 1.46,
+        "ωB97M-V": 2.7,
+        "Skala": 2.83
+      }
+    },
+    {
+      "id": "YBDE18",
+      "property": "Ylide bond dissociation energies",
+      "mae": {
+        "revPBE": 4.42,
+        "r²SCAN": 3.26,
+        "B97M-V": 4.37,
+        "B3LYP": 4.72,
+        "M06-2X": 2.42,
+        "ωB97X-V": 2.01,
+        "ωB97M-V": 2.9,
+        "Skala": 1.81
+      }
+    },
+    {
+      "id": "HEAVY28",
+      "property": "Heavy-element noncovalent interactions",
+      "mae": {
+        "revPBE": 0.29,
+        "r²SCAN": 0.25,
+        "B97M-V": 0.23,
+        "B3LYP": 0.34,
+        "M06-2X": 0.33,
+        "ωB97X-V": 0.18,
+        "ωB97M-V": 0.18,
+        "Skala": 0.2
+      }
+    },
+    {
+      "id": "HAL59",
+      "property": "Halogen bonding",
+      "mae": {
+        "revPBE": 0.73,
+        "r²SCAN": 0.83,
+        "B97M-V": 0.47,
+        "B3LYP": 0.58,
+        "M06-2X": 0.35,
+        "ωB97X-V": 0.3,
+        "ωB97M-V": 0.28,
+        "Skala": 0.2
+      }
+    },
+    {
+      "id": "PA26",
+      "property": "Proton affinities",
+      "mae": {
+        "revPBE": 4.7,
+        "r²SCAN": 2.63,
+        "B97M-V": 3.32,
+        "B3LYP": 2.86,
+        "M06-2X": 1.22,
+        "ωB97X-V": 2.62,
+        "ωB97M-V": 1.4,
+        "Skala": 1.47
+      }
+    }
+  ],
+  "source": "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/06/skala-arXiv250614665.pdf#page=41",
+  "swarmSelection": {
+    "tweet": "https://x.com/chenru_duan/status/2138813105027285353",
+    "study": "https://doi.org/10.1038/s43588-022-00384-0",
+    "reported_nn_mae_in_distribution": 2.1,
+    "reported_nn_mae_CSD": 3.04,
+    "reported_heuristic_mae_in_distribution": 2,
+    "reported_heuristic_mae_CSD": 3.24,
+    "caveat": "Tweet-reported symbolic run, not independently reproduced. Original model is trained on transition-metal vertical spin splitting; not a validated model of these organic reaction/conformation tasks."
+  }
+}
