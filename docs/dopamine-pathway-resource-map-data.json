@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "compiled": "2027-01-01",
+  "scope": "Schematic edge registry, not atomic balances or quantitative rate model. All rates not explicitly stated are unknown; no dose guidance.",
+  "pathways": [
+    {
+      "id": "P01",
+      "branch": "Upstream",
+      "schematic_edge": "Cytosolic DA → vesicular DA (VMAT2)",
+      "evidence": "Measured cellular and human tissue association",
+      "finding": "Vesicular uptake competes with oxidation and MAO; tissue and mouse work implicates deficient uptake plus ALDH in DOPAL accumulation.",
+      "unresolved": "Transport flux, vesicle pH, compartment-specific dopamine",
+      "resource": "Neurobiology / cellular",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23786406/",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/11050221/"
+    },
+    {
+      "id": "P02",
+      "branch": "Open-chain oxidation",
+      "schematic_edge": "DA → DA semiquinone → dopamine o-quinone (DAQ)",
+      "evidence": "Measured chemistry; contextual rates missing",
+      "finding": "Oxygen and metals alter oxidation and ROS; radical oxygen-protonation matters. Do not pool charged and neutral states.",
+      "unresolved": "Microscopic protonation, O₂/metal dependence, distinct ET/PT or PCET paths",
+      "resource": "Quantum / kinetics",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6305604/",
+      "related": "quantum-validation-protocol.html"
+    },
+    {
+      "id": "P03",
+      "branch": "Open-chain oxidation",
+      "schematic_edge": "DAQ → cyclic intermediates → aminochrome (AC)",
+      "evidence": "Experimental chemistry + archived path",
+      "finding": "Cyclization competes with reduction and trapping. Existing DAQ cyclization saddle candidates need matched conditions, not indiscriminate rediscovery.",
+      "unresolved": "pH-dependent branching and rate at authentic DAQ microstates",
+      "resource": "Quantum / kinetics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/1246050/",
+      "related": "rowan-followup-roadmap.html"
+    },
+    {
+      "id": "P04",
+      "branch": "Redox rescue",
+      "schematic_edge": "DAQ + ascorbate → dopamine + oxidized donor",
+      "evidence": "Measured direct kinetics; conditional",
+      "finding": "Published DAQ reduction k₂ = 1.5×10⁶ M⁻¹s⁻¹ under the electrochemical study conditions. Oxygen consumption may decrease or increase in a different experiment; not a general in vivo rate.",
+      "unresolved": "Direct matched target-specific kinetics and donor/O₂ fate",
+      "resource": "Kinetics / analytical",
+      "source": "https://doi.org/10.1021/jp0010738",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/3377513/"
+    },
+    {
+      "id": "P05",
+      "branch": "Covalent capture",
+      "schematic_edge": "DAQ + cysteine ⇄ encounter/adduct → C5-cysteinyl-DA",
+      "evidence": "Measured kinetics; computational mismatch",
+      "finding": "Early reversible intermediate and subsequent product formation; decomposition 1,830 s⁻¹ versus 69.3 s⁻¹ for mercaptoacetate. These are first-order intermediate decomposition constants, not capture k₂. C5 dominates; surrogate calculated C2 preference is not a product ranking.",
+      "unresolved": "Actual cysteine regioselectivity, conversion step, product identity and reoxidation",
+      "resource": "Quantum / analytical",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/14985818/",
+      "related": "rowan-followup-roadmap.html"
+    },
+    {
+      "id": "P06",
+      "branch": "Enzymatic rescue",
+      "schematic_edge": "DAQ + GSH — GSTM2 → C5-S-glutathionyl-DA",
+      "evidence": "Measured structure and oxidative challenge",
+      "finding": "C5 product identified by NMR; resistant to tested oxidants. Nominally same product can undergo oxidation in electrochemical conditions. Enzymatic origin does not magically change a purified molecule.",
+      "unresolved": "Authentic C5 standard, matched oxidant challenge, further conjugates and mass balance",
+      "resource": "Analytical / enzyme",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/10903891/",
+      "related": "https://www.sciencedirect.com/science/article/abs/pii/0022072895042197"
+    },
+    {
+      "id": "P07",
+      "branch": "Enzymatic rescue",
+      "schematic_edge": "AC + GSH — GSTM2 → 4-S-glutathionyl-5,6-dihydroxyindoline",
+      "evidence": "Measured structure and activity",
+      "finding": "Distinct C4 cyclic conjugate, stable under reported O₂, H₂O₂ and superoxide challenges; stronger Mn³⁺ oxidant can oxidize it. This is a durable-product reference, not proof every GSH adduct is inert.",
+      "unresolved": "Authentic C4 vs C5 products, LC-MS/NMR, catalytic turnover and redox stability",
+      "resource": "Analytical / enzyme",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/9038184/",
+      "related": "capture-fate-lab.html"
+    },
+    {
+      "id": "P08",
+      "branch": "Enzymatic rescue",
+      "schematic_edge": "AC — NQO1/FAD/NAD(P)H → leukoaminochrome",
+      "evidence": "Measured mechanism; fate conditional",
+      "finding": "Two-electron reduction avoids semiquinone formation in that catalytic step. Reduced product can reoxidize; NQO1 protection and oxygen consumption are different endpoints. FAD occupancy, dimer stability and catalytic turnover must all be measured.",
+      "unresolved": "WT/P187S FAD stoichiometry, holo-state stability, NAD(P)H half-cycle and turnover, product fate",
+      "resource": "Enzyme / analytical",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/16790533/",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/26838129/"
+    },
+    {
+      "id": "P09",
+      "branch": "Radical rescue",
+      "schematic_edge": "AC semiquinone / DA semiquinone + polyphenols ⇄ reduced acceptor + donor radical",
+      "evidence": "Fixed coordinates / model paths; kinetics unresolved",
+      "finding": "24 aqueous fixed-coordinate comparisons; caffeate model IRC candidate fails independent quantum stationarity test (1.381 eV/Å aqueous max force). Chlorogenate smallest gap so far, not highest donor efficacy. Distinguish HAT from ET/PT and PCET.",
+      "unresolved": "Populated microstates, hydration basins, verified path or state-specific nonadiabatic model, donor radical fate",
+      "resource": "Quantum / analytical",
+      "source": "hat-reaction-surface.html",
+      "related": "quantum-validation-protocol.html"
+    },
+    {
+      "id": "P10",
+      "branch": "Covalent capture",
+      "schematic_edge": "AC / DOPAL-related radicals + NAC/NACET/DHLA",
+      "evidence": "Model comparisons; target-dependent",
+      "finding": "Rigid sulfur-path endpoint ordering favors NAC over NACET for AC-SQ and reverses for DOPAL-SQ; DHLA also plausible in DOPAL rigid comparison. Charge, geometry and reaction differ. DHLA has experimentally characterized DOPA-quinone adducts, not DOPAL rescue.",
+      "unresolved": "Matched state/chemistry, direct vs GSH replenishment, hydrolysis, sulfur mass balance",
+      "resource": "Kinetics / analytical",
+      "source": "sulfur-donor-campaign.html",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/16527255/"
+    },
+    {
+      "id": "P11",
+      "branch": "DOPAL",
+      "schematic_edge": "DA — MAO → DOPAL + H₂O₂",
+      "evidence": "Measured pathway and flux redistribution",
+      "finding": "MAO inhibition decreased DOPAL yet increased Cys-DA in PC12 cells. A single metabolite can improve while spontaneous oxidation increases.",
+      "unresolved": "Both flux branches, peroxide and normal dopamine handling",
+      "resource": "Neurobiology / cellular",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26574516/",
+      "related": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10792588/"
+    },
+    {
+      "id": "P12",
+      "branch": "DOPAL",
+      "schematic_edge": "DOPAL — ALDH1A1/ALDH2, NAD⁺ → DOPAC",
+      "evidence": "Measured enzyme-dependent clearance",
+      "finding": "ALDH oxidation removes aldehyde functionality; prior ALDH1A1 modulator screen provides experimental template. Distinguish enzyme activation from binding.",
+      "unresolved": "Catalytic DOPAC production, NAD⁺ dependence, enzyme selectivity and aldehyde mass balance",
+      "resource": "Enzyme / analytical",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22380773/",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/22384032/"
+    },
+    {
+      "id": "P13",
+      "branch": "DOPAL",
+      "schematic_edge": "DOPAL — carbonyl reductase routes → DOPET (hydroxytyrosol)",
+      "evidence": "Measured cellular comparator",
+      "finding": "Hydroxytyrosol is DOPET itself. In PC12 cells, exogenous hydroxytyrosol reduced DOPAL by 30% and Cys-DA by 49%; not evidence that direct H-transfer caused these changes.",
+      "unresolved": "Measure branch flux and identity; separate direct radical rescue, altered metabolism and uptake",
+      "resource": "Neurobiology / analytical",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27220335/",
+      "related": "diverse-donor-relaxation.html"
+    },
+    {
+      "id": "P14",
+      "branch": "Damage / fate",
+      "schematic_edge": "DOPAL → lysine adducts → oxidative protein crosslinks",
+      "evidence": "Measured product / functional evidence",
+      "finding": "Two DOPAL equivalents can form dicatechol-pyrrole Lys adducts; later oxidative isoindole coupling can crosslink. Catechol reduction alone does not dispose of aldehyde liability.",
+      "unresolved": "Chemically specific adducts, protein damage endpoints, product stability",
+      "resource": "Analytical / kinetics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27158766/",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/29394048/"
+    },
+    {
+      "id": "P15",
+      "branch": "Damage / fate",
+      "schematic_edge": "Oxidized dopamine material → neuromelanin storage",
+      "evidence": "Experimental animal model; time dependent",
+      "finding": "Storage can reduce immediate reactive exposure but does not establish indefinite safe clearance. Human-tyrosinase-expressing rats showed accumulation-dependent pathology.",
+      "unresolved": "Long-term sequestration/clearance versus transient buffering, tissue relevance",
+      "resource": "Neurobiology / cellular",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30846695/",
+      "related": "neuromelanin.html"
+    },
+    {
+      "id": "P16",
+      "branch": "Damage / fate",
+      "schematic_edge": "Donor radical / quinone / conjugates → reoxidation, cross-reaction or clearance",
+      "evidence": "Measured examples; candidate-specific unknown",
+      "finding": "Some polyphenols redirect one toxic conjugate into another reactive product; culture media can generate H₂O₂ from EGCG or hydroxytyrosol. Parent concentration is not neuronal exposure.",
+      "unresolved": "Donor-only, target-only and medium-only controls; radical mass balance, actual conjugated metabolites",
+      "resource": "Analytical / cellular",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/17716620/",
+      "related": "https://pubmed.ncbi.nlm.nih.gov/25263976/"
+    }
+  ]
+}
