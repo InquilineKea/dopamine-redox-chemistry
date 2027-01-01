@@ -60,13 +60,13 @@
     {
       "case": "S2",
       "functional": "wB97M-V",
-      "R_status": "running_or_pending",
-      "TS_status": "running_or_pending",
+      "R_status": "timeout",
+      "TS_status": "interrupted by VM suspension / lost command session",
       "delta_E_kcal_mol": null,
       "S2_R": null,
       "S2_TS": null,
       "candidate_max_atom_force_eV_A": null,
-      "wall_s_R": null,
+      "wall_s_R": 900.4,
       "wall_s_TS": null,
       "reference_kind": "electronic difference on fixed coordinates; not optimized TS or rate",
       "matched": false
@@ -88,7 +88,7 @@
     {
       "case": "S5",
       "functional": "wB97M-V",
-      "R_status": "queued",
+      "R_status": "running_or_pending",
       "TS_status": "queued",
       "delta_E_kcal_mol": null,
       "S2_R": null,
@@ -102,8 +102,8 @@
     {
       "case": "S5",
       "functional": "wB97X-V",
-      "R_status": "queued",
-      "TS_status": "queued",
+      "R_status": "interrupted by VM suspension / lost command session",
+      "TS_status": "running_or_pending",
       "delta_E_kcal_mol": null,
       "S2_R": null,
       "S2_TS": null,
@@ -283,7 +283,8 @@
       "pair": "S2",
       "role": "R",
       "functional": "wB97M-V",
-      "status": "running_or_pending"
+      "status": "timeout",
+      "wall_s": 900.4
     },
     {
       "file": "inputs/S2_TS.xyz",
@@ -299,7 +300,9 @@
       "pair": "S2",
       "role": "TS",
       "functional": "wB97M-V",
-      "status": "running_or_pending"
+      "status": "interrupted by VM suspension / lost command session",
+      "last_log_line": "  HOMO = -0.200455981636674  LUMO = -0.116882009997859  gap/eV = 2.27416",
+      "scf_converged": false
     },
     {
       "file": "inputs/S5_R.xyz",
@@ -315,7 +318,9 @@
       "pair": "S5",
       "role": "R",
       "functional": "wB97X-V",
-      "status": "queued"
+      "status": "interrupted by VM suspension / lost command session",
+      "last_log_line": "  HOMO = -0.248709063082085  LUMO = -0.13425292821014  gap/eV = 3.11451",
+      "scf_converged": false
     },
     {
       "file": "inputs/S5_TS.xyz",
@@ -331,7 +336,7 @@
       "pair": "S5",
       "role": "TS",
       "functional": "wB97X-V",
-      "status": "queued"
+      "status": "running_or_pending"
     },
     {
       "file": "inputs/S5_R.xyz",
@@ -347,7 +352,7 @@
       "pair": "S5",
       "role": "R",
       "functional": "wB97M-V",
-      "status": "queued"
+      "status": "running_or_pending"
     },
     {
       "file": "inputs/S5_TS.xyz",
@@ -422,7 +427,7 @@
       "status": "queued"
     }
   ],
-  "completed": 6,
+  "completed": 9,
   "converged": 0,
   "planned": 16,
   "caveat": "Fixed-coordinate electronic energy differences only; no new optimized TS, full Hessian, IRC, microstate weighting, free energy, reaction-rate or clinical claim. No independent SCF root restart. Compact basis and NLC/grid choices are pilot settings.",
@@ -438,7 +443,7 @@
       ]
     }
   ],
-  "snapshot_utc": "2027-01-01T18:31:00Z",
+  "snapshot_utc": "2027-01-01T19:02:00Z",
   "status": "ongoing",
   "raw_inputs": [
     {
@@ -583,7 +588,7 @@
     },
     {
       "job": "S2_R_wB97M-V",
-      "status": "running_or_pending",
+      "status": "timeout",
       "log_sha256": "4a813694e73205e2f5f7682c564459e86c1bdce06cd287dac915ddd671898e7e",
       "selected_lines": [
         "Set gradient conv threshold to 0.0001",
@@ -604,8 +609,53 @@
     },
     {
       "job": "S2_TS_wB97M-V",
+      "status": "interrupted by VM suspension / lost command session",
+      "log_sha256": "0c395249b779ada0ef3e4781750d86a2b05ebd2057457b6ef964c1621a8a3759",
+      "selected_lines": [
+        "Set gradient conv threshold to 0.0001",
+        "tot grids = 215864",
+        "tot grids = 100552",
+        "auxbasis = None",
+        "max_memory = 1800",
+        "auxbasis = auxmol.basis = {'C': 'def2-svp-jkfit', 'S': 'def2-svp-jkfit', 'H': 'def2-svp-jkfit', 'O': 'def2-svp-jkfit', 'N': 'def2-svp-jkfit'}",
+        "max_memory = 1800",
+        "init E= -955.716041433371",
+        "  HOMO = -0.200455981636674  LUMO = -0.116882009997859  gap/eV = 2.27416"
+      ],
+      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+    },
+    {
+      "job": "S5_R_wB97X-V",
+      "status": "interrupted by VM suspension / lost command session",
+      "log_sha256": "b4e0d5f25c97c89557c1fba15e984d140f7199667e29200a50160d9a6db28440",
+      "selected_lines": [
+        "Set gradient conv threshold to 0.0001",
+        "tot grids = 215864",
+        "tot grids = 100552",
+        "auxbasis = None",
+        "max_memory = 1800",
+        "auxbasis = auxmol.basis = {'N': 'def2-svp-jkfit', 'C': 'def2-svp-jkfit', 'H': 'def2-svp-jkfit', 'O': 'def2-svp-jkfit', 'S': 'def2-svp-jkfit'}",
+        "max_memory = 1800",
+        "init E= -955.636918497905",
+        "  HOMO = -0.248709063082085  LUMO = -0.13425292821014  gap/eV = 3.11451"
+      ],
+      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+    },
+    {
+      "job": "S5_TS_wB97X-V",
       "status": "running_or_pending",
-      "log_sha256": "3e89a15b91f370f9930807eaeb7a6b76e35fb186762f34e47b0ec299093419fa",
+      "log_sha256": "82f207f2637c26dcaad8bf350083ee1496ca420006b2fc3c7c9fd042a14474e4",
+      "selected_lines": [
+        "Set gradient conv threshold to 0.0001",
+        "tot grids = 215864",
+        "tot grids = 100552"
+      ],
+      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+    },
+    {
+      "job": "S5_R_wB97M-V",
+      "status": "running_or_pending",
+      "log_sha256": "82b495053b80eba3573aa4aead6f2c320f9e2d77b1426d44b6de4c162975a5d9",
       "selected_lines": [
         "Set gradient conv threshold to 0.0001",
         "tot grids = 215864",
