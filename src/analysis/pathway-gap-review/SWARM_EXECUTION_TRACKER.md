@@ -20,6 +20,21 @@ This is a working results-and-acceptance ledger for the original [P0–P8 roadma
 
 **December 30 Rowan-specific mapping:** [new original-project roadmap](https://inquilinekea.github.io/dopamine-redox-chemistry/rowan-followup-roadmap.html); see [dated P0–P8 addendum](04_uninvestigated_dft_pathways_roadmap.md#december-30-2026--rowan-workflow-update). No status above is advanced by this planning update. Companion results are separate reference evidence.
 
+## Acceptance gates recovered from spring and late-2026 runs (2027-01-01)
+
+Historical reports/tables recovered separately, alongside the original archive. This does not advance the scientific status of any P0–P8 row above. [Numerical audit and sensitivity](https://inquilinekea.github.io/dopamine-redox-chemistry/historical-model-audit.html#preset-sensitivity).
+
+| Reused evidence | Disposition | Next acceptance test |
+|---|---|---|
+| AMK–DOPAL / quinone constrained scan | **INVALID for intended adduct**: 24 nodes; unintended proton transfer and ring closure account for dramatic energy drops. Six historical TS jobs died before path generation. | New distinct mapped products only; all node graphs, composition, charge/spin, explicit basis and solvent in returned settings, endpoint minima, meaningful Hessian mode and bidirectional IRC. |
+| Ascorbate/leukoaminochrome HAT and neutral melatonin-family SET | **Historical thermodynamic filters, not kinetic lead ranks.** Ascorbate neutral/anion CAS depends on functional/basis/solvation. All seven neutral melatonin donors had uphill direct SET against three targets. | Independent matched aqueous state and reference, proton/electron-transfer mechanism, donor radical fate and complete free-energy/kinetic validation. |
+| GSTM2+GSH corrected four-microstate matrix (16 repeat jobs) | **Reuse, not validated catalysis.** Mean aminochrome/leukoaminochrome confidence gap 0.0019, overlapping repeats; excessive GSH–probe separations. | Authentic conjugate identity, catalytic residue/reagent geometry, product oxidation/reoxidation and validated parameters. |
+| ALDH1A1/ALDH2+NAD with DOPAL, DOPAC, DOPEGAL | **Six historical controls, unvalidated pose state**; DOPAL iPDE 17.13/14.23 Å. | Recover exact old poses and compare state-specific active-site geometry with positive controls; no duplicate uncorrected cofold. |
+| NAC/cysteamine co-existence and encoded trapped products | **Hypothesis only.** Strong model confidence can disagree with geometric reproducibility; modeled adduct is not proof of formation. | Reuse comparator structures; validate trapping, product fate and competing rates separately. |
+| Early pKa, Fukui, spin/redox reports | **Partial prefilter evidence; uncertain microscopic state.** Some predicted sites suspect. | Matched pH ensembles (sensitivity near pKa), explicit charge/multiplicity/electron-count parity, stable endpoints and chemistry. Do not rank by gap or Fukui alone. |
+
+**Run-admission rule:** each proposed job must state what historical comparator it replaces or extends, which preset/chemical state changes, its independent control, decisive metric, stop criterion, and whether evidence is merely an endpoint, valid path or experiment. Reuse exact existing outputs; no repeated job without a material information-gain reason.
+
 ## Cyclic ascorbate exact-frame check
 
 The [archived neutral cyclic acceptor and ascorbate monoanion candidate](../sulfur-donor-panel/semquinone-radical-termination/matched-donor-fate/saddle-evidence.json) is a total **−1 doublet**. Opposite Sella/tblite 0.8.0 GFN2-xTB/ALPB-water traces end with one transferring hydrogen attached to the donor (1.0025 Å) and the acceptor (0.9881 Å), respectively. The other 24 inferred heavy-atom edges match across both ends over a covalent-radius cutoff sweep (1.15–1.30× summed radii). The xTB candidate lies **+2.63 kcal/mol** relative to that donor basin. Its Hessian has a dominant **1342.86i cm⁻¹** mode and a smaller imaginary mode (17.23i cm⁻¹), so this is not yet a validated index-one saddle. Candidate optimization: default xTB quadrature, one requested BLAS thread, configured RAM not recorded, approximately 297 MiB observed RSS and 35.1 s wall time.
