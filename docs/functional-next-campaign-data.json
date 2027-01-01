@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED ONLY — not an executable submission manifest or spending authorization",
+  "source_files": [
+    {
+      "repo": "InquilineKea/hyp-pucker-benchmark-continuation",
+      "revision": "a8f3fd96acf2c8ac6c617d483f3fbc6af8d47d32",
+      "path": "dft-continuation/inputs/qm_geometries.json",
+      "sha256": "e1bf781611738b00373623768a2504886b3672e0effd813d94ec57ef2c7f1531"
+    },
+    {
+      "repo": "InquilineKea/dopamine-redox-chemistry",
+      "revision": "cd2e1cc1607c2a8b5d82a31512aa08112799ab90",
+      "path": "docs/hat-reaction-surface-data.json",
+      "sha256": "1a38e14a96b888028e6044f73ee8ff88bbe8b5c6ba6882679cfd3ec4ca88d10c"
+    },
+    {
+      "repo": "InquilineKea/dopamine-redox-chemistry",
+      "revision": "cd2e1cc1607c2a8b5d82a31512aa08112799ab90",
+      "path": "docs/functional-selection-data.json",
+      "sha256": "007cd5b3727ce22f6e7543c5ad26613c287f68e466884298c2e2bd9f99817310"
+    },
+    {
+      "repo": "InquilineKea/dopamine-redox-chemistry",
+      "revision": "cd2e1cc1607c2a8b5d82a31512aa08112799ab90",
+      "path": "docs/quantum-validation-ledger-data.json",
+      "sha256": "66be82e13307f3fc0444cba4086587e2629a5d2042aff11c0a54e292a07c0de6"
+    },
+    {
+      "repo": "InquilineKea/dopamine-redox-chemistry",
+      "revision": "cd2e1cc1607c2a8b5d82a31512aa08112799ab90",
+      "path": "src/analysis/sulfur-donor-panel/allyl-polysulfides/model-comparison/branch_contrast_comparison.csv",
+      "sha256": "55b988c7e10d5577b5a9a95fdaf8212d1f073b14488435d27427ca4c52fb7544"
+    }
+  ],
+  "proxy_omission_audit": [
+    {
+      "route": "hat",
+      "omitted": "BH76",
+      "full_choice": "M06-2X",
+      "reduced_choice": "Skala",
+      "held_out_proxy_mae": 2.01,
+      "fixed_wB97M_V_proxy_mae": 1.33
+    },
+    {
+      "route": "hat",
+      "omitted": "RSE43",
+      "full_choice": "M06-2X",
+      "reduced_choice": "M06-2X",
+      "held_out_proxy_mae": 0.63,
+      "fixed_wB97M_V_proxy_mae": 0.77
+    },
+    {
+      "route": "hat",
+      "omitted": "BH76RC",
+      "full_choice": "M06-2X",
+      "reduced_choice": "M06-2X",
+      "held_out_proxy_mae": 0.94,
+      "fixed_wB97M_V_proxy_mae": 0.87
+    },
+    {
+      "route": "redox",
+      "omitted": "G21EA",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "M06-2X",
+      "held_out_proxy_mae": 1.86,
+      "fixed_wB97M_V_proxy_mae": 1.44
+    },
+    {
+      "route": "redox",
+      "omitted": "G21IP",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 2.88,
+      "fixed_wB97M_V_proxy_mae": 2.88
+    },
+    {
+      "route": "redox",
+      "omitted": "RSE43",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.77,
+      "fixed_wB97M_V_proxy_mae": 0.77
+    },
+    {
+      "route": "hyp",
+      "omitted": "PCONF21",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.63,
+      "fixed_wB97M_V_proxy_mae": 0.63
+    },
+    {
+      "route": "hyp",
+      "omitted": "AMINO20x4",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.19,
+      "fixed_wB97M_V_proxy_mae": 0.19
+    },
+    {
+      "route": "hyp",
+      "omitted": "BHROT27",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.31,
+      "fixed_wB97M_V_proxy_mae": 0.22
+    },
+    {
+      "route": "hyd",
+      "omitted": "WATER27",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 0.77,
+      "fixed_wB97M_V_proxy_mae": 1.1
+    },
+    {
+      "route": "hyd",
+      "omitted": "AHB21",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 0.47,
+      "fixed_wB97M_V_proxy_mae": 0.28
+    },
+    {
+      "route": "hyd",
+      "omitted": "CHB6",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 0.8,
+      "fixed_wB97M_V_proxy_mae": 0.96
+    },
+    {
+      "route": "hyd",
+      "omitted": "IL16",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 0.52,
+      "fixed_wB97M_V_proxy_mae": 0.94
+    },
+    {
+      "route": "proton",
+      "omitted": "PX13",
+      "full_choice": "B97M-V",
+      "reduced_choice": "Skala",
+      "held_out_proxy_mae": 2.47,
+      "fixed_wB97M_V_proxy_mae": 1.88
+    },
+    {
+      "route": "proton",
+      "omitted": "WCPT18",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 1.49,
+      "fixed_wB97M_V_proxy_mae": 1.41
+    },
+    {
+      "route": "proton",
+      "omitted": "TAUT15",
+      "full_choice": "B97M-V",
+      "reduced_choice": "B97M-V",
+      "held_out_proxy_mae": 0.89,
+      "fixed_wB97M_V_proxy_mae": 0.33
+    },
+    {
+      "route": "sulfur",
+      "omitted": "HEAVYSB11",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "M06-2X",
+      "held_out_proxy_mae": 8.21,
+      "fixed_wB97M_V_proxy_mae": 2.7
+    },
+    {
+      "route": "sulfur",
+      "omitted": "RSE43",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.98,
+      "fixed_wB97M_V_proxy_mae": 0.77
+    },
+    {
+      "route": "sulfur",
+      "omitted": "BH76",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 1.69,
+      "fixed_wB97M_V_proxy_mae": 1.33
+    },
+    {
+      "route": "sulfur",
+      "omitted": "BHDIV10",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.87,
+      "fixed_wB97M_V_proxy_mae": 1.28
+    },
+    {
+      "route": "conformers",
+      "omitted": "MCONF",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.38,
+      "fixed_wB97M_V_proxy_mae": 0.38
+    },
+    {
+      "route": "conformers",
+      "omitted": "BUT14DIOL",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.05,
+      "fixed_wB97M_V_proxy_mae": 0.05
+    },
+    {
+      "route": "conformers",
+      "omitted": "SCONF",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.17,
+      "fixed_wB97M_V_proxy_mae": 0.17
+    },
+    {
+      "route": "conformers",
+      "omitted": "IDISP",
+      "full_choice": "ωB97M-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 2.59,
+      "fixed_wB97M_V_proxy_mae": 1.63
+    },
+    {
+      "route": "binding",
+      "omitted": "S66",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.12,
+      "fixed_wB97M_V_proxy_mae": 0.14
+    },
+    {
+      "route": "binding",
+      "omitted": "AHB21",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "r²SCAN",
+      "held_out_proxy_mae": 1.23,
+      "fixed_wB97M_V_proxy_mae": 0.28
+    },
+    {
+      "route": "binding",
+      "omitted": "CHB6",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97M-V",
+      "held_out_proxy_mae": 0.96,
+      "fixed_wB97M_V_proxy_mae": 0.96
+    },
+    {
+      "route": "binding",
+      "omitted": "HEAVY28",
+      "full_choice": "ωB97X-V",
+      "reduced_choice": "ωB97X-V",
+      "held_out_proxy_mae": 0.18,
+      "fixed_wB97M_V_proxy_mae": 0.18
+    }
+  ],
+  "stages": [
+    {
+      "id": "A0",
+      "name": "Archive and selection sanity test",
+      "resource": "Already archived / CPU only",
+      "new_jobs": 0,
+      "decision": "28 proxy omissions; freeze sources and avoid training until independent labels exist.",
+      "status": "complete"
+    },
+    {
+      "id": "H1",
+      "name": "Hyp fixed-coordinate matched functional contrast",
+      "resource": "Local CPU or Rowan only after quote",
+      "new_jobs": 15,
+      "geometries": {
+        "source": {
+          "repo": "InquilineKea/hyp-pucker-benchmark-continuation",
+          "revision": "a8f3fd96acf2c8ac6c617d483f3fbc6af8d47d32",
+          "path": "dft-continuation/inputs/qm_geometries.json",
+          "sha256": "e1bf781611738b00373623768a2504886b3672e0effd813d94ec57ef2c7f1531"
+        },
+        "indices": [
+          0,
+          1,
+          8
+        ],
+        "labels": [
+          "exo",
+          "endo",
+          "chi2 +0.0 constrained middle"
+        ],
+        "charge": 0,
+        "multiplicity": 1
+      },
+      "jobs": "M06 and ωB97X-V × three geometries × gas and ddCOSMO; M06-2X × three water geometries. Existing M06-2X gas and B3LYP/PBE0 points reused only after verifying exact settings. Basis def2-SVP preflight, record dispersion pairing, grid/stability/SCF residual.",
+      "stop": "If identity or SCF fails, or functional difference is smaller than grid/settings uncertainty, fix preflight once; do not rerun grids indiscriminately."
+    },
+    {
+      "id": "H2",
+      "name": "Hyp independent correlated reference",
+      "resource": "ORCA CPU / high-RAM only when needed",
+      "new_jobs": 10,
+      "jobs": "6 matched MP2 single points (three frames × gas and matched continuum, if available); 4 DLPNO-CCSD(T) gas single points (exo/endo × NormalPNO/TightPNO). Use adequately converged diffuse triple-zeta reference; do not label comparisons at different basis as pure functional effect; add larger-basis checks only if needed.",
+      "stop": "Reject inappropriate single-reference states, verify PNO/basis convergence; require paired energy differences before using labels. Middle is a constrained scan position not a verified saddle."
+    },
+    {
+      "id": "H3",
+      "name": "Solvent-dependent Hyp/Pro NMR holdout",
+      "resource": "Vitrify conformer scout; Rowan/ORCA only on selected basins",
+      "new_jobs_min": 32,
+      "new_jobs_max": 64,
+      "jobs": "Exact Ac-Pro-OMe and Ac-(2S,4S)-Hyp-OMe, two solvents (CDCl3,D2O; Model actual solvent conventions), four nominal cis/trans × endo/exo basins, one or two retained conformers per basin, two methods, giving 32–64 minimum optimizations/candidate structures; more sampled conformers may be necessary. Ensemble populations/free energies, not fixed electronic energies. Distinct 4R and 3-Hyp family can be later transfer tests.",
+      "stop": "Freeze NMR outcomes as holdout, not training objective; require converged populations and correct relative trans/cis solvent reversal, report uncertainty and missing basins. No claim of precision if 0.5 kcal/mol-scale contrast is unresolved."
+    },
+    {
+      "id": "R1",
+      "name": "Radical fixed-point contrast before TS",
+      "resource": "Local CPU / Rowan bounded DFT",
+      "new_jobs": 12,
+      "geometries": [
+        {
+          "label": "CGA-archive-P",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "b49e29d53516b4d0b948c7ad9105ba4e1a8477da62ac9f53e567a81e74524465",
+          "note": "fixed coordinates; not verification of a saddle"
+        },
+        {
+          "label": "CGA-archive-R",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "99d78154482d931f07194e29d31f5a42ce501bd876fa93972c2b32a58f08f1ab",
+          "note": "fixed coordinates; not verification of a saddle"
+        },
+        {
+          "label": "CGA-archive-TS",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "b3ae774b9ba4f7b4bcd88ed4bb8ceaf98d050490242e4230cf911dcd1262c0fc",
+          "note": "fixed coordinates; not verification of a saddle"
+        },
+        {
+          "label": "caffeate-P",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "8ac198f290b80f88686d20bc5a434a265722a3da813ecbdf34ed29e1258428c2",
+          "note": "fixed coordinates; not verification of a saddle"
+        },
+        {
+          "label": "caffeate-R",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "d4ab4d9d73c8c67519c9006e21bcd8c2c10c6d3f7a41f64e3aa274d510d79d95",
+          "note": "fixed coordinates; not verification of a saddle"
+        },
+        {
+          "label": "caffeate-compressed-mid",
+          "charge": 0,
+          "multiplicity": 2,
+          "xyz_string_sha256": "94a7923b514b5498ebefd6d0cf5bbb5bc857aa86be1f10bc2f540bad1bfe3a04",
+          "note": "fixed coordinates; not verification of a saddle"
+        }
+      ],
+      "jobs": "Six existing aqueous frame labels × two comparison functional protocols (M06-2X, ωB97M-V) = 12 energies, matched common geometry, basis, controlled dispersion/solvent. Reuse existing exact equivalent results. CGA archived TS label is not automatically verified at a different method, caffeate compressed-mid is not TS. Total complex charge 0/doublet as archived, audit microscopic donor/acceptor state and matched references before considering a path.",
+      "stop": "Retain alternate spin/localization roots, sign of change, SCF and stability, gradient only if promising. Stop if root/identity disagrees or oxygen-protonated state is nonrepresentative."
+    },
+    {
+      "id": "R2",
+      "name": "One independently verified radical path",
+      "resource": "Rowan TS/analytic Hessian/IRC or independent ORCA, CP2K if ET",
+      "new_jobs_min": 4,
+      "new_jobs_max": 6,
+      "jobs": "4–6 bounded gradients on one state/geometry contrast; only after a stationary starting point and correct chemically relevant mode, one new TS optimization, one full Hessian and two directional IRC branches/endpoint confirmations at matched method. If nonadiabatic electron transfer, replace this with a separate state-localized CDFT/Marcus feasibility pilot; no forced classical TS.",
+      "stop": "No Hessian on 1.381 eV/Å residual candidate. Do not infer an aqueous rate from fixed-coordinate electronic ΔE. Quantum reference method must handle state mixing."
+    },
+    {
+      "id": "S1",
+      "name": "Sulfur product-energy reference",
+      "resource": "ORCA MP2 / DLPNO for small appropriate fragments",
+      "new_jobs_max": 8,
+      "jobs": "Start with one sulfur branch contrast (diallyl vs di-n-propyl S4 methylthiolate chosen only after atom and charge balance audit); up to four unique product species per carbon-minus-terminal-S contrast, two reference protocol levels × up to four species = 8. Reuse exact shared species and evaluate alternative conformer only if decision changes. Extend to actual cysteine/GSH/NAC only after identity verified.",
+      "stop": "No unique reaction ranking when product signs change with methods, conformer or solvent. Avoid treating existing PBE/Skala/COACH consensus as gold labels."
+    },
+    {
+      "id": "F1",
+      "name": "Held-out molecular conformers and adduct fragments",
+      "resource": "Cached GMTKN55/MCONF reference, Vitrify conformer scout, local DFT",
+      "new_jobs_min": 16,
+      "new_jobs_max": 24,
+      "jobs": "6–8 archived MCONF melatonin geometries and 2–4 methionine/sulfoxide or capped adduct geometries × two candidate methods = 16–24 fixed-point evaluations, with exact public benchmark reference and geometry manifest required before launch. Split whole scaffold families, never individual conformers that share a reference; reserve one entire chemical family for validation.",
+      "stop": "Do not mix independent reference energies from unlike caps or solvents. Ferulate, caffeine and other controls only for matching chemistry, not generic negatives."
+    }
+  ],
+  "credit_examples": {
+    "100": {
+      "Hyp local-reference pilot": 40,
+      "radical/chemistry feasibility": 25,
+      "reference timing and protocol": 20,
+      "reserve": 15
+    },
+    "500": {
+      "Hyp and independent references": 200,
+      "radical state/gradient": 150,
+      "sulfur and held-out conformers": 100,
+      "reserve": 50
+    },
+    "2000": {
+      "matched independent reference labels": 700,
+      "hydration and held-out ensembles": 600,
+      "one or two qualifying mechanistic paths": 400,
+      "reserve": 300
+    }
+  },
+  "notes": "Allocation examples are caps for planning, not quotes. H2 jobs are not interchangeable with Vitrify surrogate values. Actual backend availability, cost, basis and consistency must be verified before launch."
+}
