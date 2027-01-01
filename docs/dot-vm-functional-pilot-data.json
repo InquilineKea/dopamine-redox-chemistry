@@ -88,8 +88,8 @@
     {
       "case": "S5",
       "functional": "wB97M-V",
-      "R_status": "running_or_pending",
-      "TS_status": "queued",
+      "R_status": "interrupted by VM suspension / lost command session",
+      "TS_status": "running_or_pending",
       "delta_E_kcal_mol": null,
       "S2_R": null,
       "S2_TS": null,
@@ -103,7 +103,7 @@
       "case": "S5",
       "functional": "wB97X-V",
       "R_status": "interrupted by VM suspension / lost command session",
-      "TS_status": "running_or_pending",
+      "TS_status": "interrupted by VM suspension / lost command session",
       "delta_E_kcal_mol": null,
       "S2_R": null,
       "S2_TS": null,
@@ -116,7 +116,7 @@
     {
       "case": "phenol",
       "functional": "M06-2X",
-      "R_status": "queued",
+      "R_status": "running_or_pending",
       "TS_status": "queued",
       "delta_E_kcal_mol": null,
       "S2_R": null,
@@ -336,7 +336,9 @@
       "pair": "S5",
       "role": "TS",
       "functional": "wB97X-V",
-      "status": "running_or_pending"
+      "status": "interrupted by VM suspension / lost command session",
+      "last_log_line": "max_memory = 1800",
+      "scf_converged": false
     },
     {
       "file": "inputs/S5_R.xyz",
@@ -352,7 +354,9 @@
       "pair": "S5",
       "role": "R",
       "functional": "wB97M-V",
-      "status": "running_or_pending"
+      "status": "interrupted by VM suspension / lost command session",
+      "last_log_line": "max_memory = 1800",
+      "scf_converged": false
     },
     {
       "file": "inputs/S5_TS.xyz",
@@ -368,7 +372,7 @@
       "pair": "S5",
       "role": "TS",
       "functional": "wB97M-V",
-      "status": "queued"
+      "status": "running_or_pending"
     },
     {
       "file": "inputs/phenol_R.xyz",
@@ -382,7 +386,7 @@
       "pair": "phenol",
       "role": "R",
       "functional": "M06-2X",
-      "status": "queued"
+      "status": "running_or_pending"
     },
     {
       "file": "inputs/phenol_TS.xyz",
@@ -427,7 +431,7 @@
       "status": "queued"
     }
   ],
-  "completed": 9,
+  "completed": 11,
   "converged": 0,
   "planned": 16,
   "caveat": "Fixed-coordinate electronic energy differences only; no new optimized TS, full Hessian, IRC, microstate weighting, free energy, reaction-rate or clinical claim. No independent SCF root restart. Compact basis and NLC/grid choices are pilot settings.",
@@ -443,7 +447,7 @@
       ]
     }
   ],
-  "snapshot_utc": "2027-01-01T19:02:00Z",
+  "snapshot_utc": "2027-01-01T19:30:18.152650+00:00",
   "status": "ongoing",
   "raw_inputs": [
     {
@@ -504,7 +508,7 @@
         "  alpha nocc = 97  HOMO = -0.14886647354101  LUMO = -0.0110399583749494",
         "  HOMO = -0.148866473541  LUMO = -0.090930170848  gap/eV = 1.57653"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "N1_TS_M06-2X",
@@ -522,7 +526,7 @@
         "  alpha nocc = 97  HOMO = -0.147693197459869  LUMO = -0.00527390960371665",
         "  HOMO = -0.14769319746  LUMO = -0.119321125936  gap/eV = 0.77204"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "N1_R_wB97M-V",
@@ -535,7 +539,7 @@
         "auxbasis = None",
         "max_memory = 3500"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "N1_TS_wB97M-V",
@@ -548,7 +552,7 @@
         "auxbasis = None",
         "max_memory = 3500"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S2_R_wB97X-V",
@@ -569,7 +573,7 @@
         "cycle= 2 E= -953.012901191986  delta_E= 0.143  |g|= 1.55  |ddm|= 5.44",
         "  HOMO = -0.275522232410824  LUMO = -0.0245469966830409  gap/eV = 6.82938"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S2_TS_wB97X-V",
@@ -584,7 +588,7 @@
         "auxbasis = auxmol.basis = {'O': 'def2-svp-jkfit', 'S': 'def2-svp-jkfit', 'C': 'def2-svp-jkfit', 'H': 'def2-svp-jkfit', 'N': 'def2-svp-jkfit'}",
         "max_memory = 3500"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S2_R_wB97M-V",
@@ -605,7 +609,7 @@
         "cycle= 2 E= -952.980516714566  delta_E= 0.16  |g|= 1.57  |ddm|= 5.69",
         "  HOMO = -0.272410766325967  LUMO = -0.0256727686020919  gap/eV = 6.71408"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S2_TS_wB97M-V",
@@ -622,7 +626,7 @@
         "init E= -955.716041433371",
         "  HOMO = -0.200455981636674  LUMO = -0.116882009997859  gap/eV = 2.27416"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S5_R_wB97X-V",
@@ -639,29 +643,58 @@
         "init E= -955.636918497905",
         "  HOMO = -0.248709063082085  LUMO = -0.13425292821014  gap/eV = 3.11451"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S5_TS_wB97X-V",
-      "status": "running_or_pending",
-      "log_sha256": "82f207f2637c26dcaad8bf350083ee1496ca420006b2fc3c7c9fd042a14474e4",
+      "status": "interrupted by VM suspension / lost command session",
+      "log_sha256": "c5279d64068a34a1576f5033040859d13e0479596ff15344de9b255054ae8755",
       "selected_lines": [
         "Set gradient conv threshold to 0.0001",
         "tot grids = 215864",
-        "tot grids = 100552"
+        "tot grids = 100552",
+        "auxbasis = None",
+        "max_memory = 1800",
+        "auxbasis = auxmol.basis = {'S': 'def2-svp-jkfit', 'O': 'def2-svp-jkfit', 'C': 'def2-svp-jkfit', 'H': 'def2-svp-jkfit', 'N': 'def2-svp-jkfit'}",
+        "max_memory = 1800"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
     },
     {
       "job": "S5_R_wB97M-V",
+      "status": "interrupted by VM suspension / lost command session",
+      "log_sha256": "0ead92f5e02ebf9d7887adca914982ccef5fdfd030d370a37871fbd1469996a0",
+      "selected_lines": [
+        "Set gradient conv threshold to 0.0001",
+        "tot grids = 215864",
+        "tot grids = 100552",
+        "auxbasis = None",
+        "max_memory = 1800",
+        "auxbasis = auxmol.basis = {'O': 'def2-svp-jkfit', 'H': 'def2-svp-jkfit', 'S': 'def2-svp-jkfit', 'N': 'def2-svp-jkfit', 'C': 'def2-svp-jkfit'}",
+        "max_memory = 1800"
+      ],
+      "note": "Intermediate SCF energies are not converged results."
+    },
+    {
+      "job": "S5_TS_wB97M-V",
       "status": "running_or_pending",
-      "log_sha256": "82b495053b80eba3573aa4aead6f2c320f9e2d77b1426d44b6de4c162975a5d9",
+      "log_sha256": "cc8e9f5cf4137c5fe0bc69f6b5247f3fe6fad4c3653c059c801598b52ee65a81",
       "selected_lines": [
         "Set gradient conv threshold to 0.0001",
         "tot grids = 215864",
         "tot grids = 100552"
       ],
-      "note": "Only SCF/grid/resource lines, no device paths; intermediate energies are not results."
+      "note": "Intermediate SCF energies are not converged results."
+    },
+    {
+      "job": "phenol_R_M06-2X",
+      "status": "running_or_pending",
+      "log_sha256": "5e0a34c5f32a76266752b56bf9cced562db0b03a4bef10f184bda219fa435a33",
+      "selected_lines": [
+        "Set gradient conv threshold to 0.0001",
+        "tot grids = 227216"
+      ],
+      "note": "Intermediate SCF energies are not converged results."
     }
   ],
   "manifest": {
