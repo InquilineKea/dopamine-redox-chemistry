@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>A normal ORCA exit can still leave the chemistry unresolved | Dopamine Quantum Chemistry</title>
+  <meta name="description" content="What an unconverged transition-state search and an audit of ORCA outputs reveal about interpreting normal termination.">
+  <link rel="canonical" href="https://inquilinekea.github.io/dopamine-redox-chemistry/orca-methods-note.html">
+  <link rel="stylesheet" href="assets/cell-theme.css">
+  <link rel="stylesheet" href="assets/system.css">
+  <style>
+    main{width:min(100%,57rem)}
+    h1,h2{line-height:1.2}
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Related research">
+      <a href="methods-and-runs.html">← Methods and Runs</a>
+      <a href="hat-benchmark.html">Barrier benchmark</a>
+    </nav>
+    <article>
+      <header>
+        <h1>A normal ORCA exit can still leave the chemistry unresolved</h1>
+      </header>
+      <p>An early DFT transition-state search for 5-CQA and dopamine semiquinone ran for 6 hours and 7 minutes. The log says that the geometry optimization reached its cycle limit without converging. It still ends with ORCA’s normal termination banner. The resulting geometry belongs in the run record as an unconverged search. The validated local hydrogen-transfer pathway shown separately used a saddle with the intended imaginary mode and IRC branches connecting the expected bound minima. <a href="https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/">One Hydrogen Jump</a> · <a href="https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/irc-hessian/">Hessian and IRC evidence</a></p>
+      <h2>What the output audit found</h2>
+      <p>A local audit of 1,125 output files found 1,025 distinct file contents after counting byte-identical files once. Of those distinct outputs, 863 contained a final normal exit banner. Six of those 863 also explicitly reported geometry nonconvergence. These are file-level observations across single points, geometry searches, frequency jobs, IRCs, and other outputs. Archived review copies and staged scratch directories were outside the scan.</p>
+      <h2>What to record for a calculation</h2>
+      <p>For transition states, the useful review fields are exit status, geometry convergence, the intended imaginary mode and both endpoint identities. For single-point barriers, preserve the reactant and saddle inputs, their geometry provenance, method and reference settings, and final energies. The <a href="methods-and-runs.html">public methods ledger</a> gives selected run records. The <a href="hat-benchmark.html">barrier benchmark page</a> explains why the catechol comparison is more informative than the provisional phenol reference.</p>
+    </article>
+  </main>
+</body>
+</html>
